@@ -1,0 +1,16 @@
+{
+  "status": "blocked_before_generation",
+  "expected_generation_slots": 49152,
+  "locally_recorded_batch_creations": 0,
+  "collected_outputs": 0,
+  "active_local_processes": 0,
+  "blocking_condition": "Input transfers failed; after interruption, api.openai.com DNS resolution failed during read-only reconciliation. Remote completion of interrupted curl transfers remains unverified.",
+  "resume_rule": "Reconcile remote files and batches by frozen filename and input hash before any additional transfer or submission. Preserve all attempt markers.",
+  "validated_offline": {
+    "unique_slots": 49152,
+    "synthetic_factorial_contrasts": 2124,
+    "synthetic_rates": 192,
+    "python_tests": 40,
+    "javascript_tests": 5
+  }
+}

@@ -30,3 +30,7 @@ python3 -I experimental/context-intent/artifact.py
 Analysis uses NumPy, scikit-learn and Matplotlib. Verification uses only Python's standard library and the per-slot measurement table. Provider raw responses stay in ignored `.runs/context-intent/`; the final standalone reader includes only reply strings, Field masks, seeds, inputs and aggregate measurements. It makes no API calls.
 
 The indicators describe surface wording. In particular, a suggestion expression can occur in negation, and action vocabulary alone does not establish a useful or requested action. Read examples alongside the tables. No human annotations or general-purpose empathy score are claimed. A [secondary composition-order diagnostic](spectrum-plan.md), specified before outputs arrived, describes additive versus higher-order variation and reports cross-repeat sensitivity.
+
+## Current execution state
+
+The 49,152-slot design and analysis tools are prepared and tested, but no generation batch is recorded locally and no new outputs have been collected. Input transfers failed, and the subsequent read-only reconciliation encountered DNS resolution failure for api.openai.com. Interrupted alternate file transfers have an unresolved remote state. No local transfer or controller process remains active. See execution-status.json. Reconcile remote files and batches against the frozen hashes before resuming; do not delete attempt markers. No empirical results or new built reader are available yet.
