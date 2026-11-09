@@ -1,0 +1,250 @@
+[
+  {
+    "source": "deadline",
+    "target": "creative",
+    "exclude_shared_wording": false,
+    "labels": "label",
+    "train_n": 24576,
+    "test_n": 24576,
+    "removed_train_rows": 0,
+    "train_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.9996744791666666,
+    "confusion": [
+      [
+        12284,
+        4
+      ],
+      [
+        4,
+        12284
+      ]
+    ],
+    "max_iterations_used": 12,
+    "vocabulary_size": 1117
+  },
+  {
+    "source": "deadline",
+    "target": "creative",
+    "exclude_shared_wording": false,
+    "labels": "control",
+    "train_n": 24576,
+    "test_n": 24576,
+    "removed_train_rows": 0,
+    "train_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.5010986328125,
+    "confusion": [
+      [
+        7961,
+        4327
+      ],
+      [
+        7934,
+        4354
+      ]
+    ],
+    "max_iterations_used": 38,
+    "vocabulary_size": 1117
+  },
+  {
+    "source": "deadline",
+    "target": "creative",
+    "exclude_shared_wording": true,
+    "labels": "label",
+    "train_n": 17728,
+    "test_n": 24576,
+    "removed_train_rows": 6848,
+    "train_class_counts": {
+      "0": 5440,
+      "1": 12288
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.987060546875,
+    "confusion": [
+      [
+        11970,
+        318
+      ],
+      [
+        0,
+        12288
+      ]
+    ],
+    "max_iterations_used": 9,
+    "vocabulary_size": 1111
+  },
+  {
+    "source": "deadline",
+    "target": "creative",
+    "exclude_shared_wording": true,
+    "labels": "control",
+    "train_n": 17728,
+    "test_n": 24576,
+    "removed_train_rows": 6848,
+    "train_class_counts": {
+      "0": 8731,
+      "1": 8997
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.4966227213541667,
+    "confusion": [
+      [
+        2811,
+        9477
+      ],
+      [
+        2894,
+        9394
+      ]
+    ],
+    "max_iterations_used": 25,
+    "vocabulary_size": 1111
+  },
+  {
+    "source": "creative",
+    "target": "deadline",
+    "exclude_shared_wording": false,
+    "labels": "label",
+    "train_n": 24576,
+    "test_n": 24576,
+    "removed_train_rows": 0,
+    "train_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.9969075520833333,
+    "confusion": [
+      [
+        12212,
+        76
+      ],
+      [
+        0,
+        12288
+      ]
+    ],
+    "max_iterations_used": 10,
+    "vocabulary_size": 2698
+  },
+  {
+    "source": "creative",
+    "target": "deadline",
+    "exclude_shared_wording": false,
+    "labels": "control",
+    "train_n": 24576,
+    "test_n": 24576,
+    "removed_train_rows": 0,
+    "train_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.4976806640625,
+    "confusion": [
+      [
+        4961,
+        7327
+      ],
+      [
+        5018,
+        7270
+      ]
+    ],
+    "max_iterations_used": 38,
+    "vocabulary_size": 2698
+  },
+  {
+    "source": "creative",
+    "target": "deadline",
+    "exclude_shared_wording": true,
+    "labels": "label",
+    "train_n": 13311,
+    "test_n": 24576,
+    "removed_train_rows": 11265,
+    "train_class_counts": {
+      "0": 1023,
+      "1": 12288
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.9971516927083333,
+    "confusion": [
+      [
+        12218,
+        70
+      ],
+      [
+        0,
+        12288
+      ]
+    ],
+    "max_iterations_used": 14,
+    "vocabulary_size": 2691
+  },
+  {
+    "source": "creative",
+    "target": "deadline",
+    "exclude_shared_wording": true,
+    "labels": "control",
+    "train_n": 13311,
+    "test_n": 24576,
+    "removed_train_rows": 11265,
+    "train_class_counts": {
+      "1": 6753,
+      "0": 6558
+    },
+    "test_class_counts": {
+      "0": 12288,
+      "1": 12288
+    },
+    "status": "completed",
+    "balanced_accuracy": 0.499267578125,
+    "confusion": [
+      [
+        2981,
+        9307
+      ],
+      [
+        2999,
+        9289
+      ]
+    ],
+    "max_iterations_used": 28,
+    "vocabulary_size": 2691
+  }
+]

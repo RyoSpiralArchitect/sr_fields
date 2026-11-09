@@ -27,7 +27,7 @@ def transfer(seed):
         # The credential travels on stdin, never in argv, a persisted config, or normal output.
         if any(c in key for c in ('"','\\')):raise ValueError('Invalid credential format')
         config='header = "Authorization: Bearer '+key+'"\n'
-        result=subprocess.run(['curl','-q','--config','-','--silent','--show-error','--max-time','900',
+        result=subprocess.run(['curl','-q','--http1.1','--config','-','--silent','--show-error','--max-time','900',
             '--request','POST','https://api.openai.com/v1/files','--form','purpose=batch',
             '--form','file=@'+str(run/'requests.jsonl')+';filename='+filename+';type=application/jsonl',
             '--write-out','\n%{http_code}'],input=config.encode(),capture_output=True)

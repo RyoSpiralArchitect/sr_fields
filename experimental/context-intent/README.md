@@ -31,6 +31,6 @@ Analysis uses NumPy, scikit-learn and Matplotlib. Verification uses only Python'
 
 The indicators describe surface wording. In particular, a suggestion expression can occur in negation, and action vocabulary alone does not establish a useful or requested action. Read examples alongside the tables. No human annotations or general-purpose empathy score are claimed. A [secondary composition-order diagnostic](spectrum-plan.md), specified before outputs arrived, describes additive versus higher-order variation and reports cross-repeat sensitivity.
 
-## Current execution state
+## Completed results
 
-The 49,152-slot design and analysis tools are prepared and tested, but no generation batch is recorded locally and no new outputs have been collected. Input transfers failed, and the subsequent read-only reconciliation encountered DNS resolution failure for api.openai.com. Interrupted alternate file transfers have an unresolved remote state. No local transfer or controller process remains active. See execution-status.json. Reconcile remote files and batches against the frozen hashes before resuming; do not delete attempt markers. No empirical results or new built reader are available yet.
+All 49,152 outputs were collected and eligible, with no generation retries. The listed-price usage estimate is $8.367135. [English findings](observations.md) · [日本語の結果](observations.ja.md). HTTP/1.1 file transfer resolved the transport failures. The analysis, verification and local bilingual reader are complete.

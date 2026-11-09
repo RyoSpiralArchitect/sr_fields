@@ -1,0 +1,5 @@
+from_case,to_case,n,same_normalized,mean_word_set_jaccard
+deadline-listen,deadline-action,12288,0,0.031175156024002906
+creative-listen,creative-action,12288,0,0.048676372520667394
+deadline-listen,creative-listen,12288,357,0.5452879626343595
+deadline-action,creative-action,12288,0,0.07015989742315866

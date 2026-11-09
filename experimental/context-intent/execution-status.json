@@ -1,10 +1,10 @@
 {
-  "status": "blocked_before_generation",
+  "status": "completed",
   "expected_generation_slots": 49152,
-  "locally_recorded_batch_creations": 0,
-  "collected_outputs": 0,
+  "locally_recorded_batch_creations": 3,
+  "collected_outputs": 49152,
   "active_local_processes": 0,
-  "blocking_condition": "Input transfers failed; after interruption, api.openai.com DNS resolution failed during read-only reconciliation. Remote completion of interrupted curl transfers remains unverified.",
+  "blocking_condition": null,
   "resume_rule": "Reconcile remote files and batches by frozen filename and input hash before any additional transfer or submission. Preserve all attempt markers.",
   "validated_offline": {
     "unique_slots": 49152,
@@ -12,5 +12,12 @@
     "synthetic_rates": 192,
     "python_tests": 40,
     "javascript_tests": 5
+  },
+  "resumption": "HTTP/1.1 transfer succeeded and seed 101 generation is in progress.",
+  "listed_cost_usd": 8.367135,
+  "validation": {
+    "real_factorial_contrasts": 2124,
+    "real_rates": 192,
+    "eligible_slots": 49152
   }
 }
