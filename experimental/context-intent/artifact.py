@@ -68,7 +68,7 @@ def main():
         if src.exists():(dest/name).write_bytes(src.read_bytes())
     receipt={'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
              'design':read(HERE/'design-lock.json'),'coverage':coverage,'projection_sha256':sha((HERE/'results'/'reply-projection.json').read_bytes()),
-             'artifact_sources_sha256':{n:sha((HERE/n).read_bytes()) for n in ['reader.html','artifact.py','analyze.py','decode.py','verify.py']},
+             'artifact_sources_sha256':{n:sha((HERE/n).read_bytes()) for n in ['reader.html','artifact.py','analyze.py','decode.py','verify.py','spectrum.py','spectrum-plan.md']},
              'files':{f.name:sha(f.read_bytes()) for f in sorted(dest.iterdir()) if f.is_file() and f.suffix in ('.html','.png','.md')}}
     (dest/'receipt.json').write_text(json.dumps(receipt,indent=2,sort_keys=True)+'\n')
     with zipfile.ZipFile(dest/'sr-fields-context-intent.zip','w',compression=zipfile.ZIP_DEFLATED) as z:

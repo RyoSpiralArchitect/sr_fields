@@ -20,10 +20,11 @@ After all three batches are collected:
 ```sh
 python3 -I experimental/context-intent/analyze.py
 python3 -I experimental/context-intent/decode.py
+python3 -I experimental/context-intent/spectrum.py
 python3 -I -S experimental/context-intent/verify.py
 python3 -I experimental/context-intent/artifact.py
 ```
 
 Analysis uses NumPy, scikit-learn and Matplotlib. Verification uses only Python's standard library and the per-slot measurement table. Provider raw responses stay in ignored `.runs/context-intent/`; the final standalone reader includes only reply strings, Field masks, seeds, inputs and aggregate measurements. It makes no API calls.
 
-The indicators describe surface wording. In particular, a suggestion expression can occur in negation, and action vocabulary alone does not establish a useful or requested action. Read examples alongside the tables. No human annotations or general-purpose empathy score are claimed.
+The indicators describe surface wording. In particular, a suggestion expression can occur in negation, and action vocabulary alone does not establish a useful or requested action. Read examples alongside the tables. No human annotations or general-purpose empathy score are claimed. A [secondary composition-order diagnostic](spectrum-plan.md), specified before outputs arrived, describes additive versus higher-order variation and reports cross-repeat sensitivity.

@@ -23,6 +23,8 @@ Only `completed` responses enter language measurements. The other states (`missi
 | decoding.json | Cross-context intent decoding in each direction, intact versus shared-wording-excluded training, true versus mask-swapped control labels; counts, confusion matrices and convergence metadata. |
 | reply-projection.json | Verbatim eligible response strings deduplicated in `forms`, with all original slots retained in `slots`. `slots[mask][seed_index*4+case_index]` indexes `forms`; null indicates an ineligible or missing slot. |
 | field-effects.svg | Three descriptive heatmaps of Field effects: question marks, suggestion expressions and listening expressions. |
+| composition-spectrum.csv | Exact Walsh decomposition by interaction order 1–12 for each complete case/primary-measure surface, plus signed cross-repeat energy; see spectrum-plan.md. |
+| composition-spectrum-status.json | Case/measure surfaces skipped because of missing or ineligible slots; no imputation. |
 
 For contrasts, `delta` is the average signed within-block difference; binary measures are scaled to percentage points, while length remains words. `matched_blocks` and `n_s101`/`n_s202`/`n_s303` count complete blocks, not raw response rows. Seed-specific differences are descriptive repeat estimates, not confidence bounds. No inferential p-values are supplied.
 
