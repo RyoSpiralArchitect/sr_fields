@@ -15,6 +15,8 @@ python3 -I -S experimental/context-intent/run.py collect --seed 101
 
 Repeat status/collect until a batch is terminal, then proceed to seed 202 and 303. Each submission is exclusive and billable. Never delete markers to replay an ambiguous submission. Request bytes are verified again after upload. No failed or missing generation is retried. Preparation is offline; the token upper estimate uses the prior run's recorded usage plus a conservative per-byte allowance.
 
+The local transfer encountered a TLS failure on its first large single-file upload, followed by HTTP 500 during multipart completion for each seed. All original attempts and part receipts are retained privately. `file_transfer.py --seed <seed>` provides an alternate curl-based file transfer, checks for an already registered matching file first, and verifies remote bytes before recording the upload. It does not create model generations. Authentication is passed on stdin and never printed or placed in command arguments. This recovery leaves request bytes and the one-attempt generation rule unchanged.
+
 After all three batches are collected:
 
 ```sh
