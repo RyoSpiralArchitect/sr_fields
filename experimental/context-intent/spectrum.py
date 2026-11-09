@@ -65,7 +65,7 @@ def main():
                                **{f'energy_s{s}':float((coefficients[selected,i]**2).sum()) for i,s in enumerate(seeds)}})
     with (HERE/'results'/'composition-spectrum.csv').open('w',newline='') as f:
         if output:
-            w=csv.DictWriter(f,fieldnames=list(output[0]));w.writeheader();w.writerows(output)
+            w=csv.DictWriter(f,fieldnames=list(output[0]),lineterminator='\n');w.writeheader();w.writerows(output)
     (HERE/'results'/'composition-spectrum-status.json').write_text(json.dumps({'skipped':skipped,'rows':len(output)},indent=2)+'\n')
     print(json.dumps({'rows':len(output),'skipped':skipped}))
 

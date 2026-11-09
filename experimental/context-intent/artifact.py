@@ -50,7 +50,7 @@ def main():
     (dest/'index.html').write_text(html)
     projection={'cases':case_list,'seeds':seeds,'fields':fields,'forms':forms,'slots':slots}
     (HERE/'results'/'reply-projection.json').write_text(json.dumps(projection,ensure_ascii=False,separators=(',',':'))+'\n')
-    plt.rcParams.update({'font.size':10,'figure.facecolor':'#f8f7ef','axes.facecolor':'#f8f7ef'})
+    plt.rcParams.update({'svg.hashsalt':'context-intent','font.size':10,'figure.facecolor':'#f8f7ef','axes.facecolor':'#f8f7ef'})
     fig,axes=plt.subplots(1,3,figsize=(14,6.8),layout='constrained')
     for ax,metric,title in zip(axes,['question','suggestion_marker','listening_marker'],['Question mark','Suggestion expression','Listening expression']):
         a=np.array([[effects[c][f][metric]['delta'] if effects[c][f][metric]['delta'] is not None else np.nan for c in case_list] for f in fields])
@@ -64,6 +64,8 @@ def main():
     fig.savefig(dest/'field-effects.png',dpi=180)
     fig.savefig(HERE/'results'/'field-effects.svg',metadata={'Date':None})
     plt.close(fig)
+    svg=HERE/'results'/'field-effects.svg'
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
     for src,name in [(ROOT/'LICENSE','LICENSE'),(ROOT/'NOTICE','NOTICE'),(HERE/'observations.md','report.md'),(HERE/'observations.ja.md','report.ja.md')]:
         if src.exists():(dest/name).write_bytes(src.read_bytes())
     receipt={'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
