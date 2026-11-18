@@ -49,13 +49,13 @@ def main():
             usage.update(input=tokens.get('prompt_tokens', 0), output=tokens.get('completion_tokens', 0))
     assert len(rows) == lock['requests']
     RESULTS.mkdir(exist_ok=True)
-    save_csv(RESULTS/'slots.csv', rows.values())
+    save_csv(RESULTS/'slots.csv', list(rows.values()))
     effects(rows.values(), protocol)
     summary = {
         'statuses':dict(Counter(row['status'] for row in rows.values())),
         'provider_status':receipt['batch']['status'], 'usage':dict(usage),
         'listed_cost_usd':(usage['input']*.2+usage['output']*.8)/1e6,
-        'source_sha256':receipt['files'], 'requests_sha256':lock['input_jsonl_sha256']}
+        'provider_output_sha256':receipt['files'], 'requests_sha256':lock['input_jsonl_sha256']}
     (RESULTS/'coverage.json').write_text(json.dumps(summary,indent=2)+'\n')
     print(json.dumps(summary))
 
