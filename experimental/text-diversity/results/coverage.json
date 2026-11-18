@@ -1,0 +1,14 @@
+{
+  "statuses": {
+    "completed": 4608
+  },
+  "usage": {
+    "input": 3256512,
+    "output": 71255
+  },
+  "listed_cost_usd": 0.7083064,
+  "source_hashes": {
+    "output.jsonl": "98c14856c6c486686b1637e4bc94a2336777d2cc80f0653e1f767511e72e8f7a"
+  },
+  "request_hash": "5abf7aa31cb8f18d0c611b684b19cf4a9e746c88059ad6e41fd8ac634d02acd6"
+}
