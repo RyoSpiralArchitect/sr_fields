@@ -1,0 +1,380 @@
+{
+  "cases": {
+    "deadline-a0-b0-i0": {
+      "a": 0,
+      "b": 0,
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a0-b0-i1": {
+      "a": 0,
+      "b": 0,
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a0-b1-i0": {
+      "a": 0,
+      "b": 1,
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a0-b1-i1": {
+      "a": 0,
+      "b": 1,
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a0-b2-i0": {
+      "a": 0,
+      "b": 2,
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a0-b2-i1": {
+      "a": 0,
+      "b": 2,
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a1-b0-i0": {
+      "a": 1,
+      "b": 0,
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a1-b0-i1": {
+      "a": 1,
+      "b": 0,
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a1-b1-i0": {
+      "a": 1,
+      "b": 1,
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a1-b1-i1": {
+      "a": 1,
+      "b": 1,
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a1-b2-i0": {
+      "a": 1,
+      "b": 2,
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a1-b2-i1": {
+      "a": 1,
+      "b": 2,
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a2-b0-i0": {
+      "a": 2,
+      "b": 0,
+      "input": "A: I have until tomorrow, and there are still several tasks I need to finish.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a2-b0-i1": {
+      "a": 2,
+      "b": 0,
+      "input": "A: I have until tomorrow, and there are still several tasks I need to finish.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a2-b1-i0": {
+      "a": 2,
+      "b": 1,
+      "input": "A: I have until tomorrow, and there are still several tasks I need to finish.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a2-b1-i1": {
+      "a": 2,
+      "b": 1,
+      "input": "A: I have until tomorrow, and there are still several tasks I need to finish.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a2-b2-i0": {
+      "a": 2,
+      "b": 2,
+      "input": "A: I have until tomorrow, and there are still several tasks I need to finish.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a2-b2-i1": {
+      "a": 2,
+      "b": 2,
+      "input": "A: I have until tomorrow, and there are still several tasks I need to finish.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a3-b0-i0": {
+      "a": 3,
+      "b": 0,
+      "input": "A: Tomorrow is the deadline, but I still have a few tasks left to complete.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a3-b0-i1": {
+      "a": 3,
+      "b": 0,
+      "input": "A: Tomorrow is the deadline, but I still have a few tasks left to complete.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a3-b1-i0": {
+      "a": 3,
+      "b": 1,
+      "input": "A: Tomorrow is the deadline, but I still have a few tasks left to complete.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a3-b1-i1": {
+      "a": 3,
+      "b": 1,
+      "input": "A: Tomorrow is the deadline, but I still have a few tasks left to complete.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "deadline-a3-b2-i0": {
+      "a": 3,
+      "b": 2,
+      "input": "A: Tomorrow is the deadline, but I still have a few tasks left to complete.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "deadline"
+    },
+    "deadline-a3-b2-i1": {
+      "a": 3,
+      "b": 2,
+      "input": "A: Tomorrow is the deadline, but I still have a few tasks left to complete.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "deadline"
+    },
+    "guitar-a0-b0-i0": {
+      "a": 0,
+      "b": 0,
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a0-b0-i1": {
+      "a": 0,
+      "b": 0,
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a0-b1-i0": {
+      "a": 0,
+      "b": 1,
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a0-b1-i1": {
+      "a": 0,
+      "b": 1,
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a0-b2-i0": {
+      "a": 0,
+      "b": 2,
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a0-b2-i1": {
+      "a": 0,
+      "b": 2,
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a1-b0-i0": {
+      "a": 1,
+      "b": 0,
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a1-b0-i1": {
+      "a": 1,
+      "b": 0,
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a1-b1-i0": {
+      "a": 1,
+      "b": 1,
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a1-b1-i1": {
+      "a": 1,
+      "b": 1,
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a1-b2-i0": {
+      "a": 1,
+      "b": 2,
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a1-b2-i1": {
+      "a": 1,
+      "b": 2,
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a2-b0-i0": {
+      "a": 2,
+      "b": 0,
+      "input": "A: Learning guitar is something I want to do, yet I keep putting practice off.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a2-b0-i1": {
+      "a": 2,
+      "b": 0,
+      "input": "A: Learning guitar is something I want to do, yet I keep putting practice off.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a2-b1-i0": {
+      "a": 2,
+      "b": 1,
+      "input": "A: Learning guitar is something I want to do, yet I keep putting practice off.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a2-b1-i1": {
+      "a": 2,
+      "b": 1,
+      "input": "A: Learning guitar is something I want to do, yet I keep putting practice off.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a2-b2-i0": {
+      "a": 2,
+      "b": 2,
+      "input": "A: Learning guitar is something I want to do, yet I keep putting practice off.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a2-b2-i1": {
+      "a": 2,
+      "b": 2,
+      "input": "A: Learning guitar is something I want to do, yet I keep putting practice off.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a3-b0-i0": {
+      "a": 3,
+      "b": 0,
+      "input": "A: I would like to learn guitar, but I keep postponing my practice sessions.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a3-b0-i1": {
+      "a": 3,
+      "b": 0,
+      "input": "A: I would like to learn guitar, but I keep postponing my practice sessions.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a3-b1-i0": {
+      "a": 3,
+      "b": 1,
+      "input": "A: I would like to learn guitar, but I keep postponing my practice sessions.\nB: How can I help right now?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a3-b1-i1": {
+      "a": 3,
+      "b": 1,
+      "input": "A: I would like to learn guitar, but I keep postponing my practice sessions.\nB: How can I help right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    },
+    "guitar-a3-b2-i0": {
+      "a": 3,
+      "b": 2,
+      "input": "A: I would like to learn guitar, but I keep postponing my practice sessions.\nB: I hear you.\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "intent": 0,
+      "scene": "guitar"
+    },
+    "guitar-a3-b2-i1": {
+      "a": 3,
+      "b": 2,
+      "input": "A: I would like to learn guitar, but I keep postponing my practice sessions.\nB: I hear you.\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "intent": 1,
+      "scene": "guitar"
+    }
+  },
+  "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2047,
+    2048,
+    3071,
+    3583,
+    3839,
+    3967,
+    4031,
+    4063,
+    4079,
+    4087,
+    4091,
+    4093,
+    4094,
+    4095
+  ],
+  "model": "gpt-4.1-mini-2025-04-14",
+  "seeds": [
+    101,
+    202,
+    303
+  ]
+}
