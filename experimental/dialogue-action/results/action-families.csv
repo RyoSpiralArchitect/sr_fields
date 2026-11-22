@@ -1,0 +1,13 @@
+scene,tag,n,talk_hits,help_hits
+guitar,other,72,0,1
+guitar,play,72,52,63
+guitar,resource,72,0,0
+guitar,schedule,72,10,14
+guitar,setup,72,2,4
+guitar,timed-practice,72,69,72
+deadline,inventory,72,53,65
+deadline,other,72,10,6
+deadline,prioritize,72,60,62
+deadline,split,72,6,4
+deadline,start-work,72,7,1
+deadline,time-block,72,1,0

@@ -1,0 +1,13 @@
+scene,word_pair,matched,both_concrete_and_clear,same_tags,same_tags_question_lost,same_tags_question_gained
+all,all,144,144,69,27,2
+all,0,48,48,32,17,0
+all,1,48,48,18,9,0
+all,2,48,48,19,1,2
+guitar,all,72,72,39,22,1
+guitar,0,24,24,21,15,0
+guitar,1,24,24,10,6,0
+guitar,2,24,24,8,1,1
+deadline,all,72,72,30,5,1
+deadline,0,24,24,11,2,0
+deadline,1,24,24,8,3,0
+deadline,2,24,24,11,0,1
