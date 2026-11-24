@@ -124,19 +124,33 @@ def main():
     excluded = set()
     while True:
         active = 0
+        waiting_output = False
         for name in shards:
             run = RUN/name
             if (run/'collection.json').exists():
                 continue
             if not (run/'batch.json').exists():
                 continue
-            state = status(run)
+            try:
+                state = status(run)
+            except OSError as exc:
+                # Treat a lost read as occupied capacity until the provider answers again.
+                active += 1
+                info = {'shard':name,'status':'status-unreachable','error':type(exc).__name__}
+                if seen.get(name)!=info:
+                    print(json.dumps(info),flush=True)
+                    seen[name] = info
+                continue
             info = {'shard':name,'status':state['status'],'counts':state['request_counts']}
             if seen.get(name)!=info:
                 print(json.dumps(info),flush=True)
                 seen[name] = info
             if state['status'] in batch.TERMINAL:
-                batch.collect(state,run)
+                try:
+                    batch.collect(state,run)
+                except OSError as exc:
+                    waiting_output = True
+                    print(f'{name}: collection interrupted by {type(exc).__name__}; will resume the read',flush=True)
             else:
                 active += 1
         if args.action=='start':
@@ -152,7 +166,7 @@ def main():
                     excluded.add(name)
                 else:
                     active += 1
-        if not active:
+        if not active and not waiting_output:
             break
         time.sleep(24)
     complete = [name for name in shards if (RUN/name/'collection.json').exists()]
