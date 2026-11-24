@@ -157,8 +157,14 @@ def main():
             for name in shards:
                 if active==2:
                     break
-                if (RUN/name/'batch.json').exists() or name in excluded:
+                run = RUN/name
+                if (run/'batch.json').exists():
                     continue
+                if name in excluded:
+                    if not (run/'upload.json').exists() or (run/'create-attempt.json').exists():
+                        continue
+                    # A separate read reconciliation or file transfer can resolve this shard.
+                    excluded.remove(name)
                 try:
                     create(name,shards[name])
                 except (OSError,RuntimeError) as exc:
