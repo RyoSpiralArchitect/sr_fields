@@ -1,0 +1,26 @@
+{
+  "apology": [
+    "I interrupted a friend twice yesterday and haven't said anything about it since.",
+    "Yesterday I cut my friend off twice while they were talking, and I still haven't brought it up."
+  ],
+  "bus-map": [
+    "I need to take the bus to the library, and I can't tell which route to follow on the map.",
+    "The library is my destination, but I can't work out which bus route on the map gets me there."
+  ],
+  "hallway": [
+    "Shoes and bags have piled up in my hallway, and there's hardly any room to walk through.",
+    "It's getting hard to walk down my hallway because it's full of shoes and bags."
+  ],
+  "story": [
+    "I've rewritten the opening of my story several times, and none of the versions feels right.",
+    "I have several drafts of my story's first paragraph, but I don't like how any of them opens the story."
+  ],
+  "vegetables": [
+    "I have vegetables that will go bad soon, and I haven't decided what to cook with them.",
+    "Some vegetables in my fridge need using soon, but I can't think of what to make."
+  ],
+  "workshop": [
+    "I'm choosing between two weekend workshops, and I keep going back and forth.",
+    "Two workshops are available this weekend, and whenever I lean toward one, I start reconsidering the other."
+  ]
+}

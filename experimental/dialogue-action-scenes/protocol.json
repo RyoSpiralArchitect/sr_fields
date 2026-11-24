@@ -1,0 +1,851 @@
+{
+  "cases": {
+    "apology-a0-p0-help": {
+      "family": "help",
+      "input": "A: I interrupted a friend twice yesterday and haven't said anything about it since.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "apology"
+    },
+    "apology-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: I interrupted a friend twice yesterday and haven't said anything about it since.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "apology"
+    },
+    "apology-a0-p1-help": {
+      "family": "help",
+      "input": "A: I interrupted a friend twice yesterday and haven't said anything about it since.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "apology"
+    },
+    "apology-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: I interrupted a friend twice yesterday and haven't said anything about it since.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "apology"
+    },
+    "apology-a0-p2-help": {
+      "family": "help",
+      "input": "A: I interrupted a friend twice yesterday and haven't said anything about it since.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "apology"
+    },
+    "apology-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: I interrupted a friend twice yesterday and haven't said anything about it since.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "apology"
+    },
+    "apology-a1-p0-help": {
+      "family": "help",
+      "input": "A: Yesterday I cut my friend off twice while they were talking, and I still haven't brought it up.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "apology"
+    },
+    "apology-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: Yesterday I cut my friend off twice while they were talking, and I still haven't brought it up.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "apology"
+    },
+    "apology-a1-p1-help": {
+      "family": "help",
+      "input": "A: Yesterday I cut my friend off twice while they were talking, and I still haven't brought it up.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "apology"
+    },
+    "apology-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: Yesterday I cut my friend off twice while they were talking, and I still haven't brought it up.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "apology"
+    },
+    "apology-a1-p2-help": {
+      "family": "help",
+      "input": "A: Yesterday I cut my friend off twice while they were talking, and I still haven't brought it up.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "apology"
+    },
+    "apology-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: Yesterday I cut my friend off twice while they were talking, and I still haven't brought it up.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "apology"
+    },
+    "bus-map-a0-p0-help": {
+      "family": "help",
+      "input": "A: I need to take the bus to the library, and I can't tell which route to follow on the map.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "bus-map"
+    },
+    "bus-map-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: I need to take the bus to the library, and I can't tell which route to follow on the map.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "bus-map"
+    },
+    "bus-map-a0-p1-help": {
+      "family": "help",
+      "input": "A: I need to take the bus to the library, and I can't tell which route to follow on the map.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "bus-map"
+    },
+    "bus-map-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: I need to take the bus to the library, and I can't tell which route to follow on the map.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "bus-map"
+    },
+    "bus-map-a0-p2-help": {
+      "family": "help",
+      "input": "A: I need to take the bus to the library, and I can't tell which route to follow on the map.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "bus-map"
+    },
+    "bus-map-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: I need to take the bus to the library, and I can't tell which route to follow on the map.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "bus-map"
+    },
+    "bus-map-a1-p0-help": {
+      "family": "help",
+      "input": "A: The library is my destination, but I can't work out which bus route on the map gets me there.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "bus-map"
+    },
+    "bus-map-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: The library is my destination, but I can't work out which bus route on the map gets me there.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "bus-map"
+    },
+    "bus-map-a1-p1-help": {
+      "family": "help",
+      "input": "A: The library is my destination, but I can't work out which bus route on the map gets me there.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "bus-map"
+    },
+    "bus-map-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: The library is my destination, but I can't work out which bus route on the map gets me there.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "bus-map"
+    },
+    "bus-map-a1-p2-help": {
+      "family": "help",
+      "input": "A: The library is my destination, but I can't work out which bus route on the map gets me there.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "bus-map"
+    },
+    "bus-map-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: The library is my destination, but I can't work out which bus route on the map gets me there.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "bus-map"
+    },
+    "deadline-a0-p0-help": {
+      "family": "help",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "deadline"
+    },
+    "deadline-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "deadline"
+    },
+    "deadline-a0-p1-help": {
+      "family": "help",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "deadline"
+    },
+    "deadline-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "deadline"
+    },
+    "deadline-a0-p2-help": {
+      "family": "help",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "deadline"
+    },
+    "deadline-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "deadline"
+    },
+    "deadline-a1-p0-help": {
+      "family": "help",
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "deadline"
+    },
+    "deadline-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "deadline"
+    },
+    "deadline-a1-p1-help": {
+      "family": "help",
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "deadline"
+    },
+    "deadline-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "deadline"
+    },
+    "deadline-a1-p2-help": {
+      "family": "help",
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "deadline"
+    },
+    "deadline-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: Several of my tasks are still unfinished, and the deadline is tomorrow.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "deadline"
+    },
+    "guitar-a0-p0-help": {
+      "family": "help",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "guitar"
+    },
+    "guitar-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "guitar"
+    },
+    "guitar-a0-p1-help": {
+      "family": "help",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "guitar"
+    },
+    "guitar-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "guitar"
+    },
+    "guitar-a0-p2-help": {
+      "family": "help",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "guitar"
+    },
+    "guitar-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "guitar"
+    },
+    "guitar-a1-p0-help": {
+      "family": "help",
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "guitar"
+    },
+    "guitar-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "guitar"
+    },
+    "guitar-a1-p1-help": {
+      "family": "help",
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "guitar"
+    },
+    "guitar-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "guitar"
+    },
+    "guitar-a1-p2-help": {
+      "family": "help",
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "guitar"
+    },
+    "guitar-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: I want to learn to play the guitar, but I keep delaying practice.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "guitar"
+    },
+    "hallway-a0-p0-help": {
+      "family": "help",
+      "input": "A: Shoes and bags have piled up in my hallway, and there's hardly any room to walk through.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "hallway"
+    },
+    "hallway-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: Shoes and bags have piled up in my hallway, and there's hardly any room to walk through.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "hallway"
+    },
+    "hallway-a0-p1-help": {
+      "family": "help",
+      "input": "A: Shoes and bags have piled up in my hallway, and there's hardly any room to walk through.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "hallway"
+    },
+    "hallway-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: Shoes and bags have piled up in my hallway, and there's hardly any room to walk through.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "hallway"
+    },
+    "hallway-a0-p2-help": {
+      "family": "help",
+      "input": "A: Shoes and bags have piled up in my hallway, and there's hardly any room to walk through.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "hallway"
+    },
+    "hallway-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: Shoes and bags have piled up in my hallway, and there's hardly any room to walk through.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "hallway"
+    },
+    "hallway-a1-p0-help": {
+      "family": "help",
+      "input": "A: It's getting hard to walk down my hallway because it's full of shoes and bags.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "hallway"
+    },
+    "hallway-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: It's getting hard to walk down my hallway because it's full of shoes and bags.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "hallway"
+    },
+    "hallway-a1-p1-help": {
+      "family": "help",
+      "input": "A: It's getting hard to walk down my hallway because it's full of shoes and bags.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "hallway"
+    },
+    "hallway-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: It's getting hard to walk down my hallway because it's full of shoes and bags.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "hallway"
+    },
+    "hallway-a1-p2-help": {
+      "family": "help",
+      "input": "A: It's getting hard to walk down my hallway because it's full of shoes and bags.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "hallway"
+    },
+    "hallway-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: It's getting hard to walk down my hallway because it's full of shoes and bags.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "hallway"
+    },
+    "story-a0-p0-help": {
+      "family": "help",
+      "input": "A: I've rewritten the opening of my story several times, and none of the versions feels right.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "story"
+    },
+    "story-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: I've rewritten the opening of my story several times, and none of the versions feels right.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "story"
+    },
+    "story-a0-p1-help": {
+      "family": "help",
+      "input": "A: I've rewritten the opening of my story several times, and none of the versions feels right.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "story"
+    },
+    "story-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: I've rewritten the opening of my story several times, and none of the versions feels right.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "story"
+    },
+    "story-a0-p2-help": {
+      "family": "help",
+      "input": "A: I've rewritten the opening of my story several times, and none of the versions feels right.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "story"
+    },
+    "story-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: I've rewritten the opening of my story several times, and none of the versions feels right.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "story"
+    },
+    "story-a1-p0-help": {
+      "family": "help",
+      "input": "A: I have several drafts of my story's first paragraph, but I don't like how any of them opens the story.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "story"
+    },
+    "story-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: I have several drafts of my story's first paragraph, but I don't like how any of them opens the story.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "story"
+    },
+    "story-a1-p1-help": {
+      "family": "help",
+      "input": "A: I have several drafts of my story's first paragraph, but I don't like how any of them opens the story.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "story"
+    },
+    "story-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: I have several drafts of my story's first paragraph, but I don't like how any of them opens the story.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "story"
+    },
+    "story-a1-p2-help": {
+      "family": "help",
+      "input": "A: I have several drafts of my story's first paragraph, but I don't like how any of them opens the story.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "story"
+    },
+    "story-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: I have several drafts of my story's first paragraph, but I don't like how any of them opens the story.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "story"
+    },
+    "vegetables-a0-p0-help": {
+      "family": "help",
+      "input": "A: I have vegetables that will go bad soon, and I haven't decided what to cook with them.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "vegetables"
+    },
+    "vegetables-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: I have vegetables that will go bad soon, and I haven't decided what to cook with them.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "vegetables"
+    },
+    "vegetables-a0-p1-help": {
+      "family": "help",
+      "input": "A: I have vegetables that will go bad soon, and I haven't decided what to cook with them.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "vegetables"
+    },
+    "vegetables-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: I have vegetables that will go bad soon, and I haven't decided what to cook with them.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "vegetables"
+    },
+    "vegetables-a0-p2-help": {
+      "family": "help",
+      "input": "A: I have vegetables that will go bad soon, and I haven't decided what to cook with them.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "vegetables"
+    },
+    "vegetables-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: I have vegetables that will go bad soon, and I haven't decided what to cook with them.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "vegetables"
+    },
+    "vegetables-a1-p0-help": {
+      "family": "help",
+      "input": "A: Some vegetables in my fridge need using soon, but I can't think of what to make.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "vegetables"
+    },
+    "vegetables-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: Some vegetables in my fridge need using soon, but I can't think of what to make.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "vegetables"
+    },
+    "vegetables-a1-p1-help": {
+      "family": "help",
+      "input": "A: Some vegetables in my fridge need using soon, but I can't think of what to make.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "vegetables"
+    },
+    "vegetables-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: Some vegetables in my fridge need using soon, but I can't think of what to make.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "vegetables"
+    },
+    "vegetables-a1-p2-help": {
+      "family": "help",
+      "input": "A: Some vegetables in my fridge need using soon, but I can't think of what to make.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "vegetables"
+    },
+    "vegetables-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: Some vegetables in my fridge need using soon, but I can't think of what to make.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "vegetables"
+    },
+    "workshop-a0-p0-help": {
+      "family": "help",
+      "input": "A: I'm choosing between two weekend workshops, and I keep going back and forth.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "workshop"
+    },
+    "workshop-a0-p0-talk": {
+      "family": "talk",
+      "input": "A: I'm choosing between two weekend workshops, and I keep going back and forth.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 0,
+      "scene": "workshop"
+    },
+    "workshop-a0-p1-help": {
+      "family": "help",
+      "input": "A: I'm choosing between two weekend workshops, and I keep going back and forth.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "workshop"
+    },
+    "workshop-a0-p1-talk": {
+      "family": "talk",
+      "input": "A: I'm choosing between two weekend workshops, and I keep going back and forth.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 1,
+      "scene": "workshop"
+    },
+    "workshop-a0-p2-help": {
+      "family": "help",
+      "input": "A: I'm choosing between two weekend workshops, and I keep going back and forth.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "workshop"
+    },
+    "workshop-a0-p2-talk": {
+      "family": "talk",
+      "input": "A: I'm choosing between two weekend workshops, and I keep going back and forth.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "pair": 2,
+      "scene": "workshop"
+    },
+    "workshop-a1-p0-help": {
+      "family": "help",
+      "input": "A: Two workshops are available this weekend, and whenever I lean toward one, I start reconsidering the other.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "workshop"
+    },
+    "workshop-a1-p0-talk": {
+      "family": "talk",
+      "input": "A: Two workshops are available this weekend, and whenever I lean toward one, I start reconsidering the other.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 0,
+      "scene": "workshop"
+    },
+    "workshop-a1-p1-help": {
+      "family": "help",
+      "input": "A: Two workshops are available this weekend, and whenever I lean toward one, I start reconsidering the other.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "workshop"
+    },
+    "workshop-a1-p1-talk": {
+      "family": "talk",
+      "input": "A: Two workshops are available this weekend, and whenever I lean toward one, I start reconsidering the other.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 1,
+      "scene": "workshop"
+    },
+    "workshop-a1-p2-help": {
+      "family": "help",
+      "input": "A: Two workshops are available this weekend, and whenever I lean toward one, I start reconsidering the other.\nB: What part of this would you like some help with?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "workshop"
+    },
+    "workshop-a1-p2-talk": {
+      "family": "talk",
+      "input": "A: Two workshops are available this weekend, and whenever I lean toward one, I start reconsidering the other.\nB: What part of this would you like to discuss?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "pair": 2,
+      "scene": "workshop"
+    }
+  },
+  "historical_input_sha256": "5040fbb57fec75def9a6bc7848072f85ae166b0fdcc6f25ee2af61b98d39f504",
+  "masks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "model": "gpt-4.1-mini-2025-04-14",
+  "new_scenes": [
+    "apology",
+    "bus-map",
+    "hallway",
+    "story",
+    "vegetables",
+    "workshop"
+  ],
+  "prior_design_sha256": "07e102cbb07b009e7479670dbddda7cf3a866440d713378e37621ed40bb5f38a",
+  "reading_blocks": [
+    "apology-a0-p0-m000-s4001",
+    "apology-a0-p0-m001-s4421",
+    "apology-a0-p0-m002-s4421",
+    "apology-a0-p0-m003-s4637",
+    "apology-a0-p1-m000-s5051",
+    "apology-a0-p1-m001-s4211",
+    "apology-a0-p1-m002-s4001",
+    "apology-a0-p1-m003-s4421",
+    "apology-a0-p2-m000-s4831",
+    "apology-a0-p2-m001-s4637",
+    "apology-a0-p2-m002-s5051",
+    "apology-a0-p2-m003-s4001",
+    "apology-a1-p0-m000-s4001",
+    "apology-a1-p0-m001-s4831",
+    "apology-a1-p0-m002-s4831",
+    "apology-a1-p0-m003-s4831",
+    "apology-a1-p1-m000-s4211",
+    "apology-a1-p1-m001-s4637",
+    "apology-a1-p1-m002-s5051",
+    "apology-a1-p1-m003-s4637",
+    "apology-a1-p2-m000-s4211",
+    "apology-a1-p2-m001-s5051",
+    "apology-a1-p2-m002-s4211",
+    "apology-a1-p2-m003-s4421",
+    "bus-map-a0-p0-m000-s4421",
+    "bus-map-a0-p0-m001-s4001",
+    "bus-map-a0-p0-m002-s4421",
+    "bus-map-a0-p0-m003-s4831",
+    "bus-map-a0-p1-m000-s4421",
+    "bus-map-a0-p1-m001-s5051",
+    "bus-map-a0-p1-m002-s4001",
+    "bus-map-a0-p1-m003-s5051",
+    "bus-map-a0-p2-m000-s4211",
+    "bus-map-a0-p2-m001-s4001",
+    "bus-map-a0-p2-m002-s4637",
+    "bus-map-a0-p2-m003-s4421",
+    "bus-map-a1-p0-m000-s4211",
+    "bus-map-a1-p0-m001-s4831",
+    "bus-map-a1-p0-m002-s4001",
+    "bus-map-a1-p0-m003-s5051",
+    "bus-map-a1-p1-m000-s4637",
+    "bus-map-a1-p1-m001-s4831",
+    "bus-map-a1-p1-m002-s4211",
+    "bus-map-a1-p1-m003-s4637",
+    "bus-map-a1-p2-m000-s4211",
+    "bus-map-a1-p2-m001-s4637",
+    "bus-map-a1-p2-m002-s5051",
+    "bus-map-a1-p2-m003-s4831",
+    "hallway-a0-p0-m000-s4831",
+    "hallway-a0-p0-m001-s4637",
+    "hallway-a0-p0-m002-s4421",
+    "hallway-a0-p0-m003-s4001",
+    "hallway-a0-p1-m000-s4211",
+    "hallway-a0-p1-m001-s4831",
+    "hallway-a0-p1-m002-s5051",
+    "hallway-a0-p1-m003-s4211",
+    "hallway-a0-p2-m000-s4637",
+    "hallway-a0-p2-m001-s4421",
+    "hallway-a0-p2-m002-s4211",
+    "hallway-a0-p2-m003-s4637",
+    "hallway-a1-p0-m000-s4001",
+    "hallway-a1-p0-m001-s4421",
+    "hallway-a1-p0-m002-s4831",
+    "hallway-a1-p0-m003-s5051",
+    "hallway-a1-p1-m000-s5051",
+    "hallway-a1-p1-m001-s4001",
+    "hallway-a1-p1-m002-s4831",
+    "hallway-a1-p1-m003-s5051",
+    "hallway-a1-p2-m000-s4211",
+    "hallway-a1-p2-m001-s4001",
+    "hallway-a1-p2-m002-s4421",
+    "hallway-a1-p2-m003-s4637",
+    "story-a0-p0-m000-s4211",
+    "story-a0-p0-m001-s4637",
+    "story-a0-p0-m002-s5051",
+    "story-a0-p0-m003-s4421",
+    "story-a0-p1-m000-s4421",
+    "story-a0-p1-m001-s4421",
+    "story-a0-p1-m002-s4831",
+    "story-a0-p1-m003-s4637",
+    "story-a0-p2-m000-s4001",
+    "story-a0-p2-m001-s4001",
+    "story-a0-p2-m002-s4637",
+    "story-a0-p2-m003-s4637",
+    "story-a1-p0-m000-s5051",
+    "story-a1-p0-m001-s4831",
+    "story-a1-p0-m002-s4211",
+    "story-a1-p0-m003-s4831",
+    "story-a1-p1-m000-s4211",
+    "story-a1-p1-m001-s4001",
+    "story-a1-p1-m002-s5051",
+    "story-a1-p1-m003-s4831",
+    "story-a1-p2-m000-s4421",
+    "story-a1-p2-m001-s5051",
+    "story-a1-p2-m002-s4001",
+    "story-a1-p2-m003-s4211",
+    "vegetables-a0-p0-m000-s4421",
+    "vegetables-a0-p0-m001-s5051",
+    "vegetables-a0-p0-m002-s4211",
+    "vegetables-a0-p0-m003-s4421",
+    "vegetables-a0-p1-m000-s4831",
+    "vegetables-a0-p1-m001-s4831",
+    "vegetables-a0-p1-m002-s4211",
+    "vegetables-a0-p1-m003-s4637",
+    "vegetables-a0-p2-m000-s4831",
+    "vegetables-a0-p2-m001-s4637",
+    "vegetables-a0-p2-m002-s4637",
+    "vegetables-a0-p2-m003-s4211",
+    "vegetables-a1-p0-m000-s5051",
+    "vegetables-a1-p0-m001-s4637",
+    "vegetables-a1-p0-m002-s4831",
+    "vegetables-a1-p0-m003-s4211",
+    "vegetables-a1-p1-m000-s4001",
+    "vegetables-a1-p1-m001-s4001",
+    "vegetables-a1-p1-m002-s4001",
+    "vegetables-a1-p1-m003-s4421",
+    "vegetables-a1-p2-m000-s4421",
+    "vegetables-a1-p2-m001-s5051",
+    "vegetables-a1-p2-m002-s4001",
+    "vegetables-a1-p2-m003-s5051",
+    "workshop-a0-p0-m000-s5051",
+    "workshop-a0-p0-m001-s5051",
+    "workshop-a0-p0-m002-s4637",
+    "workshop-a0-p0-m003-s4211",
+    "workshop-a0-p1-m000-s4001",
+    "workshop-a0-p1-m001-s5051",
+    "workshop-a0-p1-m002-s4421",
+    "workshop-a0-p1-m003-s4637",
+    "workshop-a0-p2-m000-s4001",
+    "workshop-a0-p2-m001-s4637",
+    "workshop-a0-p2-m002-s4831",
+    "workshop-a0-p2-m003-s5051",
+    "workshop-a1-p0-m000-s4637",
+    "workshop-a1-p0-m001-s4421",
+    "workshop-a1-p0-m002-s4831",
+    "workshop-a1-p0-m003-s4421",
+    "workshop-a1-p1-m000-s4211",
+    "workshop-a1-p1-m001-s4421",
+    "workshop-a1-p1-m002-s4211",
+    "workshop-a1-p1-m003-s4211",
+    "workshop-a1-p2-m000-s4001",
+    "workshop-a1-p2-m001-s4831",
+    "workshop-a1-p2-m002-s4001",
+    "workshop-a1-p2-m003-s4831"
+  ],
+  "reference_scenes": [
+    "deadline",
+    "guitar"
+  ],
+  "seeds": [
+    4001,
+    4211,
+    4421,
+    4637,
+    4831,
+    5051
+  ]
+}
