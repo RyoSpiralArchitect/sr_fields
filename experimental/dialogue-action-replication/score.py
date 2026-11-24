@@ -19,12 +19,12 @@ METRICS = ('question','action','information')
 FAMILIES = ('talk','help')
 
 
-def load():
-    protocol = design.read(HERE/'protocol.json')
-    lock = design.read(HERE/'design-lock.json')
-    receipt = design.read(RUN/'collection.json')
-    assert design.sha((HERE/'protocol.json').read_bytes()) == lock['protocol_sha256']
-    assert design.sha((HERE/'plan.md').read_bytes()) == lock['plan_sha256']
+def load(here=HERE, run=RUN):
+    protocol = design.read(here/'protocol.json')
+    lock = design.read(here/'design-lock.json')
+    receipt = design.read(run/'collection.json')
+    assert design.sha((here/'protocol.json').read_bytes()) == lock['protocol_sha256']
+    assert design.sha((here/'plan.md').read_bytes()) == lock['plan_sha256']
     assert receipt['batch']['metadata']['design_sha256'] == lock['input_jsonl_sha256']
     if receipt['batch']['status'] == 'completed':
         assert receipt['batch']['request_counts']['total'] == lock['requests']
@@ -39,12 +39,12 @@ def load():
                                        'in_reading':int(paired in selected),
                                        'status':'missing','reply':''}
     assert len(expected) == lock['requests']
-    assert sum(row['in_reading'] for row in expected.values()) == 288
+    assert sum(row['in_reading'] for row in expected.values()) == 2*len(selected)
     seen = set()
     usage = Counter()
     for filename, digest in receipt['files'].items():
         assert filename in ('output.jsonl','errors.jsonl')
-        content = (RUN/filename).read_bytes()
+        content = (run/filename).read_bytes()
         assert design.sha(content) == digest
         for item in map(json.loads, content.splitlines()):
             key = item['custom_id']
@@ -64,21 +64,21 @@ def packet(rows):
             for i,(scene,reply) in enumerate(ordered,1)]
 
 
-def blind():
-    rows, _, _ = load()
+def blind(here=HERE, run=RUN):
+    rows, _, _ = load(here, run)
     reading = packet(rows)
-    path = RUN/'blind-reading.tsv'
+    path = run/'blind-reading.tsv'
     with path.open('x', newline='') as handle:
         path.chmod(0o600)
         writer = csv.DictWriter(handle,fieldnames=['id','scene','reply'],delimiter='\t',lineterminator='\n')
         writer.writeheader()
         writer.writerows(reading)
-    print(f'Private reading packet: {len(reading)} distinct eligible scene/reply forms in 288 selected slots.')
+    print(f"Private reading packet: {len(reading)} distinct eligible scene/reply forms in {sum(row['in_reading'] for row in rows)} selected slots.")
 
 
-def read_labels(rows):
+def read_labels(rows, run=RUN):
     reading = packet(rows)
-    path = RUN/'blind-labels.tsv'
+    path = run/'blind-labels.tsv'
     raw = path.read_bytes()
     with path.open(newline='') as handle:
         labels = list(csv.DictReader(handle,delimiter='\t'))
@@ -90,7 +90,7 @@ def read_labels(rows):
               for r in reading}
     receipt = dict(labels_sha256=design.sha(raw), ordered_packet_sha256=design.sha(design.packed(reading)),
                    distinct_forms=len(reading), reader='one model reader; only scene and reply visible')
-    path = RUN/'reading-lock.json'
+    path = run/'reading-lock.json'
     if path.exists():
         assert design.read(path)==receipt
     else:
@@ -98,13 +98,17 @@ def read_labels(rows):
     return values, receipt
 
 
-def comparisons(rows):
+def matched_pairs(rows):
     blocks = {}
     for r in rows:
         blocks.setdefault(r['block'],{})[r['family']] = r
     assert all(set(block)==set(FAMILIES) for block in blocks.values())
-    pairs = [(b['talk'],b['help']) for b in blocks.values()
-             if all(r['status']=='completed' for r in b.values())]
+    return [(b['talk'],b['help']) for b in blocks.values()
+            if all(r['status']=='completed' for r in b.values())]
+
+
+def comparisons(rows):
+    pairs = matched_pairs(rows)
     protocol = design.read(HERE/'protocol.json')
     selectors = [('overall','all','all'), *[('scene',s,'all') for s in ('deadline','guitar')],
                  *[('wording',s,p) for s in ('deadline','guitar') for p in range(3)],
@@ -131,9 +135,9 @@ def comparisons(rows):
     return effects
 
 
-def reveal():
-    source, receipt, usage = load()
-    labels, label_receipt = read_labels(source)
+def score_rows(here=HERE, run=RUN):
+    source, receipt, usage = load(here, run)
+    labels, label_receipt = read_labels(source, run)
     rows = []
     for r in source:
         eligible = r['status']=='completed'
@@ -141,12 +145,17 @@ def reveal():
         rows.append({**{k:v for k,v in r.items() if k!='reply'},
                      'question':int('?' in r['reply']) if eligible else None,
                      'action':action,'information':information})
-    RESULTS.mkdir(exist_ok=True)
-    save_csv(RESULTS/'slots.csv',rows)
-    save_csv(RESULTS/'effects.csv',comparisons(rows))
     summary = dict(statuses=dict(Counter(r['status'] for r in rows)),provider_status=receipt['batch']['status'],
                    provider_output_sha256=receipt['files'],usage=dict(usage), reading=label_receipt,
                    cost_at_historical_listed_prices_usd=(.2*usage['input']+.8*usage['output'])/1e6)
+    return rows, summary
+
+
+def reveal():
+    rows, summary = score_rows()
+    RESULTS.mkdir(exist_ok=True)
+    save_csv(RESULTS/'slots.csv',rows)
+    save_csv(RESULTS/'effects.csv',comparisons(rows))
     (RESULTS/'coverage.json').write_text(json.dumps(summary,indent=2)+'\n')
     print(json.dumps(summary))
 
