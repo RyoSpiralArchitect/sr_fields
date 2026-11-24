@@ -1,0 +1,20 @@
+{
+  "statuses": {
+    "completed": 1152
+  },
+  "provider_status": "completed",
+  "provider_output_sha256": {
+    "output.jsonl": "7f9d998d5eefb8470f564a1858d0dc3e57d83fb2f0a44bce29f03083166c0b28"
+  },
+  "usage": {
+    "input": 335040,
+    "output": 22111
+  },
+  "reading": {
+    "labels_sha256": "e90c50f503a2769fc77f95c3bb9a245679987db478eae1a508c795ccffa3b462",
+    "ordered_packet_sha256": "2d581b0395805d0216d0e37cc3d1f5d4cfbc633528817e927a9f46b7cd4acda5",
+    "distinct_forms": 240,
+    "reader": "one model reader; only scene and reply visible"
+  },
+  "cost_at_historical_listed_prices_usd": 0.0846968
+}
