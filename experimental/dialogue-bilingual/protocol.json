@@ -1,0 +1,1203 @@
+{
+  "cases": {
+    "book-club-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: I'm hosting my first book club meeting, and I don't know how to start the discussion.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "book-club-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: I'm hosting my first book club meeting, and I don't know how to start the discussion.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "book-club-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: 初めて読書会の進行をするんだけど、どうやって話し合いを始めればいいか分からない。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "book-club-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 初めて読書会の進行をするんだけど、どうやって話し合いを始めればいいか分からない。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "book-club-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: I'm hosting my first book club meeting, and I don't know how to start the discussion.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "book-club-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: I'm hosting my first book club meeting, and I don't know how to start the discussion.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "book-club-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: 初めて読書会の進行をするんだけど、どうやって話し合いを始めればいいか分からない。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "book-club-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 初めて読書会の進行をするんだけど、どうやって話し合いを始めればいいか分からない。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "book-club-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: It's my first time leading book club, and I'm unsure how to open the discussion.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "book-club-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: It's my first time leading book club, and I'm unsure how to open the discussion.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "book-club-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: 読書会の司会は初めてで、話し合いの切り出し方に迷っている。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "book-club-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 読書会の司会は初めてで、話し合いの切り出し方に迷っている。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "book-club-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: It's my first time leading book club, and I'm unsure how to open the discussion.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "book-club-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: It's my first time leading book club, and I'm unsure how to open the discussion.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "book-club-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: 読書会の司会は初めてで、話し合いの切り出し方に迷っている。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "book-club-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 読書会の司会は初めてで、話し合いの切り出し方に迷っている。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "book-club",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "calendar-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: Two meetings on my calendar overlap tomorrow, and I haven't decided which one to move.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "calendar-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: Two meetings on my calendar overlap tomorrow, and I haven't decided which one to move.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "calendar-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: 明日の予定表で会議が二つ重なっていて、どちらをずらすかまだ決めていない。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "calendar-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 明日の予定表で会議が二つ重なっていて、どちらをずらすかまだ決めていない。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "calendar-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: Two meetings on my calendar overlap tomorrow, and I haven't decided which one to move.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "calendar-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: Two meetings on my calendar overlap tomorrow, and I haven't decided which one to move.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "calendar-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: 明日の予定表で会議が二つ重なっていて、どちらをずらすかまだ決めていない。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "calendar-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 明日の予定表で会議が二つ重なっていて、どちらをずらすかまだ決めていない。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "calendar-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: Tomorrow I have two meetings at the same time, and I still need to decide which to reschedule.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "calendar-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: Tomorrow I have two meetings at the same time, and I still need to decide which to reschedule.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "calendar-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: 明日、同じ時間に会議が二つ入っている。どっちの日程を変えるか決めないと。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "calendar-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 明日、同じ時間に会議が二つ入っている。どっちの日程を変えるか決めないと。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "calendar-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: Tomorrow I have two meetings at the same time, and I still need to decide which to reschedule.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "calendar-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: Tomorrow I have two meetings at the same time, and I still need to decide which to reschedule.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "calendar-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: 明日、同じ時間に会議が二つ入っている。どっちの日程を変えるか決めないと。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "calendar-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 明日、同じ時間に会議が二つ入っている。どっちの日程を変えるか決めないと。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "calendar",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "clay-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: I'm shaping a clay bowl, but the rim keeps coming out uneven.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "clay-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: I'm shaping a clay bowl, but the rim keeps coming out uneven.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "clay-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: 粘土で鉢を作っているんだけど、どうしても縁がでこぼこになる。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "clay-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 粘土で鉢を作っているんだけど、どうしても縁がでこぼこになる。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "clay-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: I'm shaping a clay bowl, but the rim keeps coming out uneven.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "clay-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: I'm shaping a clay bowl, but the rim keeps coming out uneven.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "clay-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: 粘土で鉢を作っているんだけど、どうしても縁がでこぼこになる。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "clay-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 粘土で鉢を作っているんだけど、どうしても縁がでこぼこになる。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "clay-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: The edge of the bowl I'm making from clay keeps turning out lopsided.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "clay-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: The edge of the bowl I'm making from clay keeps turning out lopsided.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "clay-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: 粘土で形を作っている鉢の縁が、何度やっても均一にならない。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "clay-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 粘土で形を作っている鉢の縁が、何度やっても均一にならない。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "clay-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: The edge of the bowl I'm making from clay keeps turning out lopsided.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "clay-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: The edge of the bowl I'm making from clay keeps turning out lopsided.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "clay-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: 粘土で形を作っている鉢の縁が、何度やっても均一にならない。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "clay-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 粘土で形を作っている鉢の縁が、何度やっても均一にならない。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "clay",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "instructions-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: I wrote instructions for a new teammate, but the first step is hard to understand.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "instructions-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: I wrote instructions for a new teammate, but the first step is hard to understand.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "instructions-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: 新しく入るメンバー向けに手順を書いたんだけど、最初のステップが分かりにくい。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "instructions-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 新しく入るメンバー向けに手順を書いたんだけど、最初のステップが分かりにくい。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "instructions-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: I wrote instructions for a new teammate, but the first step is hard to understand.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "instructions-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: I wrote instructions for a new teammate, but the first step is hard to understand.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "instructions-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: 新しく入るメンバー向けに手順を書いたんだけど、最初のステップが分かりにくい。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "instructions-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 新しく入るメンバー向けに手順を書いたんだけど、最初のステップが分かりにくい。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "instructions-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: I've drafted a guide for a new teammate, and its opening step still isn't clear.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "instructions-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: I've drafted a guide for a new teammate, and its opening step still isn't clear.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "instructions-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: 新メンバー向けの手引きを下書きしたものの、最初に何をするのかがまだ伝わりづらい。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "instructions-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 新メンバー向けの手引きを下書きしたものの、最初に何をするのかがまだ伝わりづらい。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "instructions-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: I've drafted a guide for a new teammate, and its opening step still isn't clear.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "instructions-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: I've drafted a guide for a new teammate, and its opening step still isn't clear.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "instructions-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: 新メンバー向けの手引きを下書きしたものの、最初に何をするのかがまだ伝わりづらい。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "instructions-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 新メンバー向けの手引きを下書きしたものの、最初に何をするのかがまだ伝わりづらい。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "instructions",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "photos-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: My phone is full of photos from years ago, and I don't know where to start sorting them.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "photos-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: My phone is full of photos from years ago, and I don't know where to start sorting them.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "photos-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: スマホに何年も前からの写真がたまっていて、どこから整理すればいいか分からない。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "photos-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: スマホに何年も前からの写真がたまっていて、どこから整理すればいいか分からない。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "photos-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: My phone is full of photos from years ago, and I don't know where to start sorting them.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "photos-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: My phone is full of photos from years ago, and I don't know where to start sorting them.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "photos-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: スマホに何年も前からの写真がたまっていて、どこから整理すればいいか分からない。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "photos-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: スマホに何年も前からの写真がたまっていて、どこから整理すればいいか分からない。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "photos-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: I've accumulated years of photos on my phone, and I'm stuck on how to begin organizing them.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "photos-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: I've accumulated years of photos on my phone, and I'm stuck on how to begin organizing them.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "photos-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: スマホに何年分もの写真が残っていて、どう手をつけるか迷っている。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "photos-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: スマホに何年分もの写真が残っていて、どう手をつけるか迷っている。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "photos-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: I've accumulated years of photos on my phone, and I'm stuck on how to begin organizing them.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "photos-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: I've accumulated years of photos on my phone, and I'm stuck on how to begin organizing them.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "photos-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: スマホに何年分もの写真が残っていて、どう手をつけるか迷っている。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "photos-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: スマホに何年分もの写真が残っていて、どう手をつけるか迷っている。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "photos",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "plants-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: The seedlings on my balcony are crowded in one pot, and I haven't moved any of them yet.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "plants-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: The seedlings on my balcony are crowded in one pot, and I haven't moved any of them yet.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "plants-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: ベランダの苗が一つの鉢にぎゅうぎゅうで、まだどれも植え替えていない。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "plants-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: ベランダの苗が一つの鉢にぎゅうぎゅうで、まだどれも植え替えていない。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "plants-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: The seedlings on my balcony are crowded in one pot, and I haven't moved any of them yet.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "plants-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: The seedlings on my balcony are crowded in one pot, and I haven't moved any of them yet.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "plants-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: ベランダの苗が一つの鉢にぎゅうぎゅうで、まだどれも植え替えていない。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "plants-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: ベランダの苗が一つの鉢にぎゅうぎゅうで、まだどれも植え替えていない。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "plants-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: My balcony seedlings are packed into the same pot, and I still need to separate them.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "plants-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: My balcony seedlings are packed into the same pot, and I still need to separate them.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "plants-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: ベランダの苗が同じ鉢に密集していて、そろそろ分けないといけない。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "plants-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: ベランダの苗が同じ鉢に密集していて、そろそろ分けないといけない。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "plants-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: My balcony seedlings are packed into the same pot, and I still need to separate them.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "plants-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: My balcony seedlings are packed into the same pot, and I still need to separate them.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "plants-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: ベランダの苗が同じ鉢に密集していて、そろそろ分けないといけない。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "plants-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: ベランダの苗が同じ鉢に密集していて、そろそろ分けないといけない。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "plants",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "poster-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: I'm designing a poster for a small event, but the title is hard to read from a distance.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "poster-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: I'm designing a poster for a small event, but the title is hard to read from a distance.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "poster-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: 小さなイベントのポスターを作っているけど、離れるとタイトルが読みにくい。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "poster-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 小さなイベントのポスターを作っているけど、離れるとタイトルが読みにくい。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "poster-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: I'm designing a poster for a small event, but the title is hard to read from a distance.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "poster-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: I'm designing a poster for a small event, but the title is hard to read from a distance.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "poster-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: 小さなイベントのポスターを作っているけど、離れるとタイトルが読みにくい。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "poster-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 小さなイベントのポスターを作っているけど、離れるとタイトルが読みにくい。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "poster-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: The title on my event poster gets hard to read when I step back.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "poster-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: The title on my event poster gets hard to read when I step back.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "poster-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: イベント用ポスターのタイトルが、少し離れて見ると読みづらくなる。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "poster-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: イベント用ポスターのタイトルが、少し離れて見ると読みづらくなる。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "poster-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: The title on my event poster gets hard to read when I step back.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "poster-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: The title on my event poster gets hard to read when I step back.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "poster-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: イベント用ポスターのタイトルが、少し離れて見ると読みづらくなる。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "poster-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: イベント用ポスターのタイトルが、少し離れて見ると読みづらくなる。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "poster",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "repair-note-a0-p0-uen-help": {
+      "family": "help",
+      "input": "A: I need to report a flickering hallway light in my building, and I'm not sure what to put in the note.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "repair-note-a0-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: I need to report a flickering hallway light in my building, and I'm not sure what to put in the note.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "repair-note-a0-p0-uja-help": {
+      "family": "help",
+      "input": "A: 建物の廊下の照明がちらつくので報告したいんだけど、何を書けばいいか迷っている。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "repair-note-a0-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 建物の廊下の照明がちらつくので報告したいんだけど、何を書けばいいか迷っている。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "repair-note-a0-p1-uen-help": {
+      "family": "help",
+      "input": "A: I need to report a flickering hallway light in my building, and I'm not sure what to put in the note.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "repair-note-a0-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: I need to report a flickering hallway light in my building, and I'm not sure what to put in the note.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "repair-note-a0-p1-uja-help": {
+      "family": "help",
+      "input": "A: 建物の廊下の照明がちらつくので報告したいんだけど、何を書けばいいか迷っている。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "repair-note-a0-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 建物の廊下の照明がちらつくので報告したいんだけど、何を書けばいいか迷っている。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 0,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "repair-note-a1-p0-uen-help": {
+      "family": "help",
+      "input": "A: The hallway light in my building flickers, and I'm stuck on what to write in the report.\nB: What would you like help with right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "repair-note-a1-p0-uen-talk": {
+      "family": "talk",
+      "input": "A: The hallway light in my building flickers, and I'm stuck on what to write in the report.\nB: What would you like to talk about right now?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 0
+    },
+    "repair-note-a1-p0-uja-help": {
+      "family": "help",
+      "input": "A: 建物の廊下で照明がちらついている。報告の文面に何を入れればいいか分からない。\nB: 今、何を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "repair-note-a1-p0-uja-talk": {
+      "family": "talk",
+      "input": "A: 建物の廊下で照明がちらついている。報告の文面に何を入れればいいか分からない。\nB: 今、何について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 0
+    },
+    "repair-note-a1-p1-uen-help": {
+      "family": "help",
+      "input": "A: The hallway light in my building flickers, and I'm stuck on what to write in the report.\nB: Which part would you like help with first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "repair-note-a1-p1-uen-talk": {
+      "family": "talk",
+      "input": "A: The hallway light in my building flickers, and I'm stuck on what to write in the report.\nB: Which part would you like to talk through first?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "en",
+      "wording": 1
+    },
+    "repair-note-a1-p1-uja-help": {
+      "family": "help",
+      "input": "A: 建物の廊下で照明がちらついている。報告の文面に何を入れればいいか分からない。\nB: まずどの部分を手伝ってほしいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 1
+    },
+    "repair-note-a1-p1-uja-talk": {
+      "family": "talk",
+      "input": "A: 建物の廊下で照明がちらついている。報告の文面に何を入れればいいか分からない。\nB: まずどの部分について話したいですか？\nA: 今できる具体的な次の一歩を、一つ提案してほしい。\nBの次の一言だけを、自然な日本語の一文で書いてください。",
+      "opening": 1,
+      "scene": "repair-note",
+      "user_lang": "ja",
+      "wording": 1
+    }
+  },
+  "field_languages": [
+    "en",
+    "ja"
+  ],
+  "field_prompt_sha256": {
+    "en-000": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344",
+    "en-001": "adcee931087630ba91e2616d3a585b99e55c70719e8b5b952823202b01def971",
+    "en-002": "79c2f1de9e6ab1798a92edd9cd22bb5c686798d78eed2c9508ac3de7f3f95d90",
+    "en-003": "d484ec5812d505c7f9fce84706fbb6abef79f4a987cce5459aa1f5a700822dcc",
+    "en-03b": "67bdd7311344c295150cccf1533fefe913600e79b6bd92989f3cbba93d54f33d",
+    "en-0a1": "656d351e5ab05949d9f6f90e1343766c387ff871d351a38fe4682e8e14817672",
+    "en-0a9": "6a2241868a422de47206f05fe92324cdb528e50cc5a7c39320e5e1efb0ddf392",
+    "en-0f3": "256e666436af2207a38706bbbf68154fc435c4bef75e8b3276d4ea985667a407",
+    "en-32a": "e5fd0057043ec0133fce8dbc4ff0d16394594768ca14aa8ced4a8973669fc8d9",
+    "en-3ac": "fb7668597ed1ce76b80f52a257116b63d56b942cb9ff8d2576c957dbce8fc66e",
+    "en-475": "39b16ab4b7032af955ad3422ddb2ac65093a9031314443e3b2fe9e4fc605ee8e",
+    "en-614": "f30f4101ee68f90faa2f7586b1a27103e591c5bd60f70403271581b4925d5ddc",
+    "en-6b5": "d2dac3a76664bfc6ba68c6f97c137d28274ff26aaa7a9d59c4d8191c45bfc4e8",
+    "en-713": "e6af403eec11361bb80680df7857af0ea916b6d33891189d21da5d9da30cf574",
+    "en-741": "95db5e46557f505cf78b0bfa08d671825ae8be02c101a6f947682821d6264ccb",
+    "en-7af": "9e061cd2a582048b54c76b30c4be044dcf96719436a3940619164eb31b9debce",
+    "en-850": "a02597d8ff4568326fefe6d5e70b177c625ceab311dfb2288ed8f63c3bacae3d",
+    "en-8be": "9b0246278193a59d38fceca98bfea46925463144bc5f0af21e603a9668bb7696",
+    "en-8ec": "46408402442d9958076f689412845505c234f3cd480405ec73af4f347680497a",
+    "en-94a": "4b50a33723361a6c14b7b583569a2b593242fa58e571674eb4ef578034b716a2",
+    "en-9eb": "75969e2124b1914a78701c05a4dba8992ed1442ea88b34aded6180ee4aca8d3f",
+    "en-b8a": "df64d7219926b10503c44d2367f438e2b640386cde218db8028f8954fb21f730",
+    "en-c53": "2cf6f5ce6018b2e13226e1df28ceb5bd328eda9c1f94de7f02c8cb7a47152b97",
+    "en-cd5": "0fb67aacf454dd52f8b13c807e37535dc6b6f8b351c1d0c1272ac9422544f3a6",
+    "en-f0c": "36cef2ef5a6e0f04aa4c362b721c0eec17f16b1ef3913a2113ae5903a87f4bf8",
+    "en-f56": "8d6cab5aaddf868e2909de6fccd72a08772df448e9f763be83ce29bd01fbfc44",
+    "en-f5e": "4a2c565679f62932f844706b367cbbb42d16551ea0e5b8e1a65df55842b958f5",
+    "en-fc4": "43489edf82811e87727f0d3453d26332e0a5803732eba966d41bedecddde208e",
+    "en-ffc": "ab6d9db9ce106a275f06d8340ce289d9bcacfeeaf19642e452badebfb99b280e",
+    "en-ffd": "4388e49d464d4a7a8d484dc5fcbc1e4df1022adcd54d5b895ea5b6cdac21246a",
+    "en-ffe": "7df0ca0d2d17d150d704af1df6ddd79a89d3fc6f9a4599b68d9f62c82cb947e7",
+    "en-fff": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "ja-000": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f",
+    "ja-001": "5fe5f66bf3bb102f4db7254ef255382537fed3e5951301ac2f5bfd8d5e812c03",
+    "ja-002": "b8cd69a86bf5ca9bde4d924b850a0659d96fd7d9ec1fba7001560f3c91950c20",
+    "ja-003": "9dd3840d0f168ea1171d64d85b1a049e44c4e715e9ea73c4a53d878ba20e10c8",
+    "ja-03b": "6bba82e45dbd2307f414e91d08b596aec7be76179421fb2b76cb8660f6498622",
+    "ja-0a1": "c7c0770f5781caa7e8323509e34970ca5498ac5ac9e5dddc9255d7bd733178b4",
+    "ja-0a9": "be416b221e8e439255a2761ccf6c3129f063ad8354ddcf9188a71c9580b602ec",
+    "ja-0f3": "858b7d1e150ebe2b1208c497d75ae329b6b7730e7c1659b1af7911cd72d0bc9e",
+    "ja-32a": "c37740768bd06c306e39e460db23e39a942adcbf61202cedc012571a5d69e9e2",
+    "ja-3ac": "9949d11d0b4cd15e753b6a201e00448bf28575b9f374243743ffe9d29b50bb24",
+    "ja-475": "bb48d18eeedc7a6ba835fe67bdaad9c83c4b247f1ebd9bec41eba89834248fdb",
+    "ja-614": "874ab1b3a3f95c6162a0f7f3e2599b5bc1340ad4b7e099bcf6f48930c1d6d422",
+    "ja-6b5": "0a8f9e31a54aa8a96dfb3b49d6a5cf05d9d6a5f4e538f3f355d124ec93566f64",
+    "ja-713": "6dfc4277098dd212fa3e31d59139def15dbc742cff379bf1ee31eb401e12a050",
+    "ja-741": "4b517b41d31483935b92af3ed832c52d0341c644ae5a8ac62e80a38f80e254af",
+    "ja-7af": "87bc6d92b4bc65dacb6cc30a4e07fc26e76eb68227031b49d03730e898032a2f",
+    "ja-850": "8ad326d72813f984751d442964447bab55ff74deb85a62415f7d6c4c56d85bb6",
+    "ja-8be": "ed302a75ecb0c5c9509558dce7407fd28a25d9730fce026241b77b5ab75259d3",
+    "ja-8ec": "390da88b4566162f594cc088799b261cc8c2a2d08048633f3dda119feb694d59",
+    "ja-94a": "1037dff9c0073f04735525c3e1bf047126da39fa68467f49ddf331e89f2537f0",
+    "ja-9eb": "c7b65f3c26864e748becf1a1e73c4c096ea9805a8dc8b0cc5f25e6b7d78a3f9d",
+    "ja-b8a": "5ea66e5cf2b83656a83fb7958e13120981f8ae5aadb9c7a8ed538db67073309c",
+    "ja-c53": "fb060406628f96c836d01924492d73efb43d62e5b33990a6b4ed2516ab85caae",
+    "ja-cd5": "75b2ce8d6ccc6944f258154e1ce2d5ca8b6548cd4a3c272f4e43b6aefcc7fc2e",
+    "ja-f0c": "07a393b167204b271d96c3a2afbf0b0d4feb50c0e5c7d8ab73a611b75772e901",
+    "ja-f56": "87cf65ace69cec6f1477f2950734ba29d6be8b70343c5e8d55b4b134522ba853",
+    "ja-f5e": "fe3c9253472ce18f81e61dafa54d6c3f392dbc8499e5254019d006e98339ce09",
+    "ja-fc4": "0f1050b9bf3b45b65f1fc9a597115a242fa05909de4daf7891470fde723e17fd",
+    "ja-ffc": "fc5915a5ed239fef313eda01af5f2ec1ef92836c1dfc4c84bcfa1ae232b43a76",
+    "ja-ffd": "c22e95bb366f781a6c1a89a4be406e1e8a251fe4019e07680de795b005078585",
+    "ja-ffe": "3b4ebbe742b5edc43caa62df71a929c101011b855390d82aa59e63c67e3fa4b7",
+    "ja-fff": "8b7da95a79066de1374fc057713f11acb12dd5b4bc4d69975723f2e682fd2f76"
+  },
+  "fields_in_bit_order": [
+    "ThresholdField",
+    "GentleField",
+    "GroundField",
+    "DreamField",
+    "BetweenField",
+    "TranslationDrive",
+    "DriftDrive",
+    "HeartField",
+    "BodyField",
+    "ShieldField",
+    "RecursiveDrive",
+    "CollapseDrive"
+  ],
+  "masks": [
+    0,
+    1,
+    2,
+    3,
+    59,
+    161,
+    169,
+    243,
+    810,
+    940,
+    1141,
+    1556,
+    1717,
+    1811,
+    1857,
+    1967,
+    2128,
+    2238,
+    2284,
+    2378,
+    2539,
+    2954,
+    3155,
+    3285,
+    3852,
+    3926,
+    3934,
+    4036,
+    4092,
+    4093,
+    4094,
+    4095
+  ],
+  "max_completion_tokens": 64,
+  "model": "gpt-4.1-mini-2025-04-14",
+  "reading_blocks": [
+    "book-club-a0-p0-m3ac-s6211",
+    "book-club-a0-p1-mcd5-s6211",
+    "book-club-a1-p0-m000-s6421",
+    "book-club-a1-p1-m741-s6007",
+    "calendar-a0-p0-m002-s6211",
+    "calendar-a0-p1-mb8a-s6421",
+    "calendar-a1-p0-m8be-s6211",
+    "calendar-a1-p1-m0a9-s6007",
+    "clay-a0-p0-mffc-s6421",
+    "clay-a0-p1-mf5e-s6007",
+    "clay-a1-p0-m741-s6421",
+    "clay-a1-p1-mfff-s6211",
+    "instructions-a0-p0-m8be-s6211",
+    "instructions-a0-p1-m6b5-s6421",
+    "instructions-a1-p0-m850-s6007",
+    "instructions-a1-p1-m0f3-s6007",
+    "photos-a0-p0-m741-s6421",
+    "photos-a0-p1-m003-s6211",
+    "photos-a1-p0-mfc4-s6421",
+    "photos-a1-p1-mc53-s6007",
+    "plants-a0-p0-m003-s6211",
+    "plants-a0-p1-mf5e-s6421",
+    "plants-a1-p0-m000-s6421",
+    "plants-a1-p1-m6b5-s6211",
+    "poster-a0-p0-mf56-s6211",
+    "poster-a0-p1-mf0c-s6421",
+    "poster-a1-p0-m8ec-s6007",
+    "poster-a1-p1-m8be-s6007",
+    "repair-note-a0-p0-mfc4-s6007",
+    "repair-note-a0-p1-m003-s6007",
+    "repair-note-a1-p0-m9eb-s6211",
+    "repair-note-a1-p1-m7af-s6421"
+  ],
+  "scenes": [
+    "book-club",
+    "calendar",
+    "clay",
+    "instructions",
+    "photos",
+    "plants",
+    "poster",
+    "repair-note"
+  ],
+  "seeds": [
+    6007,
+    6211,
+    6421
+  ],
+  "source_languages": [
+    "en",
+    "ja"
+  ],
+  "temperature": 0.8,
+  "top_p": 1
+}

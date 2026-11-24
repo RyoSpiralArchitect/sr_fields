@@ -1,0 +1,33 @@
+{
+  "features_sha256": "3fd9eaf4c089a9bd30f6220b291d537722e41709285a50e9226366e395631038",
+  "historical_listed_bound_usd": 21.6718848,
+  "plan_sha256": "8ab0d3dfefe89aa134750000bb37d160faf79a2fe7ba98c650436d8c05d4363c",
+  "protocol_sha256": "76e838717cb1981fe667b38a12fef72fdecd7b4d028aed1ce05e5a89e2ab2830",
+  "requests": 24576,
+  "shards": {
+    "part-1": {
+      "conservative_listed_cost_usd": 5.3232632,
+      "input_bytes": 27499036,
+      "input_sha256": "8cf8b36fc91f56ddd59d03e40bdc1a539c3be60485f329015353937a469ef9e6",
+      "requests": 6144
+    },
+    "part-2": {
+      "conservative_listed_cost_usd": 5.4492832,
+      "input_bytes": 28160080,
+      "input_sha256": "2f26ae0733c6971fff708d6b0a41683ffd96a0e380604e669447d4b4fb05f6d7",
+      "requests": 6144
+    },
+    "part-3": {
+      "conservative_listed_cost_usd": 5.3968192,
+      "input_bytes": 27885808,
+      "input_sha256": "7e1770e30fa0e3f8693dbeebbdbd45a685a904f4a4e714072c5c41a6b2b60233",
+      "requests": 6144
+    },
+    "part-4": {
+      "conservative_listed_cost_usd": 5.5025192,
+      "input_bytes": 28440228,
+      "input_sha256": "f0424828ee71d488a50b09b4ecf0a4ac5f902e7dc9661082ce487df672d512f0",
+      "requests": 6144
+    }
+  }
+}
