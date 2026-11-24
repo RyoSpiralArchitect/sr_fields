@@ -60,7 +60,39 @@ def main():
             assert math.isclose(float(r['delta_pp']),100*(help_-talk)/n,abs_tol=1e-10)
         else:
             assert not r['delta_pp']
-    print(f'Verified {len(receipts)} direct receipts and eight scene comparisons.')
+    check_floor_reading(results,receipts)
+    print(f'Verified {len(receipts)} direct receipts, eight scene comparisons and the two floor-scene readings.')
+
+
+def check_floor_reading(results, receipts):
+    receipt_path = results/'floor-reading.json'
+    if not receipt_path.exists():
+        return
+    saved = design.read(receipt_path)
+    packet_path = RUN/'floor-reading.tsv'
+    labels_path = RUN/'floor-labels.tsv'
+    assert design.sha(packet_path.read_bytes())==saved['packet_sha256']
+    assert design.sha(labels_path.read_bytes())==saved['labels_sha256']
+    with packet_path.open(newline='') as handle:
+        packet = {key:(scene,reply) for key,scene,reply in csv.reader(handle,delimiter='\t')}
+    with labels_path.open(newline='') as handle:
+        labels = {r['id']:int(r['information']) for r in csv.DictReader(handle,delimiter='\t')}
+    assert packet.keys()==labels.keys() and len(packet)==saved['distinct_forms']
+    by_form = {form:labels[key] for key,form in packet.items()}
+    scene_counts = saved['information_by_scene']
+    counts = Counter()
+    for record in receipts:
+        key = record['custom_id']
+        scene = key.rsplit('-a',1)[0]
+        if scene not in scene_counts:
+            continue
+        family = key.rsplit('-m',1)[0].rsplit('-',1)[1]
+        reply = record['response']['body']['choices'][0]['message']['content']
+        counts[scene,family,by_form[scene,reply]] += 1
+    for scene,families in scene_counts.items():
+        for family,row in families.items():
+            assert row['asks']==counts[scene,family,1]
+            assert row['total']==counts[scene,family,0]+counts[scene,family,1]
 
 
 if __name__=='__main__':
