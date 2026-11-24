@@ -28,7 +28,7 @@ scenes = new + refs
 fig, ax = plt.subplots(figsize=(8.5,5.4), layout='constrained')
 ax.axvline(0,color='#778986',lw=1)
 ax.axhline(len(new)-0.5,color='#d0dad7',lw=1)
-missing = 'N{EM DASH}'
+missing = '—'
 for y, scene in enumerate(scenes):
     color = '#17665f' if scene in new else '#885b35'
     delta = effects.get(scene)
