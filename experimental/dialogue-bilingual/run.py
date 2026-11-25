@@ -33,10 +33,10 @@ def verify_upload(run, file, manifest):
     design.write_once(run/'upload.json',file)
 
 
-def upload(run, manifest):
+def upload(run, manifest, experiment):
     if (run/'upload.json').exists():
         return
-    filename = HERE.name+'-'+run.name+'-'+manifest['input_sha256'][:12]+'.jsonl'
+    filename = experiment+'-'+run.name+'-'+manifest['input_sha256'][:12]+'.jsonl'
     pending = run/'upload-attempt.json'
     if (run/'file-receipt.json').exists():
         file = design.read(run/'file-receipt.json')
@@ -74,8 +74,8 @@ def upload(run, manifest):
     print(f'{run.name}: remote input bytes verified',flush=True)
 
 
-def create(name, manifest):
-    run = RUN/name
+def create(run, manifest, experiment):
+    name = run.name
     data = (run/'requests.jsonl').read_bytes()
     key = os.environ.get('OPENAI_API_KEY')
     if not key or key.encode() in data:
@@ -83,9 +83,9 @@ def create(name, manifest):
     if (len(data)!=manifest['input_bytes'] or design.sha(data)!=manifest['input_sha256']
             or data.count(b'\n')!=manifest['requests']):
         raise ValueError(f'{name}: request bytes differ from the design lock')
-    upload(run,manifest)
+    upload(run,manifest,experiment)
     job = {'input_file_id':design.read(run/'upload.json')['id'],'endpoint':'/v1/chat/completions',
-           'completion_window':'24h','metadata':{'experiment':HERE.name,'shard':name,
+           'completion_window':'24h','metadata':{'experiment':experiment,'shard':name,
                                                'design_sha256':manifest['input_sha256']}}
     marker = run/'create-attempt.json'
     if marker.exists():
@@ -111,22 +111,14 @@ def status(run):
     return snapshot
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=['start','collect'])
-    args = parser.parse_args()
-    lock = design.read(HERE/'design-lock.json')
-    for key,name in [('protocol_sha256','protocol.json'),('plan_sha256','plan.md'),('features_sha256','measures.py')]:
-        if design.sha((HERE/name).read_bytes())!=lock[key]:
-            raise ValueError(f'{name} differs from the frozen design')
-    shards = lock['shards']
+def run_shards(root, shards, experiment, action):
     seen = {}
     excluded = set()
     while True:
         active = 0
         waiting_output = False
         for name in shards:
-            run = RUN/name
+            run = root/name
             if (run/'collection.json').exists():
                 continue
             if not (run/'batch.json').exists():
@@ -153,11 +145,11 @@ def main():
                     print(f'{name}: collection interrupted by {type(exc).__name__}; will resume the read',flush=True)
             else:
                 active += 1
-        if args.action=='start':
+        if action=='start':
             for name in shards:
                 if active==2:
                     break
-                run = RUN/name
+                run = root/name
                 if (run/'batch.json').exists():
                     continue
                 if name in excluded:
@@ -166,7 +158,7 @@ def main():
                     # A separate read reconciliation or file transfer can resolve this shard.
                     excluded.remove(name)
                 try:
-                    create(name,shards[name])
+                    create(run,shards[name],experiment)
                 except (OSError,RuntimeError) as exc:
                     print(f'{name}: {exc}',file=sys.stderr,flush=True)
                     excluded.add(name)
@@ -175,10 +167,21 @@ def main():
         if not active and not waiting_output:
             break
         time.sleep(24)
-    complete = [name for name in shards if (RUN/name/'collection.json').exists()]
+    complete = [name for name in shards if (root/name/'collection.json').exists()]
     print(json.dumps({'collected_shards':complete,'planned_shards':list(shards)}),flush=True)
     if len(complete)!=len(shards):
         raise SystemExit(1)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('action',choices=['start','collect'])
+    args = parser.parse_args()
+    lock = design.read(HERE/'design-lock.json')
+    for key,name in [('protocol_sha256','protocol.json'),('plan_sha256','plan.md'),('features_sha256','measures.py')]:
+        if design.sha((HERE/name).read_bytes())!=lock[key]:
+            raise ValueError(f'{name} differs from the frozen design')
+    run_shards(RUN,lock['shards'],HERE.name,args.action)
 
 
 if __name__=='__main__':

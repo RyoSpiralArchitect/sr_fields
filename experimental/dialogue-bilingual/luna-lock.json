@@ -1,0 +1,42 @@
+{
+  "baseline_lock_sha256": "bfc95b1604d310c065648aacc352c732a4fea5c57c4746beb90f55b9de750378",
+  "changes": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "none"
+  },
+  "comparison_plan_sha256": "2a42365bb1c04dff6d5d629185eb52a2080466119171403afe82f192038353b5",
+  "conservative_listed_cost_usd": 6.772464,
+  "requests": 24576,
+  "shards": {
+    "part-1": {
+      "conservative_listed_cost_usd": 1.66351975,
+      "input_bytes": 27578908,
+      "input_sha256": "475bbc0f12c6beec2690b4dc0c50e1e39115826a8094ae19c2bfc6b957cf19d3",
+      "requests": 6144
+    },
+    "part-2": {
+      "conservative_listed_cost_usd": 1.702901,
+      "input_bytes": 28239952,
+      "input_sha256": "14b10d9de98378883eec2a59b23e2c35a2679db90cbcf5bffc670e7663eaa0c0",
+      "requests": 6144
+    },
+    "part-3": {
+      "conservative_listed_cost_usd": 1.686506,
+      "input_bytes": 27965680,
+      "input_sha256": "af5fee2f1cac0ca98f9f96997d228ef7a45398ee279eec6093db032bffa61549",
+      "requests": 6144
+    },
+    "part-4": {
+      "conservative_listed_cost_usd": 1.71953725,
+      "input_bytes": 28520100,
+      "input_sha256": "00b62a6c0b92693c7d5b2aa2df74ba312e5964df7fde3b4d0919cc5746a73689",
+      "requests": 6144
+    }
+  },
+  "short_batch_usd_per_million": {
+    "cache_write": 0.0625,
+    "cached_input": 0.005,
+    "input": 0.05,
+    "output": 0.25
+  }
+}
