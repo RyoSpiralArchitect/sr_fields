@@ -22,15 +22,19 @@ FAMILIES = ('talk','help')
 CONDITIONS = tuple(product(LANGUAGES,LANGUAGES,FAMILIES))
 
 
-def reconcile():
+def reconcile(run=RUN, *, replay_lock=None, provider_details=False):
     lock = design.read(HERE/'design-lock.json')
     protocol = design.read(HERE/'protocol.json')
     for key,name in [('protocol_sha256','protocol.json'),('plan_sha256','plan.md'),('features_sha256','measures.py')]:
         assert design.sha((HERE/name).read_bytes())==lock[key]
+    if replay_lock is not None:
+        assert replay_lock['baseline_lock_sha256']==design.sha((HERE/'design-lock.json').read_bytes())
+        protocol.update(replay_lock['changes'])
+        lock = replay_lock
     expected, groups, runs = {}, {}, {}
     sampled = set(protocol['reading_blocks'])
     for basename,manifest in lock['shards'].items():
-        path = RUN/basename
+        path = run/basename
         data = (path/'requests.jsonl').read_bytes()
         assert design.sha(data)==manifest['input_sha256']
         records = list(map(json.loads,data.splitlines()))
@@ -50,6 +54,8 @@ def reconcile():
                 assert key not in expected
                 body = r['body']
                 assert all(body[k]==protocol[k] for k in ('model','temperature','top_p','max_completion_tokens'))
+                if replay_lock is not None:
+                    assert all(body[k]==v for k,v in replay_lock['changes'].items())
                 assert body['seed']==seed and body['messages'][1]['content']==case['input']
                 assert design.sha(body['messages'][0]['content'].encode())==protocol['field_prompt_sha256'][f'{field[1:]}-{mask:03x}']
                 expected[key] = dict(shard=basename,block=block,scene=case['scene'],opening=case['opening'],
@@ -63,6 +69,7 @@ def reconcile():
         if job['status']=='completed':
             assert job['request_counts']['total']==manifest['requests']
         seen, usage = set(), Counter()
+        returned_models, fingerprints = Counter(), Counter()
         for filename,digest in receipt['files'].items():
             assert filename in ('output.jsonl','errors.jsonl')
             raw = (path/filename).read_bytes()
@@ -76,9 +83,17 @@ def reconcile():
                 tokens = body.get('usage') or {}
                 usage.update(input=tokens.get('prompt_tokens',0),output=tokens.get('completion_tokens',0),
                              cached_input=(tokens.get('prompt_tokens_details') or {}).get('cached_tokens',0))
+                if provider_details and body:
+                    returned_models.update([body.get('model') or 'not_returned'])
+                    fingerprints.update([body.get('system_fingerprint') or 'not_returned'])
+                    usage.update(cache_write=(tokens.get('prompt_tokens_details') or {}).get('cache_write_tokens',0),
+                                 reasoning=(tokens.get('completion_tokens_details') or {}).get('reasoning_tokens',0),
+                                 metered_replies=int(bool(tokens)))
         statuses = Counter(r['status'] for r in expected.values() if r['shard']==basename)
         runs[basename] = dict(provider_status=job['status'],provider_counts=job['request_counts'],
                               output_sha256=receipt['files'],usage=dict(usage),statuses=dict(statuses))
+        if provider_details:
+            runs[basename].update(returned_models=dict(returned_models), fingerprints=dict(fingerprints))
     assert len(expected)==lock['requests'] and len(groups)==3072
     assert all(set(conditions)==set(CONDITIONS) and len({r['shard'] for r in conditions.values()})==1
                for conditions in groups.values())
