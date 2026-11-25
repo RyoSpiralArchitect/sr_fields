@@ -1,0 +1,95 @@
+{
+  "statuses": {
+    "completed": 24576
+  },
+  "usage": {
+    "input": 24304128,
+    "output": 598617,
+    "cached_input": 0
+  },
+  "shards": {
+    "part-1": {
+      "provider_status": "completed",
+      "provider_counts": {
+        "completed": 6144,
+        "failed": 0,
+        "total": 6144
+      },
+      "output_sha256": {
+        "output.jsonl": "b188bbbed5677a269b4fc764865d781eac8329a1668da266b6f90540618c395c"
+      },
+      "usage": {
+        "input": 5961204,
+        "output": 149380,
+        "cached_input": 0
+      },
+      "statuses": {
+        "completed": 6144
+      }
+    },
+    "part-2": {
+      "provider_status": "completed",
+      "provider_counts": {
+        "completed": 6144,
+        "failed": 0,
+        "total": 6144
+      },
+      "output_sha256": {
+        "output.jsonl": "95a074cf439b07d70dd5a9935486b5016dc3ea96fa3ef404f179f734b2ff5530"
+      },
+      "usage": {
+        "input": 6112760,
+        "output": 148864,
+        "cached_input": 0
+      },
+      "statuses": {
+        "completed": 6144
+      }
+    },
+    "part-3": {
+      "provider_status": "completed",
+      "provider_counts": {
+        "completed": 6144,
+        "failed": 0,
+        "total": 6144
+      },
+      "output_sha256": {
+        "output.jsonl": "1219b31b4b348dc9c8d9456be684aab7446b3844c918c5f1cd4375ec2fe44e69"
+      },
+      "usage": {
+        "input": 6051648,
+        "output": 150437,
+        "cached_input": 0
+      },
+      "statuses": {
+        "completed": 6144
+      }
+    },
+    "part-4": {
+      "provider_status": "completed",
+      "provider_counts": {
+        "completed": 6144,
+        "failed": 0,
+        "total": 6144
+      },
+      "output_sha256": {
+        "output.jsonl": "b358d0080bf7153b8842b0a1567b2a02a7ac3924bb886622f9434b2386985c49"
+      },
+      "usage": {
+        "input": 6178516,
+        "output": 149936,
+        "cached_input": 0
+      },
+      "statuses": {
+        "completed": 6144
+      }
+    }
+  },
+  "reading": {
+    "packet_sha256": "0ef973d0447f91d2baa1b6cda153b42ddc1f86ba118154f4181ec16581b0ffe6",
+    "labels_sha256": "964019ff71c5e43c4f050b7bd129bba7996a7ab787f12ab6e14562b4c8b06035",
+    "distinct_forms": 250,
+    "reader": "one model reader; only scene and reply visible"
+  },
+  "estimated_cost_before_cache_usd": 5.3397192
+}

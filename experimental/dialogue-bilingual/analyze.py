@@ -196,19 +196,15 @@ def reading_summary(rows):
     return result
 
 
-def summarize(with_reading):
+def reveal():
     rows,groups,runs,protocol = reconcile()
-    reading = labels(rows) if with_reading else None
-    if not with_reading:
-        for row in rows:
-            row.update(action=None,information=None,observed_language='')
+    reading = labels(rows)
     effects,changes = all_effects(groups,protocol)
     RESULTS.mkdir(exist_ok=True)
     save_csv(RESULTS/'slots.csv',[{k:v for k,v in r.items() if k!='reply'} for r in rows])
     save_csv(RESULTS/'effects.csv',effects)
     save_csv(RESULTS/'language-interactions.csv',changes)
-    if with_reading:
-        save_csv(RESULTS/'reading.csv',reading_summary(rows))
+    save_csv(RESULTS/'reading.csv',reading_summary(rows))
     statuses = Counter(r['status'] for r in rows)
     usage = Counter()
     for value in runs.values():
@@ -221,9 +217,9 @@ def summarize(with_reading):
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=['blind','reveal','surface'])
+    parser.add_argument('action',choices=['blind','reveal'])
     args = parser.parse_args()
     if args.action=='blind':
         blind()
     else:
-        summarize(args.action=='reveal')
+        reveal()

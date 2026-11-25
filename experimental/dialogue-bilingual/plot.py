@@ -30,7 +30,7 @@ fig, ax = plt.subplots(figsize=(9.6,6.7),layout='constrained')
 m = ax.imshow(matrix,cmap='BrBG_r',vmin=-limit,vmax=limit,aspect='auto')
 for y,x in product(range(len(scenes)),range(len(LANGUAGES))):
     v = matrix[y,x]
-    ax.text(x,y,f'{v:+.1f}' if np.isfinite(v) else '—',ha='center',va='center',
+    ax.text(x,y,(f'{v:+.1f}' if v else '0.0') if np.isfinite(v) else '—',ha='center',va='center',
             color='white' if abs(v)>.66*limit else '#192f30',fontweight='bold' if y==0 else 'normal')
 ax.set_xticks(range(len(LANGUAGES)),[f'Dialogue {u.upper()}\nFields {f.upper()}' for u,f in LANGUAGES])
 ax.set_yticks(range(len(scenes)),['All scenes',*SCENES.values()])
