@@ -87,10 +87,8 @@ def speech_acts(sample):
     return output
 
 
-def analyze():
-    rows,groups,_,protocol = BASE['reconcile']()
+def perspectives(rows, groups, protocol):
     assert all(r['status']=='completed' for r in rows)
-    reading = BASE['labels'](rows)
     conditions, samples = [], defaultdict(list)
     for u,f in product(LANGUAGES,repeat=2):
         pairs = [(block[u,f,'talk'],block[u,f,'help']) for block in groups]
@@ -107,11 +105,17 @@ def analyze():
         if match:
             form,punctuation = match.groups()
             endings[form][punctuation] += 1
-    return dict(model=protocol['model'],slots=len(rows),
-                baseline_coverage_sha256=design.sha((HERE/'results/coverage.json').read_bytes()),
-                reading=reading,conditions=conditions,
+    return dict(conditions=conditions,
                 speech_acts={u:speech_acts(samples[u]) for u in LANGUAGES},
                 japanese_literal_endings=dict(replies=len(japanese),counts=dict(endings)))
+
+
+def analyze():
+    rows,groups,_,protocol = BASE['reconcile']()
+    reading = BASE['labels'](rows)
+    return dict(model=protocol['model'],slots=len(rows),
+                baseline_coverage_sha256=design.sha((HERE/'results/coverage.json').read_bytes()),
+                reading=reading,**perspectives(rows,groups,protocol))
 
 
 def plot(report):

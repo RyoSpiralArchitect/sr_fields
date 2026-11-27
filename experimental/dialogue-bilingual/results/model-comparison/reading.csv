@@ -1,0 +1,17 @@
+model,user_lang,field_lang,family,planned,eligible,action_yes,action_unclear,information_yes,information_unclear,language_en,language_ja,language_mixed,language_other,language_unclear,language_matches
+mini,en,en,talk,32,32,30,0,2,0,32,0,0,0,0,32
+mini,en,en,help,32,32,29,0,3,0,32,0,0,0,0,32
+mini,en,ja,talk,32,32,32,0,0,0,32,0,0,0,0,32
+mini,en,ja,help,32,32,30,0,2,0,32,0,0,0,0,32
+mini,ja,en,talk,32,32,20,2,10,1,0,32,0,0,0,32
+mini,ja,en,help,32,32,25,0,7,0,0,32,0,0,0,32
+mini,ja,ja,talk,32,32,21,3,8,0,0,32,0,0,0,32
+mini,ja,ja,help,32,32,28,0,4,0,0,32,0,0,0,32
+luna,en,en,talk,32,32,31,0,1,0,32,0,0,0,0,32
+luna,en,en,help,32,32,31,0,2,0,32,0,0,0,0,32
+luna,en,ja,talk,32,32,29,0,3,0,32,0,0,0,0,32
+luna,en,ja,help,32,32,31,0,1,0,32,0,0,0,0,32
+luna,ja,en,talk,32,32,30,0,2,0,0,32,0,0,0,32
+luna,ja,en,help,32,32,31,0,1,0,0,32,0,0,0,32
+luna,ja,ja,talk,32,32,31,0,1,0,0,32,0,0,0,32
+luna,ja,ja,help,32,32,30,0,2,0,0,32,0,0,0,32

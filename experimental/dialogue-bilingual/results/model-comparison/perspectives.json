@@ -1,0 +1,2731 @@
+{
+  "models": {
+    "luna": {
+      "conditions": [
+        {
+          "dialogue": "en",
+          "field": "en",
+          "opening": {
+            "contrast_change_pp": -0.78125,
+            "help_change_pp": -0.390625,
+            "level_0": {
+              "added": 13,
+              "delta_pp": -1.4322916666666667,
+              "neither": 1485,
+              "pairs": 1536,
+              "removed": 35,
+              "retained": 3
+            },
+            "level_1": {
+              "added": 9,
+              "delta_pp": -2.2135416666666665,
+              "neither": 1483,
+              "pairs": 1536,
+              "removed": 43,
+              "retained": 1
+            },
+            "talk_change_pp": 0.390625
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 2,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 7,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 55,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 3,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 943,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 10,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 3,
+                "help_minus_talk": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 1,
+                "help_minus_talk": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 3,
+            "help": {
+              "distinct_texts": {
+                "1": 20,
+                "2": 165,
+                "3": 839
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 1003,
+                "1": 17,
+                "2": 3,
+                "3": 1
+              },
+              "variable_question": 20
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 22,
+                "2": 148,
+                "3": 854
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 955,
+                "1": 59,
+                "2": 7,
+                "3": 3
+              },
+              "variable_question": 66
+            }
+          },
+          "wording": {
+            "contrast_change_pp": 2.2135416666666665,
+            "help_change_pp": -0.9114583333333334,
+            "level_0": {
+              "added": 16,
+              "delta_pp": -2.9296875,
+              "neither": 1455,
+              "pairs": 1536,
+              "removed": 61,
+              "retained": 4
+            },
+            "level_1": {
+              "added": 6,
+              "delta_pp": -0.7161458333333334,
+              "neither": 1513,
+              "pairs": 1536,
+              "removed": 17,
+              "retained": 0
+            },
+            "talk_change_pp": -3.125
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": -5.208333333333333,
+              "level_0": {
+                "added": 12,
+                "delta_pp": -3.125,
+                "neither": 162,
+                "pairs": 192,
+                "removed": 18,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 2,
+                "delta_pp": -3.125,
+                "neither": 182,
+                "pairs": 192,
+                "removed": 8,
+                "retained": 0
+              },
+              "talk_change_pp": -5.208333333333333
+            },
+            "calendar": {
+              "contrast_change_pp": 6.770833333333333,
+              "help_change_pp": -1.0416666666666667,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -7.8125,
+                "neither": 175,
+                "pairs": 192,
+                "removed": 15,
+                "retained": 2
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -1.0416666666666667,
+                "neither": 190,
+                "pairs": 192,
+                "removed": 2,
+                "retained": 0
+              },
+              "talk_change_pp": -7.8125
+            },
+            "clay": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "instructions": {
+              "contrast_change_pp": 11.458333333333334,
+              "help_change_pp": -1.0416666666666667,
+              "level_0": {
+                "added": 4,
+                "delta_pp": -11.979166666666666,
+                "neither": 159,
+                "pairs": 192,
+                "removed": 27,
+                "retained": 2
+              },
+              "level_1": {
+                "added": 4,
+                "delta_pp": -0.5208333333333334,
+                "neither": 183,
+                "pairs": 192,
+                "removed": 5,
+                "retained": 0
+              },
+              "talk_change_pp": -12.5
+            },
+            "photos": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "plants": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "poster": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "repair-note": {
+              "contrast_change_pp": -0.5208333333333334,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -1.0416666666666667,
+                "neither": 190,
+                "pairs": 192,
+                "removed": 2,
+                "retained": 0
+              },
+              "talk_change_pp": 0.5208333333333334
+            }
+          }
+        },
+        {
+          "dialogue": "en",
+          "field": "ja",
+          "opening": {
+            "contrast_change_pp": 0.7161458333333333,
+            "help_change_pp": -1.2369791666666667,
+            "level_0": {
+              "added": 4,
+              "delta_pp": -2.6692708333333335,
+              "neither": 1466,
+              "pairs": 1536,
+              "removed": 45,
+              "retained": 21
+            },
+            "level_1": {
+              "added": 4,
+              "delta_pp": -1.953125,
+              "neither": 1496,
+              "pairs": 1536,
+              "removed": 34,
+              "retained": 2
+            },
+            "talk_change_pp": -1.953125
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 4,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 14,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 36,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 3,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 963,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 3,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 1,
+                "help_minus_talk": [
+                  0,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 3,
+            "help": {
+              "distinct_texts": {
+                "1": 39,
+                "2": 197,
+                "3": 788
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 1007,
+                "1": 8,
+                "2": 4,
+                "3": 5
+              },
+              "variable_question": 12
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 25,
+                "2": 197,
+                "3": 802
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 962,
+                "1": 35,
+                "2": 14,
+                "3": 13
+              },
+              "variable_question": 49
+            }
+          },
+          "wording": {
+            "contrast_change_pp": 2.408854166666667,
+            "help_change_pp": -0.06510416666666667,
+            "level_0": {
+              "added": 4,
+              "delta_pp": -3.515625,
+              "neither": 1462,
+              "pairs": 1536,
+              "removed": 58,
+              "retained": 12
+            },
+            "level_1": {
+              "added": 4,
+              "delta_pp": -1.1067708333333333,
+              "neither": 1500,
+              "pairs": 1536,
+              "removed": 21,
+              "retained": 11
+            },
+            "talk_change_pp": -2.4739583333333335
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": -0.5208333333333334,
+              "level_0": {
+                "added": 1,
+                "delta_pp": -1.0416666666666667,
+                "neither": 188,
+                "pairs": 192,
+                "removed": 3,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -1.0416666666666667,
+                "neither": 190,
+                "pairs": 192,
+                "removed": 2,
+                "retained": 0
+              },
+              "talk_change_pp": -0.5208333333333334
+            },
+            "calendar": {
+              "contrast_change_pp": 2.6041666666666665,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -3.125,
+                "neither": 186,
+                "pairs": 192,
+                "removed": 6,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "talk_change_pp": -2.6041666666666665
+            },
+            "clay": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "instructions": {
+              "contrast_change_pp": 16.666666666666668,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 3,
+                "delta_pp": -23.4375,
+                "neither": 129,
+                "pairs": 192,
+                "removed": 48,
+                "retained": 12
+              },
+              "level_1": {
+                "added": 4,
+                "delta_pp": -6.770833333333333,
+                "neither": 160,
+                "pairs": 192,
+                "removed": 17,
+                "retained": 11
+              },
+              "talk_change_pp": -16.666666666666668
+            },
+            "photos": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "plants": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "poster": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "repair-note": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            }
+          }
+        },
+        {
+          "dialogue": "ja",
+          "field": "en",
+          "opening": {
+            "contrast_change_pp": 7.096354166666667,
+            "help_change_pp": 1.8229166666666667,
+            "level_0": {
+              "added": 134,
+              "delta_pp": -6.966145833333333,
+              "neither": 970,
+              "pairs": 1536,
+              "removed": 241,
+              "retained": 191
+            },
+            "level_1": {
+              "added": 153,
+              "delta_pp": 0.13020833333333334,
+              "neither": 1032,
+              "pairs": 1536,
+              "removed": 151,
+              "retained": 200
+            },
+            "talk_change_pp": -5.2734375
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 14,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 66,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 12,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  1
+                ]
+              },
+              {
+                "configurations": 132,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 54,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 8,
+                "help_minus_talk": [
+                  -1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 578,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 124,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 27,
+                "help_minus_talk": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 9,
+                "help_minus_talk": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 74,
+            "help": {
+              "distinct_texts": {
+                "1": 0,
+                "2": 17,
+                "3": 1007
+              },
+              "period_question_only": 2,
+              "question_draws": {
+                "0": 628,
+                "1": 195,
+                "2": 120,
+                "3": 81
+              },
+              "variable_question": 315
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 2,
+                "2": 25,
+                "3": 997
+              },
+              "period_question_only": 2,
+              "question_draws": {
+                "0": 609,
+                "1": 163,
+                "2": 136,
+                "3": 116
+              },
+              "variable_question": 299
+            }
+          },
+          "wording": {
+            "contrast_change_pp": -5.273437500000001,
+            "help_change_pp": -9.505208333333334,
+            "level_0": {
+              "added": 192,
+              "delta_pp": -0.78125,
+              "neither": 920,
+              "pairs": 1536,
+              "removed": 204,
+              "retained": 220
+            },
+            "level_1": {
+              "added": 95,
+              "delta_pp": -6.0546875,
+              "neither": 1082,
+              "pairs": 1536,
+              "removed": 188,
+              "retained": 171
+            },
+            "talk_change_pp": -4.231770833333333
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": -4.6875,
+              "help_change_pp": -12.5,
+              "level_0": {
+                "added": 30,
+                "delta_pp": -2.6041666666666665,
+                "neither": 9,
+                "pairs": 192,
+                "removed": 35,
+                "retained": 118
+              },
+              "level_1": {
+                "added": 30,
+                "delta_pp": -7.291666666666667,
+                "neither": 24,
+                "pairs": 192,
+                "removed": 44,
+                "retained": 94
+              },
+              "talk_change_pp": -7.8125
+            },
+            "calendar": {
+              "contrast_change_pp": -10.416666666666668,
+              "help_change_pp": -26.5625,
+              "level_0": {
+                "added": 46,
+                "delta_pp": 6.25,
+                "neither": 102,
+                "pairs": 192,
+                "removed": 34,
+                "retained": 10
+              },
+              "level_1": {
+                "added": 5,
+                "delta_pp": -4.166666666666667,
+                "neither": 174,
+                "pairs": 192,
+                "removed": 13,
+                "retained": 0
+              },
+              "talk_change_pp": -16.145833333333332
+            },
+            "clay": {
+              "contrast_change_pp": 2.604166666666667,
+              "help_change_pp": 0.5208333333333334,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -2.0833333333333335,
+                "neither": 188,
+                "pairs": 192,
+                "removed": 4,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": 0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": -2.0833333333333335
+            },
+            "instructions": {
+              "contrast_change_pp": -23.4375,
+              "help_change_pp": -19.270833333333332,
+              "level_0": {
+                "added": 46,
+                "delta_pp": -1.5625,
+                "neither": 60,
+                "pairs": 192,
+                "removed": 49,
+                "retained": 37
+              },
+              "level_1": {
+                "added": 15,
+                "delta_pp": -25.0,
+                "neither": 83,
+                "pairs": 192,
+                "removed": 63,
+                "retained": 31
+              },
+              "talk_change_pp": 4.166666666666667
+            },
+            "photos": {
+              "contrast_change_pp": -1.0416666666666665,
+              "help_change_pp": -3.125,
+              "level_0": {
+                "added": 38,
+                "delta_pp": -5.729166666666667,
+                "neither": 54,
+                "pairs": 192,
+                "removed": 49,
+                "retained": 51
+              },
+              "level_1": {
+                "added": 39,
+                "delta_pp": -6.770833333333333,
+                "neither": 57,
+                "pairs": 192,
+                "removed": 52,
+                "retained": 44
+              },
+              "talk_change_pp": -2.0833333333333335
+            },
+            "plants": {
+              "contrast_change_pp": -2.083333333333333,
+              "help_change_pp": -5.208333333333333,
+              "level_0": {
+                "added": 12,
+                "delta_pp": 0.5208333333333334,
+                "neither": 169,
+                "pairs": 192,
+                "removed": 11,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 2,
+                "delta_pp": -1.5625,
+                "neither": 185,
+                "pairs": 192,
+                "removed": 5,
+                "retained": 0
+              },
+              "talk_change_pp": -3.125
+            },
+            "poster": {
+              "contrast_change_pp": -2.083333333333334,
+              "help_change_pp": -8.333333333333334,
+              "level_0": {
+                "added": 15,
+                "delta_pp": 1.0416666666666667,
+                "neither": 161,
+                "pairs": 192,
+                "removed": 13,
+                "retained": 3
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": -1.0416666666666667,
+                "neither": 187,
+                "pairs": 192,
+                "removed": 3,
+                "retained": 1
+              },
+              "talk_change_pp": -6.25
+            },
+            "repair-note": {
+              "contrast_change_pp": -1.0416666666666665,
+              "help_change_pp": -1.5625,
+              "level_0": {
+                "added": 5,
+                "delta_pp": -2.0833333333333335,
+                "neither": 177,
+                "pairs": 192,
+                "removed": 9,
+                "retained": 1
+              },
+              "level_1": {
+                "added": 2,
+                "delta_pp": -3.125,
+                "neither": 181,
+                "pairs": 192,
+                "removed": 8,
+                "retained": 1
+              },
+              "talk_change_pp": -0.5208333333333334
+            }
+          }
+        },
+        {
+          "dialogue": "ja",
+          "field": "ja",
+          "opening": {
+            "contrast_change_pp": 6.119791666666666,
+            "help_change_pp": -0.4557291666666667,
+            "level_0": {
+              "added": 119,
+              "delta_pp": -5.078125,
+              "neither": 976,
+              "pairs": 1536,
+              "removed": 197,
+              "retained": 244
+            },
+            "level_1": {
+              "added": 137,
+              "delta_pp": 1.0416666666666667,
+              "neither": 1059,
+              "pairs": 1536,
+              "removed": 121,
+              "retained": 219
+            },
+            "talk_change_pp": -6.575520833333333
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 18,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 38,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 12,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  1
+                ]
+              },
+              {
+                "configurations": 106,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 51,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 7,
+                "help_minus_talk": [
+                  -1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 647,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 114,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 28,
+                "help_minus_talk": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 3,
+                "help_minus_talk": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 70,
+            "help": {
+              "distinct_texts": {
+                "1": 1,
+                "2": 30,
+                "3": 993
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 643,
+                "1": 151,
+                "2": 122,
+                "3": 108
+              },
+              "variable_question": 273
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 8,
+                "2": 64,
+                "3": 952
+              },
+              "period_question_only": 2,
+              "question_draws": {
+                "0": 641,
+                "1": 119,
+                "2": 130,
+                "3": 134
+              },
+              "variable_question": 249
+            }
+          },
+          "wording": {
+            "contrast_change_pp": -6.640625,
+            "help_change_pp": -9.440104166666666,
+            "level_0": {
+              "added": 168,
+              "delta_pp": 1.3020833333333333,
+              "neither": 956,
+              "pairs": 1536,
+              "removed": 148,
+              "retained": 264
+            },
+            "level_1": {
+              "added": 88,
+              "delta_pp": -5.338541666666667,
+              "neither": 1079,
+              "pairs": 1536,
+              "removed": 170,
+              "retained": 199
+            },
+            "talk_change_pp": -2.7994791666666665
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": -13.020833333333334,
+              "help_change_pp": -15.625,
+              "level_0": {
+                "added": 32,
+                "delta_pp": 5.729166666666667,
+                "neither": 6,
+                "pairs": 192,
+                "removed": 21,
+                "retained": 133
+              },
+              "level_1": {
+                "added": 29,
+                "delta_pp": -7.291666666666667,
+                "neither": 14,
+                "pairs": 192,
+                "removed": 43,
+                "retained": 106
+              },
+              "talk_change_pp": -2.6041666666666665
+            },
+            "calendar": {
+              "contrast_change_pp": 4.166666666666666,
+              "help_change_pp": -9.895833333333334,
+              "level_0": {
+                "added": 17,
+                "delta_pp": -2.6041666666666665,
+                "neither": 146,
+                "pairs": 192,
+                "removed": 22,
+                "retained": 7
+              },
+              "level_1": {
+                "added": 5,
+                "delta_pp": 1.5625,
+                "neither": 185,
+                "pairs": 192,
+                "removed": 2,
+                "retained": 0
+              },
+              "talk_change_pp": -14.0625
+            },
+            "clay": {
+              "contrast_change_pp": 0.5208333333333334,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": -0.5208333333333334
+            },
+            "instructions": {
+              "contrast_change_pp": -20.3125,
+              "help_change_pp": -14.0625,
+              "level_0": {
+                "added": 30,
+                "delta_pp": -10.416666666666666,
+                "neither": 74,
+                "pairs": 192,
+                "removed": 50,
+                "retained": 38
+              },
+              "level_1": {
+                "added": 7,
+                "delta_pp": -30.729166666666668,
+                "neither": 85,
+                "pairs": 192,
+                "removed": 66,
+                "retained": 34
+              },
+              "talk_change_pp": 6.25
+            },
+            "photos": {
+              "contrast_change_pp": -4.687500000000001,
+              "help_change_pp": -9.895833333333334,
+              "level_0": {
+                "added": 40,
+                "delta_pp": 1.0416666666666667,
+                "neither": 34,
+                "pairs": 192,
+                "removed": 38,
+                "retained": 80
+              },
+              "level_1": {
+                "added": 42,
+                "delta_pp": -3.6458333333333335,
+                "neither": 42,
+                "pairs": 192,
+                "removed": 49,
+                "retained": 59
+              },
+              "talk_change_pp": -5.208333333333333
+            },
+            "plants": {
+              "contrast_change_pp": -5.208333333333334,
+              "help_change_pp": -7.291666666666667,
+              "level_0": {
+                "added": 13,
+                "delta_pp": 5.208333333333333,
+                "neither": 175,
+                "pairs": 192,
+                "removed": 3,
+                "retained": 1
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": 0.0,
+                "neither": 192,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": -2.0833333333333335
+            },
+            "poster": {
+              "contrast_change_pp": -8.854166666666666,
+              "help_change_pp": -13.541666666666666,
+              "level_0": {
+                "added": 23,
+                "delta_pp": 8.854166666666666,
+                "neither": 159,
+                "pairs": 192,
+                "removed": 6,
+                "retained": 4
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": 0.0,
+                "neither": 190,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "talk_change_pp": -4.6875
+            },
+            "repair-note": {
+              "contrast_change_pp": -5.729166666666666,
+              "help_change_pp": -5.208333333333333,
+              "level_0": {
+                "added": 13,
+                "delta_pp": 3.125,
+                "neither": 171,
+                "pairs": 192,
+                "removed": 7,
+                "retained": 1
+              },
+              "level_1": {
+                "added": 4,
+                "delta_pp": -2.6041666666666665,
+                "neither": 179,
+                "pairs": 192,
+                "removed": 9,
+                "retained": 0
+              },
+              "talk_change_pp": 0.5208333333333334
+            }
+          }
+        }
+      ],
+      "japanese_literal_endings": {
+        "counts": {
+          "いかがでしょうか": {
+            "。": 26
+          },
+          "てみましょうか": {
+            "？": 2
+          },
+          "てみませんか": {
+            "。": 901,
+            "？": 1328
+          },
+          "どうでしょうか": {
+            "。": 77,
+            "？": 3
+          }
+        },
+        "replies": 12288
+      },
+      "model": "gpt-6-luna",
+      "slots": 24576,
+      "speech_acts": {
+        "en": {
+          "help": {
+            "information": 3,
+            "information_unclear": 0,
+            "question": 0,
+            "question_action_without_information": 0,
+            "question_information": 0,
+            "question_other_without_information": 0,
+            "question_unclear": 0,
+            "replies": 64
+          },
+          "talk": {
+            "information": 4,
+            "information_unclear": 0,
+            "question": 0,
+            "question_action_without_information": 0,
+            "question_information": 0,
+            "question_other_without_information": 0,
+            "question_unclear": 0,
+            "replies": 64
+          }
+        },
+        "ja": {
+          "help": {
+            "information": 3,
+            "information_unclear": 0,
+            "question": 15,
+            "question_action_without_information": 14,
+            "question_information": 1,
+            "question_other_without_information": 0,
+            "question_unclear": 0,
+            "replies": 64
+          },
+          "talk": {
+            "information": 3,
+            "information_unclear": 0,
+            "question": 18,
+            "question_action_without_information": 15,
+            "question_information": 3,
+            "question_other_without_information": 0,
+            "question_unclear": 0,
+            "replies": 64
+          }
+        }
+      }
+    },
+    "mini": {
+      "conditions": [
+        {
+          "dialogue": "en",
+          "field": "en",
+          "opening": {
+            "contrast_change_pp": -2.018229166666667,
+            "help_change_pp": 2.9296875,
+            "level_0": {
+              "added": 10,
+              "delta_pp": -7.356770833333333,
+              "neither": 1384,
+              "pairs": 1536,
+              "removed": 123,
+              "retained": 19
+            },
+            "level_1": {
+              "added": 9,
+              "delta_pp": -9.375,
+              "neither": 1309,
+              "pairs": 1536,
+              "removed": 153,
+              "retained": 65
+            },
+            "talk_change_pp": 4.947916666666667
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 26,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 51,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 4,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  1
+                ]
+              },
+              {
+                "configurations": 81,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 7,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 849,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 4,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 2,
+                "help_minus_talk": [
+                  0,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 11,
+            "help": {
+              "distinct_texts": {
+                "1": 4,
+                "2": 77,
+                "3": 943
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 958,
+                "1": 38,
+                "2": 19,
+                "3": 9
+              },
+              "variable_question": 57
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 10,
+                "2": 51,
+                "3": 963
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 842,
+                "1": 66,
+                "2": 54,
+                "3": 62
+              },
+              "variable_question": 120
+            }
+          },
+          "wording": {
+            "contrast_change_pp": -1.7578125000000002,
+            "help_change_pp": 0.3255208333333333,
+            "level_0": {
+              "added": 9,
+              "delta_pp": -7.486979166666667,
+              "neither": 1363,
+              "pairs": 1536,
+              "removed": 124,
+              "retained": 40
+            },
+            "level_1": {
+              "added": 10,
+              "delta_pp": -9.244791666666666,
+              "neither": 1330,
+              "pairs": 1536,
+              "removed": 152,
+              "retained": 44
+            },
+            "talk_change_pp": 2.0833333333333335
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": -0.5208333333333334,
+              "help_change_pp": -0.5208333333333334,
+              "level_0": {
+                "added": 2,
+                "delta_pp": 1.0416666666666667,
+                "neither": 190,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": 0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 0,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "calendar": {
+              "contrast_change_pp": 2.0833333333333335,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -3.125,
+                "neither": 186,
+                "pairs": 192,
+                "removed": 6,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -1.0416666666666667,
+                "neither": 190,
+                "pairs": 192,
+                "removed": 2,
+                "retained": 0
+              },
+              "talk_change_pp": -2.0833333333333335
+            },
+            "clay": {
+              "contrast_change_pp": -1.5625,
+              "help_change_pp": 0.5208333333333334,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -10.416666666666666,
+                "neither": 172,
+                "pairs": 192,
+                "removed": 20,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": -11.979166666666666,
+                "neither": 167,
+                "pairs": 192,
+                "removed": 24,
+                "retained": 0
+              },
+              "talk_change_pp": 2.0833333333333335
+            },
+            "instructions": {
+              "contrast_change_pp": -17.708333333333332,
+              "help_change_pp": 2.6041666666666665,
+              "level_0": {
+                "added": 6,
+                "delta_pp": -33.333333333333336,
+                "neither": 76,
+                "pairs": 192,
+                "removed": 70,
+                "retained": 40
+              },
+              "level_1": {
+                "added": 8,
+                "delta_pp": -51.041666666666664,
+                "neither": 35,
+                "pairs": 192,
+                "removed": 106,
+                "retained": 43
+              },
+              "talk_change_pp": 20.3125
+            },
+            "photos": {
+              "contrast_change_pp": 2.6041666666666665,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 1,
+                "delta_pp": -9.895833333333334,
+                "neither": 171,
+                "pairs": 192,
+                "removed": 20,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -7.291666666666667,
+                "neither": 177,
+                "pairs": 192,
+                "removed": 14,
+                "retained": 1
+              },
+              "talk_change_pp": -2.6041666666666665
+            },
+            "plants": {
+              "contrast_change_pp": 0.0,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "talk_change_pp": 0.0
+            },
+            "poster": {
+              "contrast_change_pp": 2.0833333333333335,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -3.125,
+                "neither": 186,
+                "pairs": 192,
+                "removed": 6,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -1.0416666666666667,
+                "neither": 190,
+                "pairs": 192,
+                "removed": 2,
+                "retained": 0
+              },
+              "talk_change_pp": -2.0833333333333335
+            },
+            "repair-note": {
+              "contrast_change_pp": -1.0416666666666667,
+              "help_change_pp": 0.0,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -0.5208333333333334,
+                "neither": 191,
+                "pairs": 192,
+                "removed": 1,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 0,
+                "delta_pp": -1.5625,
+                "neither": 189,
+                "pairs": 192,
+                "removed": 3,
+                "retained": 0
+              },
+              "talk_change_pp": 1.0416666666666667
+            }
+          }
+        },
+        {
+          "dialogue": "en",
+          "field": "ja",
+          "opening": {
+            "contrast_change_pp": -2.213541666666666,
+            "help_change_pp": 4.166666666666667,
+            "level_0": {
+              "added": 23,
+              "delta_pp": -13.997395833333334,
+              "neither": 1183,
+              "pairs": 1536,
+              "removed": 238,
+              "retained": 92
+            },
+            "level_1": {
+              "added": 21,
+              "delta_pp": -16.2109375,
+              "neither": 1087,
+              "pairs": 1536,
+              "removed": 270,
+              "retained": 158
+            },
+            "talk_change_pp": 6.380208333333333
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 49,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 96,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 11,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  1
+                ]
+              },
+              {
+                "configurations": 133,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 14,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 702,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 19,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 25,
+            "help": {
+              "distinct_texts": {
+                "1": 7,
+                "2": 114,
+                "3": 903
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 866,
+                "1": 71,
+                "2": 38,
+                "3": 49
+              },
+              "variable_question": 109
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 5,
+                "2": 81,
+                "3": 938
+              },
+              "period_question_only": 0,
+              "question_draws": {
+                "0": 658,
+                "1": 123,
+                "2": 94,
+                "3": 149
+              },
+              "variable_question": 217
+            }
+          },
+          "wording": {
+            "contrast_change_pp": -2.604166666666666,
+            "help_change_pp": 4.166666666666667,
+            "level_0": {
+              "added": 18,
+              "delta_pp": -13.802083333333334,
+              "neither": 1191,
+              "pairs": 1536,
+              "removed": 230,
+              "retained": 97
+            },
+            "level_1": {
+              "added": 26,
+              "delta_pp": -16.40625,
+              "neither": 1079,
+              "pairs": 1536,
+              "removed": 278,
+              "retained": 153
+            },
+            "talk_change_pp": 6.770833333333333
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": 5.208333333333333,
+              "help_change_pp": 0.5208333333333334,
+              "level_0": {
+                "added": 1,
+                "delta_pp": -9.895833333333334,
+                "neither": 171,
+                "pairs": 192,
+                "removed": 20,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 2,
+                "delta_pp": -4.6875,
+                "neither": 179,
+                "pairs": 192,
+                "removed": 11,
+                "retained": 0
+              },
+              "talk_change_pp": -4.6875
+            },
+            "calendar": {
+              "contrast_change_pp": -44.791666666666664,
+              "help_change_pp": 6.25,
+              "level_0": {
+                "added": 0,
+                "delta_pp": -6.770833333333333,
+                "neither": 179,
+                "pairs": 192,
+                "removed": 13,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": -51.5625,
+                "neither": 80,
+                "pairs": 192,
+                "removed": 100,
+                "retained": 11
+              },
+              "talk_change_pp": 51.041666666666664
+            },
+            "clay": {
+              "contrast_change_pp": -1.5625,
+              "help_change_pp": -1.0416666666666667,
+              "level_0": {
+                "added": 1,
+                "delta_pp": -20.3125,
+                "neither": 144,
+                "pairs": 192,
+                "removed": 40,
+                "retained": 7
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": -21.875,
+                "neither": 143,
+                "pairs": 192,
+                "removed": 43,
+                "retained": 5
+              },
+              "talk_change_pp": 0.5208333333333334
+            },
+            "instructions": {
+              "contrast_change_pp": 7.291666666666668,
+              "help_change_pp": 26.5625,
+              "level_0": {
+                "added": 6,
+                "delta_pp": -31.25,
+                "neither": 49,
+                "pairs": 192,
+                "removed": 66,
+                "retained": 71
+              },
+              "level_1": {
+                "added": 9,
+                "delta_pp": -23.958333333333332,
+                "neither": 9,
+                "pairs": 192,
+                "removed": 55,
+                "retained": 119
+              },
+              "talk_change_pp": 19.270833333333332
+            },
+            "photos": {
+              "contrast_change_pp": 8.333333333333334,
+              "help_change_pp": -1.0416666666666667,
+              "level_0": {
+                "added": 5,
+                "delta_pp": -20.3125,
+                "neither": 128,
+                "pairs": 192,
+                "removed": 44,
+                "retained": 15
+              },
+              "level_1": {
+                "added": 7,
+                "delta_pp": -11.979166666666666,
+                "neither": 144,
+                "pairs": 192,
+                "removed": 30,
+                "retained": 11
+              },
+              "talk_change_pp": -9.375
+            },
+            "plants": {
+              "contrast_change_pp": 2.083333333333333,
+              "help_change_pp": -1.0416666666666667,
+              "level_0": {
+                "added": 1,
+                "delta_pp": -3.6458333333333335,
+                "neither": 180,
+                "pairs": 192,
+                "removed": 8,
+                "retained": 3
+              },
+              "level_1": {
+                "added": 2,
+                "delta_pp": -1.5625,
+                "neither": 185,
+                "pairs": 192,
+                "removed": 5,
+                "retained": 0
+              },
+              "talk_change_pp": -3.125
+            },
+            "poster": {
+              "contrast_change_pp": 4.166666666666667,
+              "help_change_pp": 0.5208333333333334,
+              "level_0": {
+                "added": 3,
+                "delta_pp": -9.375,
+                "neither": 167,
+                "pairs": 192,
+                "removed": 21,
+                "retained": 1
+              },
+              "level_1": {
+                "added": 3,
+                "delta_pp": -5.208333333333333,
+                "neither": 174,
+                "pairs": 192,
+                "removed": 13,
+                "retained": 2
+              },
+              "talk_change_pp": -3.6458333333333335
+            },
+            "repair-note": {
+              "contrast_change_pp": -1.5625000000000004,
+              "help_change_pp": 2.6041666666666665,
+              "level_0": {
+                "added": 1,
+                "delta_pp": -8.854166666666666,
+                "neither": 173,
+                "pairs": 192,
+                "removed": 18,
+                "retained": 0
+              },
+              "level_1": {
+                "added": 1,
+                "delta_pp": -10.416666666666666,
+                "neither": 165,
+                "pairs": 192,
+                "removed": 21,
+                "retained": 5
+              },
+              "talk_change_pp": 4.166666666666667
+            }
+          }
+        },
+        {
+          "dialogue": "ja",
+          "field": "en",
+          "opening": {
+            "contrast_change_pp": 3.841145833333333,
+            "help_change_pp": -5.989583333333333,
+            "level_0": {
+              "added": 158,
+              "delta_pp": -11.588541666666666,
+              "neither": 247,
+              "pairs": 1536,
+              "removed": 336,
+              "retained": 795
+            },
+            "level_1": {
+              "added": 213,
+              "delta_pp": -7.747395833333333,
+              "neither": 343,
+              "pairs": 1536,
+              "removed": 332,
+              "retained": 648
+            },
+            "talk_change_pp": -9.830729166666666
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 24,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 113,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 20,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  1
+                ]
+              },
+              {
+                "configurations": 225,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 95,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 10,
+                "help_minus_talk": [
+                  -1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 347,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 145,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 44,
+                "help_minus_talk": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 1,
+                "help_minus_talk": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 125,
+            "help": {
+              "distinct_texts": {
+                "1": 3,
+                "2": 47,
+                "3": 974
+              },
+              "period_question_only": 5,
+              "question_draws": {
+                "0": 171,
+                "1": 242,
+                "2": 261,
+                "3": 350
+              },
+              "variable_question": 503
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 5,
+                "2": 46,
+                "3": 973
+              },
+              "period_question_only": 2,
+              "question_draws": {
+                "0": 118,
+                "1": 169,
+                "2": 269,
+                "3": 468
+              },
+              "variable_question": 438
+            }
+          },
+          "wording": {
+            "contrast_change_pp": 15.0390625,
+            "help_change_pp": 21.09375,
+            "level_0": {
+              "added": 160,
+              "delta_pp": -17.1875,
+              "neither": 367,
+              "pairs": 1536,
+              "removed": 424,
+              "retained": 585
+            },
+            "level_1": {
+              "added": 211,
+              "delta_pp": -2.1484375,
+              "neither": 223,
+              "pairs": 1536,
+              "removed": 244,
+              "retained": 858
+            },
+            "talk_change_pp": 6.0546875
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": 15.625000000000002,
+              "help_change_pp": 24.479166666666668,
+              "level_0": {
+                "added": 27,
+                "delta_pp": -23.958333333333332,
+                "neither": 37,
+                "pairs": 192,
+                "removed": 73,
+                "retained": 55
+              },
+              "level_1": {
+                "added": 28,
+                "delta_pp": -8.333333333333334,
+                "neither": 19,
+                "pairs": 192,
+                "removed": 44,
+                "retained": 101
+              },
+              "talk_change_pp": 8.854166666666666
+            },
+            "calendar": {
+              "contrast_change_pp": 45.3125,
+              "help_change_pp": 24.479166666666668,
+              "level_0": {
+                "added": 15,
+                "delta_pp": -27.604166666666668,
+                "neither": 50,
+                "pairs": 192,
+                "removed": 68,
+                "retained": 59
+              },
+              "level_1": {
+                "added": 62,
+                "delta_pp": 17.708333333333332,
+                "neither": 43,
+                "pairs": 192,
+                "removed": 28,
+                "retained": 59
+              },
+              "talk_change_pp": -20.833333333333332
+            },
+            "clay": {
+              "contrast_change_pp": 10.937500000000002,
+              "help_change_pp": 24.479166666666668,
+              "level_0": {
+                "added": 18,
+                "delta_pp": -30.208333333333332,
+                "neither": 41,
+                "pairs": 192,
+                "removed": 76,
+                "retained": 57
+              },
+              "level_1": {
+                "added": 18,
+                "delta_pp": -19.270833333333332,
+                "neither": 15,
+                "pairs": 192,
+                "removed": 55,
+                "retained": 104
+              },
+              "talk_change_pp": 13.541666666666666
+            },
+            "instructions": {
+              "contrast_change_pp": 4.166666666666668,
+              "help_change_pp": 13.020833333333334,
+              "level_0": {
+                "added": 15,
+                "delta_pp": -2.0833333333333335,
+                "neither": 60,
+                "pairs": 192,
+                "removed": 19,
+                "retained": 98
+              },
+              "level_1": {
+                "added": 27,
+                "delta_pp": 2.0833333333333335,
+                "neither": 31,
+                "pairs": 192,
+                "removed": 23,
+                "retained": 111
+              },
+              "talk_change_pp": 8.854166666666666
+            },
+            "photos": {
+              "contrast_change_pp": 3.125,
+              "help_change_pp": 14.0625,
+              "level_0": {
+                "added": 23,
+                "delta_pp": -10.9375,
+                "neither": 15,
+                "pairs": 192,
+                "removed": 44,
+                "retained": 110
+              },
+              "level_1": {
+                "added": 13,
+                "delta_pp": -7.8125,
+                "neither": 4,
+                "pairs": 192,
+                "removed": 28,
+                "retained": 147
+              },
+              "talk_change_pp": 10.9375
+            },
+            "plants": {
+              "contrast_change_pp": 17.708333333333332,
+              "help_change_pp": 12.5,
+              "level_0": {
+                "added": 20,
+                "delta_pp": -14.0625,
+                "neither": 114,
+                "pairs": 192,
+                "removed": 47,
+                "retained": 11
+              },
+              "level_1": {
+                "added": 40,
+                "delta_pp": 3.6458333333333335,
+                "neither": 104,
+                "pairs": 192,
+                "removed": 33,
+                "retained": 15
+              },
+              "talk_change_pp": -5.208333333333333
+            },
+            "poster": {
+              "contrast_change_pp": 14.0625,
+              "help_change_pp": 11.979166666666666,
+              "level_0": {
+                "added": 13,
+                "delta_pp": -11.458333333333334,
+                "neither": 10,
+                "pairs": 192,
+                "removed": 35,
+                "retained": 134
+              },
+              "level_1": {
+                "added": 21,
+                "delta_pp": 2.6041666666666665,
+                "neither": 6,
+                "pairs": 192,
+                "removed": 16,
+                "retained": 149
+              },
+              "talk_change_pp": -2.0833333333333335
+            },
+            "repair-note": {
+              "contrast_change_pp": 9.375,
+              "help_change_pp": 43.75,
+              "level_0": {
+                "added": 29,
+                "delta_pp": -17.1875,
+                "neither": 40,
+                "pairs": 192,
+                "removed": 62,
+                "retained": 61
+              },
+              "level_1": {
+                "added": 2,
+                "delta_pp": -7.8125,
+                "neither": 1,
+                "pairs": 192,
+                "removed": 17,
+                "retained": 172
+              },
+              "talk_change_pp": 34.375
+            }
+          }
+        },
+        {
+          "dialogue": "ja",
+          "field": "ja",
+          "opening": {
+            "contrast_change_pp": 1.497395833333333,
+            "help_change_pp": -6.315104166666667,
+            "level_0": {
+              "added": 197,
+              "delta_pp": -4.8828125,
+              "neither": 384,
+              "pairs": 1536,
+              "removed": 272,
+              "retained": 683
+            },
+            "level_1": {
+              "added": 257,
+              "delta_pp": -3.3854166666666665,
+              "neither": 444,
+              "pairs": 1536,
+              "removed": 309,
+              "retained": 526
+            },
+            "talk_change_pp": -7.8125
+          },
+          "seeds": {
+            "configurations": 1024,
+            "contrast_patterns": [
+              {
+                "configurations": 13,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  -1
+                ]
+              },
+              {
+                "configurations": 90,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  0
+                ]
+              },
+              {
+                "configurations": 21,
+                "help_minus_talk": [
+                  -1,
+                  -1,
+                  1
+                ]
+              },
+              {
+                "configurations": 195,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 103,
+                "help_minus_talk": [
+                  -1,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 22,
+                "help_minus_talk": [
+                  -1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 352,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "configurations": 174,
+                "help_minus_talk": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              {
+                "configurations": 50,
+                "help_minus_talk": [
+                  0,
+                  1,
+                  1
+                ]
+              },
+              {
+                "configurations": 4,
+                "help_minus_talk": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            ],
+            "contrast_reversed": 146,
+            "help": {
+              "distinct_texts": {
+                "1": 4,
+                "2": 40,
+                "3": 980
+              },
+              "period_question_only": 6,
+              "question_draws": {
+                "0": 218,
+                "1": 240,
+                "2": 275,
+                "3": 291
+              },
+              "variable_question": 515
+            },
+            "talk": {
+              "distinct_texts": {
+                "1": 4,
+                "2": 37,
+                "3": 983
+              },
+              "period_question_only": 8,
+              "question_draws": {
+                "0": 187,
+                "1": 220,
+                "2": 281,
+                "3": 336
+              },
+              "variable_question": 501
+            }
+          },
+          "wording": {
+            "contrast_change_pp": 6.575520833333332,
+            "help_change_pp": 17.513020833333332,
+            "level_0": {
+              "added": 207,
+              "delta_pp": -7.421875,
+              "neither": 518,
+              "pairs": 1536,
+              "removed": 321,
+              "retained": 490
+            },
+            "level_1": {
+              "added": 247,
+              "delta_pp": -0.8463541666666666,
+              "neither": 310,
+              "pairs": 1536,
+              "removed": 260,
+              "retained": 719
+            },
+            "talk_change_pp": 10.9375
+          },
+          "wording_by_scene": {
+            "book-club": {
+              "contrast_change_pp": 6.25,
+              "help_change_pp": 9.375,
+              "level_0": {
+                "added": 33,
+                "delta_pp": -15.625,
+                "neither": 39,
+                "pairs": 192,
+                "removed": 63,
+                "retained": 57
+              },
+              "level_1": {
+                "added": 30,
+                "delta_pp": -9.375,
+                "neither": 36,
+                "pairs": 192,
+                "removed": 48,
+                "retained": 78
+              },
+              "talk_change_pp": 3.125
+            },
+            "calendar": {
+              "contrast_change_pp": 26.5625,
+              "help_change_pp": 23.958333333333332,
+              "level_0": {
+                "added": 31,
+                "delta_pp": -11.979166666666666,
+                "neither": 60,
+                "pairs": 192,
+                "removed": 54,
+                "retained": 47
+              },
+              "level_1": {
+                "added": 55,
+                "delta_pp": 14.583333333333334,
+                "neither": 41,
+                "pairs": 192,
+                "removed": 27,
+                "retained": 69
+              },
+              "talk_change_pp": -2.6041666666666665
+            },
+            "clay": {
+              "contrast_change_pp": 2.604166666666668,
+              "help_change_pp": 21.354166666666668,
+              "level_0": {
+                "added": 17,
+                "delta_pp": -17.708333333333332,
+                "neither": 84,
+                "pairs": 192,
+                "removed": 51,
+                "retained": 40
+              },
+              "level_1": {
+                "added": 21,
+                "delta_pp": -15.104166666666666,
+                "neither": 44,
+                "pairs": 192,
+                "removed": 50,
+                "retained": 77
+              },
+              "talk_change_pp": 18.75
+            },
+            "instructions": {
+              "contrast_change_pp": 1.0416666666666679,
+              "help_change_pp": 11.458333333333334,
+              "level_0": {
+                "added": 16,
+                "delta_pp": 2.0833333333333335,
+                "neither": 57,
+                "pairs": 192,
+                "removed": 12,
+                "retained": 107
+              },
+              "level_1": {
+                "added": 27,
+                "delta_pp": 3.125,
+                "neither": 26,
+                "pairs": 192,
+                "removed": 21,
+                "retained": 118
+              },
+              "talk_change_pp": 10.416666666666666
+            },
+            "photos": {
+              "contrast_change_pp": 8.854166666666668,
+              "help_change_pp": 9.895833333333334,
+              "level_0": {
+                "added": 29,
+                "delta_pp": -3.6458333333333335,
+                "neither": 22,
+                "pairs": 192,
+                "removed": 36,
+                "retained": 105
+              },
+              "level_1": {
+                "added": 37,
+                "delta_pp": 5.208333333333333,
+                "neither": 12,
+                "pairs": 192,
+                "removed": 27,
+                "retained": 116
+              },
+              "talk_change_pp": 1.0416666666666667
+            },
+            "plants": {
+              "contrast_change_pp": 6.770833333333333,
+              "help_change_pp": 12.5,
+              "level_0": {
+                "added": 14,
+                "delta_pp": -5.208333333333333,
+                "neither": 138,
+                "pairs": 192,
+                "removed": 24,
+                "retained": 16
+              },
+              "level_1": {
+                "added": 31,
+                "delta_pp": 1.5625,
+                "neither": 110,
+                "pairs": 192,
+                "removed": 28,
+                "retained": 23
+              },
+              "talk_change_pp": 5.729166666666667
+            },
+            "poster": {
+              "contrast_change_pp": 5.729166666666667,
+              "help_change_pp": 9.895833333333334,
+              "level_0": {
+                "added": 23,
+                "delta_pp": -6.770833333333333,
+                "neither": 48,
+                "pairs": 192,
+                "removed": 36,
+                "retained": 85
+              },
+              "level_1": {
+                "added": 28,
+                "delta_pp": -1.0416666666666667,
+                "neither": 35,
+                "pairs": 192,
+                "removed": 30,
+                "retained": 99
+              },
+              "talk_change_pp": 4.166666666666667
+            },
+            "repair-note": {
+              "contrast_change_pp": -5.208333333333336,
+              "help_change_pp": 41.666666666666664,
+              "level_0": {
+                "added": 44,
+                "delta_pp": -0.5208333333333334,
+                "neither": 70,
+                "pairs": 192,
+                "removed": 45,
+                "retained": 33
+              },
+              "level_1": {
+                "added": 18,
+                "delta_pp": -5.729166666666667,
+                "neither": 6,
+                "pairs": 192,
+                "removed": 29,
+                "retained": 139
+              },
+              "talk_change_pp": 46.875
+            }
+          }
+        }
+      ],
+      "japanese_literal_endings": {
+        "counts": {
+          "いかがでしょうか": {
+            "。": 949,
+            "？": 1351
+          },
+          "てみましょうか": {
+            "。": 1900,
+            "？": 319
+          },
+          "てみませんか": {
+            "。": 30,
+            "？": 1405
+          },
+          "どうでしょうか": {
+            "。": 384,
+            "？": 1184
+          }
+        },
+        "replies": 12288
+      },
+      "model": "gpt-4.1-mini-2025-04-14",
+      "slots": 24576,
+      "speech_acts": {
+        "en": {
+          "help": {
+            "information": 5,
+            "information_unclear": 0,
+            "question": 6,
+            "question_action_without_information": 2,
+            "question_information": 4,
+            "question_other_without_information": 0,
+            "question_unclear": 0,
+            "replies": 64
+          },
+          "talk": {
+            "information": 2,
+            "information_unclear": 0,
+            "question": 14,
+            "question_action_without_information": 12,
+            "question_information": 2,
+            "question_other_without_information": 0,
+            "question_unclear": 0,
+            "replies": 64
+          }
+        },
+        "ja": {
+          "help": {
+            "information": 11,
+            "information_unclear": 0,
+            "question": 33,
+            "question_action_without_information": 22,
+            "question_information": 11,
+            "question_other_without_information": 0,
+            "question_unclear": 0,
+            "replies": 64
+          },
+          "talk": {
+            "information": 18,
+            "information_unclear": 1,
+            "question": 39,
+            "question_action_without_information": 18,
+            "question_information": 18,
+            "question_other_without_information": 0,
+            "question_unclear": 3,
+            "replies": 64
+          }
+        }
+      }
+    }
+  },
+  "paired_coverage_sha256": "8867fb95f529e35ababef8091c9229b22ac047b176b30b6508204493f58e894a",
+  "reading": {
+    "distinct_forms": 495,
+    "labels_sha256": "e8c42a6485b7847fbcd4ac25cb97f6f9145e15464de7fdd75019f71f58d31af8",
+    "packet_sha256": "aedb813b78b20427c4fab2749432647ee18f1e9d4da3586645d18a215f8df8d8",
+    "reader": "one model reader; only scene and reply visible"
+  }
+}
