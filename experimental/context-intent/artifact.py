@@ -24,6 +24,7 @@ PUBLIC_RESULTS = (
     'paired-phrases.csv','prompt-differences.csv','rates.csv','reply-projection.json',
     'slot-features.csv','text-similarity.csv','wording-diversity.csv',
 )
+RECEIPT_SOURCES = ('reader.html','artifact.py','analyze.py','decode.py','verify.py','spectrum.py','spectrum-plan.md')
 
 
 def table(name):
@@ -31,8 +32,11 @@ def table(name):
 
 
 def main():
-    p=read(HERE/'protocol.json');old=read(HERE.parent/'english-powerset'/'protocol.json')
-    fields,seeds,case_list=old['fields_in_bit_order'],p['seeds'],list(cases())
+    protocol=HERE/'protocol.json'
+    earlier_protocol=HERE.parent/'english-powerset'/'protocol.json'
+    design_lock=HERE/'design-lock.json'
+    reply_rows=RUN/'replies.csv'
+    sources={name:HERE/name for name in RECEIPT_SOURCES}
     dest=ROOT/'build'/'context-intent'
     results=HERE/'results'
     copies={'LICENSE':ROOT/'LICENSE','NOTICE':ROOT/'NOTICE',
@@ -42,11 +46,14 @@ def main():
     receipt_path=dest/'receipt.json'
     archive_path=dest/'sr-fields-context-intent.zip'
     svg=results/'field-effects.svg'
-    for path in (*copies.values(),*generated.values(),*public_members.values(),receipt_path,archive_path,svg):
+    inputs=(*copies.values(),*sources.values(),protocol,earlier_protocol,design_lock,reply_rows)
+    for path in (*inputs,*generated.values(),*public_members.values(),receipt_path,archive_path,svg):
         if path.resolve()!=path or path.exists() and not path.is_file():
             raise ValueError(f'Artifact path must be a regular file without symlinks: {path.name}')
+    p=read(protocol);old=read(earlier_protocol)
+    fields,seeds,case_list=old['fields_in_bit_order'],p['seeds'],list(cases())
     dest.mkdir(parents=True,exist_ok=True)
-    with (RUN/'replies.csv').open() as f:rows=list(csv.DictReader(f))
+    with reply_rows.open() as f:rows=list(csv.DictReader(f))
     public={(r['case'],r['mask'],r['seed']):r for r in table('slot-features.csv')}
     assert len(rows)==49152 and len(public)==49152
     seen=set();forms=sorted({r['reply'] for r in rows if r['status']=='completed'});lookup={t:i for i,t in enumerate(forms)}
@@ -67,7 +74,7 @@ def main():
     data={'cases':case_list,'fields':fields,'seeds':seeds,'prompts':cases(),'forms':forms,'slots':slots,'rates':rates,'effects':effects,
           'eligible':sum(r['status']=='completed' for r in rows),'cost':sum(c['listed_cost_usd'] for c in coverage.values())}
     encoded=json.dumps(data,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<','\\u003c')
-    html=(HERE/'reader.html').read_text().replace('%%DATA%%',encoded)
+    html=sources['reader.html'].read_text().replace('%%DATA%%',encoded)
     generated['index.html'].write_text(html)
     projection={'cases':case_list,'seeds':seeds,'fields':fields,'forms':forms,'slots':slots}
     (HERE/'results'/'reply-projection.json').write_text(json.dumps(projection,ensure_ascii=False,separators=(',',':'))+'\n')
@@ -94,8 +101,8 @@ def main():
             raise ValueError(f'Artifact path must be a regular file without symlinks: {path.name}')
         contents[name]=path.read_bytes()
     receipt={'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
-             'design':read(HERE/'design-lock.json'),'coverage':coverage,'projection_sha256':sha((HERE/'results'/'reply-projection.json').read_bytes()),
-             'artifact_sources_sha256':{n:sha((HERE/n).read_bytes()) for n in ['reader.html','artifact.py','analyze.py','decode.py','verify.py','spectrum.py','spectrum-plan.md']},
+             'design':read(design_lock),'coverage':coverage,'projection_sha256':sha(contents['results/reply-projection.json']),
+             'artifact_sources_sha256':{name:sha(path.read_bytes()) for name,path in sources.items()},
              'files':{name:sha(raw) for name,raw in contents.items()}}
     contents['receipt.json']=(json.dumps(receipt,indent=2,sort_keys=True)+'\n').encode()
     receipt_path.write_bytes(contents['receipt.json'])
