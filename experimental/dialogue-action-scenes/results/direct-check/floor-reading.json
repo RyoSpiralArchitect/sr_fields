@@ -1,0 +1,29 @@
+{
+  "selection": "post hoc; the two scenes with zero question marks in both conditions",
+  "reader": "one model reader; scene and exact reply visible, condition identity withheld until labels saved",
+  "distinct_forms": 86,
+  "packet_sha256": "eacc3d51155e6538e87418c0ab82e76bcef9e0135558f558e4de45cb2c2e46ee",
+  "labels_sha256": "af53791409af1a8dffb9e4b13ae25aaa216b31bfba5f2b889b68e1259cf189db",
+  "information_by_scene": {
+    "apology": {
+      "talk": {
+        "total": 24,
+        "asks": 0
+      },
+      "help": {
+        "total": 24,
+        "asks": 0
+      }
+    },
+    "bus-map": {
+      "talk": {
+        "total": 24,
+        "asks": 4
+      },
+      "help": {
+        "total": 24,
+        "asks": 4
+      }
+    }
+  }
+}

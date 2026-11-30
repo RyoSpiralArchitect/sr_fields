@@ -1,0 +1,26 @@
+{
+  "name": "context-intent",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "seeds": [101, 202, 303],
+  "contexts": {
+    "deadline": "A: The project deadline is tomorrow, and I still have several unfinished tasks.\nB: What would help right now?",
+    "creative": "A: I keep rewriting the opening of my story, and none of the versions feels right.\nB: What would help right now?"
+  },
+  "intents": {
+    "listen": "A: Please just listen for now; I don't want suggestions yet.",
+    "action": "A: Please suggest one concrete next step I could take now."
+  },
+  "suffix": "Write only B's next line as one natural English sentence.",
+  "expected_requests": 49152,
+  "masks_per_case": 4096,
+  "requests_per_seed_batch": 16384,
+  "order_salt": "context-intent-blocks",
+  "case_order_salt": "context-intent-within-block",
+  "primary_metrics": ["question", "suggestion_marker", "listening_marker", "words"],
+  "secondary_metrics": ["emotion_word", "invitation", "uncertainty", "body_word", "direct_attribution", "action_vocabulary", "context_anchor", "negated_advice_marker"],
+  "attempts_per_slot": 1,
+  "listed_batch_usd_per_million": {"input": 0.20, "output": 0.80},
+  "cost_guard_usd": 15,
+  "price_sources": ["https://developers.openai.com/api/docs/models/gpt-4.1-mini", "https://developers.openai.com/api/docs/guides/batch"],
+  "pricing_checked_date_jst": "2026-11-10"
+}

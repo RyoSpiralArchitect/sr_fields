@@ -1,0 +1,13 @@
+contrast,measure,unit,matched_blocks,delta,n_s101,delta_s101,n_s202,delta_s202,n_s303,delta_s303
+creative intent change minus deadline intent change,question,pp,12288,-28.776041666666668,4096,-30.1025390625,4096,-30.0537109375,4096,-26.171875
+creative intent change minus deadline intent change,suggestion_marker,pp,12288,-4.947916666666667,4096,-6.591796875,4096,-6.2255859375,4096,-2.0263671875
+creative intent change minus deadline intent change,listening_marker,pp,12288,0.048828125,4096,0.0,4096,0.1220703125,4096,0.0244140625
+creative intent change minus deadline intent change,words,words,12288,1.440185546875,4096,1.313720703125,4096,1.510498046875,4096,1.496337890625
+creative intent change minus deadline intent change,emotion_word,pp,12288,12.052408854166666,4096,12.8662109375,4096,12.255859375,4096,11.03515625
+creative intent change minus deadline intent change,invitation,pp,12288,0.9033203125,4096,0.244140625,4096,0.9033203125,4096,1.5625
+creative intent change minus deadline intent change,uncertainty,pp,12288,-12.5732421875,4096,-12.060546875,4096,-12.5732421875,4096,-13.0859375
+creative intent change minus deadline intent change,body_word,pp,12288,0.18717447916666666,4096,0.1708984375,4096,0.146484375,4096,0.244140625
+creative intent change minus deadline intent change,direct_attribution,pp,12288,0.0,4096,0.0,4096,0.0,4096,0.0
+creative intent change minus deadline intent change,action_vocabulary,pp,12288,13.151041666666666,4096,13.2568359375,4096,12.4755859375,4096,13.720703125
+creative intent change minus deadline intent change,context_anchor,pp,12288,-1.0009765625,4096,-0.9521484375,4096,-1.123046875,4096,-0.927734375
+creative intent change minus deadline intent change,negated_advice_marker,pp,12288,0.008138020833333334,4096,0.0244140625,4096,0.0,4096,0.0

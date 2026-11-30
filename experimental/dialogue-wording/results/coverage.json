@@ -1,0 +1,15 @@
+{
+  "statuses": {
+    "completed": 4608
+  },
+  "provider_status": "completed",
+  "usage": {
+    "input": 3273024,
+    "output": 71770
+  },
+  "listed_cost_usd": 0.7120208,
+  "provider_output_sha256": {
+    "output.jsonl": "4924f95a045e4e728733450a94c3771f7218b2932f21be265440299b48c5c458"
+  },
+  "requests_sha256": "7b609fc4754698db797948e4712cb24ffe720755b0324b6b6c1f18318b0692a1"
+}

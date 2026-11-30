@@ -1,0 +1,12 @@
+{
+  "seed": 5189,
+  "statuses": {
+    "completed": 384
+  },
+  "usage": {
+    "input": 113432,
+    "output": 7864
+  },
+  "cost_at_historical_standard_prices_usd": 0.057955200000000005,
+  "output_receipts_sha256": "0b96440ea8a6370bba9fde52026fe41baefaa46fbc9c6427c477f8b69875770d"
+}

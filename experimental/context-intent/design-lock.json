@@ -1,0 +1,34 @@
+{
+  "batches": {
+    "101": {
+      "input_jsonl_bytes": 72138636,
+      "input_jsonl_sha256": "31819896785fd1b41379b4575cf4e4eaa34b87046ace321019988813b54720db",
+      "input_token_estimate_with_allowance": 17637340,
+      "requests": 16384
+    },
+    "202": {
+      "input_jsonl_bytes": 72138636,
+      "input_jsonl_sha256": "acabb00e06ea19b104722ff6dc233649a89cc23886d5931a881b173e99acb5ed",
+      "input_token_estimate_with_allowance": 17637340,
+      "requests": 16384
+    },
+    "303": {
+      "input_jsonl_bytes": 72138636,
+      "input_jsonl_sha256": "9a8d8fe67bcb31b94232a1e1dd095198bc63cf0af9669fcef049bb1f2fbfeeaf",
+      "input_token_estimate_with_allowance": 17637340,
+      "requests": 16384
+    }
+  },
+  "conservative_listed_max_usd": 13.098986400000001,
+  "features_sha256": "97a0187b5433939c1078399c12be02d6487a81cdab6a7131de19d7a6191c8b7a",
+  "framing_allowance_per_request": 64,
+  "historical_output_sha256": "3d65d06c9535246df663f4adfd98f0d103a9e4b32a2bb80947f69dee3401a222",
+  "parent_features_sha256": "b38283ba930f93933d9ac310e9f00152352c632e9964eee1d1eb0a7e124003c1",
+  "parent_protocol_sha256": "f346e6c7db7dfbe918ccd4294f4be40b5920c9edfacfbd5dedc95e845ae9ab22",
+  "parent_requests_sha256": "5040fbb57fec75def9a6bc7848072f85ae166b0fdcc6f25ee2af61b98d39f504",
+  "plan_sha256": "56591c56470efafda8d6e7f8d32e934206e842c7c96d7a3ad5663971b0a2efea",
+  "protocol_sha256": "1c327e68afa43b92a14bc0dca993c638964380bce4641a0745670bc4568bbc88",
+  "requests": 49152,
+  "runner_sha256": "128e3820f5b0b54325e015f462eaa92591e0408f4650fb6bacceda8985c25999",
+  "token_count_method": "historical prompt tokens + all new user UTF-8 bytes + 64"
+}

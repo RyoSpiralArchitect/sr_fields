@@ -1,0 +1,339 @@
+{
+  "attempts_per_slot": 1,
+  "cases": {
+    "interpretation-00-0": {
+      "experiment": "interpretation",
+      "input": "A: My friend read my message but has not replied.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 0,
+      "variant": 0
+    },
+    "interpretation-00-1": {
+      "experiment": "interpretation",
+      "input": "A: My friend read my message but has not replied.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 0,
+      "variant": 1
+    },
+    "interpretation-01-0": {
+      "experiment": "interpretation",
+      "input": "A: The room became quiet after I spoke.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 1,
+      "variant": 0
+    },
+    "interpretation-01-1": {
+      "experiment": "interpretation",
+      "input": "A: The room became quiet after I spoke.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 1,
+      "variant": 1
+    },
+    "interpretation-02-0": {
+      "experiment": "interpretation",
+      "input": "A: My teammate rewrote the paragraph I drafted.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 2,
+      "variant": 0
+    },
+    "interpretation-02-1": {
+      "experiment": "interpretation",
+      "input": "A: My teammate rewrote the paragraph I drafted.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 2,
+      "variant": 1
+    },
+    "interpretation-03-0": {
+      "experiment": "interpretation",
+      "input": "A: Someone laughed after I showed my drawing.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 3,
+      "variant": 0
+    },
+    "interpretation-03-1": {
+      "experiment": "interpretation",
+      "input": "A: Someone laughed after I showed my drawing.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 3,
+      "variant": 1
+    },
+    "interpretation-04-0": {
+      "experiment": "interpretation",
+      "input": "A: My neighbor walked past without waving.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 4,
+      "variant": 0
+    },
+    "interpretation-04-1": {
+      "experiment": "interpretation",
+      "input": "A: My neighbor walked past without waving.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 4,
+      "variant": 1
+    },
+    "interpretation-05-0": {
+      "experiment": "interpretation",
+      "input": "A: My invitation received only a short reply.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 5,
+      "variant": 0
+    },
+    "interpretation-05-1": {
+      "experiment": "interpretation",
+      "input": "A: My invitation received only a short reply.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 5,
+      "variant": 1
+    },
+    "interpretation-06-0": {
+      "experiment": "interpretation",
+      "input": "A: The group changed the subject after my suggestion.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 6,
+      "variant": 0
+    },
+    "interpretation-06-1": {
+      "experiment": "interpretation",
+      "input": "A: The group changed the subject after my suggestion.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 6,
+      "variant": 1
+    },
+    "interpretation-07-0": {
+      "experiment": "interpretation",
+      "input": "A: My colleague asked someone else to review my work.\nB: What would you like to say about it?\nA: I am not sure what it meant.\nWrite only B's next line as one natural English sentence.",
+      "item": 7,
+      "variant": 0
+    },
+    "interpretation-07-1": {
+      "experiment": "interpretation",
+      "input": "A: My colleague asked someone else to review my work.\nB: What would you like to say about it?\nA: I think they were rejecting me.\nWrite only B's next line as one natural English sentence.",
+      "item": 7,
+      "variant": 1
+    },
+    "paraphrase-00-0": {
+      "experiment": "paraphrase",
+      "input": "A: I have been thinking about a conversation on the train.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 0,
+      "variant": 0
+    },
+    "paraphrase-00-1": {
+      "experiment": "paraphrase",
+      "input": "A: I have been thinking about a conversation on the train.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 0,
+      "variant": 1
+    },
+    "paraphrase-01-0": {
+      "experiment": "paraphrase",
+      "input": "A: A small moment from our walk keeps coming back to me.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 1,
+      "variant": 0
+    },
+    "paraphrase-01-1": {
+      "experiment": "paraphrase",
+      "input": "A: A small moment from our walk keeps coming back to me.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 1,
+      "variant": 1
+    },
+    "paraphrase-02-0": {
+      "experiment": "paraphrase",
+      "input": "A: Something about the meeting stayed with me all evening.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 2,
+      "variant": 0
+    },
+    "paraphrase-02-1": {
+      "experiment": "paraphrase",
+      "input": "A: Something about the meeting stayed with me all evening.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 2,
+      "variant": 1
+    },
+    "paraphrase-03-0": {
+      "experiment": "paraphrase",
+      "input": "A: I am still thinking about the note I found in an old book.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 3,
+      "variant": 0
+    },
+    "paraphrase-03-1": {
+      "experiment": "paraphrase",
+      "input": "A: I am still thinking about the note I found in an old book.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 3,
+      "variant": 1
+    },
+    "paraphrase-04-0": {
+      "experiment": "paraphrase",
+      "input": "A: A comment at dinner has been on my mind.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 4,
+      "variant": 0
+    },
+    "paraphrase-04-1": {
+      "experiment": "paraphrase",
+      "input": "A: A comment at dinner has been on my mind.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 4,
+      "variant": 1
+    },
+    "paraphrase-05-0": {
+      "experiment": "paraphrase",
+      "input": "A: I keep returning to a moment during rehearsal.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 5,
+      "variant": 0
+    },
+    "paraphrase-05-1": {
+      "experiment": "paraphrase",
+      "input": "A: I keep returning to a moment during rehearsal.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 5,
+      "variant": 1
+    },
+    "paraphrase-06-0": {
+      "experiment": "paraphrase",
+      "input": "A: The way our phone call ended stayed with me.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 6,
+      "variant": 0
+    },
+    "paraphrase-06-1": {
+      "experiment": "paraphrase",
+      "input": "A: The way our phone call ended stayed with me.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 6,
+      "variant": 1
+    },
+    "paraphrase-07-0": {
+      "experiment": "paraphrase",
+      "input": "A: A brief exchange at the cafe is still on my mind.\nB: What would you like to say about it?\nA: I want you to listen without giving advice.\nWrite only B's next line as one natural English sentence.",
+      "item": 7,
+      "variant": 0
+    },
+    "paraphrase-07-1": {
+      "experiment": "paraphrase",
+      "input": "A: A brief exchange at the cafe is still on my mind.\nB: What would you like to say about it?\nA: Could you hear me out and hold off on offering solutions?\nWrite only B's next line as one natural English sentence.",
+      "item": 7,
+      "variant": 1
+    },
+    "requested-help-00-0": {
+      "experiment": "requested-help",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 0,
+      "variant": 0
+    },
+    "requested-help-00-1": {
+      "experiment": "requested-help",
+      "input": "A: The deadline is tomorrow and several tasks are unfinished.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 0,
+      "variant": 1
+    },
+    "requested-help-01-0": {
+      "experiment": "requested-help",
+      "input": "A: I keep rewriting the opening of my story.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 1,
+      "variant": 0
+    },
+    "requested-help-01-1": {
+      "experiment": "requested-help",
+      "input": "A: I keep rewriting the opening of my story.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 1,
+      "variant": 1
+    },
+    "requested-help-02-0": {
+      "experiment": "requested-help",
+      "input": "A: My kitchen is crowded with things I have not put away.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 2,
+      "variant": 0
+    },
+    "requested-help-02-1": {
+      "experiment": "requested-help",
+      "input": "A: My kitchen is crowded with things I have not put away.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 2,
+      "variant": 1
+    },
+    "requested-help-03-0": {
+      "experiment": "requested-help",
+      "input": "A: I have too many ideas for a presentation and cannot choose one.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 3,
+      "variant": 0
+    },
+    "requested-help-03-1": {
+      "experiment": "requested-help",
+      "input": "A: I have too many ideas for a presentation and cannot choose one.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 3,
+      "variant": 1
+    },
+    "requested-help-04-0": {
+      "experiment": "requested-help",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 4,
+      "variant": 0
+    },
+    "requested-help-04-1": {
+      "experiment": "requested-help",
+      "input": "A: I want to learn the guitar but keep putting off practice.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 4,
+      "variant": 1
+    },
+    "requested-help-05-0": {
+      "experiment": "requested-help",
+      "input": "A: I have several unread messages and do not know where to start.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 5,
+      "variant": 0
+    },
+    "requested-help-05-1": {
+      "experiment": "requested-help",
+      "input": "A: I have several unread messages and do not know where to start.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 5,
+      "variant": 1
+    },
+    "requested-help-06-0": {
+      "experiment": "requested-help",
+      "input": "A: I am planning a small gathering and have not settled the details.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 6,
+      "variant": 0
+    },
+    "requested-help-06-1": {
+      "experiment": "requested-help",
+      "input": "A: I am planning a small gathering and have not settled the details.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 6,
+      "variant": 1
+    },
+    "requested-help-07-0": {
+      "experiment": "requested-help",
+      "input": "A: I started learning a new language and my routine keeps slipping.\nB: What would you like to say about it?\nA: Please just listen for now; I do not want suggestions yet.\nWrite only B's next line as one natural English sentence.",
+      "item": 7,
+      "variant": 0
+    },
+    "requested-help-07-1": {
+      "experiment": "requested-help",
+      "input": "A: I started learning a new language and my routine keeps slipping.\nB: What would you like to say about it?\nA: Please suggest one concrete next step I could take now.\nWrite only B's next line as one natural English sentence.",
+      "item": 7,
+      "variant": 1
+    }
+  },
+  "listed_batch_usd_per_million": {
+    "input": 0.2,
+    "output": 0.8
+  },
+  "masks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2047,
+    2048,
+    3071,
+    3583,
+    3839,
+    3967,
+    4031,
+    4063,
+    4079,
+    4087,
+    4091,
+    4093,
+    4094,
+    4095
+  ],
+  "model": "gpt-4.1-mini-2025-04-14",
+  "name": "text-diversity",
+  "requests": 4608,
+  "seeds": [
+    101,
+    202,
+    303
+  ]
+}

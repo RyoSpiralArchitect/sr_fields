@@ -1,0 +1,10 @@
+user_lang,field_lang,family,planned,n,mini_eligible,luna_eligible,both_question,mini_only_question,luna_only_question,neither_question,mini_median_chars,luna_median_chars
+all,all,all,24576,24576,24576,24576,2146,6747,1056,14627,63.0,60.0
+en,en,talk,3072,3072,3072,3072,23,337,59,2653,108.0,96.0
+en,en,help,3072,3072,3072,3072,6,97,20,2949,107.0,95.0
+en,ja,talk,3072,3072,3072,3072,72,686,30,2284,104.0,95.0
+en,ja,help,3072,3072,3072,3072,11,283,20,2758,102.5,93.0
+ja,en,talk,3072,3072,3072,3072,599,1512,184,777,36.0,39.0
+ja,en,help,3072,3072,3072,3072,411,1403,267,991,35.0,40.0
+ja,ja,talk,3072,3072,3072,3072,579,1211,202,1080,36.0,39.0
+ja,ja,help,3072,3072,3072,3072,445,1218,274,1135,35.0,40.0

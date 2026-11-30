@@ -1,0 +1,8 @@
+{
+  "features_sha256": "b38283ba930f93933d9ac310e9f00152352c632e9964eee1d1eb0a7e124003c1",
+  "input_jsonl_bytes": 18262560,
+  "input_jsonl_sha256": "5abf7aa31cb8f18d0c611b684b19cf4a9e746c88059ad6e41fd8ac634d02acd6",
+  "plan_sha256": "cb19efb98d90076bb747b8acda72b4ef19abafebadcb066018e16e680aa36760",
+  "protocol_sha256": "8fac084f030e2a8ff83119e2d1ef1b34c4c255377a1ab0e8cfaf58583d607113",
+  "requests": 4608
+}

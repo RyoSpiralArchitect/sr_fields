@@ -1,0 +1,9 @@
+{
+  "features_sha256": "b38283ba930f93933d9ac310e9f00152352c632e9964eee1d1eb0a7e124003c1",
+  "historical_listed_cost_bound_usd": 0.7909728,
+  "input_jsonl_bytes": 3983664,
+  "input_jsonl_sha256": "6503a0173ce04472edfb40069c7c0108caf45fbda2bbdda082c75fe03e5f1443",
+  "plan_sha256": "6bf87e27fb3fc3247c5b0c2b14e5066c36ac82685bd2db3e4b0e56e1f9e28991",
+  "protocol_sha256": "3e2a26356ae2864ec4514102ba896e14ab8c652a9d0a7200f77a818680f443d5",
+  "requests": 2304
+}

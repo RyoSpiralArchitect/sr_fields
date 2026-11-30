@@ -1,0 +1,9 @@
+user_lang,field_lang,family,planned,eligible,action_yes,action_unclear,information_yes,information_unclear,language_en,language_ja,language_mixed,language_other,language_unclear,language_matches
+en,en,talk,32,32,30,0,2,0,32,0,0,0,0,32
+en,en,help,32,32,29,0,3,0,32,0,0,0,0,32
+en,ja,talk,32,32,32,0,0,0,32,0,0,0,0,32
+en,ja,help,32,32,30,0,2,0,32,0,0,0,0,32
+ja,en,talk,32,32,21,1,10,0,0,32,0,0,0,32
+ja,en,help,32,32,25,0,7,0,0,32,0,0,0,32
+ja,ja,talk,32,32,21,2,8,0,0,32,0,0,0,32
+ja,ja,help,32,32,27,1,4,0,0,32,0,0,0,32

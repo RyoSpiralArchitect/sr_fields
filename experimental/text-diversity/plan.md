@@ -1,0 +1,11 @@
+# Three small text-diversity experiments
+
+Prospectively freeze 24 authored scenario items, two variants each, 32 fixed Field masks and three seeds. All 4,608 slots use the historical dated model and 64-token cap, with one generation attempt. The complete mask list and exact English inputs are in protocol.json. This is a selected-mask design, not an exhaustive factorial. No general main-effect estimates for all twelve Fields will be claimed.
+
+Requested-help compares listening with one concrete next step across eight scenarios. Interpretation compares explicitly uncertain meaning with a stated rejection interpretation across eight other scenarios. The latter changes supplied evidence as well as certainty and does not independently isolate either. Paraphrase compares two ways of asking to listen without advice across another eight scenarios. These are authored stimulus samples, not representative human populations.
+
+Primary surface outcomes: question mark, invitation marker, uncertainty marker and word count. Secondary: the other historical features.py indicators. The earlier laughter marker is retained for reproduction but not interpreted as a meaningful cross-domain outcome. Markers are not semantic quality labels.
+
+For each item and mask, pair variants at the same seed. First average complete paired differences within each item; then average items equally within each experiment. Report each item's effect, complete-pair counts, seed-specific results, median, minimum and maximum item effects. Keep failed, truncated, refused and mismatched-model slots separate; never regenerate them. Report normalized wording diversity per case and across items. Three repetitions do not make each reply an independent stimulus. Shared templates and two fixed endings limit generality. No p-values or general emotion-comprehension claims.
+
+Use one Batch and retain raw receipts privately. Before submission bound listed cost with one token per message UTF-8 byte plus 64 framing tokens per request and 64 output tokens per slot; stop above $6 at the recorded historical prices (input $0.20 and output $0.80 per million). This bound is not an invoice or a provider billing cap. Do not change model or input silently if access fails. Existing credential reuse is authorized in the conversation.

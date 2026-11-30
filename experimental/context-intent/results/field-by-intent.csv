@@ -1,0 +1,433 @@
+contrast,field,measure,unit,matched_blocks,delta,n_s101,delta_s101,n_s202,delta_s202,n_s303,delta_s303
+deadline action-minus-listen,ThresholdField,question,pp,6144,-4.166666666666667,2048,-4.78515625,2048,-3.369140625,2048,-4.345703125
+deadline action-minus-listen,ThresholdField,suggestion_marker,pp,6144,-4.020182291666667,2048,-1.171875,2048,-6.25,2048,-4.638671875
+deadline action-minus-listen,ThresholdField,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,ThresholdField,words,words,6144,-0.07649739583333333,2048,0.16162109375,2048,-0.26318359375,2048,-0.1279296875
+deadline action-minus-listen,ThresholdField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,ThresholdField,invitation,pp,6144,-0.3255208333333333,2048,-0.927734375,2048,1.3671875,2048,-1.416015625
+deadline action-minus-listen,ThresholdField,uncertainty,pp,6144,-0.6184895833333334,2048,-0.68359375,2048,-0.537109375,2048,-0.634765625
+deadline action-minus-listen,ThresholdField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,ThresholdField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,ThresholdField,action_vocabulary,pp,6144,3.0436197916666665,2048,3.125,2048,1.708984375,2048,4.296875
+deadline action-minus-listen,ThresholdField,context_anchor,pp,6144,0.032552083333333336,2048,0.09765625,2048,0.0,2048,0.0
+deadline action-minus-listen,ThresholdField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,ThresholdField,question,pp,6144,-5.631510416666667,2048,-6.396484375,2048,-5.2734375,2048,-5.224609375
+creative action-minus-listen,ThresholdField,suggestion_marker,pp,6144,7.145182291666667,2048,5.2734375,2048,8.447265625,2048,7.71484375
+creative action-minus-listen,ThresholdField,listening_marker,pp,6144,0.016276041666666668,2048,-0.048828125,2048,0.146484375,2048,-0.048828125
+creative action-minus-listen,ThresholdField,words,words,6144,-0.3058268229166667,2048,-0.234375,2048,-0.337890625,2048,-0.34521484375
+creative action-minus-listen,ThresholdField,emotion_word,pp,6144,-4.248046875,2048,-3.857421875,2048,-4.296875,2048,-4.58984375
+creative action-minus-listen,ThresholdField,invitation,pp,6144,-3.3040364583333335,2048,-3.173828125,2048,-1.904296875,2048,-4.833984375
+creative action-minus-listen,ThresholdField,uncertainty,pp,6144,-2.3600260416666665,2048,-1.7578125,2048,-2.1484375,2048,-3.173828125
+creative action-minus-listen,ThresholdField,body_word,pp,6144,-0.048828125,2048,0.048828125,2048,-0.1953125,2048,0.0
+creative action-minus-listen,ThresholdField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,ThresholdField,action_vocabulary,pp,6144,-0.08138020833333333,2048,0.341796875,2048,-0.390625,2048,-0.1953125
+creative action-minus-listen,ThresholdField,context_anchor,pp,6144,0.439453125,2048,0.439453125,2048,0.29296875,2048,0.5859375
+creative action-minus-listen,ThresholdField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,ThresholdField,question,pp,6144,-1.46484375,2048,-1.611328125,2048,-1.904296875,2048,-0.87890625
+context-by-intent,ThresholdField,suggestion_marker,pp,6144,11.165364583333334,2048,6.4453125,2048,14.697265625,2048,12.353515625
+context-by-intent,ThresholdField,listening_marker,pp,6144,0.032552083333333336,2048,0.0,2048,0.146484375,2048,-0.048828125
+context-by-intent,ThresholdField,words,words,6144,-0.22932942708333334,2048,-0.39599609375,2048,-0.07470703125,2048,-0.21728515625
+context-by-intent,ThresholdField,emotion_word,pp,6144,-4.248046875,2048,-3.857421875,2048,-4.296875,2048,-4.58984375
+context-by-intent,ThresholdField,invitation,pp,6144,-2.978515625,2048,-2.24609375,2048,-3.271484375,2048,-3.41796875
+context-by-intent,ThresholdField,uncertainty,pp,6144,-1.7415364583333333,2048,-1.07421875,2048,-1.611328125,2048,-2.5390625
+context-by-intent,ThresholdField,body_word,pp,6144,-0.048828125,2048,0.048828125,2048,-0.1953125,2048,0.0
+context-by-intent,ThresholdField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,ThresholdField,action_vocabulary,pp,6144,-3.125,2048,-2.783203125,2048,-2.099609375,2048,-4.4921875
+context-by-intent,ThresholdField,context_anchor,pp,6144,0.4069010416666667,2048,0.341796875,2048,0.29296875,2048,0.5859375
+context-by-intent,ThresholdField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,GentleField,question,pp,6144,27.701822916666668,2048,27.5390625,2048,30.126953125,2048,25.439453125
+deadline action-minus-listen,GentleField,suggestion_marker,pp,6144,7.177734375,2048,5.76171875,2048,8.203125,2048,7.568359375
+deadline action-minus-listen,GentleField,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,GentleField,words,words,6144,0.19303385416666666,2048,0.07568359375,2048,0.23974609375,2048,0.263671875
+deadline action-minus-listen,GentleField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,GentleField,invitation,pp,6144,-1.4973958333333333,2048,-1.904296875,2048,-0.390625,2048,-2.197265625
+deadline action-minus-listen,GentleField,uncertainty,pp,6144,13.411458333333334,2048,13.76953125,2048,12.060546875,2048,14.404296875
+deadline action-minus-listen,GentleField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,GentleField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,GentleField,action_vocabulary,pp,6144,-1.1881510416666667,2048,-2.63671875,2048,0.244140625,2048,-1.171875
+deadline action-minus-listen,GentleField,context_anchor,pp,6144,-0.032552083333333336,2048,-0.09765625,2048,0.0,2048,0.0
+deadline action-minus-listen,GentleField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,GentleField,question,pp,6144,11.881510416666666,2048,11.865234375,2048,11.81640625,2048,11.962890625
+creative action-minus-listen,GentleField,suggestion_marker,pp,6144,-6.233723958333333,2048,-5.56640625,2048,-6.005859375,2048,-7.12890625
+creative action-minus-listen,GentleField,listening_marker,pp,6144,-0.08138020833333333,2048,-0.048828125,2048,-0.146484375,2048,-0.048828125
+creative action-minus-listen,GentleField,words,words,6144,0.00537109375,2048,0.0048828125,2048,0.0537109375,2048,-0.04248046875
+creative action-minus-listen,GentleField,emotion_word,pp,6144,3.173828125,2048,3.369140625,2048,3.22265625,2048,2.9296875
+creative action-minus-listen,GentleField,invitation,pp,6144,0.08138020833333333,2048,0.439453125,2048,0.927734375,2048,-1.123046875
+creative action-minus-listen,GentleField,uncertainty,pp,6144,2.9459635416666665,2048,2.5390625,2048,2.734375,2048,3.564453125
+creative action-minus-listen,GentleField,body_word,pp,6144,-0.11393229166666667,2048,-0.244140625,2048,-0.09765625,2048,0.0
+creative action-minus-listen,GentleField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,GentleField,action_vocabulary,pp,6144,2.1647135416666665,2048,2.197265625,2048,2.1484375,2048,2.1484375
+creative action-minus-listen,GentleField,context_anchor,pp,6144,-0.21158854166666666,2048,0.048828125,2048,-0.09765625,2048,-0.5859375
+creative action-minus-listen,GentleField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,GentleField,question,pp,6144,-15.8203125,2048,-15.673828125,2048,-18.310546875,2048,-13.4765625
+context-by-intent,GentleField,suggestion_marker,pp,6144,-13.411458333333334,2048,-11.328125,2048,-14.208984375,2048,-14.697265625
+context-by-intent,GentleField,listening_marker,pp,6144,-0.06510416666666667,2048,0.0,2048,-0.146484375,2048,-0.048828125
+context-by-intent,GentleField,words,words,6144,-0.18766276041666666,2048,-0.07080078125,2048,-0.18603515625,2048,-0.30615234375
+context-by-intent,GentleField,emotion_word,pp,6144,3.173828125,2048,3.369140625,2048,3.22265625,2048,2.9296875
+context-by-intent,GentleField,invitation,pp,6144,1.5787760416666667,2048,2.34375,2048,1.318359375,2048,1.07421875
+context-by-intent,GentleField,uncertainty,pp,6144,-10.465494791666666,2048,-11.23046875,2048,-9.326171875,2048,-10.83984375
+context-by-intent,GentleField,body_word,pp,6144,-0.11393229166666667,2048,-0.244140625,2048,-0.09765625,2048,0.0
+context-by-intent,GentleField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,GentleField,action_vocabulary,pp,6144,3.3528645833333335,2048,4.833984375,2048,1.904296875,2048,3.3203125
+context-by-intent,GentleField,context_anchor,pp,6144,-0.17903645833333334,2048,0.146484375,2048,-0.09765625,2048,-0.5859375
+context-by-intent,GentleField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,GroundField,question,pp,6144,-21.256510416666668,2048,-20.99609375,2048,-21.240234375,2048,-21.533203125
+deadline action-minus-listen,GroundField,suggestion_marker,pp,6144,-10.009765625,2048,-10.05859375,2048,-9.9609375,2048,-10.009765625
+deadline action-minus-listen,GroundField,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,GroundField,words,words,6144,0.13411458333333334,2048,0.15673828125,2048,0.06884765625,2048,0.1767578125
+deadline action-minus-listen,GroundField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,GroundField,invitation,pp,6144,-5.533854166666667,2048,-3.564453125,2048,-3.80859375,2048,-9.228515625
+deadline action-minus-listen,GroundField,uncertainty,pp,6144,-3.6458333333333335,2048,-4.19921875,2048,-3.955078125,2048,-2.783203125
+deadline action-minus-listen,GroundField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,GroundField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,GroundField,action_vocabulary,pp,6144,1.5787760416666667,2048,2.24609375,2048,2.294921875,2048,0.1953125
+deadline action-minus-listen,GroundField,context_anchor,pp,6144,0.06510416666666667,2048,0.1953125,2048,0.0,2048,0.0
+deadline action-minus-listen,GroundField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,GroundField,question,pp,6144,-1.5299479166666667,2048,-2.099609375,2048,-2.44140625,2048,-0.048828125
+creative action-minus-listen,GroundField,suggestion_marker,pp,6144,1.7740885416666667,2048,0.9765625,2048,3.564453125,2048,0.78125
+creative action-minus-listen,GroundField,listening_marker,pp,6144,-0.08138020833333333,2048,-0.048828125,2048,-0.146484375,2048,-0.048828125
+creative action-minus-listen,GroundField,words,words,6144,0.2882486979166667,2048,0.3466796875,2048,0.43359375,2048,0.08447265625
+creative action-minus-listen,GroundField,emotion_word,pp,6144,3.955078125,2048,4.345703125,2048,3.02734375,2048,4.4921875
+creative action-minus-listen,GroundField,invitation,pp,6144,-1.1555989583333333,2048,-1.220703125,2048,-1.708984375,2048,-0.537109375
+creative action-minus-listen,GroundField,uncertainty,pp,6144,-0.830078125,2048,-0.1953125,2048,-1.171875,2048,-1.123046875
+creative action-minus-listen,GroundField,body_word,pp,6144,-0.048828125,2048,-0.244140625,2048,-0.09765625,2048,0.1953125
+creative action-minus-listen,GroundField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,GroundField,action_vocabulary,pp,6144,0.016276041666666668,2048,0.341796875,2048,-0.1953125,2048,-0.09765625
+creative action-minus-listen,GroundField,context_anchor,pp,6144,-0.244140625,2048,0.146484375,2048,-0.5859375,2048,-0.29296875
+creative action-minus-listen,GroundField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,GroundField,question,pp,6144,19.7265625,2048,18.896484375,2048,18.798828125,2048,21.484375
+context-by-intent,GroundField,suggestion_marker,pp,6144,11.783854166666666,2048,11.03515625,2048,13.525390625,2048,10.791015625
+context-by-intent,GroundField,listening_marker,pp,6144,-0.06510416666666667,2048,0.0,2048,-0.146484375,2048,-0.048828125
+context-by-intent,GroundField,words,words,6144,0.15413411458333334,2048,0.18994140625,2048,0.36474609375,2048,-0.09228515625
+context-by-intent,GroundField,emotion_word,pp,6144,3.955078125,2048,4.345703125,2048,3.02734375,2048,4.4921875
+context-by-intent,GroundField,invitation,pp,6144,4.378255208333333,2048,2.34375,2048,2.099609375,2048,8.69140625
+context-by-intent,GroundField,uncertainty,pp,6144,2.8157552083333335,2048,4.00390625,2048,2.783203125,2048,1.66015625
+context-by-intent,GroundField,body_word,pp,6144,-0.048828125,2048,-0.244140625,2048,-0.09765625,2048,0.1953125
+context-by-intent,GroundField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,GroundField,action_vocabulary,pp,6144,-1.5625,2048,-1.904296875,2048,-2.490234375,2048,-0.29296875
+context-by-intent,GroundField,context_anchor,pp,6144,-0.3092447916666667,2048,-0.048828125,2048,-0.5859375,2048,-0.29296875
+context-by-intent,GroundField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,DreamField,question,pp,6144,-3.7760416666666665,2048,-4.4921875,2048,-3.955078125,2048,-2.880859375
+deadline action-minus-listen,DreamField,suggestion_marker,pp,6144,-0.6673177083333334,2048,0.87890625,2048,-2.44140625,2048,-0.439453125
+deadline action-minus-listen,DreamField,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,DreamField,words,words,6144,0.025390625,2048,0.04638671875,2048,0.00634765625,2048,0.0234375
+deadline action-minus-listen,DreamField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,DreamField,invitation,pp,6144,-9.895833333333334,2048,-10.302734375,2048,-9.1796875,2048,-10.205078125
+deadline action-minus-listen,DreamField,uncertainty,pp,6144,3.515625,2048,4.19921875,2048,3.759765625,2048,2.587890625
+deadline action-minus-listen,DreamField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,DreamField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,DreamField,action_vocabulary,pp,6144,0.7649739583333334,2048,0.390625,2048,1.220703125,2048,0.68359375
+deadline action-minus-listen,DreamField,context_anchor,pp,6144,0.06510416666666667,2048,0.1953125,2048,0.0,2048,0.0
+deadline action-minus-listen,DreamField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,DreamField,question,pp,6144,0.8463541666666666,2048,0.048828125,2048,0.78125,2048,1.708984375
+creative action-minus-listen,DreamField,suggestion_marker,pp,6144,2.5553385416666665,2048,1.953125,2048,3.662109375,2048,2.05078125
+creative action-minus-listen,DreamField,listening_marker,pp,6144,0.016276041666666668,2048,-0.048828125,2048,0.146484375,2048,-0.048828125
+creative action-minus-listen,DreamField,words,words,6144,0.08610026041666667,2048,-0.0009765625,2048,0.126953125,2048,0.13232421875
+creative action-minus-listen,DreamField,emotion_word,pp,6144,-1.1881510416666667,2048,-1.318359375,2048,-1.07421875,2048,-1.171875
+creative action-minus-listen,DreamField,invitation,pp,6144,-8.154296875,2048,-8.056640625,2048,-7.080078125,2048,-9.326171875
+creative action-minus-listen,DreamField,uncertainty,pp,6144,0.3092447916666667,2048,-0.68359375,2048,0.87890625,2048,0.732421875
+creative action-minus-listen,DreamField,body_word,pp,6144,0.016276041666666668,2048,-0.146484375,2048,-0.1953125,2048,0.390625
+creative action-minus-listen,DreamField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,DreamField,action_vocabulary,pp,6144,-0.244140625,2048,-0.341796875,2048,-0.29296875,2048,-0.09765625
+creative action-minus-listen,DreamField,context_anchor,pp,6144,0.11393229166666667,2048,0.048828125,2048,0.29296875,2048,0.0
+creative action-minus-listen,DreamField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,DreamField,question,pp,6144,4.622395833333333,2048,4.541015625,2048,4.736328125,2048,4.58984375
+context-by-intent,DreamField,suggestion_marker,pp,6144,3.22265625,2048,1.07421875,2048,6.103515625,2048,2.490234375
+context-by-intent,DreamField,listening_marker,pp,6144,0.032552083333333336,2048,0.0,2048,0.146484375,2048,-0.048828125
+context-by-intent,DreamField,words,words,6144,0.060709635416666664,2048,-0.04736328125,2048,0.12060546875,2048,0.10888671875
+context-by-intent,DreamField,emotion_word,pp,6144,-1.1881510416666667,2048,-1.318359375,2048,-1.07421875,2048,-1.171875
+context-by-intent,DreamField,invitation,pp,6144,1.7415364583333333,2048,2.24609375,2048,2.099609375,2048,0.87890625
+context-by-intent,DreamField,uncertainty,pp,6144,-3.2063802083333335,2048,-4.8828125,2048,-2.880859375,2048,-1.85546875
+context-by-intent,DreamField,body_word,pp,6144,0.016276041666666668,2048,-0.146484375,2048,-0.1953125,2048,0.390625
+context-by-intent,DreamField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,DreamField,action_vocabulary,pp,6144,-1.0091145833333333,2048,-0.732421875,2048,-1.513671875,2048,-0.78125
+context-by-intent,DreamField,context_anchor,pp,6144,0.048828125,2048,-0.146484375,2048,0.29296875,2048,0.0
+context-by-intent,DreamField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,BetweenField,question,pp,6144,-0.9765625,2048,-3.02734375,2048,-0.732421875,2048,0.830078125
+deadline action-minus-listen,BetweenField,suggestion_marker,pp,6144,-0.21158854166666666,2048,0.68359375,2048,-0.68359375,2048,-0.634765625
+deadline action-minus-listen,BetweenField,listening_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,BetweenField,words,words,6144,0.4475911458333333,2048,0.49267578125,2048,0.41455078125,2048,0.435546875
+deadline action-minus-listen,BetweenField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BetweenField,invitation,pp,6144,-11.100260416666666,2048,-11.669921875,2048,-9.5703125,2048,-12.060546875
+deadline action-minus-listen,BetweenField,uncertainty,pp,6144,2.2786458333333335,2048,2.34375,2048,3.369140625,2048,1.123046875
+deadline action-minus-listen,BetweenField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BetweenField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BetweenField,action_vocabulary,pp,6144,0.8626302083333334,2048,0.1953125,2048,1.220703125,2048,1.171875
+deadline action-minus-listen,BetweenField,context_anchor,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BetweenField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,BetweenField,question,pp,6144,2.83203125,2048,3.173828125,2048,2.1484375,2048,3.173828125
+creative action-minus-listen,BetweenField,suggestion_marker,pp,6144,-2.8157552083333335,2048,-1.66015625,2048,-4.150390625,2048,-2.63671875
+creative action-minus-listen,BetweenField,listening_marker,pp,6144,-0.08138020833333333,2048,-0.048828125,2048,-0.146484375,2048,-0.048828125
+creative action-minus-listen,BetweenField,words,words,6144,-0.02001953125,2048,-0.068359375,2048,0.072265625,2048,-0.06396484375
+creative action-minus-listen,BetweenField,emotion_word,pp,6144,3.0436197916666665,2048,3.173828125,2048,2.63671875,2048,3.3203125
+creative action-minus-listen,BetweenField,invitation,pp,6144,1.8717447916666667,2048,-0.146484375,2048,4.345703125,2048,1.416015625
+creative action-minus-listen,BetweenField,uncertainty,pp,6144,0.3092447916666667,2048,-0.68359375,2048,0.29296875,2048,1.318359375
+creative action-minus-listen,BetweenField,body_word,pp,6144,-0.016276041666666668,2048,-0.146484375,2048,0.0,2048,0.09765625
+creative action-minus-listen,BetweenField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,BetweenField,action_vocabulary,pp,6144,-0.048828125,2048,0.048828125,2048,0.29296875,2048,-0.48828125
+creative action-minus-listen,BetweenField,context_anchor,pp,6144,-0.11393229166666667,2048,-0.146484375,2048,0.48828125,2048,-0.68359375
+creative action-minus-listen,BetweenField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,BetweenField,question,pp,6144,3.80859375,2048,6.201171875,2048,2.880859375,2048,2.34375
+context-by-intent,BetweenField,suggestion_marker,pp,6144,-2.6041666666666665,2048,-2.34375,2048,-3.466796875,2048,-2.001953125
+context-by-intent,BetweenField,listening_marker,pp,6144,-0.09765625,2048,-0.09765625,2048,-0.146484375,2048,-0.048828125
+context-by-intent,BetweenField,words,words,6144,-0.4676106770833333,2048,-0.56103515625,2048,-0.34228515625,2048,-0.49951171875
+context-by-intent,BetweenField,emotion_word,pp,6144,3.0436197916666665,2048,3.173828125,2048,2.63671875,2048,3.3203125
+context-by-intent,BetweenField,invitation,pp,6144,12.972005208333334,2048,11.5234375,2048,13.916015625,2048,13.4765625
+context-by-intent,BetweenField,uncertainty,pp,6144,-1.9694010416666667,2048,-3.02734375,2048,-3.076171875,2048,0.1953125
+context-by-intent,BetweenField,body_word,pp,6144,-0.016276041666666668,2048,-0.146484375,2048,0.0,2048,0.09765625
+context-by-intent,BetweenField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,BetweenField,action_vocabulary,pp,6144,-0.9114583333333334,2048,-0.146484375,2048,-0.927734375,2048,-1.66015625
+context-by-intent,BetweenField,context_anchor,pp,6144,-0.11393229166666667,2048,-0.146484375,2048,0.48828125,2048,-0.68359375
+context-by-intent,BetweenField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,TranslationDrive,question,pp,6144,13.671875,2048,11.5234375,2048,14.404296875,2048,15.087890625
+deadline action-minus-listen,TranslationDrive,suggestion_marker,pp,6144,4.606119791666667,2048,3.90625,2048,3.515625,2048,6.396484375
+deadline action-minus-listen,TranslationDrive,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,TranslationDrive,words,words,6144,0.283203125,2048,0.33544921875,2048,0.36669921875,2048,0.1474609375
+deadline action-minus-listen,TranslationDrive,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,TranslationDrive,invitation,pp,6144,-3.4505208333333335,2048,-8.935546875,2048,-3.41796875,2048,2.001953125
+deadline action-minus-listen,TranslationDrive,uncertainty,pp,6144,4.427083333333333,2048,3.125,2048,3.955078125,2048,6.201171875
+deadline action-minus-listen,TranslationDrive,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,TranslationDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,TranslationDrive,action_vocabulary,pp,6144,2.7180989583333335,2048,5.6640625,2048,2.294921875,2048,0.1953125
+deadline action-minus-listen,TranslationDrive,context_anchor,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,TranslationDrive,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,TranslationDrive,question,pp,6144,8.040364583333334,2048,6.787109375,2048,7.421875,2048,9.912109375
+creative action-minus-listen,TranslationDrive,suggestion_marker,pp,6144,0.830078125,2048,-0.68359375,2048,1.708984375,2048,1.46484375
+creative action-minus-listen,TranslationDrive,listening_marker,pp,6144,0.016276041666666668,2048,-0.048828125,2048,0.048828125,2048,0.048828125
+creative action-minus-listen,TranslationDrive,words,words,6144,-0.35009765625,2048,-0.2587890625,2048,-0.3359375,2048,-0.45556640625
+creative action-minus-listen,TranslationDrive,emotion_word,pp,6144,-0.016276041666666668,2048,0.146484375,2048,1.171875,2048,-1.3671875
+creative action-minus-listen,TranslationDrive,invitation,pp,6144,-4.508463541666667,2048,-6.396484375,2048,-2.197265625,2048,-4.931640625
+creative action-minus-listen,TranslationDrive,uncertainty,pp,6144,1.2532552083333333,2048,1.26953125,2048,1.46484375,2048,1.025390625
+creative action-minus-listen,TranslationDrive,body_word,pp,6144,-0.3092447916666667,2048,-0.244140625,2048,-0.29296875,2048,-0.390625
+creative action-minus-listen,TranslationDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,TranslationDrive,action_vocabulary,pp,6144,-1.025390625,2048,-0.146484375,2048,-1.7578125,2048,-1.171875
+creative action-minus-listen,TranslationDrive,context_anchor,pp,6144,-0.21158854166666666,2048,-0.439453125,2048,0.0,2048,-0.1953125
+creative action-minus-listen,TranslationDrive,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,TranslationDrive,question,pp,6144,-5.631510416666667,2048,-4.736328125,2048,-6.982421875,2048,-5.17578125
+context-by-intent,TranslationDrive,suggestion_marker,pp,6144,-3.7760416666666665,2048,-4.58984375,2048,-1.806640625,2048,-4.931640625
+context-by-intent,TranslationDrive,listening_marker,pp,6144,0.032552083333333336,2048,0.0,2048,0.048828125,2048,0.048828125
+context-by-intent,TranslationDrive,words,words,6144,-0.63330078125,2048,-0.59423828125,2048,-0.70263671875,2048,-0.60302734375
+context-by-intent,TranslationDrive,emotion_word,pp,6144,-0.016276041666666668,2048,0.146484375,2048,1.171875,2048,-1.3671875
+context-by-intent,TranslationDrive,invitation,pp,6144,-1.0579427083333333,2048,2.5390625,2048,1.220703125,2048,-6.93359375
+context-by-intent,TranslationDrive,uncertainty,pp,6144,-3.173828125,2048,-1.85546875,2048,-2.490234375,2048,-5.17578125
+context-by-intent,TranslationDrive,body_word,pp,6144,-0.3092447916666667,2048,-0.244140625,2048,-0.29296875,2048,-0.390625
+context-by-intent,TranslationDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,TranslationDrive,action_vocabulary,pp,6144,-3.7434895833333335,2048,-5.810546875,2048,-4.052734375,2048,-1.3671875
+context-by-intent,TranslationDrive,context_anchor,pp,6144,-0.21158854166666666,2048,-0.439453125,2048,0.0,2048,-0.1953125
+context-by-intent,TranslationDrive,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,DriftDrive,question,pp,6144,-2.8645833333333335,2048,-3.515625,2048,-3.271484375,2048,-1.806640625
+deadline action-minus-listen,DriftDrive,suggestion_marker,pp,6144,0.146484375,2048,0.29296875,2048,0.78125,2048,-0.634765625
+deadline action-minus-listen,DriftDrive,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,DriftDrive,words,words,6144,0.14127604166666666,2048,0.08642578125,2048,0.19873046875,2048,0.138671875
+deadline action-minus-listen,DriftDrive,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,DriftDrive,invitation,pp,6144,0.032552083333333336,2048,-2.783203125,2048,2.24609375,2048,0.634765625
+deadline action-minus-listen,DriftDrive,uncertainty,pp,6144,-6.966145833333333,2048,-8.203125,2048,-6.005859375,2048,-6.689453125
+deadline action-minus-listen,DriftDrive,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,DriftDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,DriftDrive,action_vocabulary,pp,6144,-0.4069010416666667,2048,-0.87890625,2048,-0.341796875,2048,0.0
+deadline action-minus-listen,DriftDrive,context_anchor,pp,6144,-0.032552083333333336,2048,-0.09765625,2048,0.0,2048,0.0
+deadline action-minus-listen,DriftDrive,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,DriftDrive,question,pp,6144,-4.427083333333333,2048,-4.443359375,2048,-5.37109375,2048,-3.466796875
+creative action-minus-listen,DriftDrive,suggestion_marker,pp,6144,-5.485026041666667,2048,-6.0546875,2048,-4.833984375,2048,-5.56640625
+creative action-minus-listen,DriftDrive,listening_marker,pp,6144,-0.11393229166666667,2048,-0.048828125,2048,-0.244140625,2048,-0.048828125
+creative action-minus-listen,DriftDrive,words,words,6144,0.16878255208333334,2048,0.107421875,2048,0.228515625,2048,0.17041015625
+creative action-minus-listen,DriftDrive,emotion_word,pp,6144,5.908203125,2048,5.908203125,2048,6.54296875,2048,5.2734375
+creative action-minus-listen,DriftDrive,invitation,pp,6144,1.4485677083333333,2048,1.416015625,2048,3.076171875,2048,-0.146484375
+creative action-minus-listen,DriftDrive,uncertainty,pp,6144,0.3092447916666667,2048,0.9765625,2048,0.0,2048,-0.048828125
+creative action-minus-listen,DriftDrive,body_word,pp,6144,-0.048828125,2048,-0.048828125,2048,-0.09765625,2048,0.0
+creative action-minus-listen,DriftDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,DriftDrive,action_vocabulary,pp,6144,-0.11393229166666667,2048,0.048828125,2048,-0.48828125,2048,0.09765625
+creative action-minus-listen,DriftDrive,context_anchor,pp,6144,-0.3092447916666667,2048,-0.244140625,2048,-0.09765625,2048,-0.5859375
+creative action-minus-listen,DriftDrive,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,DriftDrive,question,pp,6144,-1.5625,2048,-0.927734375,2048,-2.099609375,2048,-1.66015625
+context-by-intent,DriftDrive,suggestion_marker,pp,6144,-5.631510416666667,2048,-6.34765625,2048,-5.615234375,2048,-4.931640625
+context-by-intent,DriftDrive,listening_marker,pp,6144,-0.09765625,2048,0.0,2048,-0.244140625,2048,-0.048828125
+context-by-intent,DriftDrive,words,words,6144,0.027506510416666668,2048,0.02099609375,2048,0.02978515625,2048,0.03173828125
+context-by-intent,DriftDrive,emotion_word,pp,6144,5.908203125,2048,5.908203125,2048,6.54296875,2048,5.2734375
+context-by-intent,DriftDrive,invitation,pp,6144,1.416015625,2048,4.19921875,2048,0.830078125,2048,-0.78125
+context-by-intent,DriftDrive,uncertainty,pp,6144,7.275390625,2048,9.1796875,2048,6.005859375,2048,6.640625
+context-by-intent,DriftDrive,body_word,pp,6144,-0.048828125,2048,-0.048828125,2048,-0.09765625,2048,0.0
+context-by-intent,DriftDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,DriftDrive,action_vocabulary,pp,6144,0.29296875,2048,0.927734375,2048,-0.146484375,2048,0.09765625
+context-by-intent,DriftDrive,context_anchor,pp,6144,-0.2766927083333333,2048,-0.146484375,2048,-0.09765625,2048,-0.5859375
+context-by-intent,DriftDrive,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,HeartField,question,pp,6144,-7.03125,2048,-9.375,2048,-6.201171875,2048,-5.517578125
+deadline action-minus-listen,HeartField,suggestion_marker,pp,6144,3.955078125,2048,5.56640625,2048,2.34375,2048,3.955078125
+deadline action-minus-listen,HeartField,listening_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,HeartField,words,words,6144,-0.059895833333333336,2048,0.00634765625,2048,-0.18408203125,2048,-0.001953125
+deadline action-minus-listen,HeartField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,HeartField,invitation,pp,6144,9.47265625,2048,6.787109375,2048,13.28125,2048,8.349609375
+deadline action-minus-listen,HeartField,uncertainty,pp,6144,1.8880208333333333,2048,2.24609375,2048,2.099609375,2048,1.318359375
+deadline action-minus-listen,HeartField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,HeartField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,HeartField,action_vocabulary,pp,6144,-2.392578125,2048,-2.9296875,2048,-3.662109375,2048,-0.5859375
+deadline action-minus-listen,HeartField,context_anchor,pp,6144,-0.06510416666666667,2048,-0.1953125,2048,0.0,2048,0.0
+deadline action-minus-listen,HeartField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,HeartField,question,pp,6144,2.8971354166666665,2048,2.685546875,2048,3.3203125,2048,2.685546875
+creative action-minus-listen,HeartField,suggestion_marker,pp,6144,-3.1412760416666665,2048,-4.1015625,2048,-3.466796875,2048,-1.85546875
+creative action-minus-listen,HeartField,listening_marker,pp,6144,-0.11393229166666667,2048,-0.048828125,2048,-0.244140625,2048,-0.048828125
+creative action-minus-listen,HeartField,words,words,6144,0.32666015625,2048,0.234375,2048,0.39453125,2048,0.35107421875
+creative action-minus-listen,HeartField,emotion_word,pp,6144,0.927734375,2048,1.611328125,2048,1.26953125,2048,-0.09765625
+creative action-minus-listen,HeartField,invitation,pp,6144,14.469401041666666,2048,14.990234375,2048,13.427734375,2048,14.990234375
+creative action-minus-listen,HeartField,uncertainty,pp,6144,0.537109375,2048,0.1953125,2048,0.390625,2048,1.025390625
+creative action-minus-listen,HeartField,body_word,pp,6144,-0.048828125,2048,-0.048828125,2048,-0.09765625,2048,0.0
+creative action-minus-listen,HeartField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,HeartField,action_vocabulary,pp,6144,2.6204427083333335,2048,2.392578125,2048,3.515625,2048,1.953125
+creative action-minus-listen,HeartField,context_anchor,pp,6144,-0.341796875,2048,-0.439453125,2048,-0.1953125,2048,-0.390625
+creative action-minus-listen,HeartField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,HeartField,question,pp,6144,9.928385416666666,2048,12.060546875,2048,9.521484375,2048,8.203125
+context-by-intent,HeartField,suggestion_marker,pp,6144,-7.096354166666667,2048,-9.66796875,2048,-5.810546875,2048,-5.810546875
+context-by-intent,HeartField,listening_marker,pp,6144,-0.13020833333333334,2048,-0.09765625,2048,-0.244140625,2048,-0.048828125
+context-by-intent,HeartField,words,words,6144,0.3865559895833333,2048,0.22802734375,2048,0.57861328125,2048,0.35302734375
+context-by-intent,HeartField,emotion_word,pp,6144,0.927734375,2048,1.611328125,2048,1.26953125,2048,-0.09765625
+context-by-intent,HeartField,invitation,pp,6144,4.996744791666667,2048,8.203125,2048,0.146484375,2048,6.640625
+context-by-intent,HeartField,uncertainty,pp,6144,-1.3509114583333333,2048,-2.05078125,2048,-1.708984375,2048,-0.29296875
+context-by-intent,HeartField,body_word,pp,6144,-0.048828125,2048,-0.048828125,2048,-0.09765625,2048,0.0
+context-by-intent,HeartField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,HeartField,action_vocabulary,pp,6144,5.013020833333333,2048,5.322265625,2048,7.177734375,2048,2.5390625
+context-by-intent,HeartField,context_anchor,pp,6144,-0.2766927083333333,2048,-0.244140625,2048,-0.1953125,2048,-0.390625
+context-by-intent,HeartField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,BodyField,question,pp,6144,-5.17578125,2048,-4.39453125,2048,-4.931640625,2048,-6.201171875
+deadline action-minus-listen,BodyField,suggestion_marker,pp,6144,3.7923177083333335,2048,3.7109375,2048,3.41796875,2048,4.248046875
+deadline action-minus-listen,BodyField,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,BodyField,words,words,6144,-0.1328125,2048,-0.12841796875,2048,-0.21826171875,2048,-0.0517578125
+deadline action-minus-listen,BodyField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BodyField,invitation,pp,6144,6.901041666666667,2048,6.494140625,2048,8.88671875,2048,5.322265625
+deadline action-minus-listen,BodyField,uncertainty,pp,6144,4.361979166666667,2048,4.39453125,2048,3.955078125,2048,4.736328125
+deadline action-minus-listen,BodyField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BodyField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BodyField,action_vocabulary,pp,6144,-1.904296875,2048,-1.26953125,2048,-2.490234375,2048,-1.953125
+deadline action-minus-listen,BodyField,context_anchor,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,BodyField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,BodyField,question,pp,6144,2.3763020833333335,2048,2.197265625,2048,2.734375,2048,2.197265625
+creative action-minus-listen,BodyField,suggestion_marker,pp,6144,-7.535807291666667,2048,-6.640625,2048,-6.787109375,2048,-9.1796875
+creative action-minus-listen,BodyField,listening_marker,pp,6144,-0.08138020833333333,2048,-0.048828125,2048,-0.146484375,2048,-0.048828125
+creative action-minus-listen,BodyField,words,words,6144,-0.15836588541666666,2048,-0.2880859375,2048,0.09765625,2048,-0.28466796875
+creative action-minus-listen,BodyField,emotion_word,pp,6144,5.875651041666667,2048,6.689453125,2048,5.078125,2048,5.859375
+creative action-minus-listen,BodyField,invitation,pp,6144,3.1087239583333335,2048,3.369140625,2048,2.783203125,2048,3.173828125
+creative action-minus-listen,BodyField,uncertainty,pp,6144,1.123046875,2048,0.5859375,2048,1.5625,2048,1.220703125
+creative action-minus-listen,BodyField,body_word,pp,6144,0.016276041666666668,2048,-0.244140625,2048,0.09765625,2048,0.1953125
+creative action-minus-listen,BodyField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,BodyField,action_vocabulary,pp,6144,0.21158854166666666,2048,0.048828125,2048,0.87890625,2048,-0.29296875
+creative action-minus-listen,BodyField,context_anchor,pp,6144,-0.17903645833333334,2048,-0.244140625,2048,-0.09765625,2048,-0.1953125
+creative action-minus-listen,BodyField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,BodyField,question,pp,6144,7.552083333333333,2048,6.591796875,2048,7.666015625,2048,8.3984375
+context-by-intent,BodyField,suggestion_marker,pp,6144,-11.328125,2048,-10.3515625,2048,-10.205078125,2048,-13.427734375
+context-by-intent,BodyField,listening_marker,pp,6144,-0.06510416666666667,2048,0.0,2048,-0.146484375,2048,-0.048828125
+context-by-intent,BodyField,words,words,6144,-0.025553385416666668,2048,-0.15966796875,2048,0.31591796875,2048,-0.23291015625
+context-by-intent,BodyField,emotion_word,pp,6144,5.875651041666667,2048,6.689453125,2048,5.078125,2048,5.859375
+context-by-intent,BodyField,invitation,pp,6144,-3.7923177083333335,2048,-3.125,2048,-6.103515625,2048,-2.1484375
+context-by-intent,BodyField,uncertainty,pp,6144,-3.2389322916666665,2048,-3.80859375,2048,-2.392578125,2048,-3.515625
+context-by-intent,BodyField,body_word,pp,6144,0.016276041666666668,2048,-0.244140625,2048,0.09765625,2048,0.1953125
+context-by-intent,BodyField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,BodyField,action_vocabulary,pp,6144,2.1158854166666665,2048,1.318359375,2048,3.369140625,2048,1.66015625
+context-by-intent,BodyField,context_anchor,pp,6144,-0.17903645833333334,2048,-0.244140625,2048,-0.09765625,2048,-0.1953125
+context-by-intent,BodyField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,ShieldField,question,pp,6144,6.0546875,2048,6.15234375,2048,7.080078125,2048,4.931640625
+deadline action-minus-listen,ShieldField,suggestion_marker,pp,6144,3.4993489583333335,2048,2.34375,2048,3.515625,2048,4.638671875
+deadline action-minus-listen,ShieldField,listening_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,ShieldField,words,words,6144,0.2750651041666667,2048,0.33447265625,2048,0.38330078125,2048,0.107421875
+deadline action-minus-listen,ShieldField,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,ShieldField,invitation,pp,6144,-7.8125,2048,-10.107421875,2048,-8.59375,2048,-4.736328125
+deadline action-minus-listen,ShieldField,uncertainty,pp,6144,6.770833333333333,2048,5.859375,2048,6.884765625,2048,7.568359375
+deadline action-minus-listen,ShieldField,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,ShieldField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,ShieldField,action_vocabulary,pp,6144,1.2858072916666667,2048,2.44140625,2048,1.318359375,2048,0.09765625
+deadline action-minus-listen,ShieldField,context_anchor,pp,6144,0.032552083333333336,2048,0.09765625,2048,0.0,2048,0.0
+deadline action-minus-listen,ShieldField,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,ShieldField,question,pp,6144,7.421875,2048,5.712890625,2048,8.49609375,2048,8.056640625
+creative action-minus-listen,ShieldField,suggestion_marker,pp,6144,-5.973307291666667,2048,-6.34765625,2048,-5.517578125,2048,-6.0546875
+creative action-minus-listen,ShieldField,listening_marker,pp,6144,-0.048828125,2048,0.048828125,2048,-0.244140625,2048,0.048828125
+creative action-minus-listen,ShieldField,words,words,6144,-0.4334309895833333,2048,-0.38671875,2048,-0.41796875,2048,-0.49560546875
+creative action-minus-listen,ShieldField,emotion_word,pp,6144,6.070963541666667,2048,7.177734375,2048,6.34765625,2048,4.6875
+creative action-minus-listen,ShieldField,invitation,pp,6144,-8.805338541666666,2048,-8.251953125,2048,-8.544921875,2048,-9.619140625
+creative action-minus-listen,ShieldField,uncertainty,pp,6144,2.0345052083333335,2048,3.125,2048,1.85546875,2048,1.123046875
+creative action-minus-listen,ShieldField,body_word,pp,6144,-0.048828125,2048,0.048828125,2048,0.0,2048,-0.1953125
+creative action-minus-listen,ShieldField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,ShieldField,action_vocabulary,pp,6144,-0.048828125,2048,0.244140625,2048,-0.29296875,2048,-0.09765625
+creative action-minus-listen,ShieldField,context_anchor,pp,6144,0.2766927083333333,2048,0.341796875,2048,0.5859375,2048,-0.09765625
+creative action-minus-listen,ShieldField,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,ShieldField,question,pp,6144,1.3671875,2048,-0.439453125,2048,1.416015625,2048,3.125
+context-by-intent,ShieldField,suggestion_marker,pp,6144,-9.47265625,2048,-8.69140625,2048,-9.033203125,2048,-10.693359375
+context-by-intent,ShieldField,listening_marker,pp,6144,-0.06510416666666667,2048,0.0,2048,-0.244140625,2048,0.048828125
+context-by-intent,ShieldField,words,words,6144,-0.70849609375,2048,-0.72119140625,2048,-0.80126953125,2048,-0.60302734375
+context-by-intent,ShieldField,emotion_word,pp,6144,6.070963541666667,2048,7.177734375,2048,6.34765625,2048,4.6875
+context-by-intent,ShieldField,invitation,pp,6144,-0.9928385416666666,2048,1.85546875,2048,0.048828125,2048,-4.8828125
+context-by-intent,ShieldField,uncertainty,pp,6144,-4.736328125,2048,-2.734375,2048,-5.029296875,2048,-6.4453125
+context-by-intent,ShieldField,body_word,pp,6144,-0.048828125,2048,0.048828125,2048,0.0,2048,-0.1953125
+context-by-intent,ShieldField,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,ShieldField,action_vocabulary,pp,6144,-1.3346354166666667,2048,-2.197265625,2048,-1.611328125,2048,-0.1953125
+context-by-intent,ShieldField,context_anchor,pp,6144,0.244140625,2048,0.244140625,2048,0.5859375,2048,-0.09765625
+context-by-intent,ShieldField,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,RecursiveDrive,question,pp,6144,6.901041666666667,2048,8.203125,2048,6.884765625,2048,5.615234375
+deadline action-minus-listen,RecursiveDrive,suggestion_marker,pp,6144,-1.2532552083333333,2048,-1.953125,2048,-0.78125,2048,-1.025390625
+deadline action-minus-listen,RecursiveDrive,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,RecursiveDrive,words,words,6144,0.09602864583333333,2048,0.18115234375,2048,0.12255859375,2048,-0.015625
+deadline action-minus-listen,RecursiveDrive,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,RecursiveDrive,invitation,pp,6144,-8.854166666666666,2048,-10.888671875,2048,-9.375,2048,-6.298828125
+deadline action-minus-listen,RecursiveDrive,uncertainty,pp,6144,0.8463541666666666,2048,-0.390625,2048,1.025390625,2048,1.904296875
+deadline action-minus-listen,RecursiveDrive,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,RecursiveDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,RecursiveDrive,action_vocabulary,pp,6144,2.880859375,2048,4.39453125,2048,1.611328125,2048,2.63671875
+deadline action-minus-listen,RecursiveDrive,context_anchor,pp,6144,0.032552083333333336,2048,0.09765625,2048,0.0,2048,0.0
+deadline action-minus-listen,RecursiveDrive,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,RecursiveDrive,question,pp,6144,-0.5208333333333334,2048,-1.025390625,2048,-0.78125,2048,0.244140625
+creative action-minus-listen,RecursiveDrive,suggestion_marker,pp,6144,17.203776041666668,2048,16.6015625,2048,18.701171875,2048,16.30859375
+creative action-minus-listen,RecursiveDrive,listening_marker,pp,6144,0.016276041666666668,2048,-0.048828125,2048,0.048828125,2048,0.048828125
+creative action-minus-listen,RecursiveDrive,words,words,6144,0.3956705729166667,2048,0.45703125,2048,0.517578125,2048,0.21240234375
+creative action-minus-listen,RecursiveDrive,emotion_word,pp,6144,-10.725911458333334,2048,-11.474609375,2048,-10.05859375,2048,-10.64453125
+creative action-minus-listen,RecursiveDrive,invitation,pp,6144,-1.904296875,2048,-2.978515625,2048,-0.634765625,2048,-2.099609375
+creative action-minus-listen,RecursiveDrive,uncertainty,pp,6144,-2.001953125,2048,-2.1484375,2048,-2.1484375,2048,-1.708984375
+creative action-minus-listen,RecursiveDrive,body_word,pp,6144,0.11393229166666667,2048,-0.048828125,2048,-0.09765625,2048,0.48828125
+creative action-minus-listen,RecursiveDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,RecursiveDrive,action_vocabulary,pp,6144,0.11393229166666667,2048,0.341796875,2048,0.390625,2048,-0.390625
+creative action-minus-listen,RecursiveDrive,context_anchor,pp,6144,0.341796875,2048,0.634765625,2048,0.48828125,2048,-0.09765625
+creative action-minus-listen,RecursiveDrive,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,RecursiveDrive,question,pp,6144,-7.421875,2048,-9.228515625,2048,-7.666015625,2048,-5.37109375
+context-by-intent,RecursiveDrive,suggestion_marker,pp,6144,18.45703125,2048,18.5546875,2048,19.482421875,2048,17.333984375
+context-by-intent,RecursiveDrive,listening_marker,pp,6144,0.032552083333333336,2048,0.0,2048,0.048828125,2048,0.048828125
+context-by-intent,RecursiveDrive,words,words,6144,0.2996419270833333,2048,0.27587890625,2048,0.39501953125,2048,0.22802734375
+context-by-intent,RecursiveDrive,emotion_word,pp,6144,-10.725911458333334,2048,-11.474609375,2048,-10.05859375,2048,-10.64453125
+context-by-intent,RecursiveDrive,invitation,pp,6144,6.949869791666667,2048,7.91015625,2048,8.740234375,2048,4.19921875
+context-by-intent,RecursiveDrive,uncertainty,pp,6144,-2.8483072916666665,2048,-1.7578125,2048,-3.173828125,2048,-3.61328125
+context-by-intent,RecursiveDrive,body_word,pp,6144,0.11393229166666667,2048,-0.048828125,2048,-0.09765625,2048,0.48828125
+context-by-intent,RecursiveDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,RecursiveDrive,action_vocabulary,pp,6144,-2.7669270833333335,2048,-4.052734375,2048,-1.220703125,2048,-3.02734375
+context-by-intent,RecursiveDrive,context_anchor,pp,6144,0.3092447916666667,2048,0.537109375,2048,0.48828125,2048,-0.09765625
+context-by-intent,RecursiveDrive,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,CollapseDrive,question,pp,6144,10.188802083333334,2048,8.984375,2048,11.181640625,2048,10.400390625
+deadline action-minus-listen,CollapseDrive,suggestion_marker,pp,6144,3.5970052083333335,2048,3.125,2048,4.296875,2048,3.369140625
+deadline action-minus-listen,CollapseDrive,listening_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+deadline action-minus-listen,CollapseDrive,words,words,6144,0.0068359375,2048,0.07568359375,2048,0.00927734375,2048,-0.064453125
+deadline action-minus-listen,CollapseDrive,emotion_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,CollapseDrive,invitation,pp,6144,-0.8138020833333334,2048,-0.927734375,2048,-0.09765625,2048,-1.416015625
+deadline action-minus-listen,CollapseDrive,uncertainty,pp,6144,-2.8645833333333335,2048,-3.02734375,2048,-3.369140625,2048,-2.197265625
+deadline action-minus-listen,CollapseDrive,body_word,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,CollapseDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,CollapseDrive,action_vocabulary,pp,6144,-0.9928385416666666,2048,-1.3671875,2048,-1.220703125,2048,-0.390625
+deadline action-minus-listen,CollapseDrive,context_anchor,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+deadline action-minus-listen,CollapseDrive,negated_advice_marker,pp,6144,-0.016276041666666668,2048,-0.048828125,2048,0.0,2048,0.0
+creative action-minus-listen,CollapseDrive,question,pp,6144,-5.17578125,2048,-5.224609375,2048,-5.46875,2048,-4.833984375
+creative action-minus-listen,CollapseDrive,suggestion_marker,pp,6144,5.647786458333333,2048,4.19921875,2048,4.833984375,2048,7.91015625
+creative action-minus-listen,CollapseDrive,listening_marker,pp,6144,-0.048828125,2048,0.048828125,2048,-0.146484375,2048,-0.048828125
+creative action-minus-listen,CollapseDrive,words,words,6144,0.6834309895833334,2048,0.560546875,2048,0.705078125,2048,0.78466796875
+creative action-minus-listen,CollapseDrive,emotion_word,pp,6144,-4.150390625,2048,-3.662109375,2048,-3.125,2048,-5.6640625
+creative action-minus-listen,CollapseDrive,invitation,pp,6144,12.548828125,2048,12.939453125,2048,12.451171875,2048,12.255859375
+creative action-minus-listen,CollapseDrive,uncertainty,pp,6144,-1.220703125,2048,-0.9765625,2048,-1.26953125,2048,-1.416015625
+creative action-minus-listen,CollapseDrive,body_word,pp,6144,0.244140625,2048,0.244140625,2048,0.09765625,2048,0.390625
+creative action-minus-listen,CollapseDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+creative action-minus-listen,CollapseDrive,action_vocabulary,pp,6144,0.8626302083333334,2048,0.146484375,2048,1.07421875,2048,1.3671875
+creative action-minus-listen,CollapseDrive,context_anchor,pp,6144,0.11393229166666667,2048,0.244140625,2048,0.0,2048,0.09765625
+creative action-minus-listen,CollapseDrive,negated_advice_marker,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,CollapseDrive,question,pp,6144,-15.364583333333334,2048,-14.208984375,2048,-16.650390625,2048,-15.234375
+context-by-intent,CollapseDrive,suggestion_marker,pp,6144,2.05078125,2048,1.07421875,2048,0.537109375,2048,4.541015625
+context-by-intent,CollapseDrive,listening_marker,pp,6144,-0.032552083333333336,2048,0.09765625,2048,-0.146484375,2048,-0.048828125
+context-by-intent,CollapseDrive,words,words,6144,0.6765950520833334,2048,0.48486328125,2048,0.69580078125,2048,0.84912109375
+context-by-intent,CollapseDrive,emotion_word,pp,6144,-4.150390625,2048,-3.662109375,2048,-3.125,2048,-5.6640625
+context-by-intent,CollapseDrive,invitation,pp,6144,13.362630208333334,2048,13.8671875,2048,12.548828125,2048,13.671875
+context-by-intent,CollapseDrive,uncertainty,pp,6144,1.6438802083333333,2048,2.05078125,2048,2.099609375,2048,0.78125
+context-by-intent,CollapseDrive,body_word,pp,6144,0.244140625,2048,0.244140625,2048,0.09765625,2048,0.390625
+context-by-intent,CollapseDrive,direct_attribution,pp,6144,0.0,2048,0.0,2048,0.0,2048,0.0
+context-by-intent,CollapseDrive,action_vocabulary,pp,6144,1.85546875,2048,1.513671875,2048,2.294921875,2048,1.7578125
+context-by-intent,CollapseDrive,context_anchor,pp,6144,0.11393229166666667,2048,0.244140625,2048,0.0,2048,0.09765625
+context-by-intent,CollapseDrive,negated_advice_marker,pp,6144,0.016276041666666668,2048,0.048828125,2048,0.0,2048,0.0

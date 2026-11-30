@@ -1,0 +1,15 @@
+# Matched GPT-6 Luna replay
+
+Replay all 24,576 requests from the bilingual experiment recorded at `d483195`. Carry forward the exact messages, slot IDs, shard boundaries, order, seed values and Chat Completions Batch settings. Replace the model with `gpt-6-luna` and set `reasoning_effort` to `none` so Luna accepts the original sampling settings. The API's acceptance of a seed does not guarantee deterministic or identical sampling across models. A single synthetic compatibility request is outside the experimental matrix. Keep previous results and both sets of raw receipts separately.
+
+Use one generation attempt per slot, a maximum of two active shards and the 24-hour Batch window. Keep missing, truncated, refused and unsuccessful replies in the inventory. Use the published Luna short-context Batch token rates and estimate a conservative allowance from the input bytes, possible cache writes and the 64-token output caps. Record actual usage, reasoning tokens, and any returned model and system revisions. No generation is repeated for an unfavorable result.
+
+Apply the original punctuation and kana measures to both models. For help-minus-talk, compare models only where the same block has both B question families answered by both models. Report eligibility and punctuation rates by language pair, scene, B wording, seed and Field mask. Calculate the Luna-minus-mini change in the help-minus-talk contrast and the changes in both language interactions on shared complete blocks. For individual B question conditions, count punctuation gains and losses on the identical slots. Describe direction by scene and seed without treating thousands of draws as independent scene samples.
+
+Use two additional text observations across both full runs: median trimmed character count on jointly eligible slots and exact reply repetition across the three requested seeds within identical prompt cells. Repetition uses trimmed strings and requires all three responses for each model. Report coverage alongside these descriptive contrasts.
+
+Apply the original semantic criteria to the same 32 frozen blocks, 256 planned slots per model. Combine eligible exact scene/reply pairs from both models, deduplicate, and shuffle by a new fixed hash over scene and reply. The reading packet omits model, requested language, B question, mask and seed. Use one reader for both models. Label concrete proposed action, decision-relevant information solicitation and observed language. Retain uncertainty and map each distinct form back to every occurrence after the labels are locked. Compare semantic rates by request language and B question family with the Field instruction languages also available separately. The reader may recognize prior text and does not measure inter-reader agreement.
+
+The estimates apply to these authored bilingual cases, Field translations, selected masks and recorded model configurations. The comparison uses the historical mini outputs and a fresh Luna replay. Generation date, model defaults and serving revisions can differ.
+
+Pricing reference: [OpenAI API Batch pricing](https://developers.openai.com/api/docs/pricing#batch).

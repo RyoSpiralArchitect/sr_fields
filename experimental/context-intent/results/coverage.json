@@ -1,0 +1,168 @@
+{
+  "101": {
+    "backends": {
+      "fp_1ce43dcb38": 479,
+      "fp_2738b29278": 1268,
+      "fp_2c9e3722b1": 902,
+      "fp_3e00b34037": 2460,
+      "fp_432f2fc977": 322,
+      "fp_4a72e7a06e": 704,
+      "fp_4ffa17cc03": 464,
+      "fp_57f7a0b570": 1605,
+      "fp_57fae150d5": 219,
+      "fp_5f1ce66031": 421,
+      "fp_6cab07b253": 436,
+      "fp_9767fc3474": 158,
+      "fp_9cc454b4f5": 268,
+      "fp_a314f82fe4": 49,
+      "fp_b2b56aff14": 376,
+      "fp_b64959fd61": 237,
+      "fp_c097a7511f": 1299,
+      "fp_cf0e6a13b9": 731,
+      "fp_d32223a5a0": 1688,
+      "fp_d795161d7f": 217,
+      "fp_e51c610930": 25,
+      "fp_f9f464a132": 1905,
+      "fp_fe27a5817c": 151
+    },
+    "files_sha256": {
+      "output.jsonl": "88dc3b6f22fe8fb7d6c7d8caab0391b2c5e15de787bcf9549c6e3f146256d9bc"
+    },
+    "listed_cost_usd": 2.7891703999999997,
+    "provider_counts": {
+      "completed": 16384,
+      "failed": 0,
+      "total": 16384
+    },
+    "requests_sha256": "31819896785fd1b41379b4575cf4e4eaa34b87046ace321019988813b54720db",
+    "status": "completed",
+    "statuses": {
+      "completed": 16384
+    },
+    "times_unix": {
+      "completed_at": 1794257152,
+      "created_at": 1794256027,
+      "expired_at": null,
+      "failed_at": null,
+      "finalizing_at": 1794256785,
+      "in_progress_at": 1794256095
+    },
+    "usage": {
+      "cached_input": 0,
+      "input": 12877788,
+      "output": 267016,
+      "reported_slots": 16384
+    }
+  },
+  "202": {
+    "backends": {
+      "fp_1ce43dcb38": 434,
+      "fp_2738b29278": 1314,
+      "fp_2c9e3722b1": 980,
+      "fp_3e00b34037": 2341,
+      "fp_432f2fc977": 292,
+      "fp_4a72e7a06e": 679,
+      "fp_4ffa17cc03": 412,
+      "fp_57f7a0b570": 1424,
+      "fp_57fae150d5": 234,
+      "fp_5f1ce66031": 417,
+      "fp_6cab07b253": 448,
+      "fp_9767fc3474": 173,
+      "fp_9cc454b4f5": 240,
+      "fp_a314f82fe4": 45,
+      "fp_b2b56aff14": 333,
+      "fp_b64959fd61": 663,
+      "fp_c097a7511f": 1259,
+      "fp_cf0e6a13b9": 788,
+      "fp_d32223a5a0": 1612,
+      "fp_d795161d7f": 249,
+      "fp_e51c610930": 17,
+      "fp_f9f464a132": 1860,
+      "fp_fe27a5817c": 170
+    },
+    "files_sha256": {
+      "output.jsonl": "6bc2a2b499d0075a508df849e7b3f16d6c55af881571e3c08c4011ded3dd30af"
+    },
+    "listed_cost_usd": 2.7889408,
+    "provider_counts": {
+      "completed": 16384,
+      "failed": 0,
+      "total": 16384
+    },
+    "requests_sha256": "acabb00e06ea19b104722ff6dc233649a89cc23886d5931a881b173e99acb5ed",
+    "status": "completed",
+    "statuses": {
+      "completed": 16384
+    },
+    "times_unix": {
+      "completed_at": 1794258941,
+      "created_at": 1794257164,
+      "expired_at": null,
+      "failed_at": null,
+      "finalizing_at": 1794258298,
+      "in_progress_at": 1794257229
+    },
+    "usage": {
+      "cached_input": 0,
+      "input": 12877788,
+      "output": 266729,
+      "reported_slots": 16384
+    }
+  },
+  "303": {
+    "backends": {
+      "fp_1ce43dcb38": 454,
+      "fp_2738b29278": 1137,
+      "fp_2c9e3722b1": 946,
+      "fp_3e00b34037": 2174,
+      "fp_432f2fc977": 352,
+      "fp_438e5bbc62": 335,
+      "fp_4a72e7a06e": 694,
+      "fp_4ffa17cc03": 485,
+      "fp_57f7a0b570": 1350,
+      "fp_57fae150d5": 264,
+      "fp_5f1ce66031": 404,
+      "fp_6cab07b253": 433,
+      "fp_9767fc3474": 155,
+      "fp_9cc454b4f5": 270,
+      "fp_a314f82fe4": 51,
+      "fp_b2b56aff14": 329,
+      "fp_b64959fd61": 659,
+      "fp_c097a7511f": 1210,
+      "fp_cf0e6a13b9": 749,
+      "fp_d32223a5a0": 1622,
+      "fp_d795161d7f": 263,
+      "fp_e51c610930": 30,
+      "fp_f9f464a132": 1845,
+      "fp_fe27a5817c": 173
+    },
+    "files_sha256": {
+      "output.jsonl": "f46c237aa1c5d6a147aca4b3b902559348e89cff8f5e5dc4d672ca9f89857e42"
+    },
+    "listed_cost_usd": 2.789024,
+    "provider_counts": {
+      "completed": 16384,
+      "failed": 0,
+      "total": 16384
+    },
+    "requests_sha256": "9a8d8fe67bcb31b94232a1e1dd095198bc63cf0af9669fcef049bb1f2fbfeeaf",
+    "status": "completed",
+    "statuses": {
+      "completed": 16384
+    },
+    "times_unix": {
+      "completed_at": 1794260046,
+      "created_at": 1794258967,
+      "expired_at": null,
+      "failed_at": null,
+      "finalizing_at": 1794259652,
+      "in_progress_at": 1794258974
+    },
+    "usage": {
+      "cached_input": 0,
+      "input": 12877788,
+      "output": 266833,
+      "reported_slots": 16384
+    }
+  }
+}

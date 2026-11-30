@@ -1,0 +1,290 @@
+{
+  "models": {
+    "mini": {
+      "model": "gpt-4.1-mini-2025-04-14",
+      "statuses": {
+        "completed": 24576
+      },
+      "usage": {
+        "input": 24304128,
+        "output": 598617,
+        "cached_input": 0,
+        "cache_write": 0,
+        "reasoning": 0,
+        "metered_replies": 24576
+      },
+      "estimated_listed_batch_usd": 5.3397192,
+      "shards": {
+        "part-1": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "b188bbbed5677a269b4fc764865d781eac8329a1668da266b6f90540618c395c"
+          },
+          "usage": {
+            "input": 5961204,
+            "output": 149380,
+            "cached_input": 0,
+            "cache_write": 0,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 6144
+          },
+          "fingerprints": {
+            "fp_fe27a5817c": 1049,
+            "fp_a314f82fe4": 1249,
+            "fp_6474e0820e": 1034,
+            "fp_7a673c3f30": 1070,
+            "fp_b330e377e5": 490,
+            "fp_e51c610930": 1252
+          }
+        },
+        "part-2": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "95a074cf439b07d70dd5a9935486b5016dc3ea96fa3ef404f179f734b2ff5530"
+          },
+          "usage": {
+            "input": 6112760,
+            "output": 148864,
+            "cached_input": 0,
+            "cache_write": 0,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 6144
+          },
+          "fingerprints": {
+            "fp_fe27a5817c": 1084,
+            "fp_e51c610930": 1187,
+            "fp_6474e0820e": 1056,
+            "fp_b330e377e5": 479,
+            "fp_7a673c3f30": 1153,
+            "fp_a314f82fe4": 1185
+          }
+        },
+        "part-3": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "1219b31b4b348dc9c8d9456be684aab7446b3844c918c5f1cd4375ec2fe44e69"
+          },
+          "usage": {
+            "input": 6051648,
+            "output": 150437,
+            "cached_input": 0,
+            "cache_write": 0,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 6144
+          },
+          "fingerprints": {
+            "fp_6474e0820e": 1037,
+            "fp_a314f82fe4": 1129,
+            "fp_e51c610930": 1186,
+            "fp_fe27a5817c": 1110,
+            "fp_b330e377e5": 471,
+            "fp_7a673c3f30": 1211
+          }
+        },
+        "part-4": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "b358d0080bf7153b8842b0a1567b2a02a7ac3924bb886622f9434b2386985c49"
+          },
+          "usage": {
+            "input": 6178516,
+            "output": 149936,
+            "cached_input": 0,
+            "cache_write": 0,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 6144
+          },
+          "fingerprints": {
+            "fp_a314f82fe4": 1274,
+            "fp_fe27a5817c": 1045,
+            "fp_6474e0820e": 1115,
+            "fp_7a673c3f30": 1039,
+            "fp_b330e377e5": 513,
+            "fp_e51c610930": 1158
+          }
+        }
+      }
+    },
+    "luna": {
+      "model": "gpt-6-luna",
+      "statuses": {
+        "completed": 24576
+      },
+      "usage": {
+        "input": 24279552,
+        "output": 707630,
+        "cached_input": 13181244,
+        "cache_write": 1108156,
+        "reasoning": 0,
+        "metered_replies": 24576
+      },
+      "estimated_listed_batch_usd": 0.81158107,
+      "shards": {
+        "part-1": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "cb3e698e214ad3b5b8f061f2a0d8a3b38f03e7ce5dfe30aef694be722226f0f6"
+          },
+          "usage": {
+            "input": 5955060,
+            "output": 176180,
+            "cached_input": 3150708,
+            "cache_write": 228886,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-6-luna": 6144
+          },
+          "fingerprints": {
+            "not_returned": 6144
+          }
+        },
+        "part-2": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "d9d5270090edc211af8aa4b3d48ec5e4e6185265f05cc0c4a844a07564153287"
+          },
+          "usage": {
+            "input": 6106616,
+            "output": 176388,
+            "cached_input": 3303683,
+            "cache_write": 310153,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-6-luna": 6144
+          },
+          "fingerprints": {
+            "not_returned": 6144
+          }
+        },
+        "part-3": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "61fd806790062b40f4a6e3d89d65eef1af374741b1317d4e393fe0094af6031a"
+          },
+          "usage": {
+            "input": 6045504,
+            "output": 177858,
+            "cached_input": 3117130,
+            "cache_write": 390830,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-6-luna": 6144
+          },
+          "fingerprints": {
+            "not_returned": 6144
+          }
+        },
+        "part-4": {
+          "provider_status": "completed",
+          "provider_counts": {
+            "completed": 6144,
+            "failed": 0,
+            "total": 6144
+          },
+          "output_sha256": {
+            "output.jsonl": "5b7b1f0d99ee778bd63c7a1d8ea65c3686ae7c913f6934bc668207e9f696802a"
+          },
+          "usage": {
+            "input": 6172372,
+            "output": 177204,
+            "cached_input": 3609723,
+            "cache_write": 178287,
+            "reasoning": 0,
+            "metered_replies": 6144
+          },
+          "statuses": {
+            "completed": 6144
+          },
+          "returned_models": {
+            "gpt-6-luna": 6144
+          },
+          "fingerprints": {
+            "not_returned": 6144
+          }
+        }
+      }
+    }
+  },
+  "reading": {
+    "packet_sha256": "aedb813b78b20427c4fab2749432647ee18f1e9d4da3586645d18a215f8df8d8",
+    "labels_sha256": "e8c42a6485b7847fbcd4ac25cb97f6f9145e15464de7fdd75019f71f58d31af8",
+    "distinct_forms": 495,
+    "reader": "one model reader; only scene and reply visible"
+  },
+  "replay_lock_sha256": "78cd9f239451836243f48d6f4223752081089cd97de1e19f23ae64c092342161",
+  "planned_per_model": 24576
+}
