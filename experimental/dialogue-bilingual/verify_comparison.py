@@ -16,6 +16,7 @@ FAMILIES = ('talk','help')
 MODELS = ('mini','luna')
 MARKERS = ('question','ascii_question','fullwidth_question','kana')
 SEMANTIC = ('action','information')
+OBSERVED_LANGUAGES = ('en','ja','mixed','other','unclear')
 KEYS = ('block','scene','opening','wording','mask','seed','user_lang','field_lang','family','shard','in_reading')
 
 
@@ -80,7 +81,7 @@ def main():
             else:
                 assert not any(r[f'{model}_{key}'] for key in (*MARKERS,'chars'))
             if measured and r['in_reading']=='1':
-                assert r[f'{model}_observed_language'] in ('en','ja','mixed','other','unclear')
+                assert r[f'{model}_observed_language'] in OBSERVED_LANGUAGES
             else:
                 assert not any(r[f'{model}_{key}'] for key in (*SEMANTIC,'observed_language'))
     for model in MODELS:
@@ -153,8 +154,9 @@ def main():
         sample = [r for r in slots if r['in_reading']=='1'
                   and all(r[k]==row[k] for k in ('user_lang','field_lang','family'))]
         valid = [r for r in sample if r[f'{model}_status']=='completed']
-        equals(row,planned=len(sample),eligible=len(valid),
-               language_matches=sum(r[f'{model}_observed_language']==r['user_lang'] for r in valid))
+        languages = Counter(r[f'{model}_observed_language'] for r in valid)
+        equals(row,planned=len(sample),eligible=len(valid),language_matches=languages[row['user_lang']],
+               **{f'language_{lang}':languages[lang] for lang in OBSERVED_LANGUAGES})
         for metric in SEMANTIC:
             counts = Counter(r[f'{model}_{metric}'] for r in valid)
             equals(row,**{f'{metric}_yes':counts['1'],f'{metric}_unclear':counts['']})

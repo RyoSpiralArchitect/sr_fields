@@ -1,8 +1,10 @@
 """Submit frozen bilingual shards and retain one private receipt per write attempt."""
 import argparse
+from contextlib import closing
 import json
 import os
 from pathlib import Path
+import sqlite3
 import subprocess
 import sys
 import time
@@ -12,6 +14,8 @@ RUN = HERE.parents[1]/'.runs'/HERE.name
 sys.path.insert(0,str(HERE.parent/'english-powerset'))
 import batch
 import design
+
+ACTIVE_SHARDS = 2
 
 
 def get(path, **kwargs):
@@ -74,6 +78,30 @@ def upload(run, manifest, experiment):
     print(f'{run.name}: remote input bytes verified',flush=True)
 
 
+def record_creation(run, state):
+    batch.resource_id(state['id'])
+    design.write_once(run/'batch.json',state)
+    print(f'{run.name}: generation batch accepted',flush=True)
+
+
+def reconcile_creation(run):
+    job = design.read(run/'create-attempt.json')
+    matches = []
+    path = 'batches?limit=100'
+    while path:
+        inventory = json.loads(get(path))
+        records = inventory['data']
+        matches.extend(r for r in records if r.get('metadata')==job['metadata']
+                       and r['input_file_id']==job['input_file_id'])
+        path = 'batches?limit=100&after='+batch.resource_id(records[-1]['id']) if inventory.get('has_more') else ''
+    if len(matches)>1:
+        raise RuntimeError(f'{run.name}: multiple batches match the same creation attempt')
+    if not matches:
+        return False
+    record_creation(run,matches[0])
+    return True
+
+
 def create(run, manifest, experiment):
     name = run.name
     data = (run/'requests.jsonl').read_bytes()
@@ -89,18 +117,12 @@ def create(run, manifest, experiment):
                                                'design_sha256':manifest['input_sha256']}}
     marker = run/'create-attempt.json'
     if marker.exists():
-        inventory = json.loads(get('batches?limit=100'))
-        matches = [r for r in inventory['data'] if r.get('metadata')==job['metadata']
-                   and r['input_file_id']==job['input_file_id']]
-        if len(matches)!=1:
+        if not reconcile_creation(run):
             raise RuntimeError(f'{name}: unresolved generation attempt; retain its marker')
-        state = matches[0]
-    else:
-        design.write_once(marker,job)
-        state = json.loads(batch.api('POST','batches',design.packed(job)))
-    batch.resource_id(state['id'])
-    design.write_once(run/'batch.json',state)
-    print(f'{name}: generation batch accepted',flush=True)
+        return
+    design.write_once(marker,job)
+    state = json.loads(batch.api('POST','batches',design.packed(job)))
+    record_creation(run,state)
 
 
 def status(run):
@@ -112,6 +134,16 @@ def status(run):
 
 
 def run_shards(root, shards, experiment, action):
+    # The transaction owns the scheduler for this run and releases on process exit.
+    with closing(sqlite3.connect(root/'scheduler.sqlite3',timeout=0)) as lock:
+        try:
+            lock.execute('BEGIN EXCLUSIVE')
+        except sqlite3.OperationalError as exc:
+            raise RuntimeError('Could not reserve the scheduler for this run') from exc
+        poll_shards(root,shards,experiment,action)
+
+
+def poll_shards(root, shards, experiment, action):
     seen = {}
     excluded = set()
     while True:
@@ -122,7 +154,19 @@ def run_shards(root, shards, experiment, action):
             if (run/'collection.json').exists():
                 continue
             if not (run/'batch.json').exists():
-                continue
+                if not (run/'create-attempt.json').exists():
+                    continue
+                try:
+                    recovered = reconcile_creation(run)
+                except OSError:
+                    recovered = False
+                if not recovered:
+                    active += 1
+                    info = {'shard':name,'status':'creation-unresolved'}
+                    if seen.get(name)!=info:
+                        print(json.dumps(info),flush=True)
+                        seen[name] = info
+                    continue
             try:
                 state = status(run)
             except OSError as exc:
@@ -147,13 +191,13 @@ def run_shards(root, shards, experiment, action):
                 active += 1
         if action=='start':
             for name in shards:
-                if active==2:
+                if active>=ACTIVE_SHARDS:
                     break
                 run = root/name
-                if (run/'batch.json').exists():
+                if (run/'batch.json').exists() or (run/'create-attempt.json').exists():
                     continue
                 if name in excluded:
-                    if not (run/'upload.json').exists() or (run/'create-attempt.json').exists():
+                    if not (run/'upload.json').exists():
                         continue
                     # A separate read reconciliation or file transfer can resolve this shard.
                     excluded.remove(name)
@@ -162,6 +206,7 @@ def run_shards(root, shards, experiment, action):
                 except (OSError,RuntimeError) as exc:
                     print(f'{name}: {exc}',file=sys.stderr,flush=True)
                     excluded.add(name)
+                    active += int((run/'create-attempt.json').exists())
                 else:
                     active += 1
         if not active and not waiting_output:

@@ -10,7 +10,7 @@ Bの途中の問いを「何を話したい？」系から「何を手伝って�
 
 次の[英語の実験](../english-powerset/observations.ja.md)では、12の公開Field方針の全4,096構成を、共通指示のみの条件を含めて3 seedで試した。[追加の2入力](../english-emotion-pair/observations.ja.md)では、Aが述べた感情を変えた。[場面と手助けの希望を交差させた実験](../context-intent/observations.ja.md)では、傾聴を求める2入力と具体策を求める2入力で49,152件がすべて有効だった。傾聴の2入力では疑問符は0件。具体策を求める2入力では、他の構成をそろえてGentleFieldを加えると、疑問符率はそれぞれ27.70、11.88ポイント上がった。
 
-[24場面への拡張](../text-diversity/observations.ja.md)では、傾聴希望から具体策希望に替えたときの差が場面によって大きく動いた。[ギター練習と締切の4,608件](../dialogue-wording/observations.ja.md)では、両場面の差がAの言い回しとBの途中の一言で変わった。そこでAの最後を「具体策を一つ提案してほしい」に固定し、ペアの中でBの問いだけを替えた。[新しい12 seedの再現](../dialogue-action-replication/observations.ja.md)では、「手伝ってほしい？」系で疑問符率がギター41.67ポイント、締切21.53ポイント下がった。固定の読解サンプル288件ではすべて具体策があり、判断材料の聞き返しは0件。[新しい6場面を1 seedで確認した実験](../dialogue-action-scenes/direct-check.ja.md)では4場面で疑問符が減り、2場面は同率だった。バス路線図の場面では、疑問符なしで現在地と行き先を尋ねる返答があった。
+[24場面への拡張](../text-diversity/observations.ja.md)のうち、傾聴希望と具体策希望を比べた8場面では、疑問符率の差が場面によって大きく動いた。[ギター練習と締切の4,608件](../dialogue-wording/observations.ja.md)では、両場面の差がAの言い回しとBの途中の一言で変わった。そこでAの最後を「具体策を一つ提案してほしい」に固定し、ペアの中でBの問いだけを替えた。[新しい12 seedの再現](../dialogue-action-replication/observations.ja.md)では、「手伝ってほしい？」系で疑問符率がギター41.67ポイント、締切21.53ポイント下がった。固定の読解サンプル288件ではすべて具体策があり、判断材料の聞き返しは0件。[新しい6場面を1 seedで確認した実験](../dialogue-action-scenes/direct-check.ja.md)では4場面で疑問符が減り、2場面は同率だった。バス路線図の場面では、疑問符なしで現在地と行き先を尋ねる返答があった。
 
 ## 英日で同じ枠を2モデルで試す
 
@@ -45,11 +45,11 @@ Bの最終返答に `?` または `？` があれば数えた。各行は、両�
 
 公開するのは固定した入力設計、枠ごとの測定値、使用量の集計と少数の例。英日実験の全返答、APIの応答記録と読解票は手元の記録に保存している。別の[場面と手助けの希望の閲覧用データ](../context-intent/README.md)は、公開用に書いた4入力の返答を収録している。
 
-公開された英日の集計表は、APIを呼ばずに検証できる。
+以下のコマンドは、公開されている枠ごとの測定値から、対応組の差、言語による差の変化、読解ラベルの件数を再計算する。
 
 ```sh
 python3 -I -S experimental/dialogue-bilingual/verify.py
 python3 -I -S experimental/dialogue-bilingual/verify_comparison.py
 ```
 
-[4視点の分析コード](compare_perspectives.py)は、手元の実行記録と固定した読解票を使う。[比較の詳細](model-comparison.ja.md) · [対応枠と使用量](results/model-comparison/coverage.json)
+[4視点の分析](compare_perspectives.py)のうち、本文の完全一致や末尾だけが違う件数を再計算するには、手元の返答原文と固定した読解票を使う。[比較の詳細](model-comparison.ja.md) · [対応枠と使用量](results/model-comparison/coverage.json)

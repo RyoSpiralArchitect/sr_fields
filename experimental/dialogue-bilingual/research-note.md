@@ -10,7 +10,7 @@ The Observatory began with a short Japanese dialogue about a moment that stayed 
 
 The first [English sweep](../english-powerset/observations.md) used all 4,096 subsets of twelve public Field policies, including the common-instructions baseline, at three requested seeds. Two [follow-up prompts](../english-emotion-pair/observations.md) varied the feeling A had stated. The [context and requested-help study](../context-intent/observations.md) crossed a project deadline and a story opening with requests to listen or offer a next step. All 49,152 replies were eligible. The two listening prompts elicited zero question marks. For the action prompts, adding GentleField raised the question-mark rate by 27.70 points at the deadline and 11.88 at the story opening, in otherwise matched configurations.
 
-Across [24 authored scenes](../text-diversity/observations.ja.md), the shift from listening to asking for an action produced changes of different sizes. In a [4,608-reply study of guitar practice and a deadline](../dialogue-wording/observations.ja.md), the gap between the scenes depended on A’s wording and B’s intervening line. We then held A’s final request for a concrete step fixed and swapped only B’s talk/help question within each pair. On [twelve fresh seeds](../dialogue-action-replication/observations.ja.md), the help question reduced question marks by 41.67 points for guitar and 21.53 points for the deadline. In the fixed reading sample, all 288 replies proposed an action and zero asked A for decision-relevant information. A separate [one-seed check across six additional scenes](../dialogue-action-scenes/direct-check.ja.md) found decreases in four scenes and no change in two. In the bus-map scene, some replies asked for the starting location and destination without a question mark.
+In the eight listening-versus-action scenes of a [24-scene extension](../text-diversity/observations.ja.md), the change in question-mark rate varied by scene. In a [4,608-reply study of guitar practice and a deadline](../dialogue-wording/observations.ja.md), the gap between the scenes depended on A’s wording and B’s intervening line. We then held A’s final request for a concrete step fixed and swapped only B’s talk/help question within each pair. On [twelve fresh seeds](../dialogue-action-replication/observations.ja.md), the help question reduced question marks by 41.67 points for guitar and 21.53 points for the deadline. In the fixed reading sample, all 288 replies proposed an action and zero asked A for decision-relevant information. A separate [one-seed check across six additional scenes](../dialogue-action-scenes/direct-check.ja.md) found decreases in four scenes and no change in two. In the bus-map scene, some replies asked for the starting location and destination without a question mark.
 
 ## The matched bilingual replay
 
@@ -45,11 +45,11 @@ The results describe these authored scenes, localized prompt texts, sampled Fiel
 
 The public record includes the frozen input design, per-slot features, aggregate usage, and selected illustrations. Full bilingual replies, provider envelopes, and private reading packets are kept in the local archive. The separate [context and help reader](../context-intent/README.md) projects replies only for its four public synthetic prompts.
 
-From a checkout, the following verify the published bilingual tables without sending API requests:
+From a checkout, these commands recalculate matched contrasts, language interactions, and reading-label counts from the public slot tables.
 
 ```sh
 python3 -I -S experimental/dialogue-bilingual/verify.py
 python3 -I -S experimental/dialogue-bilingual/verify_comparison.py
 ```
 
-The [four-view analysis](compare_perspectives.py) uses the original local receipts and locked reading. [Detailed comparison in Japanese](model-comparison.ja.md) · [Paired coverage and usage](results/model-comparison/coverage.json)
+Recomputing the exact-text repetition and punctuation-only changes in the [four-view analysis](compare_perspectives.py) uses the original local replies and the locked reading. [Detailed comparison in Japanese](model-comparison.ja.md) · [Paired coverage and usage](results/model-comparison/coverage.json)

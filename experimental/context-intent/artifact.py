@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+from tempfile import NamedTemporaryFile
 import zipfile
 
 import matplotlib
@@ -13,8 +14,16 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from run import HERE,ROOT,RUN,read,sha,cases,bindings
+from run import HERE,ROOT,RUN,read,sha,cases
 from measures import METRICS,measure
+
+PUBLIC_RESULTS = (
+    'common-forms.csv','composition-spectrum-status.json','composition-spectrum.csv',
+    'context-by-intent.csv','coverage.json','decoding.json','field-by-intent.csv',
+    'field-count.csv','field-effects.csv','field-pairs.csv','fingerprint-matched.csv',
+    'paired-phrases.csv','prompt-differences.csv','rates.csv','reply-projection.json',
+    'slot-features.csv','text-similarity.csv','wording-diversity.csv',
+)
 
 
 def table(name):
@@ -24,7 +33,19 @@ def table(name):
 def main():
     p=read(HERE/'protocol.json');old=read(HERE.parent/'english-powerset'/'protocol.json')
     fields,seeds,case_list=old['fields_in_bit_order'],p['seeds'],list(cases())
-    dest=ROOT/'build'/'context-intent';dest.mkdir(parents=True,exist_ok=True)
+    dest=ROOT/'build'/'context-intent'
+    results=HERE/'results'
+    copies={'LICENSE':ROOT/'LICENSE','NOTICE':ROOT/'NOTICE',
+            'report.md':HERE/'observations.md','report.ja.md':HERE/'observations.ja.md'}
+    generated={name:dest/name for name in ('index.html','field-effects.png',*copies)}
+    public_members={f'results/{name}':results/name for name in PUBLIC_RESULTS}
+    receipt_path=dest/'receipt.json'
+    archive_path=dest/'sr-fields-context-intent.zip'
+    svg=results/'field-effects.svg'
+    for path in (*copies.values(),*generated.values(),*public_members.values(),receipt_path,archive_path,svg):
+        if path.resolve()!=path or path.exists() and not path.is_file():
+            raise ValueError(f'Artifact path must be a regular file without symlinks: {path.name}')
+    dest.mkdir(parents=True,exist_ok=True)
     with (RUN/'replies.csv').open() as f:rows=list(csv.DictReader(f))
     public={(r['case'],r['mask'],r['seed']):r for r in table('slot-features.csv')}
     assert len(rows)==49152 and len(public)==49152
@@ -47,7 +68,7 @@ def main():
           'eligible':sum(r['status']=='completed' for r in rows),'cost':sum(c['listed_cost_usd'] for c in coverage.values())}
     encoded=json.dumps(data,ensure_ascii=False,separators=(',',':'),allow_nan=False).replace('<','\\u003c')
     html=(HERE/'reader.html').read_text().replace('%%DATA%%',encoded)
-    (dest/'index.html').write_text(html)
+    generated['index.html'].write_text(html)
     projection={'cases':case_list,'seeds':seeds,'fields':fields,'forms':forms,'slots':slots}
     (HERE/'results'/'reply-projection.json').write_text(json.dumps(projection,ensure_ascii=False,separators=(',',':'))+'\n')
     plt.rcParams.update({'svg.hashsalt':'context-intent','font.size':10,'figure.facecolor':'#f8f7ef','axes.facecolor':'#f8f7ef'})
@@ -61,23 +82,32 @@ def main():
             for x in range(4):ax.text(x,y,'—' if not np.isfinite(a[y,x]) else f'{a[y,x]:+.1f}',ha='center',va='center',fontsize=8,color='white' if abs(a[y,x])>32 else '#183633')
     fig.suptitle('One Field added, four conversational requests\nON − OFF at the same other Fields and seed',fontsize=17)
     fig.colorbar(image,ax=axes,shrink=.72,label='Percentage points (color capped at ±50; cells show exact differences)')
-    fig.savefig(dest/'field-effects.png',dpi=180)
-    fig.savefig(HERE/'results'/'field-effects.svg',metadata={'Date':None})
+    fig.savefig(generated['field-effects.png'],dpi=180)
+    fig.savefig(svg,metadata={'Date':None})
     plt.close(fig)
-    svg=HERE/'results'/'field-effects.svg'
     svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
-    for src,name in [(ROOT/'LICENSE','LICENSE'),(ROOT/'NOTICE','NOTICE'),(HERE/'observations.md','report.md'),(HERE/'observations.ja.md','report.ja.md')]:
-        if src.exists():(dest/name).write_bytes(src.read_bytes())
+    for name,src in copies.items():
+        generated[name].write_bytes(src.read_bytes())
+    contents={}
+    for name,path in {**generated,**public_members}.items():
+        if path.resolve()!=path or not path.is_file():
+            raise ValueError(f'Artifact path must be a regular file without symlinks: {path.name}')
+        contents[name]=path.read_bytes()
     receipt={'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),
              'design':read(HERE/'design-lock.json'),'coverage':coverage,'projection_sha256':sha((HERE/'results'/'reply-projection.json').read_bytes()),
              'artifact_sources_sha256':{n:sha((HERE/n).read_bytes()) for n in ['reader.html','artifact.py','analyze.py','decode.py','verify.py','spectrum.py','spectrum-plan.md']},
-             'files':{f.name:sha(f.read_bytes()) for f in sorted(dest.iterdir()) if f.is_file() and f.suffix in ('.html','.png','.md')}}
-    (dest/'receipt.json').write_text(json.dumps(receipt,indent=2,sort_keys=True)+'\n')
-    with zipfile.ZipFile(dest/'sr-fields-context-intent.zip','w',compression=zipfile.ZIP_DEFLATED) as z:
-        for f in sorted(dest.iterdir()):
-            if f.is_file() and f.suffix!='.zip':z.write(f,f.name)
-        for f in sorted((HERE/'results').iterdir()):
-            if f.suffix in ('.csv','.json'):z.write(f,'results/'+f.name)
+             'files':{name:sha(raw) for name,raw in contents.items()}}
+    contents['receipt.json']=(json.dumps(receipt,indent=2,sort_keys=True)+'\n').encode()
+    receipt_path.write_bytes(contents['receipt.json'])
+    with NamedTemporaryFile(dir=dest,prefix='.context-intent-',delete=False) as temp:
+        temporary=Path(temp.name)
+    try:
+        with zipfile.ZipFile(temporary,'w',compression=zipfile.ZIP_DEFLATED) as z:
+            for name,raw in sorted(contents.items()):
+                z.writestr(name,raw)
+        temporary.replace(archive_path)
+    finally:
+        temporary.unlink(missing_ok=True)
     print(json.dumps({'eligible':data['eligible'],'distinct_exact_replies':len(forms),'artifact':str(dest/'index.html')}))
 
 
