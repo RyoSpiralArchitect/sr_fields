@@ -34,6 +34,15 @@ jobs:
         run: |
           python -I -S experimental/english-emotion-pair/verify_study.py
           python -I -S scripts/build_public_artifact.py
+      - name: Verify the dialogue research tables
+        run: |
+          python -I -S experimental/context-intent/verify.py
+          python -I -S experimental/text-diversity/verify.py
+          python -I -S experimental/dialogue-wording/verify.py
+          python -I -S experimental/dialogue-action/verify.py
+          python -I -S experimental/dialogue-action-replication/verify.py
+          python -I -S experimental/dialogue-bilingual/verify.py
+          python -I -S experimental/dialogue-bilingual/verify_comparison.py
       - name: Save the offline download
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

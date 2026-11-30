@@ -123,6 +123,9 @@ def blind():
 
 def labels(rows):
     packet = reading_packet(rows)
+    with (RUN/'blind-reading.tsv').open(newline='') as handle:
+        if list(csv.DictReader(handle,delimiter='\t'))!=packet:
+            raise ValueError('The reading packet differs from the exact eligible scene and reply forms')
     path = RUN/'blind-labels.tsv'
     with path.open(newline='') as handle:
         entries = list(csv.DictReader(handle,delimiter='\t'))

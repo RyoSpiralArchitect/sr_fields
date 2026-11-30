@@ -13,7 +13,7 @@
     "python_tests": 40,
     "javascript_tests": 5
   },
-  "resumption": "HTTP/1.1 transfer succeeded and seed 101 generation is in progress.",
+  "resumption": "HTTP/1.1 file transfer recovered the three frozen inputs, and all three generation batches were collected.",
   "listed_cost_usd": 8.367135,
   "validation": {
     "real_factorial_contrasts": 2124,

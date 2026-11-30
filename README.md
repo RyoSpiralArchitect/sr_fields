@@ -60,6 +60,10 @@ The [English dialogue experiment](experimental/english-powerset/observations.md)
 
 A [two-prompt follow-up](experimental/english-emotion-pair/observations.md) added 24,576 completed replies. Changing A's stated feeling from *embarrassed* to *happy* moved the question-mark rate from 82.83% to 8.40%. The study includes paired Field comparisons, lexical decoding and 144 blinded readings of what the replies took for granted.
 
+## Research note
+
+[What changes after “What would you like help with?”](experimental/dialogue-bilingual/research-note.md) follows the dialogue experiments from the naming-hold pair to a matched English/Japanese comparison of 24,576 replies per model. It brings together the wording, speech-act, punctuation, and repeated-draw results for GPT-4.1 mini and GPT-6 Luna. [日本語版](experimental/dialogue-bilingual/research-note.ja.md)
+
 ## Optional OpenAI execution
 
 The runtime reads an existing `OPENAI_API_KEY` from its process environment. It does not read or write credential files, return the key to the browser, or accept keys through the UI. Use your existing secure credential setup to provide it to the launching process.

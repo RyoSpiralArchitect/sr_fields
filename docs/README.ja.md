@@ -59,6 +59,10 @@ python3 -I -S experimental/naming-hold/run.py
 
 続いて「恥ずかしかった」「うれしかった」の一語を変えた2条件を加え、さらに24,576件を比較しました。疑問符のある返答はそれぞれ82.83%と8.40%でした。2条件で逆向きに出たFieldの差と、本人が言っていない前提を調べた144件の読みを収録しています。[3条件の日本語レポート](../experimental/english-emotion-pair/observations.ja.md)
 
+## 研究ノート
+
+[「何を手伝ってほしい？」で、対話の何が変わるか](../experimental/dialogue-bilingual/research-note.ja.md)に、最初の観測から、GPT-4.1 miniとGPT-6 Lunaを各24,576件の同じ英日条件で比べるまでをまとめました。言い回し、発話の役割、文末の表記、3回の生成でのばらつきを比較しています。[English](../experimental/dialogue-bilingual/research-note.md)
+
 ## 自分の言葉で1回試す
 
 既存の安全な方法で、サーバーを起動する環境に `OPENAI_API_KEY` を渡したうえで実行します。アプリにキーを入力する欄はありません。

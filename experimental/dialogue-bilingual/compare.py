@@ -53,6 +53,9 @@ def write_packet(forms):
 
 
 def apply_labels(rows, forms):
+    with (RUN/'blind-reading.tsv').open(newline='') as f:
+        if list(csv.DictReader(f,delimiter='\t'))!=forms:
+            raise ValueError('The reading packet differs from the exact eligible scene and reply forms')
     path = RUN/'blind-labels.tsv'
     with path.open(newline='') as f:
         entries = list(csv.DictReader(f, delimiter='\t'))

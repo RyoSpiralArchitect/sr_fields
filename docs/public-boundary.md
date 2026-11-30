@@ -4,6 +4,8 @@ The release includes the app, runtime, semantic response-policy derivatives, sel
 
 The [research artifact](../artifact/README.md) publishes the verbatim B replies to three deliberately authored English stimuli, indexed only by prompt, Field selection and seed. All 36,864 observations came from the public semantic cards. Exact duplicates share storage while keeping their individual slots. The projection excludes provider envelopes, identifiers, usage details, original YAML and other studies' raw records.
 
+The repository also contains a [reply projection for four authored context-and-help prompts](../experimental/context-intent/README.md), and per-slot measurements, aggregate usage and selected examples for the [matched bilingual study](../experimental/dialogue-bilingual/research-note.md). The bilingual response archive and reading packets stay in the local run directory.
+
 Maintainers review the private-to-public derivation outside this tree.
 
 1. Read relevant passages and preserve their unresolved meanings.
