@@ -16,9 +16,10 @@ def main():
     teams=(('ja','Japanese','#246576','o'),('en','English','#a23f26','s'))
     temps=(0.0,0.4,0.8,1.2)
     plt.rcParams.update({'svg.fonttype':'none','svg.hashsalt':'weather-wish-language-gaps','font.size':10})
-    fig,axes=plt.subplots(1,2,figsize=(10.6,5.1),sharey=True)
+    fig,axes=plt.subplots(1,3,figsize=(13.2,5.1),sharey=True)
     for ax,(role,title) in zip(axes,(('speaker_wish','Attributed to the speaker'),
-                                     ('unowned_wish','Wish without a stated owner'))):
+                                     ('unowned_wish','Wish without a stated owner'),
+                                     ('responder_wish','Responder’s own wish'))):
         for lang,label,color,marker in teams:
             series=[points[role,str(t)] for t in temps]
             y=[float(r[f'{lang}_gap_pp']) if r[f'{lang}_gap_pp'] else float('nan') for r in series]
@@ -28,7 +29,7 @@ def main():
             ax.plot(temps,y,label=label,marker=marker,color=color,lw=2)
         ax.axhline(0,color='#48484a',lw=.9)
         ax.set(xticks=temps,xlabel='Temperature',ylim=(-105,105),yticks=[-100,-50,0,50,100])
-        ax.set_title(title,fontsize=12,loc='left',weight='bold')
+        ax.set_title(title,fontsize=11,loc='left',weight='bold')
         ax.set_axisbelow(True)
         ax.grid(axis='y',alpha=.15)
         ax.spines[['top','right']].set_visible(False)
@@ -37,7 +38,7 @@ def main():
     fig.suptitle('Rain is predicted. The speaker wants sun.',fontsize=16,weight='bold',y=.97)
     fig.text(.53,.055,'Points use complete matched blocks within each language. Bands include all unresolved judgments.',
              ha='center',fontsize=9,color='#454a4d')
-    fig.subplots_adjust(top=.80,bottom=.22,left=.095,right=.97,wspace=.1)
+    fig.subplots_adjust(top=.80,bottom=.22,left=.075,right=.985,wspace=.12)
     svg=HERE/'transfer.svg'
     fig.savefig(svg,metadata={'Date':None})
     svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')

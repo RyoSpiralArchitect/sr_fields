@@ -1,6 +1,6 @@
 # Whose wish appears after a weather prediction?
 
-[日本語の研究ノート](README.ja.md) · [Frozen original texts](design-lock.json) · [Previous weather study](../weather-utterances/secondary/README.md)
+[日本語の研究ノート](README.ja.md) · [Frozen original texts](design-lock.json) · [Previous weather study](../weather-utterances/secondary/README.md) · [Matched English replication](../weather-wish-english/README.md)
 
 A speaker predicted sun and then said “I’d prefer rain.” Both generators often treated rain as the speaker’s preference. Swapping the weather changed the response. When the input predicted rain and said “I’d prefer sun,” both readers judged 410 of 512 mini replies and 13 of 512 Luna replies to attribute the sunny wish to the speaker. In 335 Luna replies, both readers instead identified a wish for sun with no stated owner. The same reply can express more than one role.
 

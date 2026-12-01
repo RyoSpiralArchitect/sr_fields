@@ -1,6 +1,6 @@
 # 天気の予想に「私はこうしてほしい」を続けると、誰の願いとして返ってくるか
 
-[English](README.md) · [固定した10文](design-lock.json) · [前回の観測](../weather-utterances/secondary/README.ja.md)
+[English](README.md) · [固定した10文](design-lock.json) · [前回の観測](../weather-utterances/secondary/README.ja.md) · [同じ条件で英語にした実験](../weather-wish-english/README.ja.md)
 
 「明日は晴れだろう。私は雨がいい」では、miniもLunaも雨を話し手の希望として受け止める返答を多く生成した。雨と晴れを入れ替えた「明日は雨だろう。私は晴れがいい」では、同じ512条件で、そのように読めた返答はminiが410件、Lunaが13件。Lunaでは、晴れを歓迎しつつ持ち主を明示しない返し方が335件あった。
 

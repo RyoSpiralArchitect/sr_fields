@@ -1,0 +1,6 @@
+{
+  "aligned_ids": 10240,
+  "english_slots_sha256": "81f2b2bc3a4d6522ae2cf01d19322d885f1b359cf5b8c345a5436de17157c115",
+  "japanese_slots_sha256": "6ce53896029584a3d362d911127403539407f6e407410c77ec11b9e474747d53",
+  "mask_seed_temperature_blocks": 512
+}
