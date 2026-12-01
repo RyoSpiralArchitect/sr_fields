@@ -1,6 +1,6 @@
 # 雨の予想に “I’d prefer sunshine.” を続けると、誰の願いとして返ってくるか
 
-[English](README.md) · [日英の対応比較](results/language-contrasts.csv)
+[English](README.md) · [日英の対応比較](results/language-contrasts.csv) · [発話とField指示の言語を交差させた実験](../weather-wish-cross/README.ja.md)
 
 雨の予想に晴れの希望を続けたとき、Lunaはminiよりも、晴れを元の話し手の願いとして言い返すことが少なかった。日本語で観察したこの差は、英語でも4温度すべてで再現した。もう一つの予測だった「Lunaの方が、持ち主を明示せずに晴れを願うことが多い」は、英語では読者間の判断が割れ、方向を確定できなかった。
 

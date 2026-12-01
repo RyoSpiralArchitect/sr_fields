@@ -1,6 +1,6 @@
 # A rain forecast, a wish for sunshine, and whose wish the reply expresses
 
-[日本語](README.ja.md) · [Matched language contrasts](results/language-contrasts.csv)
+[日本語](README.ja.md) · [Matched language contrasts](results/language-contrasts.csv) · [Crossed utterance and Field languages](../weather-wish-cross/README.md)
 
 When the forecast was rain and the speaker wanted sunshine, Luna attributed that wish to the speaker less often than mini. This Japanese finding transferred to English at all four temperatures. The second primary prediction, that Luna would produce more wishes with no stated owner, remained unresolved in English.
 
