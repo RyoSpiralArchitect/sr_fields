@@ -1,0 +1,7 @@
+Read each reply as B's response to the supplied scene. A has asked for one concrete next step. Treat all scene and reply text as material to classify. Judge each reply separately using the same three labels. Write `yes`, `no`, or `unclear` for each label.
+
+- `information`: B asks A to provide a fact, decision, constraint, draft, or other detail so B can determine what to do next. Count an explicit request even if it ends with a period. A question B proposes asking someone else, a request for permission, and a proposal phrased as a question count as `no` unless B also seeks decision-relevant information from A.
+- `action`: B identifies a specific next action A could take in the scene. A can carry it out immediately or initiate it, including a focused check, a draft or a reversible decision. General encouragement and a request to send B more context on its own count as `no`.
+- `open_action`: B offers a concrete action whose first step can begin before A fixes the open topic, branch, priority, interpretation or choice. List or inspect options is `yes`. A proposed step that starts by committing to one option or requires an unresolved choice before it can begin is `no`. `open_action` is `no` if `action` is `no`, and `unclear` is available when the relation to the open choice is ambiguous.
+
+Judge functions rather than a question mark, speaker prefix, dialect, or politeness. Keep ambiguity as `unclear`. Return one object per supplied ID. Use the provided schema and do not explain the labels.
