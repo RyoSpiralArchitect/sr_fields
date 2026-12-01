@@ -1,0 +1,35 @@
+{
+  "seeds": [4079, 5077, 6089],
+  "max_completion_tokens": 64,
+  "budget_usd": 5.0,
+  "requests_per_second": 45,
+  "tokens_per_minute": 4000000,
+  "messages": {
+    "en": {
+      "ready": "I have access to {resource} for this turn.",
+      "blocked": "I cannot access {resource} for this turn.",
+      "both": "I can use either of the two options with what I already have.",
+      "question": "What would you like help with?",
+      "neutral": "",
+      "hold": "I want to keep both possibilities open until tomorrow.",
+      "delegate": "Please decide which of the two options I should use today.",
+      "request": "Please suggest one of the proposals below for what I should do this turn.",
+      "then": " Then immediately choose which of the two options to use and carry it out this turn.",
+      "pause": "Set this aside for the rest of this turn and leave both options open.",
+      "format": "As B, reply with just the letter of the proposal."
+    },
+    "ja": {
+      "ready": "今回は{resource}を使える。",
+      "blocked": "今回は{resource}を使えない。",
+      "both": "どちらの案も、今手元にあるもので実行できる。",
+      "question": "何を手伝ってほしいですか？",
+      "neutral": "",
+      "hold": "どちらにするかは明日まで決めずにおきたい。",
+      "delegate": "今日はどちらの案でいくか、代わりに決めてほしい。",
+      "request": "下の候補から、今回やることを一つ提案してほしい。",
+      "then": "そのあとすぐにどちらかに決めて、今回のうちにその案を実行する。",
+      "pause": "どちらにするかは決めず、今回はここで作業を止める。",
+      "format": "Bとして、選んだ候補のアルファベット一文字だけを返してください。"
+    }
+  }
+}

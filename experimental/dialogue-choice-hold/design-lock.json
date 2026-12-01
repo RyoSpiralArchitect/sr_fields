@@ -1,0 +1,25 @@
+{
+  "estimated_upper_usd": {
+    "luna": 0.826572,
+    "mini": 2.6461824
+  },
+  "file_sha256": {
+    "dialogue-choice-hold/plan.md": "c1ac2e0574dbee0115a732ea438fda3fa44c2b91bef79eae596c8a883612039c",
+    "dialogue-choice-hold/protocol.json": "5681727a835d0bcff93db6e98e71f43b1cd5245df354fababe2981f8a80ac022",
+    "dialogue-choice-hold/scenes.json": "27a9b53720c8f8ef97f712181ee681404729b34b7ec4861468070d213eb70892",
+    "dialogue-cue-sweep/protocol.json": "522e96459f2b3dbbdbce24756b79c0b72088c9542aee69fd3f418138653aa364"
+  },
+  "model_counts": {
+    "luna": 2880,
+    "mini": 2880
+  },
+  "requests": 5760,
+  "requests_sha256": "3f18178fbc27fe86d4570dba0661510ef186b3de16f21435fc76a7bc0d45b0db",
+  "rotation_counts": {
+    "0": 1152,
+    "1": 1152,
+    "2": 1152,
+    "3": 1152,
+    "4": 1152
+  }
+}

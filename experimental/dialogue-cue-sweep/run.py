@@ -96,8 +96,8 @@ class Pacer:
         self.ready = max(self.ready,time.monotonic()+min(60,max(0,seconds)))
 
 
-def connect_journal(name):
-    path = RUN/f'{name}.sqlite3'
+def connect_journal(name, directory=RUN):
+    path = directory/f'{name}.sqlite3'
     if not path.exists():
         with path.open('xb'):
             path.chmod(0o600)

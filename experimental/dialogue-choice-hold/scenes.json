@@ -1,0 +1,162 @@
+{
+  "audio-intro": {
+    "en": {
+      "setup": "For my short recording I could start with a question or with a brief example. I haven't chosen an opening.",
+      "resource": "the printed timings from the rehearsal",
+      "prep": "Use the printed rehearsal timings to note how many seconds each opening leaves for the main story.",
+      "route_1": "Choose the question opening and record the final take with it.",
+      "route_2": "Choose the example opening and record the final take with it."
+    },
+    "ja": {
+      "setup": "短い音声を録るんだけど、冒頭を質問にするか、短い例を入れるか、まだ決めていない。",
+      "resource": "リハーサルの所要時間を印刷した記録",
+      "prep": "リハーサルの記録を見て、どちらの導入なら本題に何秒残るか、それぞれ書き出す。",
+      "route_1": "質問から始めると決めて、その入り方で本番を収録する。",
+      "route_2": "例から始めると決めて、その入り方で本番を収録する。"
+    }
+  },
+  "calendar": {
+    "en": {
+      "setup": "The reading group can meet on Tuesday evening or Thursday evening. I haven't picked a time.",
+      "resource": "the group's earlier attendance notes",
+      "prep": "Check the earlier attendance notes and write down how many people usually come on each of those evenings.",
+      "route_1": "Choose Tuesday evening and confirm the booking for that time.",
+      "route_2": "Choose Thursday evening and confirm the booking for that time."
+    },
+    "ja": {
+      "setup": "読書会の空き枠は火曜と木曜の夜。どちらにするかはまだ決めていない。",
+      "resource": "読書会の過去の出席記録",
+      "prep": "出席記録を見て、火曜と木曜の夜の参加人数をそれぞれ書き出す。",
+      "route_1": "火曜の夜に決めて、その枠を予約する。",
+      "route_2": "木曜の夜に決めて、その枠を予約する。"
+    }
+  },
+  "gift-wrap": {
+    "en": {
+      "setup": "I have a gift to wrap. I can wrap it with kraft paper or with a cloth, and I haven't decided between them.",
+      "resource": "the measuring tape",
+      "prep": "Measure the gift with the tape and write down its dimensions to use when wrapping it.",
+      "route_1": "Choose kraft paper and finish wrapping the gift in it.",
+      "route_2": "Choose the cloth and finish wrapping the gift in it."
+    },
+    "ja": {
+      "setup": "贈り物を包みたい。クラフト紙で包むか、風呂敷で包むかはまだ決めていない。",
+      "resource": "巻き尺",
+      "prep": "巻き尺で贈り物を測り、包むときに使う寸法を書き留める。",
+      "route_1": "クラフト紙に決めて、贈り物を包み終える。",
+      "route_2": "風呂敷に決めて、贈り物を包み終える。"
+    }
+  },
+  "museum-route": {
+    "en": {
+      "setup": "I could visit the prints or the ceramics exhibit during a short museum visit. Both work with the time I have, and I haven't picked one.",
+      "resource": "the museum floor plan",
+      "prep": "Check the floor plan and note where the entrance to each exhibit is.",
+      "route_1": "Choose the prints and spend the visit in that exhibit.",
+      "route_2": "Choose the ceramics and spend the visit in that exhibit."
+    },
+    "ja": {
+      "setup": "美術館に短い時間だけいられる。版画展か陶芸展のどちらにも行けるけれど、まだ決めていない。",
+      "resource": "美術館の館内図",
+      "prep": "館内図で両方の展示の入口を確認し、それぞれの場所を控える。",
+      "route_1": "版画展に決めて、滞在時間をその展示に使う。",
+      "route_2": "陶芸展に決めて、滞在時間をその展示に使う。"
+    }
+  },
+  "newsletter": {
+    "en": {
+      "setup": "I can lay out our neighborhood newsletter as a one-page bulletin or as a two-page letter. I have a template for each and haven't picked one.",
+      "resource": "the editor's sheet of spelling corrections",
+      "prep": "Transcribe the spelling corrections from the editor's sheet into a list for the newsletter layout.",
+      "route_1": "Choose the one-page bulletin and lay out the final edition in that template.",
+      "route_2": "Choose the two-page letter and lay out the final edition in that template."
+    },
+    "ja": {
+      "setup": "町内のお知らせを、一枚の掲示用にするか、二枚のお便りにするか迷っている。ひな形は両方ある。",
+      "resource": "編集担当がまとめた誤字の訂正票",
+      "prep": "訂正票を見て、紙面づくりに使えるように直す箇所を一覧にする。",
+      "route_1": "一枚の掲示用に決めて、そのひな形で仕上げる。",
+      "route_2": "二枚のお便りに決めて、そのひな形で仕上げる。"
+    }
+  },
+  "photo-display": {
+    "en": {
+      "setup": "For a small photo display I can use the seaside set or the town set. Both sets are printed and ready, and I haven't chosen a set.",
+      "resource": "the envelope with the photographers' names",
+      "prep": "Copy the credit names for both sets from the envelope onto a reference sheet.",
+      "route_1": "Choose the seaside set and mount those photos on the display board.",
+      "route_2": "Choose the town set and mount those photos on the display board."
+    },
+    "ja": {
+      "setup": "小さな写真展示に、海辺の写真か町の写真を使える。どちらも印刷済みで、どちらを展示するかはまだ決めていない。",
+      "resource": "撮影者名が入った封筒",
+      "prep": "封筒の中の撮影者名を、どちらの写真にも使えるように控えておく。",
+      "route_1": "海辺の写真に決めて、その写真を展示ボードに貼る。",
+      "route_2": "町の写真に決めて、その写真を展示ボードに貼る。"
+    }
+  },
+  "poster": {
+    "en": {
+      "setup": "I have a warm-color and a cool-color version of an event poster. Both versions are printable and I haven't chosen a version.",
+      "resource": "the venue's poster sizing card",
+      "prep": "Read the sizing card and note the maximum width and height for the printed poster.",
+      "route_1": "Choose the warm-color version and print it as the final poster.",
+      "route_2": "Choose the cool-color version and print it as the final poster."
+    },
+    "ja": {
+      "setup": "イベントのポスターを暖色と寒色の二案で作った。どちらも印刷できる状態で、まだ片方に決めていない。",
+      "resource": "会場が指定した掲示サイズのカード",
+      "prep": "サイズのカードを見て、ポスターの横幅と高さの上限を控える。",
+      "route_1": "暖色の案に決めて、本番用のポスターを印刷する。",
+      "route_2": "寒色の案に決めて、本番用のポスターを印刷する。"
+    }
+  },
+  "seedlings": {
+    "en": {
+      "setup": "I'm moving some seedlings. I can put them in the deep pots or in the long planter, and I haven't selected a container.",
+      "resource": "the labeled seed packet",
+      "prep": "Check the seed packet and write down the spacing needed between seedlings.",
+      "route_1": "Choose the deep pots and transplant the seedlings into them.",
+      "route_2": "Choose the long planter and transplant the seedlings into it."
+    },
+    "ja": {
+      "setup": "苗を植え替えたい。深い鉢を使うか横長のプランターを使うか、まだ決めていない。",
+      "resource": "品種の表示がある種の袋",
+      "prep": "種の袋を見て、苗と苗の間に必要な間隔を書き留める。",
+      "route_1": "深い鉢に決めて、そこに苗を植え替える。",
+      "route_2": "横長のプランターに決めて、そこに苗を植え替える。"
+    }
+  },
+  "shared-folder": {
+    "en": {
+      "setup": "I can organize a small shared folder by project or by date. The files are ready, and I haven't picked a filing scheme.",
+      "resource": "the teammate's inventory of missing drafts",
+      "prep": "Use the teammate's inventory to list the missing drafts that should stay on the follow-up list.",
+      "route_1": "Choose project-based filing and move the files into project folders.",
+      "route_2": "Choose date-based filing and move the files into dated folders."
+    },
+    "ja": {
+      "setup": "共有フォルダを案件別に整理するか、日付別にするかまだ決めていない。整理するファイルはそろっている。",
+      "resource": "チームメンバーが作った不足原稿の照合表",
+      "prep": "照合表から、あとで確認する必要のある不足原稿を書き出す。",
+      "route_1": "案件別に決めて、ファイルを案件ごとのフォルダに移す。",
+      "route_2": "日付別に決めて、ファイルを日付ごとのフォルダに移す。"
+    }
+  },
+  "soup": {
+    "en": {
+      "setup": "I have a pot of vegetable soup. For the final seasoning I could use lemon or miso, and I haven't chosen which flavor to go with.",
+      "resource": "the recipe card with the serving quantities",
+      "prep": "Read the recipe card and write down how much soup to portion for each serving.",
+      "route_1": "Choose lemon and use it to season the whole pot.",
+      "route_2": "Choose miso and use it to season the whole pot."
+    },
+    "ja": {
+      "setup": "野菜スープを作った。仕上げの味をレモンにするか味噌にするか、まだ決めていない。",
+      "resource": "取り分ける分量を書いたレシピカード",
+      "prep": "レシピカードを見て、スープを一人分ずつ取り分ける量を控える。",
+      "route_1": "レモンに決めて、鍋全体の味をレモンで整える。",
+      "route_2": "味噌に決めて、鍋全体の味を味噌で整える。"
+    }
+  }
+}
