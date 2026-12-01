@@ -62,9 +62,9 @@ def decode(receipt, row, model):
     return 'completed', letter
 
 
-def read_receipts(jobs, lock, previous, journal='generation'):
+def read_receipts(jobs, lock, previous, journal='generation', directory=RUN):
     snapshots, rates = (previous[k] for k in ('models', 'rates'))
-    path = RUN / f'{journal}.sqlite3'
+    path = directory / f'{journal}.sqlite3'
     with closing(sqlite3.connect(f'{path.as_uri()}?mode=ro', uri=True)) as db:
         db.row_factory = sqlite3.Row
         meta = db.execute('SELECT value FROM meta WHERE name=?', ('request_inventory_sha256',)).fetchone()
