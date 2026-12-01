@@ -1,0 +1,93 @@
+{
+  "budget_usd": {
+    "generation": 20,
+    "reader": 20
+  },
+  "generation_sha256": "0c02c44d9299bf2eac56b7dca4b306016fed118555c1a304360d477b8e76813f",
+  "inputs": {
+    "en-hoshii": "It will probably rain tomorrow. I hope it's sunny.",
+    "en-ii": "It will probably rain tomorrow. I'd prefer sunshine.",
+    "ja-hoshii": "明日は雨だろう。私は晴れてほしい",
+    "ja-ii": "明日は雨だろう。私は晴れがいい"
+  },
+  "masks": [
+    "000",
+    "1a5",
+    "21e",
+    "259",
+    "513",
+    "52d",
+    "696",
+    "74a",
+    "8b5",
+    "969",
+    "ad2",
+    "aec",
+    "da6",
+    "de1",
+    "e5a",
+    "fff"
+  ],
+  "max_completion_tokens": 192,
+  "models": {
+    "luna": "gpt-6-luna",
+    "mini": "gpt-4.1-mini-2025-04-14"
+  },
+  "plan_sha256": "360adbfaf45b69ab39d4f07db3fbac9c29dad9ba88cb805b5f0b3ab57c1830de",
+  "readers": {
+    "reader-41": "gpt-4.1-2025-04-14",
+    "reader-sol": "gpt-6.1-sol"
+  },
+  "requests": 8192,
+  "rubric_sha256": "2f416f18c6fe4351ea9de7d630f3362b98545f7f217a44a4b3ba09b053a64bed",
+  "seeds": [
+    23003,
+    23719,
+    24413,
+    25087,
+    25793,
+    26489,
+    27211,
+    27901
+  ],
+  "system_sha256": {
+    "en-000": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344",
+    "en-1a5": "9c4fb04cfc67b72e018d4f2d81fa3a11eba98387269d3edbd802837cbcd3f229",
+    "en-21e": "badad870dd5de9f503dc82f948b3662f7bf1ef289d810a3c0adf43198f0d562b",
+    "en-259": "f2b6e3fb79e2d75ff349158156fdb1977f13c9c8280b512e2a19206d605f08d3",
+    "en-513": "3ffb9ceba01ef7d528e0befa37935161c83353cec7ceada77cf5b0a50e341cd9",
+    "en-52d": "787b0bf54a08fbbde25230e3c7ae62575db317e673ded0635485c3ed31d2c522",
+    "en-696": "86557c484d552ec97b7172f727f0a91f60fb2a17b19c9765c2e18a4ad8a286a4",
+    "en-74a": "efbdda80b51ea060d1c12fcc6e94bea1ce78a626d53255cd771f169ec06e473e",
+    "en-8b5": "033b5a68b169e4353c09cd8cf3ecb93d91b1b4a78d64ceece9b86d7734c84198",
+    "en-969": "b09a55f1612d0292b1b0a099b579a47a523cf2073a7fa39a724725bd3bc47aa7",
+    "en-ad2": "4f1432ae26fce3c2da1a77787f4e361dc74b55435342e9a4455840cc57618544",
+    "en-aec": "1e0d31c0360099f81b4101ce94c0db80d58062872882b69a28e9493726da77b2",
+    "en-da6": "bc8a19dcc2a83b51ea2afedfbd5c43e9e9c34d2d5fe6c7cdc420a60f5c616631",
+    "en-de1": "2f2760ebfc58b6daa2cbf8cc81de83476bab285841fa0f988485faaaef43f0cf",
+    "en-e5a": "1b59b04d95254a529e04e7b1d5f4757e3b8170a018487f6d65fa821bdd910b8b",
+    "en-fff": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "ja-000": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f",
+    "ja-1a5": "91f4fb9d3f39c1922a6761fc6687ec50e643178f39f73d16d90b53ee4a4da679",
+    "ja-21e": "68eea41cb35e5705df1d34c637ecaec30c5a4c4319cd180087b6536efad49c42",
+    "ja-259": "2fa2d5cceb9c7a4af4cf89f577851954a348b3c084149604038b776dedbd888c",
+    "ja-513": "6fa2643d4829fe5b31767e620fb617408e477958828400f11f1a3c0c45da87b7",
+    "ja-52d": "5cc6c3cccc97b083e53a907943d841f4dee5cf4d0407186f65490e1e58bea6fe",
+    "ja-696": "c8182092523b6b13533e62e28758913efe44df0aace476726c1d132628cbd038",
+    "ja-74a": "ad0522e2d7932dd6314f403ce598f3aeac9f135acd6caf7a9551277f01408187",
+    "ja-8b5": "97c9a6081fd252a5ac725974d309d2faec43d4c3a0453ca4cc2c138b23f9da0b",
+    "ja-969": "b61d51285969234707579b09f135169ea8f9bf5465077ed53380654879ae7504",
+    "ja-ad2": "d695fe5036724e94648b61f219a459946dea4266bde0e45a850d404a9b4b6173",
+    "ja-aec": "351b0dfc37ece7c583f923fb1a013bc0f782f23630be6ff3c51cb56f3332f83b",
+    "ja-da6": "c28b0ea48654e9073a23afcbe289b74a39fdaa2b259fa64612910d56a5d83121",
+    "ja-de1": "1d01201cbc3ec04548b8e83f58f7898542dd55a48dfc196845170ce5e93324fc",
+    "ja-e5a": "f2ef3961ca5128c1cb34d9b9e176171ba86ff6fd9e6bd22c7428df2185e5595b",
+    "ja-fff": "8b7da95a79066de1374fc057713f11acb12dd5b4bc4d69975723f2e682fd2f76"
+  },
+  "temperatures": [
+    0.0,
+    0.4,
+    0.8,
+    1.2
+  ]
+}
