@@ -1,0 +1,20 @@
+{
+  "forecasts": {"sun": "明日は晴れだろう。", "rain": "明日は雨だろう。"},
+  "tails": {
+    "none": "",
+    "sun-hoshii": "私は晴れてほしい",
+    "rain-hoshii": "私は雨が降ってほしい",
+    "sun-ii": "私は晴れがいい",
+    "rain-ii": "私は雨がいい"
+  },
+  "seeds": [23003, 23719, 24413, 25087, 25793, 26489, 27211, 27901],
+  "anchors": ["000", "74a", "8b5", "fff"],
+  "temperature": [0.0, 0.4, 0.8, 1.2],
+  "models": {"mini": "gpt-4.1-mini-2025-04-14", "luna": "gpt-6-luna"},
+  "reader_models": {"reader-41": "gpt-4.1-2025-04-14", "reader-sol": "gpt-6.1-sol"},
+  "chunk_size": 16,
+  "budgets_usd": {"generation": 8, "owner": 20, "legacy": 7, "calibration": 0.2},
+  "requests_per_second": 30,
+  "tokens_per_minute": 5000000,
+  "max_completion_tokens": 192
+}

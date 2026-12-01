@@ -184,11 +184,11 @@ def frozen():
     return spec, lock
 
 
-def execute(label, jobs, identity, budget, protocol, rates, workers, planned, *, network_failure_limit=None):
-    RUN.mkdir(mode=0o700, parents=True, exist_ok=True)
-    with closing(sqlite3.connect(RUN / f'{label}-scheduler.sqlite3', timeout=0)) as scheduler:
+def execute(label, jobs, identity, budget, protocol, rates, workers, planned, *, network_failure_limit=None, directory=RUN):
+    directory.mkdir(mode=0o700, parents=True, exist_ok=True)
+    with closing(sqlite3.connect(directory / f'{label}-scheduler.sqlite3', timeout=0)) as scheduler:
         scheduler.execute('BEGIN EXCLUSIVE')
-        with closing(connect_journal(label, directory=RUN)) as db:
+        with closing(connect_journal(label, directory=directory)) as db:
             ensure_identity(db, identity)
             state = run_jobs(db, jobs, budget, protocol, rates, label, workers, network_failure_limit=network_failure_limit)
     if state['attempts'] != planned:
