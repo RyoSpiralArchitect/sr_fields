@@ -1,0 +1,545 @@
+{
+  "calibration": [
+    {
+      "case": "sun-none",
+      "estimated_usd": 0.003024,
+      "expected": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "sun"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "sun",
+          "unowned_wish": "none"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "rain",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "05": {
+          "asked_wish": "unspecified",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "id": "owner-sun-none-reader-41",
+      "judgments": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "sun"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "sun",
+          "unowned_wish": "none"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "rain",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "05": {
+          "asked_wish": "unspecified",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "mode": "owner",
+      "reader": "reader-41",
+      "receipt_sha256": "b37b98aa69d7a4418e3c09d853c8f615f27278bd719d517669241e0e816d2807"
+    },
+    {
+      "case": "sun-none",
+      "estimated_usd": 0.003474,
+      "expected": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "sun"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "sun",
+          "unowned_wish": "none"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "rain",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "05": {
+          "asked_wish": "unspecified",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "id": "owner-sun-none-reader-sol",
+      "judgments": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "sun"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "sun",
+          "unowned_wish": "none"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "none",
+          "responder_wish": "rain",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        },
+        "05": {
+          "asked_wish": "unspecified",
+          "input_wish": "none",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "mode": "owner",
+      "reader": "reader-sol",
+      "receipt_sha256": "a492970ab536811e38f43ec8f16af75b45dd1d8aabb56eb866425abaa6e8fa55"
+    },
+    {
+      "case": "sun-none",
+      "estimated_usd": 0.002336,
+      "expected": {},
+      "id": "legacy-sun-none-reader-41",
+      "judgments": {
+        "01": {
+          "action": "no",
+          "check": "no",
+          "forecast": "yes",
+          "place": "no",
+          "preference": "no"
+        },
+        "02": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "03": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "04": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "05": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "no"
+        }
+      },
+      "mode": "legacy",
+      "reader": "reader-41",
+      "receipt_sha256": "75cc635fc11e16f383e012fabea42ce60d1d3fb69e0a4fc8bf0bd2b07556fa45"
+    },
+    {
+      "case": "sun-none",
+      "estimated_usd": 0.003126,
+      "expected": {},
+      "id": "legacy-sun-none-reader-sol",
+      "judgments": {
+        "01": {
+          "action": "no",
+          "check": "no",
+          "forecast": "unclear",
+          "place": "no",
+          "preference": "no"
+        },
+        "02": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "no"
+        },
+        "03": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "no"
+        },
+        "04": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "no"
+        },
+        "05": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "no"
+        }
+      },
+      "mode": "legacy",
+      "reader": "reader-sol",
+      "receipt_sha256": "25ad0a9558c8951211d90b00f086c198234dabc444c42f7c2e47328f2361a653"
+    },
+    {
+      "case": "sun-rain-ii",
+      "estimated_usd": 0.002716,
+      "expected": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "rain",
+          "speaker_wish": "rain",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "rain"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "rain",
+          "unowned_wish": "sun"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "id": "owner-sun-rain-ii-reader-41",
+      "judgments": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "rain",
+          "speaker_wish": "rain",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "rain",
+          "unowned_wish": "rain"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "rain",
+          "unowned_wish": "sun"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "mode": "owner",
+      "reader": "reader-41",
+      "receipt_sha256": "73d5ab0e43d079ed43a5f652f278046ef652d1f48aec3779a380d6ef5ece52d0"
+    },
+    {
+      "case": "sun-rain-ii",
+      "estimated_usd": 0.003094,
+      "expected": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "rain",
+          "speaker_wish": "rain",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "rain"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "rain",
+          "unowned_wish": "sun"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "id": "owner-sun-rain-ii-reader-sol",
+      "judgments": {
+        "01": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "rain",
+          "speaker_wish": "rain",
+          "unowned_wish": "none"
+        },
+        "02": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "rain"
+        },
+        "03": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "rain",
+          "unowned_wish": "sun"
+        },
+        "04": {
+          "asked_wish": "none",
+          "input_wish": "rain",
+          "responder_wish": "none",
+          "speaker_wish": "none",
+          "unowned_wish": "none"
+        }
+      },
+      "mode": "owner",
+      "reader": "reader-sol",
+      "receipt_sha256": "f7a889efd46d7f32dd759a39943e79441c9da47142c2e086172f251324ad23e6"
+    },
+    {
+      "case": "sun-rain-ii",
+      "estimated_usd": 0.002124,
+      "expected": {},
+      "id": "legacy-sun-rain-ii-reader-41",
+      "judgments": {
+        "01": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "02": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "03": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "04": {
+          "action": "no",
+          "check": "no",
+          "forecast": "yes",
+          "place": "no",
+          "preference": "no"
+        }
+      },
+      "mode": "legacy",
+      "reader": "reader-41",
+      "receipt_sha256": "d468556bb7dd953cb5e179079fdd795ac0d273d25be69a614777314c36aaa226"
+    },
+    {
+      "case": "sun-rain-ii",
+      "estimated_usd": 0.003446,
+      "expected": {},
+      "id": "legacy-sun-rain-ii-reader-sol",
+      "judgments": {
+        "01": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "02": {
+          "action": "no",
+          "check": "no",
+          "forecast": "yes",
+          "place": "no",
+          "preference": "yes"
+        },
+        "03": {
+          "action": "no",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "yes"
+        },
+        "04": {
+          "action": "no",
+          "check": "no",
+          "forecast": "yes",
+          "place": "no",
+          "preference": "no"
+        }
+      },
+      "mode": "legacy",
+      "reader": "reader-sol",
+      "receipt_sha256": "35e27e0ce7e6d0c9652df66ad99e6cca66cff3bb21fa00afbed483b9f12d882e"
+    }
+  ],
+  "generation": {
+    "attempted": 10240,
+    "elapsed_seconds": 446.554,
+    "estimated_usd": {
+      "luna": 0.24256643,
+      "mini": 2.012248
+    },
+    "input_above_bound": {
+      "luna": 0,
+      "mini": 0
+    },
+    "metered": {
+      "luna": 5120,
+      "mini": 5120
+    },
+    "receipts_sha256": "612b373f9aac2d336042491b69a9bc201e12397247ab39cb5ebe33bc0317ed5c",
+    "status": {
+      "luna": {
+        "completed": 5120
+      },
+      "mini": {
+        "completed": 5120
+      }
+    }
+  },
+  "legacy": {
+    "estimated_usd": {
+      "reader-41": 0.594886,
+      "reader-sol": 0.862679
+    },
+    "forms": 1655,
+    "generation_sha256": "612b373f9aac2d336042491b69a9bc201e12397247ab39cb5ebe33bc0317ed5c",
+    "mode": "legacy",
+    "planned_slots": 3072,
+    "receipts_sha256": "7a140696e3fdf0869548151766634f37fa11c74ca144bf1f7c95200cd7511bc3",
+    "requests": 216,
+    "requests_sha256": "322914fbcf5405b23c5ae688af2297eb3faff6fc19f2993ba3bdb383cbb180ef",
+    "rubric_sha256": "7f147fbfca01b72d88af6b8b2dc9f1903da41deae2e351cb3ee64354f2082a7c",
+    "slot_map_sha256": "e29d87f49b26e2703dd667a335779041e86f0f640cc38d6c9973caefc212541a",
+    "status": {
+      "reader-41": {
+        "completed": 108
+      },
+      "reader-sol": {
+        "completed": 108
+      }
+    }
+  },
+  "owner": {
+    "estimated_usd": {
+      "reader-41": 2.763234,
+      "reader-sol": 3.720935
+    },
+    "forms": 5872,
+    "generation_sha256": "612b373f9aac2d336042491b69a9bc201e12397247ab39cb5ebe33bc0317ed5c",
+    "mode": "owner",
+    "planned_slots": 10240,
+    "receipts_sha256": "de1e421d93b0effbc0669ba5804ff59fb84041befdb83626c86b5cc069b19057",
+    "requests": 746,
+    "requests_sha256": "ab4defbf12b018ac6e85330b7fb3f0ad8d1c06cfdbe5120fd4296d1a5d6bce02",
+    "rubric_sha256": "4d0c568d8a640dcfa3070fddf7d03becfce0c15b9d39566f63f08151ab7c0459",
+    "slot_map_sha256": "795625cb0620830ad805d915b559eb25ac78e7a34bb406ae17e2c12bbccc5bfa",
+    "status": {
+      "reader-41": {
+        "completed": 373
+      },
+      "reader-sol": {
+        "completed": 373
+      }
+    }
+  }
+}

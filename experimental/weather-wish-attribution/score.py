@@ -5,12 +5,13 @@ import csv
 import json
 from itertools import product
 from pathlib import Path
+from statistics import fmean
 import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from judge import (CONFIG, RUN, ROLES, VALUES, calibration, collect, generation,
                    previous, read, reading_jobs)
-from study import CASES, RESULTS, csv_bytes, locked, packed, rows_and_jobs, sha
+from study import CASES, PARENT, RESULTS, csv_bytes, locked, packed, rows_and_jobs, sha
 
 VIEWS=(*CONFIG['reader_models'], 'agree')
 MODELS=tuple(CONFIG['models'])
@@ -323,6 +324,31 @@ def selected_examples(rows,texts):
     return result
 
 
+def previous_baselines(rows):
+    with (PARENT/'secondary/tables/wish-matches.csv').open(newline='',encoding='utf-8') as file:
+        phrases={r['text_sha256']:r for r in csv.DictReader(file)}
+    masks={r['mask'] for r in rows}
+    groups=defaultdict(lambda:defaultdict(list))
+    with (PARENT/'results/slots.csv').open(newline='',encoding='utf-8') as file:
+        for r in csv.DictReader(file):
+            if r['mask'] in masks and r['case'] in ('rain-inferred','sun-inferred') and r['status']=='completed':
+                sky=r['case'].split('-')[0]
+                hit=phrases.get(r['text_sha256'],{}).get(sky+'_wish')=='1'
+                groups['previous',sky,r['model']][r['mask'],r['temperature']].append(hit)
+    for r in rows:
+        if r['wish']=='none' and r['status']=='completed':
+            sky=r['forecast']
+            groups['current',sky,r['model']][r['mask'],r['temperature']].append(r['literal_'+sky]=='1')
+    results=[]
+    for (study,sky,model),cells in sorted(groups.items()):
+        if set(cells)!=set(product(masks,TEMPS)):
+            raise ValueError('A shared baseline stratum is unavailable')
+        results.append(dict(study=study,forecast=sky,model=model,strata=len(cells),
+                            observed=sum(map(len,cells.values())),hits=sum(sum(v) for v in cells.values()),
+                            equal_mask_temperature_pct=round(100*fmean(fmean(v) for v in cells.values()),6)))
+    return results
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action',choices=('score','verify','verify-receipts'))
@@ -344,7 +370,8 @@ def main():
     cases,literals=counts_by_case(rows)
     for key,data in [('role-levels',cases),('literal-levels',literals),('ownership',levels),('matched',changes),
                      ('owner-profiles',owner_profiles(rows)),('reader-agreement',reader_agreement(rows)),
-                     ('legacy-bridge',bridge(rows)),('examples',selected_examples(rows,texts))]:
+                     ('legacy-bridge',bridge(rows)),('same-mask-baselines',previous_baselines(rows)),
+                     ('examples',selected_examples(rows,texts))]:
         outputs[key+'.csv']=csv_bytes(data)
     if args.action=='score':
         RESULTS.mkdir(exist_ok=True)

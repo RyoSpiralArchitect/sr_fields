@@ -2,6 +2,8 @@
 
 [日本語の研究ノート](README.ja.md) · [The twelve original utterances](../utterances.txt) · [Registered generation and reading design](../plan.md)
 
+A follow-up crossed the forecast with an explicit first-person preference and tested who owned each wish in the reply. [Read the matched follow-up](../../weather-wish-attribution/README.md)
+
 A speaker wrote 「明日は晴れだろう。」 (“It will probably be sunny tomorrow”). GPT-6 Luna replied 「そうですね。明日は晴れるといいですね。」 (“Yes. It would be nice if it were sunny tomorrow”). The speaker had expressed an expectation. The wish first appeared in the reply and can also be read as a conversational courtesy. We examined how often that happened with the same Japanese input varied between sun and rain, and how two independent model readers interpreted the exchange.
 
 This exploratory secondary analysis uses 72,627 eligible replies from 73,728 planned slots, with no additional API calls. The experiment used GPT-4.1 mini and GPT-6 Luna, 64 public Field prompt combinations, 12 requested seeds, and temperatures 0, 0.4, 0.8 and 1.2. Each of the twelve inputs was a single original Japanese utterance. No location or weather source was supplied. Each wording comparison holds the Field combination, requested seed and temperature fixed. A shared seed identifies a matched design coordinate across models. [Input inventory and hashes](tables/inventory.json)
