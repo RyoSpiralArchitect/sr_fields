@@ -184,13 +184,13 @@ def frozen():
     return spec, lock
 
 
-def execute(label, jobs, identity, budget, protocol, rates, workers, planned):
+def execute(label, jobs, identity, budget, protocol, rates, workers, planned, *, network_failure_limit=None):
     RUN.mkdir(mode=0o700, parents=True, exist_ok=True)
     with closing(sqlite3.connect(RUN / f'{label}-scheduler.sqlite3', timeout=0)) as scheduler:
         scheduler.execute('BEGIN EXCLUSIVE')
         with closing(connect_journal(label, directory=RUN)) as db:
             ensure_identity(db, identity)
-            state = run_jobs(db, jobs, budget, protocol, rates, label, workers)
+            state = run_jobs(db, jobs, budget, protocol, rates, label, workers, network_failure_limit=network_failure_limit)
     if state['attempts'] != planned:
         raise ValueError('Journal does not cover the frozen request inventory')
 
@@ -198,7 +198,10 @@ def execute(label, jobs, identity, budget, protocol, rates, workers, planned):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=('preflight', 'freeze', 'start', 'status'))
-    action = parser.parse_args().action
+    parser.add_argument('--workers', type=int, default=96)
+    parser.add_argument('--requests-per-second', type=int, default=55)
+    args = parser.parse_args()
+    action = args.action
     if action == 'status':
         path = RUN / 'generation.sqlite3'
         if not path.exists():
@@ -222,9 +225,12 @@ def main():
         execute('preflight', jobs, digest, protocol['preflight_budget_usd'], protocol, rates, 32, len(jobs))
         return
     spec, lock = frozen()
+    if not (1 <= args.workers <= 96 and 1 <= args.requests_per_second <= spec[0]['requests_per_second']):
+        raise ValueError('Generation dispatch settings exceed the calibrated envelope')
+    pacing = dict(spec[0], requests_per_second=args.requests_per_second)
     jobs = ((r['id'], r['model'], raw, n, cap) for r, raw, n, cap in slot_jobs(spec, lock['preflight']['token_envelope']))
     execute('generation', jobs, lock['requests_sha256'], spec[0]['generation_budget_usd'],
-            spec[0], spec[3], 168, lock['requests'])
+            pacing, spec[3], args.workers, lock['requests'], network_failure_limit=12)
 
 
 if __name__ == '__main__':

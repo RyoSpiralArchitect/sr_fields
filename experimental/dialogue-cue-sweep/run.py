@@ -1,5 +1,6 @@
 """Send the locked Standard API sweep and journal one attempt per slot."""
 import argparse
+from collections import deque
 from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
 from contextlib import closing
 import http.client
@@ -122,7 +123,7 @@ def progress(db):
     return dict(attempts=sum(counts.values()),responses=counts)
 
 
-def run_jobs(db, jobs, budget, protocol, rates, label, workers):
+def run_jobs(db, jobs, budget, protocol, rates, label, workers, *, network_failure_limit=None):
     """Consume (id, model, bytes, token allowance, cost allowance) in frozen order."""
     attempted = set()
     committed = 0.
@@ -138,6 +139,7 @@ def run_jobs(db, jobs, budget, protocol, rates, label, workers):
     fatal = None
     last_report = 0.
     futures = {}
+    recent = deque(maxlen=64)
     try:
         with ThreadPoolExecutor(max_workers=workers) as pool:
             while futures or not exhausted:
@@ -174,6 +176,11 @@ def run_jobs(db, jobs, budget, protocol, rates, label, workers):
                     if status in (400,401,403,404,422):
                         exhausted = True
                         fatal = f'provider rejected a request with HTTP {status}'
+                    if network_failure_limit is not None:
+                        recent.append(status is None)
+                        if len(recent) == recent.maxlen and sum(recent) >= network_failure_limit and fatal is None:
+                            exhausted = True
+                            fatal = 'sustained transport failures; in-flight slots were drained'
                 with db:
                     db.executemany('UPDATE attempt SET http=?,error=?,body=?,request_id=?,seconds=? WHERE id=?',writes)
                 if time.monotonic()-last_report>=25:
