@@ -7,7 +7,9 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-HERE = Path(__file__).resolve().parent
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from cross_context import DIRECTORY as HERE
 
 
 def main():
@@ -16,6 +18,8 @@ def main():
               if (r['reader'],r['role'],r['wording'])==('agree','responder_wish','both')}
     temps=('0.0','0.4','0.8','1.2','all')
     effects=(('utterance','Utterance','#15666d',.14,'o'),('field','Field instructions','#a34522',-.14,'D'))
+    if HERE.name == 'weather-wish-reply-language':
+        effects=(effects[0],('reply_language','Requested reply','#a34522',-.14,'D'))
     plt.rcParams.update({'svg.fonttype':'none','svg.hashsalt':'crossed-wish','font.size':10})
     fig,axes=plt.subplots(1,2,figsize=(10,4.9),sharey=True)
     for ax,(model,title) in zip(axes,(('luna','GPT-6 Luna'),('mini','GPT-4.1 mini'))):

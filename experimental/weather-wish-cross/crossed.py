@@ -51,7 +51,7 @@ def design():
         temp = CONFIG['temperature'][ti]
         utterance, wording = case.split('-')
         id_ = f'{case}-{field}-{model}-t{ti}-m{mask}-s{seed}'
-        row = dict(id=id_, case=case, utterance=utterance, model=model, **{SECOND_FACTOR:field},
+        row = dict(id=id_, case=case, utterance=utterance, **{SECOND_FACTOR:field}, model=model,
                    temperature=temp, mask=mask, seed=seed, wording=wording)
         limit = CONFIG['max_completion_tokens']
         system = prompts['en' if REPLY_STUDY else field,mask]

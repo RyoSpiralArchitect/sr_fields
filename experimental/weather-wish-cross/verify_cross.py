@@ -7,7 +7,7 @@ import sqlite3
 import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from crossed import CONFIG, HERE, RESULTS, frozen, sha
+from crossed import SECOND_FACTOR, REPLY_STUDY, CONFIG, HERE, RESULTS, frozen, sha
 
 
 def match_archived_requests():
@@ -40,13 +40,17 @@ def independent():
         'utterance_at_ja_field':(-2,0,2,0),'utterance_at_en_field':(0,-2,0,2),
         'field_at_ja_utterance':(-2,2,0,0),'field_at_en_utterance':(0,0,-2,2),
     }
+    if REPLY_STUDY:
+        weights={k.replace('field',SECOND_FACTOR):w for k,w in weights.items()}
+        weights['reply_language_minus_utterance']=(0,2,-2,0)
+        del weights['utterance_minus_reply_language']
     with sqlite3.connect(':memory:') as db:
         db.execute('CREATE TABLE arm(t,mask,seed,model,cell,hit)')
         with (RESULTS/'slots.csv').open(newline='') as f:
             for r in csv.DictReader(f):
                 a,b=r['reader-41_responder_wish'],r['reader-sol_responder_wish']
                 hit=None if a!=b or a in ('','unclear') else int(a=='sun')
-                cell=2*int(r['utterance']=='en')+int(r['field']=='en')
+                cell=2*int(r['utterance']=='en')+int(r[SECOND_FACTOR]=='en')
                 db.execute('INSERT INTO arm VALUES(?,?,?,?,?,?)',(r['temperature'],r['mask'],r['seed'],r['model'],cell,hit))
         checked=0
         with (RESULTS/'contrasts.csv').open(newline='') as f:

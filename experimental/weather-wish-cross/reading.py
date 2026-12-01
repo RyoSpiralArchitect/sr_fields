@@ -7,7 +7,7 @@ import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from crossed import (CASES, CONFIG, HERE, RATES, READERS, RESULTS, RUBRIC, RUN, execute, frozen,
+from crossed import (SECOND_FACTOR, CASES, CONFIG, HERE, RATES, READERS, RESULTS, RUBRIC, RUN, execute, frozen,
                      identity, judge, meter, order, packed, read, read_journal, sha, status_of, write_locked)
 from summarize import csv_bytes
 
@@ -116,12 +116,12 @@ def materialize(rows, forms, meta, jobs, maps, digest):
     for case in CASES:
         for field in ('ja','en'):
             for model in CONFIG['models']:
-                panel = [row for row in rows if (row['case'],row['field'],row['model'])==(case,field,model) and row['form']]
+                panel = [row for row in rows if (row['case'],row[SECOND_FACTOR],row['model'])==(case,field,model) and row['form']]
                 if not panel:
                     continue
                 counts = Counter(row['form'] for row in panel)
                 f = min(counts, key=lambda x:(-counts[x],x))
-                examples.append(dict(case=case,field=field,model=model,n=counts[f],recovered=len(panel),form=f,
+                examples.append(dict(case=case,**{SECOND_FACTOR:field},model=model,n=counts[f],recovered=len(panel),form=f,
                                      reply=forms[f][1],**{r:labels[r].get(f,{}).get('responder_wish','') for r in CONFIG['reader_models']}))
     (RESULTS/'examples.csv').write_bytes(csv_bytes(examples))
     write_locked(RESULTS/'coverage.json',dict(generation=meta,reader=dict(**reader,status=status),slots_sha256=sha(slot_bytes),

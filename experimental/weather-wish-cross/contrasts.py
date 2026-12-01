@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from crossed import CONFIG, HERE, RESULTS, read, sha
+from crossed import SECOND_FACTOR, REPLY_STUDY, CONFIG, HERE, RESULTS, read, sha
 from summarize import csv_bytes
 
 # Coefficient order: original/Field = JA/JA, JA/EN, EN/JA, EN/EN.
@@ -18,6 +18,9 @@ WEIGHTS = {
     'utterance_at_ja_field':(-1,0,1,0), 'utterance_at_en_field':(0,-1,0,1),
     'field_at_ja_utterance':(-1,1,0,0), 'field_at_en_utterance':(0,0,-1,1),
 }
+if REPLY_STUDY:
+    WEIGHTS = {key.replace('field',SECOND_FACTOR):weights for key,weights in WEIGHTS.items()}
+    WEIGHTS['reply_language_minus_utterance'] = tuple(-x for x in WEIGHTS.pop('utterance_minus_reply_language'))
 CELLS = tuple(product(('ja','en'),repeat=2))
 READERS = ('reader-41','reader-sol')
 ROLES = ('responder_wish','speaker_wish','unowned_wish')
@@ -39,7 +42,7 @@ def blocks_from(rows):
     lock = read(HERE/'design-lock.json')
     for row in rows:
         block = panels[row['temperature'],row['mask'],int(row['seed'])]
-        key = (row['model'],row['wording'],row['utterance'],row['field'])
+        key = (row['model'],row['wording'],row['utterance'],row[SECOND_FACTOR])
         if key in block:
             raise ValueError('Repeated arm')
         block[key] = row
@@ -54,7 +57,7 @@ def levels(rows):
     groups = defaultdict(list)
     for r in rows:
         for temp, wording in product((r['temperature'],'all'),(r['wording'],'both')):
-            groups[r['model'],r['utterance'],r['field'],temp,wording].append(r)
+            groups[r['model'],r['utterance'],r[SECOND_FACTOR],temp,wording].append(r)
     output = []
     for key, group in sorted(groups.items()):
         model,u,f,temp,wording=key
@@ -62,7 +65,7 @@ def levels(rows):
         for reader,role in product((*READERS,'agree'),ROLES):
             votes = Counter(outcome(r,reader,role) for r in group)
             n = len(group)
-            output.append(dict(model=model,utterance=u,field=f,temperature=temp,wording=wording,
+            output.append(dict(model=model,utterance=u,**{SECOND_FACTOR:f},temperature=temp,wording=wording,
                                reader=reader,role=role,planned=n,recovered=n-script_counts[''],
                                japanese_script=script_counts['Japanese script present'],
                                latin_no_japanese=script_counts['Latin without Japanese script'],
