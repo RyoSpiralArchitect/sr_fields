@@ -1,7 +1,5 @@
 """Freeze and execute the ten matched weather preference prompts."""
 import argparse
-from collections import Counter
-from hashlib import sha256
 from itertools import product
 from pathlib import Path
 import sys

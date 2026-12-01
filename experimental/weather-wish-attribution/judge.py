@@ -39,18 +39,23 @@ def generation():
     terms={s:tuple(stem+end for stem in specification[f'{s}_stems'] for end in specification['endings'])
            for s in ('sun','rain')}
     groups=defaultdict(Counter)
-    costs=Counter()
+    costs, metered, over_limit=Counter(), Counter(), Counter()
+    starts,ends=[],[]
     digest=sha256()
     forms={}
     rows=[]
-    for row, (id_,model,raw,_,_) in rows_and_jobs():
+    for row, (id_,model,raw,token_budget,_) in rows_and_jobs():
         rec=receipts.pop(id_)
         if rec['model']!=model or rec['request_sha256']!=sha(raw):
             raise ValueError(f'Unexpected generation receipt for {id_}')
         digest.update(packed([id_,sha(raw),rec['http'],rec['error'],sha(rec['body']) if rec['body'] else None])+b'\n')
         measured=meter(rec['body'],RATES[model])
+        starts.append(rec['started'])
+        ends.append(rec['started']+(rec['seconds'] or 0))
         if measured:
             costs[model]+=measured[1]
+            metered[model]+=1
+            over_limit[model]+=measured[0]['input']>token_budget-CONFIG['max_completion_tokens']
         status,original,_=status_of(rec,model,CONFIG['models'][model])
         groups[model][status]+=1
         flags={f'literal_{s}':'' for s in terms}
@@ -67,7 +72,8 @@ def generation():
         rows.append(dict(**row,status=status,form=form,text_sha256=text_hash,legacy_sample=int(legacy),**flags))
     if receipts or sum(r['legacy_sample'] for r in rows)!=3072:
         raise ValueError('Unexpected generation or legacy sample coordinates')
-    return rows,forms,dict(receipts_sha256=digest.hexdigest(),status=dict(groups),
+    return rows,forms,dict(receipts_sha256=digest.hexdigest(),status=dict(groups),attempted=len(rows),
+                           elapsed_seconds=round(max(ends)-min(starts),3),metered=dict(metered),input_above_bound=dict(over_limit),
                            estimated_usd={m:round(v,8) for m,v in costs.items()})
 
 
