@@ -20,8 +20,8 @@ CASES += [('no-interest','No interest'),('missed-check','Forgot to check')]
 def main():
     with (HERE/'results/levels.csv').open(newline='') as file:
         rates = {(r['case'],r['model']):r for r in csv.DictReader(file) if r['temperature']=='0.8'}
-    with (HERE/'results/repeated.csv').open(newline='') as file:
-        repeats = list(csv.DictReader(file))
+    with (HERE/'results/diversity-matched.csv').open(newline='') as file:
+        repeats = [r for r in csv.DictReader(file) if r['case']=='all']
     fig,(left,right) = plt.subplots(1,2,figsize=(11.5,6.2),layout='constrained')
     for model,name,color in MODELS:
         values = [rates[c,model] for c,_ in CASES]
@@ -29,13 +29,9 @@ def main():
         offset = -.17 if model=='mini' else .17
         left.barh([i+offset for i in range(len(CASES))],percentages,height=.31,color=color,label=name)
 
-        temperatures = sorted({float(r['temperature']) for r in repeats})
-        means = []
-        for temp in temperatures:
-            group = [r for r in repeats if r['model']==model and float(r['temperature'])==temp]
-            total = sum(int(r['eligible_masks']) for r in group)
-            distinct = sum(i*int(r[f'distinct_{i}']) for r in group for i in range(1,13))
-            means.append(distinct/total if total else math.nan)
+        series = sorted((r for r in repeats if r['model']==model),key=lambda r:float(r['temperature']))
+        temperatures = [float(r['temperature']) for r in series]
+        means = [float(r['average_distinct']) if r['average_distinct'] else math.nan for r in series]
         right.plot(temperatures,means,marker='o',linewidth=2.2,color=color,label=name)
     left.set_yticks(range(len(CASES)),[label for _,label in CASES])
     left.invert_yaxis()
@@ -48,7 +44,7 @@ def main():
     left.grid(axis='x',alpha=.18)
     right.set_title('Exact reply diversity across temperatures',loc='left',fontsize=11,weight='bold')
     right.set_ylabel('Mean distinct replies per 12 requested seeds')
-    right.set_xlabel('Temperature')
+    right.set_xlabel(f'Temperature · {repeats[0]["matched"]} shared utterance and Field pairs')
     right.set_xticks([0,.4,.8,1.2])
     right.set_ylim(0,12.5)
     right.set_yticks([0,3,6,9,12])

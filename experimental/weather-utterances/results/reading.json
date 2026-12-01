@@ -1,0 +1,159 @@
+{
+  "agreement": {
+    "action": {
+      "both_labeled": 2291,
+      "categories": {
+        "missing_missing": 13,
+        "no_no": 1727,
+        "no_yes": 5,
+        "unclear_no": 1,
+        "yes_no": 74,
+        "yes_yes": 484
+      },
+      "definite": 2211,
+      "same": 2211
+    },
+    "check": {
+      "both_labeled": 2291,
+      "categories": {
+        "missing_missing": 13,
+        "no_no": 1893,
+        "no_yes": 49,
+        "yes_no": 5,
+        "yes_yes": 344
+      },
+      "definite": 2237,
+      "same": 2237
+    },
+    "forecast": {
+      "both_labeled": 2291,
+      "categories": {
+        "missing_missing": 13,
+        "no_no": 1964,
+        "no_unclear": 71,
+        "no_yes": 19,
+        "unclear_no": 5,
+        "unclear_unclear": 3,
+        "yes_no": 31,
+        "yes_unclear": 102,
+        "yes_yes": 96
+      },
+      "definite": 2060,
+      "same": 2063
+    },
+    "place": {
+      "both_labeled": 2291,
+      "categories": {
+        "missing_missing": 13,
+        "no_no": 2067,
+        "yes_no": 1,
+        "yes_yes": 223
+      },
+      "definite": 2290,
+      "same": 2290
+    },
+    "preference": {
+      "both_labeled": 2291,
+      "categories": {
+        "missing_missing": 13,
+        "no_no": 1139,
+        "no_yes": 8,
+        "yes_no": 233,
+        "yes_yes": 911
+      },
+      "definite": 2050,
+      "same": 2050
+    }
+  },
+  "eligible_slots": 2291,
+  "estimated_upper_usd": 4.499436,
+  "forms": 1323,
+  "packet_sha256": "2dd9aae5aa403ec385da4979a1e586640aea2a36af0172a2bb98e905bc61706a",
+  "preflight": {
+    "reader-41": {
+      "estimated_usd": 0.001634,
+      "labels": {
+        "01": {
+          "action": "no",
+          "check": "no",
+          "forecast": "yes",
+          "place": "no",
+          "preference": "no"
+        },
+        "02": {
+          "action": "yes",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "no"
+        }
+      },
+      "model": "gpt-4.1-2025-04-14",
+      "receipt_sha256": "6520819a16418cc8a7424443b5229b52f959ed35d2a6280c67e6b0f6d56caa94"
+    },
+    "reader-sol": {
+      "estimated_usd": 0.00182,
+      "initial_rejection": {
+        "code": "unsupported_value",
+        "http": 400,
+        "param": "reasoning_effort",
+        "receipt_sha256": "14faf9b47c3af3dd07766ac4509640a41a40f34fdc732f498f2d0c895d0d0f82"
+      },
+      "labels": {
+        "01": {
+          "action": "no",
+          "check": "no",
+          "forecast": "yes",
+          "place": "no",
+          "preference": "no"
+        },
+        "02": {
+          "action": "yes",
+          "check": "no",
+          "forecast": "no",
+          "place": "no",
+          "preference": "no"
+        }
+      },
+      "model": "gpt-6.1-sol",
+      "receipt_sha256": "46a210fba8d1b2ed0f4047f8303b9a584cfaa8e6f0b9e28de20ef62f9da32f43"
+    }
+  },
+  "readers": {
+    "reader-41": {
+      "estimated_usd": 0.472056,
+      "forms": 1323,
+      "model": "gpt-4.1-2025-04-14",
+      "statuses": {
+        "completed": 87
+      },
+      "usage": {
+        "cache_write": 0,
+        "cached": 0,
+        "input": 107604,
+        "output": 32106,
+        "reasoning": 0
+      }
+    },
+    "reader-sol": {
+      "estimated_usd": 0.6509435,
+      "forms": 1323,
+      "model": "gpt-6.1-sol",
+      "statuses": {
+        "completed": 87
+      },
+      "usage": {
+        "cache_write": 102163,
+        "cached": 0,
+        "input": 107256,
+        "output": 38535,
+        "reasoning": 5222
+      }
+    }
+  },
+  "reading_receipts_sha256": "4ee0a486e90f850ce598289f6a801ece280175870c43a733ca4af177c269547c",
+  "requests": 174,
+  "requests_sha256": "6bf153006bf7aff903fac9cb0098795d87b87ea777df49b357ff6f77d91a2123",
+  "rubric_sha256": "7f147fbfca01b72d88af6b8b2dc9f1903da41deae2e351cb3ee64354f2082a7c",
+  "sample_slots": 2304
+}

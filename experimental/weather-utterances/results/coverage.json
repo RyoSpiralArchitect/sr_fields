@@ -1,0 +1,90 @@
+{
+  "elapsed_seconds": 3284.167,
+  "models": {
+    "luna": {
+      "estimated_usd": 1.74735469,
+      "fingerprints": {
+        "not_returned": 36291
+      },
+      "http": {
+        "200": 36291,
+        "520": 1,
+        "None": 572
+      },
+      "input_above_estimate": 0,
+      "metered": 36291,
+      "snapshot": "gpt-6-luna",
+      "status": {
+        "ConnectionResetError": 1,
+        "RemoteDisconnected": 275,
+        "SSLEOFError": 30,
+        "TimeoutError": 130,
+        "completed": 36291,
+        "gaierror": 36,
+        "http_error": 1,
+        "unsealed": 100
+      },
+      "usage": {
+        "cache_write": 6875,
+        "cached": 29900712,
+        "input": 40158404,
+        "output": 844813,
+        "reasoning": 0
+      }
+    },
+    "mini": {
+      "estimated_usd": 14.0543924,
+      "fingerprints": {
+        "fp_00bb66bf63": 1532,
+        "fp_098c42e4dc": 2074,
+        "fp_0ba33ecbcc": 7,
+        "fp_1ae3bbdbb5": 1562,
+        "fp_2430eaf3a3": 5,
+        "fp_35b7d2ffb7": 1593,
+        "fp_5dbffc98b2": 1641,
+        "fp_673052babd": 1157,
+        "fp_7c5abce59e": 328,
+        "fp_9225051c6d": 2426,
+        "fp_9745c4c572": 5547,
+        "fp_99a205bc9f": 6,
+        "fp_a41ab7348a": 1427,
+        "fp_b8a07eaf01": 1819,
+        "fp_c098564742": 3,
+        "fp_c1ed623bfc": 639,
+        "fp_d0e8b00d1f": 2863,
+        "fp_d64b0465de": 24,
+        "fp_d8056e1499": 4998,
+        "fp_d8283a9813": 1792,
+        "fp_e36f093331": 1477,
+        "fp_eec5b6771b": 1095,
+        "fp_f254f475f1": 2,
+        "fp_f8d7b07459": 1494,
+        "fp_fefa4ad383": 825
+      },
+      "http": {
+        "200": 36336,
+        "None": 528
+      },
+      "input_above_estimate": 0,
+      "metered": 36336,
+      "snapshot": "gpt-4.1-mini-2025-04-14",
+      "status": {
+        "RemoteDisconnected": 259,
+        "SSLEOFError": 30,
+        "TimeoutError": 134,
+        "completed": 36336,
+        "gaierror": 37,
+        "unsealed": 68
+      },
+      "usage": {
+        "cache_write": 0,
+        "cached": 12558720,
+        "input": 40247857,
+        "output": 1076791,
+        "reasoning": 0
+      }
+    }
+  },
+  "receipts_sha256": "8e92994e7006fd4e8dca60e1d8dc03a66fdc35fb0d6b64ba0ce4a076fce76e30",
+  "requests_sha256": "2697408a4bf6e8443be969a7af9528e420a47a07d6c26962ce7834ac1b4effe2"
+}

@@ -116,6 +116,8 @@ def comparison_definitions(spec):
         for stance in STANCES:
             yield 'rain-sun', stance, model, t, (f'sun-{stance}', model, t), (f'rain-{stance}', model, t)
         yield 'attention', 'missed-minus-disinterest', model, t, ('no-interest', model, t), ('missed-check', model, t)
+        for sky in ('rain', 'sun'):
+            yield 'modality', sky, model, t, (f'{sky}-possible', model, t), (f'{sky}-inferred', model, t)
         for sky, stance in product(('rain','sun'), STANCES[1:]):
             yield 'stance', f'{sky}-{stance}', model, t, (f'{sky}-stated', model, t), (f'{sky}-{stance}', model, t)
     for case, t in product(cases, temperatures):
@@ -177,25 +179,42 @@ def field_effects(rows, spec, features):
     return result
 
 
-def repeated(rows, seed_count):
+def repeated(rows, spec):
+    seed_count = len(spec[0]['seeds'])
     groups = defaultdict(lambda:defaultdict(list))
     for r in rows:
         groups[r['case'], r['model'], r['temperature']][r['mask']].append(r)
-    result = []
+    result, pattern = [], defaultdict(dict)
     for (case, model, temp), masks in sorted(groups.items()):
         if any(len(g) != seed_count for g in masks.values()):
             raise ValueError('Repeats must use all requested seeds')
         counts, different_question, eligible = Counter(), 0, 0
-        for group in masks.values():
+        for mask, group in masks.items():
             if any(r['status'] != 'completed' for r in group):
                 continue
             eligible += 1
-            counts[len({r['text_sha256'] for r in group})] += 1
-            different_question += int(len({r['question_mark'] for r in group}) > 1)
+            distinct = len({r['text_sha256'] for r in group})
+            mixed = int(len({r['question_mark'] for r in group}) > 1)
+            counts[distinct] += 1
+            different_question += mixed
+            pattern[case,mask][model,temp] = (distinct,mixed)
         result.append(dict(case=case, model=model, temperature=temp, planned_masks=len(masks), eligible_masks=eligible,
                            average_distinct=sum(k*v for k,v in counts.items())/eligible if eligible else '',
                            mixed_question=different_question, **{f'distinct_{i}':counts[i] for i in range(1, seed_count+1)}))
-    return result
+    cells = tuple(product(MODELS, spec[0]['temperature']))
+    common = defaultdict(list)
+    for (case,_), outcomes in pattern.items():
+        if set(outcomes) == set(cells):
+            common[case].append(outcomes)
+            common['all'].append(outcomes)
+    shared = []
+    for case in ('all', *spec[1]):
+        for model,temp in cells:
+            values = [g[model,temp] for g in common[case]]
+            shared.append(dict(case=case,model=model,temperature=temp,matched=len(values),
+                               average_distinct=average([d for d,_ in values]),
+                               all_distinct=sum(d==seed_count for d,_ in values),mixed_question=sum(m for _,m in values)))
+    return result, shared
 
 
 def csv_bytes(rows):
@@ -232,8 +251,10 @@ def public_rows(spec, lock, features):
 
 
 def tables(rows, spec, features):
+    diversity, matched_diversity = repeated(rows,spec)
     return {'slots.csv': rows, 'levels.csv':levels(rows,features), 'matched.csv':contrasts(rows,spec,features),
-            'field-effects.csv':field_effects(rows,spec,features), 'repeated.csv':repeated(rows,len(spec[0]['seeds']))}
+            'field-effects.csv':field_effects(rows,spec,features), 'repeated.csv':diversity,
+            'diversity-matched.csv':matched_diversity}
 
 
 def main():
