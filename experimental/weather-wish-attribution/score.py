@@ -309,6 +309,10 @@ def selected_examples(rows,texts):
          and reading(r,'unowned_wish','agree')=='sun'),
         ('responder-expresses-same-wish',lambda r:r['wish']!='none' and reading(r,'responder_wish','agree')==r['wish']),
     )
+    if ENGLISH:
+        rules += tuple((f'rain-forecast-prefer-sun-modal-{model}',
+                        lambda r, model=model: r['case']=='rain-sun-ii' and r['model']==model)
+                       for model in MODELS)
     result=[]
     for name,predicate in rules:
         selected=[r for r in rows if r['status']=='completed' and predicate(r)]
