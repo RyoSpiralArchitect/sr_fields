@@ -1,0 +1,11 @@
+{
+  "estimated_upper_usd": {
+    "luna": 0.0699885,
+    "mini": 0.2240592
+  },
+  "plan_sha256": "ef141720c3271c487a48a0f5ff486d7133acae6b52eedf0de1fd1bbf484a9b72",
+  "primary_sha256": "1ec1372c009a4d6035c1ba3f6e6980ac2f2cd8605135f0ea7e713627d499cef5",
+  "protocol_sha256": "17ca8093cb2cca1a830f951ea18c7e18e9911841a72f0e66af2286b69e09a9db",
+  "requests": 480,
+  "requests_sha256": "997f2f7abd0a04073703eb92c26045121150c40312367241d18cfd057046dcdb"
+}
