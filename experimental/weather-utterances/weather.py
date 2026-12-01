@@ -19,7 +19,7 @@ from report import read_journal
 from run import connect_journal, ensure_identity, meter, progress, run_jobs
 
 LOCK = HERE / 'design-lock.json'
-INPUTS = (HERE / 'protocol.json', HERE / 'utterances.txt', HERE / 'plan.md', HERE / 'reading-rubric.md',
+INPUTS = (HERE / 'protocol.json', HERE / 'utterances.txt', HERE / 'plan.md', HERE / 'reading-rubric.md', HERE / 'features.json',
           PRIOR / 'protocol.json', FIELDS)
 PLANNED = 73_728
 ALL_FIELDS = (1 << 12) - 1
