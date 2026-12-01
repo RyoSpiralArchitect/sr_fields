@@ -9,7 +9,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 PATTERNS = {
-    'credential-like token': re.compile(r'sk-(?:proj-)?[A-Za-z0-9_-]{20,}'),
+    'credential-like token': re.compile(r'(?:sk-proj-|(?<![A-Za-z0-9])sk-)[A-Za-z0-9_-]{20,}'),
     'private home path': re.compile(r'/(?:Users|home)/[A-Za-z][^\s"\']*'),
     'provider response identifier': re.compile(r'resp_[a-f0-9]{20,}'),
     'session identifier': re.compile(r'\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b'),
