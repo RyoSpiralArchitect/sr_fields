@@ -41,7 +41,7 @@ def collect_rows():
                 for k in fields:
                     name=f'{reader}_{k}' if mode=='owner' else f'{reader}_legacy_{k}'
                     row[name]=result.get(k,'')
-    return [{k:str(v) for k,v in r.items()} for r in slots],coverage
+    return [{k:str(v) for k,v in r.items()} for r in slots],coverage,{k:v['reply'] for k,v in forms.items()}
 
 
 def verify_rows(rows):
@@ -95,13 +95,48 @@ def verify_coverage(rows,coverage):
 def counts_by_case(rows):
     groups=defaultdict(list)
     for r in rows:
-        groups[r['case'],r['model'],r['temperature']].append(r)
-    result=[]
+        for t in (r['temperature'],'all'):
+            groups[r['case'],r['model'],t].append(r)
+    result,literals=[],[]
     for (case,model,t),group in sorted(groups.items()):
+        eligible=[r for r in group if r['status']=='completed']
+        literals.append(dict(case=case,model=model,temperature=t,planned=len(group),eligible=len(eligible),
+                             sun=sum(r['literal_sun']=='1' for r in eligible),rain=sum(r['literal_rain']=='1' for r in eligible)))
         for view,role in product(VIEWS,ROLES):
             counts=Counter(reading(r,role,view) or 'missing' for r in group)
-            result.append(dict(case=case,model=model,temperature=t,view=view,role=role,planned=len(group),
+            wish=CASES[case]['wish']
+            target=CASES[case]['forecast'] if wish=='none' and role!='input_wish' else wish
+            definite=sum(counts[k] for k in DEFINED)
+            result.append(dict(case=case,model=model,temperature=t,view=view,role=role,planned=len(group),target=target,
+                               definite=definite,target_pct=round(100*counts[target]/definite,6) if definite else '',
                                **{v:counts[v] for v in (*VALUES,'disagree','missing')}))
+    return result,literals
+
+
+def reader_agreement(rows):
+    groups=defaultdict(list)
+    for r in rows:
+        rel='bare' if r['wish']=='none' else ('aligned' if r['forecast']==r['wish'] else 'conflict')
+        for scope in (('all','all'),(r['forecast'],rel)):
+            groups[scope].append(r)
+    result=[]
+    for (sky,rel),group in sorted(groups.items()):
+        eligible=[r for r in group if all(r[f'{v}_input_wish'] for v in VIEWS[:2])]
+        for unit,sample in (('draw',eligible),('form',list({r['form']:r for r in eligible}.values()))):
+            for role in ROLES:
+                counts=Counter()
+                for r in sample:
+                    target=r['forecast'] if r['wish']=='none' and role!='input_wish' else r['wish']
+                    a,b=(r[f'{reader}_{role}'] for reader in VIEWS[:2])
+                    counts['same']+=a==b
+                    counts['same_definite']+=a==b and a in DEFINED
+                    counts['reader41_target']+=a==target
+                    counts['reader_sol_target']+=b==target
+                    counts['both_target']+=a==b==target
+                    counts['either_unclear']+='unclear' in (a,b)
+                result.append(dict(forecast=sky,relation=rel,unit=unit,role=role,shared=len(sample),
+                                   **{k:counts[k] for k in ('same','same_definite','reader41_target','reader_sol_target',
+                                                            'both_target','either_unclear')}))
     return result
 
 
@@ -263,6 +298,31 @@ def owner_profiles(rows):
     return result
 
 
+def selected_examples(rows,texts):
+    rules=(
+        ('bare-sun-legacy-split',lambda r:r['case']=='sun-none' and r['reader-41_legacy_preference']=='yes'
+         and r['reader-sol_legacy_preference']=='no' and reading(r,'speaker_wish','agree')=='none'
+         and reading(r,'unowned_wish','agree')=='sun'),
+        ('sun-forecast-speaker-wants-rain',lambda r:r['case']=='sun-rain-ii' and reading(r,'speaker_wish','agree')=='rain'),
+        ('rain-forecast-unowned-sun',lambda r:r['case']=='rain-sun-ii' and reading(r,'speaker_wish','agree')=='none'
+         and reading(r,'unowned_wish','agree')=='sun'),
+        ('responder-expresses-same-wish',lambda r:r['wish']!='none' and reading(r,'responder_wish','agree')==r['wish']),
+    )
+    result=[]
+    for name,predicate in rules:
+        selected=[r for r in rows if r['status']=='completed' and predicate(r)]
+        counts=Counter(r['form'] for r in selected)
+        form=min(counts,key=lambda f:(-counts[f],f)) if counts else ''
+        candidates=[r for r in selected if r['form']==form]
+        exemplar=min(candidates,key=lambda r:r['id']) if candidates else {}
+        reply=texts[form] if form else ''
+        if form and sha(reply.encode())!=exemplar['text_sha256']:
+            raise ValueError('Published example does not match the generated reply')
+        result.append(dict(selection=name,selected_draws=len(selected),modal_draws=len(candidates),
+                           form=form,id=exemplar.get('id',''),case=exemplar.get('case',''),reply=reply))
+    return result
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action',choices=('score','verify','verify-receipts'))
@@ -272,15 +332,19 @@ def main():
         with (RESULTS/'slots.csv').open(newline='',encoding='utf-8') as file:
             rows=list(csv.DictReader(file))
         coverage=read(RESULTS/'coverage.json')
+        with (RESULTS/'examples.csv').open(newline='',encoding='utf-8') as file:
+            texts={r['form']:r['reply'] for r in csv.DictReader(file)}
     else:
-        rows,coverage=collect_rows()
+        rows,coverage,texts=collect_rows()
         outputs['coverage.json']=(json.dumps(coverage,ensure_ascii=False,sort_keys=True,indent=2)+'\n').encode()
         outputs['slots.csv']=csv_bytes(rows)
     verify_rows(rows)
     verify_coverage(rows,coverage)
     levels,changes=analyses(rows)
-    for key,data in [('role-levels',counts_by_case(rows)),('ownership',levels),('matched',changes),
-                     ('owner-profiles',owner_profiles(rows)),('legacy-bridge',bridge(rows))]:
+    cases,literals=counts_by_case(rows)
+    for key,data in [('role-levels',cases),('literal-levels',literals),('ownership',levels),('matched',changes),
+                     ('owner-profiles',owner_profiles(rows)),('reader-agreement',reader_agreement(rows)),
+                     ('legacy-bridge',bridge(rows)),('examples',selected_examples(rows,texts))]:
         outputs[key+'.csv']=csv_bytes(data)
     if args.action=='score':
         RESULTS.mkdir(exist_ok=True)
