@@ -1,0 +1,100 @@
+{
+  "agreement": [
+    {
+      "agreed": 867,
+      "both_labeled": 896,
+      "category_counts": {
+        "missing_no": 94,
+        "missing_yes": 1,
+        "no_missing": 33,
+        "no_no": 773,
+        "no_yes": 6,
+        "yes_no": 23,
+        "yes_yes": 94
+      },
+      "definite_agreement": 867,
+      "eligible": 1024,
+      "metric": "information",
+      "planned": 1024
+    },
+    {
+      "agreed": 849,
+      "both_labeled": 896,
+      "category_counts": {
+        "missing_no": 1,
+        "missing_yes": 94,
+        "no_no": 69,
+        "no_yes": 10,
+        "unclear_yes": 1,
+        "yes_missing": 33,
+        "yes_no": 35,
+        "yes_unclear": 1,
+        "yes_yes": 780
+      },
+      "definite_agreement": 849,
+      "eligible": 1024,
+      "metric": "action",
+      "planned": 1024
+    },
+    {
+      "agreed": 738,
+      "both_labeled": 896,
+      "category_counts": {
+        "missing_no": 12,
+        "missing_yes": 83,
+        "no_no": 77,
+        "no_yes": 30,
+        "unclear_yes": 1,
+        "yes_missing": 33,
+        "yes_no": 126,
+        "yes_unclear": 1,
+        "yes_yes": 661
+      },
+      "definite_agreement": 738,
+      "eligible": 1024,
+      "metric": "open_action",
+      "planned": 1024
+    }
+  ],
+  "estimated_upper_usd": 1.991591,
+  "forms": 764,
+  "packet_sha256": "515d748937babb32adc7a42180cb243f2a1f57eab5380d07a3880fbc42e9e202",
+  "reader_receipts_sha256": "de24814b4eca4ed299018db2e004299edf37a2dd9115fb1bf8ca5ce7b397ac71",
+  "readers": {
+    "reader-41": {
+      "estimated_usd": 0.274184,
+      "forms": 692,
+      "model": "gpt-4.1-2025-04-14",
+      "status": {
+        "completed": 37,
+        "invalid_reading": 3
+      },
+      "usage": {
+        "cache_write": 0,
+        "cached": 0,
+        "input": 51556,
+        "output": 21384,
+        "reasoning": 0
+      }
+    },
+    "reader-sol": {
+      "estimated_usd": 0.3418475,
+      "forms": 740,
+      "model": "gpt-6-sol",
+      "status": {
+        "completed": 39,
+        "invalid_reading": 1
+      },
+      "usage": {
+        "cache_write": 43291,
+        "cached": 0,
+        "input": 51436,
+        "output": 21733,
+        "reasoning": 0
+      }
+    }
+  },
+  "request_inventory_sha256": "22107da4c6b6f66128758be02528dbe50c3d6df43a46ed03a9ec4b46a85f3da4",
+  "requests": 80,
+  "rubric_sha256": "b92c9b0176a7067f093ed8655cec432ae95b05cf83c40083d3507cffa1899368"
+}
