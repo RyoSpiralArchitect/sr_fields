@@ -29,8 +29,8 @@ def save_csv(path, rows):
         writer.writerows(rows)
 
 
-def read_journal(name, expected_hash):
-    path = RUN/f'{name}.sqlite3'
+def read_journal(name, expected_hash, directory=RUN):
+    path = directory/f'{name}.sqlite3'
     with closing(sqlite3.connect(f'{path.as_uri()}?mode=ro',uri=True)) as db:
         db.row_factory = sqlite3.Row
         if db.execute('SELECT value FROM meta WHERE name=?',('request_inventory_sha256',)).fetchone()[0]!=expected_hash:

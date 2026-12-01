@@ -1,0 +1,19 @@
+{
+  "seeds": [13663, 14197, 14923, 15679, 16273, 17033, 17707, 18443, 19181, 20011, 20773, 21701],
+  "preflight_seed": 12829,
+  "temperature": [0.0, 0.4, 0.8, 1.2],
+  "max_completion_tokens": 192,
+  "requests_per_second": 75,
+  "tokens_per_minute": 7000000,
+  "generation_budget_usd": 55.0,
+  "preflight_budget_usd": 0.6,
+  "reader_budget_usd": 8.0,
+  "mask_columns": [1, 2, 4, 8, 16, 32, 7, 11, 19, 35, 13, 21],
+  "utterance_ids": ["rain-stated", "rain-possible", "rain-inferred", "rain-wish", "rain-aversion", "sun-stated", "sun-possible", "sun-inferred", "sun-wish", "sun-aversion", "no-interest", "missed-check"],
+  "reader_models": {"reader-41": "gpt-4.1-2025-04-14", "reader-sol": "gpt-6.1-sol"},
+  "reader_rates": {
+    "reader-41": {"input": 2.0, "cached": 0.5, "cache_write": 2.0, "output": 8.0},
+    "reader-sol": {"input": 2.0, "cached": 0.1, "cache_write": 2.5, "output": 10.0}
+  },
+  "reader_chunk_size": 16
+}
