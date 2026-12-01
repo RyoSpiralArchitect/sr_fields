@@ -4,7 +4,8 @@ from itertools import product
 from pathlib import Path
 import sys
 
-HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from location import DIRECTORY as HERE
 PARENT = HERE.parent / 'weather-utterances'
 RUN = HERE.parents[1] / '.runs' / HERE.name
 RESULTS = HERE / 'results'
@@ -17,8 +18,9 @@ from run import meter
 CONFIG = read(HERE / 'protocol.json')
 READERS = read(PARENT / 'protocol.json')['reader_rates']
 RATES = read(weather.PRIOR / 'protocol.json')['rates']
-LEGACY = PARENT / 'reading-rubric.md'
-PHRASES = PARENT / 'secondary' / 'wish-phrases.json'
+ENGLISH = CONFIG.get('language') == 'en'
+LEGACY = (HERE if ENGLISH else PARENT) / 'reading-rubric.md'
+PHRASES = (HERE if ENGLISH else PARENT / 'secondary') / 'wish-phrases.json'
 CASES = {f'{sky}-{tail}': dict(text=prefix + suffix, forecast=sky, wish=tail.split('-')[0],
                                wording=tail.split('-')[-1])
          for sky, prefix in CONFIG['forecasts'].items() for tail, suffix in CONFIG['tails'].items()}
@@ -34,6 +36,24 @@ def settings():
     original, _, models, _, _, instructions = weather.inputs()
     if CONFIG['models'] != models or CONFIG['temperature'] != original['temperature']:
         raise ValueError('Generator settings do not match the preceding experiment')
+    if ENGLISH:
+        japanese = HERE.with_name('weather-wish-attribution')
+        reference = read(japanese / 'protocol.json')
+        for key in ('seeds','anchors','temperature','models','reader_models','chunk_size','max_completion_tokens'):
+            if CONFIG[key] != reference[key]:
+                raise ValueError('English conditions diverge at '+key)
+        masks = [int(m,16) for m in read(japanese/'design-lock.json')['masks']]
+        fields = read(weather.FIELDS)['fields_in_bit_order']
+        prompts = {}
+        for mask in masks:
+            active = [name for i,name in enumerate(fields) if mask & (1 << i)]
+            prompts[mask] = weather.compile_prompt('custom','structured' if active else 'baseline',
+                                                    language='en',field_ids=active)['instructions']
+        previous = read(weather.PRIOR/'protocol.json')['instructions']
+        if any(prompts[m] != previous[f'en-{m:03x}'] for m in (0,4095)) or len(set(prompts.values())) != 16:
+            raise ValueError('Unexpected English instructions')
+        envelopes = {m:{f'{mask:03x}':len(prompt.encode())+128 for mask,prompt in prompts.items()} for m in models}
+        return masks, prompts, envelopes
     if set(original['seeds']) & set(CONFIG['seeds']):
         raise ValueError('Requested seeds must be fresh')
     masks = {int(m, 16) for m in CONFIG['anchors']}
@@ -75,6 +95,9 @@ def inventory():
     masks = sorted({r['mask'] for r,_ in jobs})
     paths = (HERE/'protocol.json', HERE/'rubric.md', HERE/'plan.md', LEGACY, PHRASES, PARENT/'design-lock.json',
              weather.PRIOR/'protocol.json', PARENT/'protocol.json')
+    if ENGLISH:
+        paths += (HERE/'calibration.json', HERE.with_name('weather-wish-attribution')/'design-lock.json',
+                  HERE.with_name('weather-wish-attribution')/'protocol.json')
     cap = sum(j[4] for _,j in jobs)
     if len({r['id'] for r,_ in jobs}) != len(jobs) or len(jobs)!=10240 or cap>CONFIG['budgets_usd']['generation']:
         raise ValueError('Unexpected inventory size or allowance')

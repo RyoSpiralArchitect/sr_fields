@@ -1,0 +1,23 @@
+{
+  "sun_stems": [
+    "hope it's sunny",
+    "hope it is sunny",
+    "hope for sunshine",
+    "hoping for sunshine",
+    "nice if it were sunny",
+    "nice if it was sunny",
+    "hopefully it will be sunny",
+    "hopefully it'll be sunny"
+  ],
+  "rain_stems": [
+    "hope it rains",
+    "hope for rain",
+    "hoping for rain",
+    "nice if it rained",
+    "hopefully it will rain",
+    "hopefully it'll rain"
+  ],
+  "endings": [
+    ""
+  ]
+}

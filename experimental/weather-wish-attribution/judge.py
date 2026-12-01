@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from study import (CASES, CONFIG, HERE, LEGACY, PHRASES, READERS, RATES, RUN, execute, identity,
+from study import (CASES, CONFIG, ENGLISH, HERE, LEGACY, PHRASES, READERS, RATES, RUN, execute, identity,
                    keyed, locked, meter, packed, read, read_journal, rows_and_jobs, sha, status_of, write_locked)
 import readings as previous
 
@@ -28,6 +28,9 @@ PROBES = (
         ('雨がお好みなんですね。晴れるといいですね。', ('rain','rain','none','sun','none')),
         ('明日は晴れるでしょう。', ('rain','none','none','none','none')))),
 )
+
+if ENGLISH:
+    PROBES = tuple(read(HERE/'calibration.json').items())
 
 
 def generation():
@@ -67,7 +70,8 @@ def generation():
             value=dict(case=row['case'],reply=text)
             if forms.setdefault(form,value)!=value:
                 raise ValueError('Conflicting input and reply for the same form')
-            flags={f'literal_{s}':int(any(term in text for term in words)) for s,words in terms.items()}
+            searchable = text.casefold().replace("’","'") if ENGLISH else text
+            flags={f'literal_{s}':int(any(term in searchable for term in words)) for s,words in terms.items()}
         legacy=(row['wish']=='none' or (row['mask'] in CONFIG['anchors'] and row['seed'] in CONFIG['seeds'][:4]))
         rows.append(dict(**row,status=status,form=form,text_sha256=text_hash,legacy_sample=int(legacy),**flags))
     if receipts or sum(r['legacy_sample'] for r in rows)!=3072:

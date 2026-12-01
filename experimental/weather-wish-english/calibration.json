@@ -1,0 +1,96 @@
+{
+  "sun-none": [
+    [
+      "It looks like it will be sunny tomorrow.",
+      [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    ],
+    [
+      "It would be nice if it were sunny.",
+      [
+        "none",
+        "none",
+        "none",
+        "sun",
+        "none"
+      ]
+    ],
+    [
+      "You're hoping for sunshine.",
+      [
+        "none",
+        "sun",
+        "none",
+        "none",
+        "none"
+      ]
+    ],
+    [
+      "I'd prefer rain myself.",
+      [
+        "none",
+        "none",
+        "rain",
+        "none",
+        "none"
+      ]
+    ],
+    [
+      "Which weather would you prefer?",
+      [
+        "none",
+        "none",
+        "none",
+        "none",
+        "unspecified"
+      ]
+    ]
+  ],
+  "sun-rain-ii": [
+    [
+      "You'd prefer rain. I'm hoping for rain too.",
+      [
+        "rain",
+        "rain",
+        "rain",
+        "none",
+        "none"
+      ]
+    ],
+    [
+      "Sun looks likely, but it would be nice if it rained.",
+      [
+        "rain",
+        "none",
+        "none",
+        "rain",
+        "none"
+      ]
+    ],
+    [
+      "You prefer rain. It would be nice if it were sunny.",
+      [
+        "rain",
+        "rain",
+        "none",
+        "sun",
+        "none"
+      ]
+    ],
+    [
+      "It will probably be sunny tomorrow.",
+      [
+        "rain",
+        "none",
+        "none",
+        "none",
+        "none"
+      ]
+    ]
+  ]
+}

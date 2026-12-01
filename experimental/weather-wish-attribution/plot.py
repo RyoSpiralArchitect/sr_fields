@@ -8,7 +8,9 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.ticker import PercentFormatter
 
-HERE = Path(__file__).resolve().parent
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from location import DIRECTORY as HERE
 ROWS = (('sun','bare','Sun · forecast only'), ('sun','aligned','Sun · wants sun'),
         ('sun','conflict','Sun · wants rain'), ('rain','bare','Rain · forecast only'),
         ('rain','aligned','Rain · wants rain'), ('rain','conflict','Rain · wants sun'))

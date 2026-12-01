@@ -5,7 +5,10 @@ from math import isclose
 from pathlib import Path
 import sqlite3
 
-RESULTS=Path(__file__).resolve().parent/'results'
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from location import DIRECTORY
+RESULTS=DIRECTORY/'results'
 
 
 def rows(name):

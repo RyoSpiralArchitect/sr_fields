@@ -11,7 +11,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from judge import (CONFIG, RUN, ROLES, VALUES, calibration, collect, generation,
                    previous, read, reading_jobs)
-from study import CASES, PARENT, RESULTS, csv_bytes, locked, packed, rows_and_jobs, sha
+from study import CASES, ENGLISH, PARENT, RESULTS, csv_bytes, locked, packed, rows_and_jobs, sha
 
 VIEWS=(*CONFIG['reader_models'], 'agree')
 MODELS=tuple(CONFIG['models'])
@@ -370,9 +370,11 @@ def main():
     cases,literals=counts_by_case(rows)
     for key,data in [('role-levels',cases),('literal-levels',literals),('ownership',levels),('matched',changes),
                      ('owner-profiles',owner_profiles(rows)),('reader-agreement',reader_agreement(rows)),
-                     ('legacy-bridge',bridge(rows)),('same-mask-baselines',previous_baselines(rows)),
+                     ('legacy-bridge',bridge(rows)),
                      ('examples',selected_examples(rows,texts))]:
         outputs[key+'.csv']=csv_bytes(data)
+    if not ENGLISH:
+        outputs['same-mask-baselines.csv']=csv_bytes(previous_baselines(rows))
     if args.action=='score':
         RESULTS.mkdir(exist_ok=True)
     for name,data in outputs.items():
