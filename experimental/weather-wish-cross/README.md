@@ -1,6 +1,6 @@
 # A wish for sunshine across utterance and Field languages
 
-[日本語](README.ja.md) · [Preceding language comparison](../weather-wish-english/README.md)
+[日本語](README.ja.md) · [Preceding language comparison](../weather-wish-english/README.md) · [Utterance × assigned reply experiment](../weather-wish-reply-language/README.md)
 
 On these rain forecasts and wishes for sun, the language in which the speaker expressed the wish had a larger effect on Luna voicing its own wish than the language of the Field instructions. Both readers identified a responder wish for sun in 866/1,024 replies to English utterances with Japanese instructions and in 26/1,024 replies to Japanese utterances with English instructions. These cells contained 122 and 571 unresolved judgments respectively. Assigning every unresolved case to narrow the gap still leaves 269 more replies (26.3 percentage points) in the English-utterance cell.
 

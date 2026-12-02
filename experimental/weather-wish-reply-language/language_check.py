@@ -3,12 +3,12 @@ import argparse
 from collections import Counter, defaultdict
 import csv
 import json
-from pathlib import Path
 import re
 import subprocess
 from reading import generation
 from crossed import HERE, RESULTS, RUN, sha
 from summarize import csv_bytes
+from contrasts import READERS, blocks_from, contrasts, outcome
 
 
 def scripts(text):
@@ -58,15 +58,31 @@ def aggregate(slots,forms,review):
     if pending != set(review) or any(v not in ('ja','en','mixed','other','und') for v in review.values()):
         raise ValueError('Each flagged form needs an explicit language assessment')
     counts = defaultdict(Counter)
+    actual = defaultdict(Counter)
+    sensitivity_rows = []
     for r in slots:
         f = r['form']
         lang = (review.get(f) or forms[f]['detector']) if f else 'missing'
+        hit=outcome(r,'agree','responder_wish')
+        actual[r['model'],r['utterance'],r['reply_language'],lang][hit]+=1
+        masked = r.copy()
+        if lang!=r['reply_language']:
+            for reader in READERS:
+                masked[reader+'_responder_wish']=''
+        sensitivity_rows.append(masked)
         for t in (str(r['temperature']),'all'):
             c = counts[r['model'],r['utterance'],r['reply_language'],t]
             c[lang]+=1
-    return [dict(model=m,utterance=u,reply_language=target,temperature=t,
+    compliance = [dict(model=m,utterance=u,reply_language=target,temperature=t,
                  planned=sum(c.values()),matched=c[target],**{k:c[k] for k in ('ja','en','mixed','other','und','missing')})
             for (m,u,target,t),c in sorted(counts.items())]
+    sensitivity = [r for r in contrasts(blocks_from(sensitivity_rows))
+                   if r['role']=='responder_wish' and r['reader']=='agree' and r['wording']=='both']
+    observed = [dict(model=m,utterance=u,reply_language=target,actual_language=lang,draws=sum(c.values()),
+                     positive=c[1],negative=c[0],unresolved=c[None])
+                for (m,u,target,lang),c in sorted(actual.items())]
+    return {'language-compliance.csv':compliance,'compliance-sensitivity.csv':sensitivity,
+            'observed-ownership.csv':observed}
 
 
 def main():
@@ -84,12 +100,13 @@ def main():
     slots=load('slots.csv')
     if sha((RESULTS/'slots.csv').read_bytes())!=json.loads((RESULTS/'coverage.json').read_text())['slots_sha256']:
         raise ValueError('Slots changed')
-    output=csv_bytes(aggregate(slots,load('observed-language.csv'),notes))
-    target=RESULTS/'language-compliance.csv'
-    if args.action=='build':
-        target.write_bytes(output)
-    elif target.read_bytes()!=output:
-        raise ValueError('Language summaries differ')
+    for filename,rows in aggregate(slots,load('observed-language.csv'),notes).items():
+        output=csv_bytes(rows)
+        target=RESULTS/filename
+        if args.action=='build':
+            target.write_bytes(output)
+        elif target.read_bytes()!=output:
+            raise ValueError(f'{filename} differs')
     print(f'{args.action}: {len(slots)} assigned replies checked.')
 
 

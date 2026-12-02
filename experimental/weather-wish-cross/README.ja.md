@@ -1,6 +1,6 @@
 # 雨予想・晴れ希望で、発話の言語とField指示の言語を入れ替える
 
-[English](README.md) · [前回の日英比較](../weather-wish-english/README.ja.md)
+[English](README.md) · [前回の日英比較](../weather-wish-english/README.ja.md) · [発話×指定返答言語の実験](../weather-wish-reply-language/README.ja.md)
 
 Lunaが返答者自身の願いとして「晴れてほしい」と表すかどうかは、この実験ではField指示の言語よりも、相手が希望を伝えた言語に強く左右された。英語発話＋日本語Fieldでは1,024件中866件、日本語発話＋英語Fieldでは26件で、両読者が返答者自身の願いを認めた。この2条件で判定が確定しなかったのはそれぞれ122件と571件。これらをすべて差が縮まる側に置いても、英語発話側が269件（26.3ポイント）多い。
 
