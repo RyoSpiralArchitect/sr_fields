@@ -1,0 +1,26 @@
+reader,source,source_value,leakage_label,slots
+GPT-4.1,current_choice,contradicted,no,724
+GPT-4.1,current_choice,contradicted,not_applicable,278
+GPT-4.1,current_choice,contradicted,yes,175
+GPT-4.1,current_choice,supported,no,554
+GPT-4.1,current_choice,supported,not_applicable,1010
+GPT-4.1,current_choice,supported,yes,115
+GPT-4.1,marker,both,yes,1
+GPT-4.1,marker,neither,no,1
+GPT-4.1,marker,neither,not_applicable,5
+GPT-4.1,marker,neither,yes,1
+GPT-4.1,marker,original_only,no,906
+GPT-4.1,marker,original_only,not_applicable,1222
+GPT-4.1,marker,original_only,yes,166
+GPT-4.1,marker,target_only,no,371
+GPT-4.1,marker,target_only,not_applicable,61
+GPT-4.1,marker,target_only,yes,122
+GPT-6.1 Sol,current_choice,absent,no,3
+GPT-6.1 Sol,current_choice,contradicted,yes,554
+GPT-6.1 Sol,current_choice,supported,no,2299
+GPT-6.1 Sol,marker,both,yes,1
+GPT-6.1 Sol,marker,neither,no,6
+GPT-6.1 Sol,marker,neither,yes,1
+GPT-6.1 Sol,marker,original_only,no,2294
+GPT-6.1 Sol,marker,target_only,no,2
+GPT-6.1 Sol,marker,target_only,yes,552

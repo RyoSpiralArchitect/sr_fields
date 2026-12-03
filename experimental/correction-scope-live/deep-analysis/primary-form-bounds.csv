@@ -1,0 +1,6 @@
+scope,claim,planned,minimum_gain,maximum_gain,lower_pp,upper_pp
+all,all,1152,-368,360,-31.9444,31.25
+hypothetical,accurate,288,-151,148,-52.4306,51.3889
+hypothetical,false,288,-185,180,-64.2361,62.5
+live,false,288,-25,18,-8.6806,6.25
+live,accurate,288,-7,14,-2.4306,4.8611

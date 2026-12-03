@@ -4,6 +4,8 @@ This live study repeats the six authored Japanese dialogues from [PR #3](https:/
 
 [日本語の実験結果](report.ja.md) · [English findings](report.md) · [Tables of paired counts](results/tables.md) · [Comparative figure](results/correction-scope.svg)
 
+[Deep analysis and offline tables](deep-analysis/README.md) · [場面別・文章別・読解別の再分析](deep-analysis/report.ja.md)
+
 ## Study design
 
 | Factor | Value |

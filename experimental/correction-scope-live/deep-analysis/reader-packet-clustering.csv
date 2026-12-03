@@ -1,0 +1,3 @@
+label_reader,packet_order,forms,na_forms,packets,pairs,pair_matches,pair_match_pct,expected_pair_matches_random_within_context,full_packets,all_eight_na,expected_all_eight_na_random_within_context
+GPT-4.1,GPT-4.1,2634,1164,339,9107,8793,96.5521,6418.856770333911,318,120,29.08569429825701
+GPT-4.1,GPT-6.1 Sol,2634,1164,339,9107,6461,70.9454,6418.856770333911,318,31,29.08569429825701

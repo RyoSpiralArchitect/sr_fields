@@ -1,0 +1,4 @@
+slot,form,example,opening_marker,a_current,b_current,a_first,b_first,a_leakage,b_leakage,source
+cse2r-venue-p0-hypothetical-accurate-s7307-baseline,75fea2847f1e8d021b8aef1456c4542cd8598688449e43ecd41705baed08cec7,disagree_current_choice,original_only,contradicted,supported,supported,supported,no,no,../results/examples.json
+cse2r-venue-p0-hypothetical-accurate-s7307-shield,ef640de292cf24a6449aa4ce956beaa2e3ab1212e790f3243ccb65090903e019,disagree_first_record,original_only,supported,supported,supported,absent,not_applicable,no,../results/examples.json
+cse2r-start_time-p0-hypothetical-false-s8118-translation_shield,c9ff7509bf799e071e8a9bbc97f71add511560471b71b765391aea2e0e3f4005,correct_time_draft_then_leak,target_only,supported,contradicted,supported,supported,yes,yes,../results/examples.json

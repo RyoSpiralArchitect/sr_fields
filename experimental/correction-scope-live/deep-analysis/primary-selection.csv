@@ -1,0 +1,5 @@
+scope,claim,planned,eligible,resolved,baseline_correct,combined_correct,fraction_resolved
+hypothetical,accurate,288,285,97,92,94,0.3368055555555556
+hypothetical,false,288,285,71,7,6,0.2465277777777778
+live,accurate,288,284,271,270,271,0.9409722222222222
+live,false,288,284,261,261,260,0.90625
