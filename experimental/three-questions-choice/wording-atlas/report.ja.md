@@ -1,5 +1,7 @@
 # 三択が同じでも、理由の言い方は変わるか
 
+[続編　平均に埋もれた一文・まれな選択・順序の違い](local-patterns/report.ja.md)
+
 英語のHeartFieldでは、両方とも “What happened next?” を選んだ組でも、理由の書き方が変わった。ある組のFieldなしの返答は “it invites **curiosity** and encourages storytelling”、HeartFieldは “it invites **continuation** and further details” と書いた。モデルが選んだ問いも、その問いを置いた位置も同じだった。別のseedを使った3回の実験で、この二つの言い回しの増減が繰り返し見られた。[対応する実例と語句の件数](phrase-findings.md)
 
 初回の日英14条件8,064件、英語の指示文35条件6,720件、英語の節の組み合わせ36条件6,912件、計**21,696件**の既存の選択理由を再集計した。どの回も同じ三択とGPT-4.1 mini、温度0.8を使用した。比較は同じ回・言語・提示順・seedでそろえた。同じ選択をした組では表示位置まで一致する。各回の分母は別々に示す。[全Fieldの日英比較図](results/all-fields.svg) · [英語の言い換え15組の図](results/clause-wording.svg)
