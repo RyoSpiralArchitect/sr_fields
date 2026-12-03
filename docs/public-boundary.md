@@ -8,6 +8,8 @@ The repository also contains a [reply projection for four authored context-and-h
 
 The [research collection](research-synthesis.md) links the later dialogue and weather tables, sampled correction replies and their readings, and the three public ledgers of synthetic menu choices with their generated reasons. Those ledgers retain repeated text with a separate row per draw. Each study documents the inputs available for offline verification and which operations need local records.
 
+The [three-openings series](three-openings.md) includes projected standalone replies, menu choices, rationales and assignment outcomes for the three authored openings. Public coverage and timing summaries use aggregate receipts or hashes. Raw provider envelopes stay in private journals.
+
 Maintainers review the private-to-public derivation outside this tree.
 
 1. Read relevant passages and preserve their unresolved meanings.

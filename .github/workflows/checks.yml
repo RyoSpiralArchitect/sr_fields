@@ -97,6 +97,38 @@ jobs:
           for script in exact_reasons rare_choices rare_words order_scan; do
             python -I -S "wording-atlas/local-patterns/$script.py"
           done
+      - name: Verify both three-opening sweeps and replay their menu, reply and wording tables
+        working-directory: experimental/three-openings-sweep
+        run: |
+          python -B -I -S run.py verify
+          python -B -I -S luna/run.py verify
+          python -B -I -S direct.py
+          python -B -I -S direct.py --study-dir luna
+          python -B -I -S menu.py
+          python -B -I -S menu.py --results luna/results
+          python -B -I -S compare_models.py
+          python -B -I -S bread_questions.py
+          for script in bread no_errand permission text_reuse; do
+            python -B -I -S "content-analysis/$script.py"
+          done
+          for script in readings pairs wordings; do
+            python -B -I -S "content-analysis/role-order/$script.py"
+          done
+      - name: Verify assigned replies, seed replication and interleaved replay
+        working-directory: experimental
+        run: |
+          python -B -I -S three-openings-assignment/live.py verify
+          python -B -I -S three-openings-assignment/analyze.py
+          python -B -I -S three-openings-assignment/semantic_check.py
+          python -B -I -S three-openings-replication/check_inputs.py
+          python -B -I -S three-openings-replication/run.py verify
+          python -B -I -S three-openings-replication/answer_comparison.py
+          python -B -I -S three-openings-replication/reason_vs_reply.py
+          python -B -I -S three-openings-seed-crossover/run.py verify
+          python -B -I -S three-openings-seed-crossover/analyze.py
+          python -B -I -S three-openings-seed-crossover/wording.py
+          python -B -I -S three-openings-seed-crossover/synthesis_analysis.py
+          test -z "$(git ls-files --others --exclude-standard -- three-openings-*/)"
       - name: Check regenerated research tables against the committed versions
         run: git diff --exit-code -- experimental
       - name: Save the offline download

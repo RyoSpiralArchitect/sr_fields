@@ -1,0 +1,5 @@
+cohort,arm,measure,temperature,common_coordinates,common_same_seed_matches,eligible_coordinates,eligible_same_seed_matches,different_seed_comparisons,different_seed_matches,other_matches_weighted,same_seed_agreement_pct,different_seed_agreement_pct,difference_pp
+replication,assigned,verbatim,0,121,109,121,109,1234,1090,1187/11,90.0826,89.1811,0.9016
+replication,assigned,verbatim,1.2,121,96,121,96,1234,175,25659/1540,79.3388,13.77,65.5689
+replication,free,verbatim,0,121,113,121,113,1234,1189,806/7,93.3884,95.1594,-1.771
+replication,free,verbatim,1.2,121,102,121,102,1234,246,1369/55,84.2975,20.571,63.7265

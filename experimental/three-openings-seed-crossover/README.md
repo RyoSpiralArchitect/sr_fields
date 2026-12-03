@@ -19,6 +19,8 @@ Restricting both waves to exactly the same eligible coordinates preserved both s
 
 All 1,344 new replies were valid. The archived and repeat request hashes matched throughout. The two cohorts' client reservation windows overlapped for 96.7 seconds during a 98.2-second run. Estimated cost on the archived rate card was USD 0.3591. Each body was repeated once, so the signs describe these requested seeds, menus and generations. The marker also captures some invitations to ask. Reclassifying two known invitation phrases preserved both cohort signs. [Usage](results/coverage.json) · [Receipt audit](results/receipt-audit.json) · [Wording sensitivity](results/invitation-sensitivity.csv)
 
+The [cross-study note](../../docs/three-openings.md) compares same-seed wording with other eligible seeds at the same settings, including a comparison with the same partners at both endpoint temperatures.
+
 ## Reproduce
 
 From this directory, the following commands verify the public inputs and regenerate the tables offline.
@@ -28,6 +30,7 @@ python3 -B -I -S design.py check
 python3 -B -I -S run.py verify
 python3 -B -I -S analyze.py
 python3 -B -I -S wording.py
+python3 -B -I -S synthesis_analysis.py
 ```
 
 With Matplotlib installed, `python3 -B -I figure.py` rebuilds the [seed plot](results/seed-flips.svg). Locally, `python3 -B -I -S run.py recover` rebuilds the public projection from the private single-attempt journal and `python3 -B -I -S audit_receipts.py` compares the three private journals with their public coverage digests. The [aggregate receipt audit](results/receipt-audit.json) preserves the public result of that check.

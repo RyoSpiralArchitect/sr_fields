@@ -64,6 +64,8 @@ A [two-prompt follow-up](experimental/english-emotion-pair/observations.md) adde
 
 ## Research note
 
+[Choosing, assigning and answering the same opening](docs/three-openings.md) follows three bilingual prompts across 81,216 generation attempts, including a replay that compares identical wording at the same and different requested seeds. [日本語](docs/three-openings.ja.md)
+
 [What changes after “What would you like help with?”](experimental/dialogue-bilingual/research-note.md) follows the dialogue experiments from the naming-hold pair to a matched English/Japanese comparison of 24,576 replies per model. It brings together the wording, speech-act, punctuation, and repeated-draw results for GPT-4.1 mini and GPT-6 Luna. [日本語版](experimental/dialogue-bilingual/research-note.ja.md)
 
 ## Optional OpenAI execution
