@@ -24,8 +24,12 @@ BREAD = {
 MEASURES = (*PATTERNS, "named_bread", "one_bread_name")
 
 
+def normalize(text):
+    return unicodedata.normalize("NFKC", text).lower().replace("’", "'").replace("‘", "'")
+
+
 def classify(text, language):
-    normalized = unicodedata.normalize("NFKC", text).lower().replace("’", "'").replace("‘", "'")
+    normalized = normalize(text)
     hits = {key: bool(pattern[language].search(normalized)) for key, pattern in PATTERNS.items()}
     breads = {name for name, patterns in BREAD.items() if any(p.search(normalized) for p in patterns)}
     return dict(hits, named_bread=bool(breads), one_bread_name=len(breads) == 1), breads
