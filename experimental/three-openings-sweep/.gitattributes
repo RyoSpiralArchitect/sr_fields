@@ -1,0 +1,3 @@
+# Spaces inside multiline CSV fields are part of the recorded model response.
+results/observations.csv whitespace=-blank-at-eol
+luna/results/observations.csv whitespace=-blank-at-eol
