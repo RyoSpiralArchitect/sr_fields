@@ -1,0 +1,32 @@
+{
+  "blocks": 48,
+  "ordered_rows_sha256": "5ca77d239e6a3c7155dd57caee1f4b38997008c02724e57c2870394b0eacccf0",
+  "planned": 1344,
+  "seeds": [
+    96201,
+    96202,
+    97401,
+    97402,
+    97403,
+    97404,
+    97405,
+    97406,
+    97407,
+    97408,
+    97409,
+    97410,
+    97411,
+    97412
+  ],
+  "sources": {
+    "three-openings-assignment/design-lock.json": "a73a181c59b24c42825b491c931f88baeedf3a5ab1943ec151731d1dff4a844c",
+    "three-openings-assignment/live.py": "1b3be2c867a0f9722fa6440c9c45f5b7dbffd64e5429f2bf3a133202a3872bb8",
+    "three-openings-assignment/results/coverage.json": "d6b6a4ede4abc81dce3a2dc907435bf876cdae4e39257325c946718216c369d4",
+    "three-openings-replication/design-lock.json": "cd27320ed83751aa969597d10a063d5eaa558aa5fdd8650f34e7702635b62cac",
+    "three-openings-replication/results/coverage.json": "6da80977c2e1f389628aaba36e342730c2a8d94a19592ee6feb8745060f82b90",
+    "three-openings-seed-crossover/design.py": "82ebb4854211e0f6250544ee7022473065c6ff2f7193f61626fec319e5e8ce62",
+    "three-openings-seed-crossover/plan.md": "6abe7bb4a6979275e12496a0538af933fcb63a72d550c80d072f1d21451f2144",
+    "three-openings-seed-crossover/run.py": "b4aa226170901e1add6ff2f1258defc8e545702d4383945afcb599f527eb5434",
+    "three-openings-sweep/content-analysis/permission.py": "dc807c149e5449e80f8e949bf5d6c7a4cc4db9516968a6629d061e2537d26f42"
+  }
+}
