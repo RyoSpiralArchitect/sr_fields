@@ -16,6 +16,8 @@ Each language has one rendering of the menu. In particular, the third English op
 
 [Listening, boundaries, acknowledgment and advice](heart-clauses/README.md) · [二つの指示をさらに分けた英語追試](heart-clauses/report.ja.md)
 
+[Wording across all three sweeps](wording-atlas/README.md) · [全条件で選択理由の言い回しを比べる](wording-atlas/report.ja.md)
+
 ## Evidence
 
 - [All observations](results/observations.csv) contain the canonical choice, displayed position, generated reason and status. [Coverage and usage](results/coverage.json) gives the provider usage estimate, response fingerprints as digests and receipt hashes.
