@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "budget_usd": 13,
+  "rates_source": "dialogue-cue-sweep/protocol.json",
+  "snapshot_source": "dialogue-cue-sweep/results/coverage.json"
+}
