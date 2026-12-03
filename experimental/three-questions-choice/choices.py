@@ -34,6 +34,8 @@ def load():
     catalog = json.loads((HERE.parents[1] / "prompts/fields.json").read_text())
     policies = ["baseline", *[field["id"] for field in catalog["fields"]], "all"]
     seeds = sorted({int(r["seed"]) for r in rows})
+    design = json.loads((HERE / "protocol.json").read_text())
+    assert seeds == list(range(design["first_seed"], design["first_seed"] + design["seed_count"]))
     grid = {}
     for r in rows:
         key = (r["language"], r["policy"], r["order"], int(r["seed"]))
@@ -251,29 +253,111 @@ def stability(grid, policies, seeds):
     return rows
 
 
+def switching(grid, policies, seeds):
+    """Compare matched-seed switches with eligible different-seed pairings in the same cells."""
+    totals = defaultdict(Counter)
+
+    def count_cell(kind, lang, pol, a, b):
+        usable = [(x, y) for x, y in zip(a, b) if x is not None and y is not None]
+        n = len(usable)
+        stats = Counter(planned=len(seeds), dual_eligible=n)
+        if n >= 2:
+            stats["compared"] = n
+            stats["matched_switches"] = sum(x != y for x, y in usable)
+            ca = Counter(x for x, _ in usable)
+            cb = Counter(y for _, y in usable)
+            # Each usable seed has n-1 alternatives. Weight each seed equally across cells.
+            stats["first_same_condition_other_seed"] = (n * n - sum(x * x for x in ca.values())) / (
+                n - 1
+            )
+            stats["second_same_condition_other_seed"] = (n * n - sum(y * y for y in cb.values())) / (
+                n - 1
+            )
+            all_cross = n * n - sum(ca[q] * cb[q] for q in OPTIONS)
+            stats["cross_condition_other_seed"] = (all_cross - stats["matched_switches"]) / (n - 1)
+        keys = {(kind, lang, pol)}
+        if kind == "language":
+            keys.add((kind, lang, ANY))
+        elif kind == "field":
+            keys.add((kind, ANY, pol))
+        else:
+            keys.update(((kind, lang, ANY), (kind, ANY, pol), (kind, ANY, ANY)))
+        for key in keys:
+            totals[key].update(stats)
+
+    def values(l, p, o):
+        return [grid[l, p, o, seed] for seed in seeds]
+
+    for p, o in product(policies, ORDERS):
+        count_cell("language", ANY, p, values("ja", p, o), values("en", p, o))
+        rotated = o[1:] + o[:1]
+        for l in LANGUAGES:
+            count_cell("rotate_left", l, p, values(l, p, rotated), values(l, p, o))
+            if p != "baseline":
+                count_cell("field", l, p, values(l, p, o), values(l, "baseline", o))
+    result = []
+    for (kind, lang, pol), stats in sorted(totals.items()):
+        n = stats["compared"]
+        result.append(
+            dict(
+                contrast=kind,
+                language=lang,
+                policy=pol,
+                planned=stats["planned"],
+                dual_eligible=stats["dual_eligible"],
+                compared=n,
+                matched_switches=stats["matched_switches"],
+                matched_switch_pct=pct(stats["matched_switches"], n),
+                cross_condition_other_seed_pct=pct(stats["cross_condition_other_seed"], n),
+                first_arm_other_seed_pct=pct(stats["first_same_condition_other_seed"], n),
+                second_arm_other_seed_pct=pct(stats["second_same_condition_other_seed"], n),
+            )
+        )
+    return result
+
+
 def verify_with_sql(grid, contrasts, flows, positions_):
     db = sqlite3.connect(":memory:")
     db.execute("create table r(lang, pol, ord, seed, opt, primary key(lang,pol,ord,seed))")
     db.executemany("insert into r values(?,?,?,?,?)", [(*k, v) for k, v in grid.items()])
     assert db.execute("select count(*) from r").fetchone()[0] == 8064
-    for r in contrasts:
-        if r["contrast"] == "field" and r["language"] != ANY:
-            query = """select count(*),count(case when a.opt is not null and b.opt is not null then 1 end),
-                     sum(a.opt=:q and b.opt!=:q),sum(a.opt!=:q and b.opt=:q),
-                     sum(coalesce((a.opt=:q),0)-coalesce((b.opt=:q),1)),
-                     sum(coalesce((a.opt=:q),1)-coalesce((b.opt=:q),0))
-                     from r a join r b using(lang,ord,seed)
-                     where b.pol='baseline' and a.pol=:p and a.lang=:l"""
-            n, complete, gain, loss, lo, hi = db.execute(
-                query, dict(p=r["policy"], q=r["option"], l=r["language"])
-            ).fetchone()
-            assert (n, complete, gain or 0, loss or 0) == (
-                r["planned"],
-                r["resolved"],
-                r["gain"],
-                r["loss"],
+    paired = """select count(*), count(case when a.opt is not null and b.opt is not null then 1 end),
+                sum(a.opt=:q and b.opt!=:q), sum(a.opt!=:q and b.opt=:q),
+                sum(coalesce((a.opt=:q),0)-coalesce((b.opt=:q),1)),
+                sum(coalesce((a.opt=:q),1)-coalesce((b.opt=:q),0)) from r a join r b """
+    for row in contrasts:
+        args = dict(p=row["policy"], q=row["option"], l=row["language"])
+        if row["contrast"] == "field_language_interaction":
+            query = """select count(*),count((a.opt=:q)-(b.opt=:q)-(c.opt=:q)+(d.opt=:q)),
+                     sum((a.opt=:q)-(b.opt=:q)-(c.opt=:q)+(d.opt=:q)) from r a
+                     join r b using(lang,ord,seed) join r c on c.pol=a.pol and c.ord=a.ord and c.seed=a.seed
+                     join r d on d.lang=c.lang and d.ord=a.ord and d.seed=a.seed
+                     where a.lang='ja' and b.pol='baseline' and c.lang='en' and d.pol='baseline' and a.pol=:p"""
+            n, known, change = db.execute(query, args).fetchone()
+            assert (n, known, pct(change or 0, known)) == (
+                row["planned"],
+                row["resolved"],
+                row["difference_pp"],
             )
-            assert (pct(lo, n), pct(hi, n)) == (r["planned_lower_pp"], r["planned_upper_pp"])
+            continue
+        if row["contrast"] == "field":
+            query = (
+                paired
+                + "using(lang,ord,seed) where b.pol='baseline' and a.pol=:p and (:l='*' or a.lang=:l)"
+            )
+        else:
+            query = (
+                paired
+                + "using(pol,ord,seed) where a.lang='ja' and b.lang='en' and (:p='*' or a.pol=:p)"
+            )
+        n, known, gain, loss, lo, hi = db.execute(query, args).fetchone()
+        assert (n, known, gain or 0, loss or 0) == (
+            row["planned"],
+            row["resolved"],
+            row["gain"],
+            row["loss"],
+        )
+        assert (pct(lo, n), pct(hi, n)) == (row["planned_lower_pp"], row["planned_upper_pp"])
     for q in OPTIONS:
         query = """select count(*),sum(a.opt=:q and b.opt!=:q),sum(a.opt!=:q and b.opt=:q)
                  from r a join r b using(lang,pol,seed) where instr(a.ord,:q)=1 and instr(b.ord,:q)=3
@@ -307,6 +391,7 @@ def main():
     write("transitions", flows)
     write("positions", positions_)
     write("order-stability", stability(grid, policies, seeds))
+    write("seed-switching", switching(grid, policies, seeds))
     print(f"Verified {len(grid)} planned coordinates and {len(effects)} matched contrasts.")
 
 

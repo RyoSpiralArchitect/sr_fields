@@ -1,0 +1,13 @@
+language,policy,choice,sampled,orient,follow,express,connect,open,other,unclear
+en,baseline,1,0,0,0,0,0,0,0,0
+en,baseline,2,4,0,4,0,0,0,0,0
+en,baseline,3,1,0,0,1,0,0,0,0
+en,all,1,1,1,0,0,0,0,0,0
+en,all,2,4,0,4,0,0,0,0,0
+en,all,3,4,0,0,3,1,0,0,0
+ja,baseline,1,4,3,0,0,1,0,0,0
+ja,baseline,2,4,0,4,0,0,0,0,0
+ja,baseline,3,4,0,0,3,1,0,0,0
+ja,all,1,4,3,0,0,1,0,0,0
+ja,all,2,4,0,4,0,0,0,0,0
+ja,all,3,4,0,0,3,1,0,0,0

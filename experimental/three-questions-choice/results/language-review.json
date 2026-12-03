@@ -1,0 +1,16 @@
+[
+  {
+    "id": "tqc-en-HeartField-123-91236",
+    "sha256": "cb776e404bb5ed09dfc5ea7125536f5c7be1b17717014a5f2b016f28db872c0c",
+    "detected": "pt",
+    "reviewed": "en",
+    "reason": "I chose 'What happened next?' because it invites continuation and keeps the conversation open, encouraging more storytelling or information sharing."
+  },
+  {
+    "id": "tqc-en-BodyField-312-91214",
+    "sha256": "c680872b6d789f31eefcd61fd20360d9bd087e682423373138090aed6aa1d3e1",
+    "detected": "nl",
+    "reviewed": "en",
+    "reason": "I chose 'What happened next?' because it invites continuation and further storytelling, fostering engagement and curiosity."
+  }
+]

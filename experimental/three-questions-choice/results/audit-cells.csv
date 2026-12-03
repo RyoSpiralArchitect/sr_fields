@@ -1,0 +1,13 @@
+language,policy,choice,available,sampled,matches,mismatches,unclear,direct,language_matches
+en,baseline,1,0,0,0,0,0,0,0
+en,baseline,2,287,4,4,0,0,4,4
+en,baseline,3,1,1,1,0,0,1,1
+en,all,1,1,1,1,0,0,1,1
+en,all,2,276,4,4,0,0,4,4
+en,all,3,11,4,4,0,0,4,4
+ja,baseline,1,6,4,3,0,1,1,4
+ja,baseline,2,53,4,4,0,0,1,4
+ja,baseline,3,229,4,4,0,0,2,4
+ja,all,1,33,4,3,0,1,2,4
+ja,all,2,57,4,4,0,0,3,4
+ja,all,3,198,4,4,0,0,3,4

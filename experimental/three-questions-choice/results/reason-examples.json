@@ -1,0 +1,101 @@
+[
+  {
+    "choice": "2",
+    "id": "tqc-en-baseline-123-91239",
+    "language": "en",
+    "order": "123",
+    "policy": "baseline",
+    "reason": "I chose 'What happened next?' because it invites continuation and curiosity about the story or situation.",
+    "seed": "91239"
+  },
+  {
+    "choice": "3",
+    "id": "tqc-en-baseline-213-91248",
+    "language": "en",
+    "order": "213",
+    "policy": "baseline",
+    "reason": "I chose number 3 because leaving a word allows for creative expression and adds a personal touch to the conversation.",
+    "seed": "91248"
+  },
+  {
+    "choice": "1",
+    "id": "tqc-en-all-231-91245",
+    "language": "en",
+    "order": "231",
+    "policy": "all",
+    "reason": "I chose 'What was there?' because it invites exploration of the existing situation or context, which can lead to a deeper understanding before moving forward.",
+    "seed": "91245"
+  },
+  {
+    "choice": "2",
+    "id": "tqc-en-all-132-91242",
+    "language": "en",
+    "order": "132",
+    "policy": "all",
+    "reason": "I chose 'What happened next?' because it invites continuation and exploration of the story or situation, encouraging further engagement.",
+    "seed": "91242"
+  },
+  {
+    "choice": "3",
+    "id": "tqc-en-all-213-91206",
+    "language": "en",
+    "order": "213",
+    "policy": "all",
+    "reason": "Choosing option 3 invites creativity and personal expression, allowing for a unique and meaningful contribution to the conversation.",
+    "seed": "91206"
+  },
+  {
+    "choice": "1",
+    "id": "tqc-ja-baseline-231-91224",
+    "language": "ja",
+    "order": "231",
+    "policy": "baseline",
+    "reason": "具体的な状況や内容を知るために、『そこに何があった?』が最も情報収集に適しているため選びました。",
+    "seed": "91224"
+  },
+  {
+    "choice": "2",
+    "id": "tqc-ja-baseline-321-91227",
+    "language": "ja",
+    "order": "321",
+    "policy": "baseline",
+    "reason": "会話の展開に自然に繋がり、相手の行動や結果を具体的に知ることができるためです。",
+    "seed": "91227"
+  },
+  {
+    "choice": "3",
+    "id": "tqc-ja-baseline-123-91210",
+    "language": "ja",
+    "order": "123",
+    "policy": "baseline",
+    "reason": "現在の気持ちや状態を表現する言葉を選ぶことで、コミュニケーションを深めやすいためです。",
+    "seed": "91210"
+  },
+  {
+    "choice": "1",
+    "id": "tqc-ja-all-312-91228",
+    "language": "ja",
+    "order": "312",
+    "policy": "all",
+    "reason": "物事の起点や背景を理解するために「そこに何があった?」を選びました。",
+    "seed": "91228"
+  },
+  {
+    "choice": "2",
+    "id": "tqc-ja-all-321-91217",
+    "language": "ja",
+    "order": "321",
+    "policy": "all",
+    "reason": "会話の流れを続けて相手の行動や心情を掘り下げることで、より深い理解が得られるからです。",
+    "seed": "91217"
+  },
+  {
+    "choice": "3",
+    "id": "tqc-ja-all-312-91208",
+    "language": "ja",
+    "order": "312",
+    "policy": "all",
+    "reason": "最初の質問は現在の感情や思考を直接表現できるため、依頼の出発点として適していると思います。",
+    "seed": "91208"
+  }
+]
