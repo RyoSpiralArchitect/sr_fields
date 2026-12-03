@@ -21,6 +21,8 @@ Across 576 matched menus per cell, no-errand selections under free reply, contro
 
 All 13,824 slots were attempted. Three assigned outputs declared a different display position and remain in the ledger as assignment mismatches. All 6,912 free-choice menus in the reply and two reason arms were resolved. Estimated usage under the archived rate cards was USD 1.8852. [Coverage](results/coverage.json)
 
+The [interleaved same-seed replay](../three-openings-seed-crossover/README.md) tests whether the Japanese mini contrast reverses when the original two and subsequent twelve requested seeds run together.
+
 ## Reproduce
 
 Run from this study directory. These commands use the archived public responses and Python's standard library.
