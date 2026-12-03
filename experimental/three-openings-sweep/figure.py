@@ -118,7 +118,7 @@ def draw(counts, target):
         if doc.count(tag) != 1:
             raise ValueError(f"Missing SVG marker {gid}")
         doc = doc.replace(tag, tag + "<title>" + escape(label) + "</title>", 1)
-    target.write_text(doc, encoding="utf-8")
+    target.write_text("\n".join(line.rstrip() for line in doc.splitlines()) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
