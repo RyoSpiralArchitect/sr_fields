@@ -86,10 +86,10 @@ def design():
     return jobs, rows, lock
 
 
-def run(jobs, lock):
-    with (RUN / "generation.lock").open("a") as guard:
+def run(jobs, lock, *, run_dir=RUN):
+    with (run_dir / "generation.lock").open("a") as guard:
         fcntl.flock(guard, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        with closing(live.transport.connect_journal("generation", RUN)) as db:
+        with closing(live.transport.connect_journal("generation", run_dir)) as db:
             live.transport.ensure_identity(db, lock["ordered_payloads_sha256"])
             exists = db.execute(
                 "select http,error,body,model from attempt where id=?", (jobs[0][0],)
@@ -115,8 +115,8 @@ def run(jobs, lock):
             )
 
 
-def recover(jobs, rows):
-    path = RUN / "generation.sqlite3"
+def recover(jobs, rows, *, run_dir=RUN, results=RESULT):
+    path = run_dir / "generation.sqlite3"
     with closing(sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)) as db:
         db.row_factory = sqlite3.Row
         recs = {r["id"]: dict(r) for r in db.execute("select * from attempt")}
@@ -160,8 +160,8 @@ def recover(jobs, rows):
         statuses[status] += 1
         out.append(dict(**row, status=status, choice=choice, position=pos, reason=reason))
         hashes.append([key, r["http"], r["error"], live.sha(r["body"]) if r["body"] else None])
-    RESULT.mkdir(exist_ok=True)
-    target = RESULT / "observations.csv"
+    results.mkdir(exist_ok=True)
+    target = results / "observations.csv"
     tmp = target.with_suffix(".tmp")
     with tmp.open("w", newline="") as dest:
         w = csv.DictWriter(dest, fieldnames=out[0], lineterminator="\n")
@@ -179,7 +179,7 @@ def recover(jobs, rows):
         receipts_sha256=live.sha(live.packed(hashes)),
         observations_sha256=live.sha(target.read_bytes()),
     )
-    live.lock_file(RESULT / "coverage.json", coverage)
+    live.lock_file(results / "coverage.json", coverage)
     print(json.dumps(coverage), flush=True)
 
 
