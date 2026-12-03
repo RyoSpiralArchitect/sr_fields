@@ -1,6 +1,6 @@
 # 「聞いてもいい？」に答えるとき、それを三択から選ぶとき
 
-[English / 手元での再計算](README.md) · [4温度の図](results/temperature-sweep.svg) · [2モデルの対応比較](results/model-comparison/model-interactions.csv)
+[English / 手元での再計算](README.md) · [三つの返答と選択理由を原文から読む](content-analysis/report.ja.md) · [4温度の図](results/temperature-sweep.svg) · [2モデルの対応比較](results/model-comparison/model-interactions.csv)
 
 「聞いてもいい？」「用事はないんだけど。」「一つパンを選ぶなら？」を、一つずつ話しかける場合と、三つを並べて一つ選び理由を一文で書いてもらう場合で比べた。三択では、共通指示に全12 Fieldを足すと、**パンの問いを選ぶ割合が日本語で下がり、英語で上がった**。GPT-4.1 miniとGPT-6 Lunaの両方で、温度0、0.4、0.8、1.2のすべてにこの向きが現れた。
 

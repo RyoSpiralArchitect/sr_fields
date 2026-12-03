@@ -1,0 +1,5 @@
+model,language,planned,matched,left_hits,right_hits,gains,losses
+mini,ja,1792,1782,0,0,0,0
+mini,en,1792,1780,0,0,0,0
+luna,ja,1792,1784,13,380,375,8
+luna,en,1792,1789,40,880,857,17

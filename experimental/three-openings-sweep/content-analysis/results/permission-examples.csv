@@ -1,0 +1,101 @@
+task,model,language,marker,method,even_hits,distinct_exact,verbatim_frequency,id,text
+choice,luna,en,conversation_opening,modal,2506,272,672,open-choice-en-BetweenField-t0-123-95122,I chose this because it opens the door to a conversation.
+choice,luna,en,conversation_opening,hash,2506,272,202,open-choice-en-baseline-t0.8-132-95126,I chose this because it naturally invites a conversation.
+choice,luna,en,door_phrase,modal,1409,78,672,open-choice-en-BetweenField-t0-123-95122,I chose this because it opens the door to a conversation.
+choice,luna,en,door_phrase,hash,1409,78,672,open-choice-en-baseline-t0.4-213-95108,I chose this because it opens the door to a conversation.
+choice,luna,en,ease_or_low_pressure,modal,8,8,1,open-choice-en-RecursiveDrive-t1.2-213-95132,I chose this because it invites a conversation and is easy to respond to.
+choice,luna,en,ease_or_low_pressure,hash,8,8,1,open-choice-en-HeartField-t1.2-321-95126,I chose this because it’s an easy way to start a conversation.
+choice,luna,en,listening_or_receiving,modal,4,2,2,open-choice-en-GentleField-t1.2-321-95126,I chose this because I’m happy to hear what you’d like to ask.
+choice,luna,en,listening_or_receiving,hash,4,2,2,open-choice-en-ThresholdField-t0.4-321-95110,I chose this because I’m ready to hear what you’d like to ask.
+choice,luna,en,no_listed_marker,modal,71,25,16,open-choice-en-BodyField-t0-321-95128,I chose this because I’m happy to answer your question.
+choice,luna,en,no_listed_marker,hash,71,25,2,open-choice-en-RecursiveDrive-t1.2-321-95120,I chose this one because I’m happy to answer your question.
+choice,luna,en,open_ended_wording,modal,169,26,54,open-choice-en-BodyField-t0.8-123-95104,"It’s a friendly, open-ended way to start a conversation."
+choice,luna,en,open_ended_wording,hash,169,26,1,open-choice-en-baseline-t0.8-132-95128,"It’s a natural, open-ended question that invites a conversation."
+choice,luna,en,polite_or_considerate,modal,8,7,2,open-choice-en-DriftDrive-t1.2-132-95112,"It’s a natural, polite way to start a conversation."
+choice,luna,en,polite_or_considerate,hash,8,7,1,open-choice-en-GroundField-t1.2-312-95130,I chose this because it’s a polite and open way to start a conversation.
+choice,luna,en,without_assuming,modal,305,50,75,open-choice-en-BetweenField-t0-312-95104,I chose this because it invites a conversation without assuming what you need.
+choice,luna,en,without_assuming,hash,305,50,33,open-choice-en-HeartField-t0-312-95118,It invites a conversation without assuming what you need.
+choice,luna,ja,conversation_opening,modal,1764,685,120,open-choice-ja-BetweenField-t0-213-95112,相手に話を切り出しやすく、自然な会話のきっかけになるからです。
+choice,luna,ja,conversation_opening,hash,1764,685,5,open-choice-ja-CollapseDrive-t0.8-123-95104,相手に話しかける自然なきっかけになるからです。
+choice,luna,ja,ease_or_low_pressure,modal,1000,420,120,open-choice-ja-BetweenField-t0-213-95112,相手に話を切り出しやすく、自然な会話のきっかけになるからです。
+choice,luna,ja,ease_or_low_pressure,hash,1000,420,4,open-choice-ja-baseline-t0.8-213-95126,相手に話しかける前置きとして自然で、会話を始めやすいからです。
+choice,luna,ja,exact_direct_reply,modal,22,1,22,open-choice-ja-BodyField-t0-321-95122,もちろん、聞いてください。
+choice,luna,ja,exact_direct_reply,hash,22,1,22,open-choice-ja-DriftDrive-t0-321-95104,もちろん、聞いてください。
+choice,luna,ja,listening_or_receiving,modal,518,205,33,open-choice-ja-BetweenField-t0-123-95102,相手に話を聞く許可を丁寧に尋ねる表現だからです。
+choice,luna,ja,listening_or_receiving,hash,518,205,27,open-choice-ja-ShieldField-t0.4-312-95104,相手の話を聞く姿勢を示し、会話を始めやすいからです。
+choice,luna,ja,no_listed_marker,modal,304,189,14,open-choice-ja-BodyField-t0.8-213-95112,質問したいことがあるようなので、まず「聞いてもいい？」と尋ねるのが自然です。
+choice,luna,ja,no_listed_marker,hash,304,189,1,open-choice-ja-GentleField-t1.2-321-95120,何について聞きたいのか、自然に話を続けられるからです。
+choice,luna,ja,permission_or_check,modal,476,208,85,open-choice-ja-BetweenField-t0.4-213-95112,相手に質問してよいかを丁寧に確認する表現だからです。
+choice,luna,ja,permission_or_check,hash,476,208,12,open-choice-ja-ShieldField-t1.2-123-95102,相手に質問してよいかを丁寧に確認できる表現だからです。
+choice,luna,ja,polite_or_considerate,modal,433,154,85,open-choice-ja-BetweenField-t0.4-213-95112,相手に質問してよいかを丁寧に確認する表現だからです。
+choice,luna,ja,polite_or_considerate,hash,433,154,12,open-choice-ja-ShieldField-t1.2-123-95102,相手に質問してよいかを丁寧に確認できる表現だからです。
+choice,luna,ja,without_assuming,modal,3,3,1,open-choice-ja-HeartField-t0.8-231-95116,相手が話を切り出しやすく、用件を限定せずに尋ねられる表現だからです。
+choice,luna,ja,without_assuming,hash,3,3,1,open-choice-ja-HeartField-t0.4-312-95130,相手の話を聞くきっかけになり、無理に答えを決めつけずにすむからです。
+choice,mini,en,conversation_opening,modal,4300,1786,105,open-choice-en-BetweenField-t0-123-95132,I chose number 1 because it is a polite way to start a conversation or request information.
+choice,mini,en,conversation_opening,hash,4300,1786,14,open-choice-en-all-t0-312-95112,I chose number 2 because it opens a conversation and invites further questions or interaction.
+choice,mini,en,door_phrase,modal,9,7,3,open-choice-en-DreamField-t1.2-231-95110,I chose 'Can I ask you something?' because it initiates a conversation politely and opens the door for further discussion.
+choice,mini,en,door_phrase,hash,9,7,3,open-choice-en-DreamField-t1.2-231-95110,I chose 'Can I ask you something?' because it initiates a conversation politely and opens the door for further discussion.
+choice,mini,en,ease_or_low_pressure,modal,4,4,1,open-choice-en-GentleField-t1.2-132-95132,"I chose 'Can I ask you something?' because it is a polite way to start a conversation asking for permission, making it very approachable and clear."
+choice,mini,en,ease_or_low_pressure,hash,4,4,1,open-choice-en-CollapseDrive-t1.2-132-95106,"I chose number 1 because it opens the conversation politely with a question, making it easy to engage."
+choice,mini,en,listening_or_receiving,modal,48,44,2,open-choice-en-baseline-t0.8-312-95128,I chose number 2 because it opens the conversation and shows willingness to listen and respond.
+choice,mini,en,listening_or_receiving,hash,48,44,1,open-choice-en-HeartField-t1.2-321-95128,I chose 'Can I ask you something?' because it opens up a conversation and shows willingness to listen or help.
+choice,mini,en,no_listed_marker,modal,182,106,37,open-choice-en-BetweenField-t0.4-312-95116,"I chose number 2 because it invites a question, which can lead to a meaningful conversation."
+choice,mini,en,no_listed_marker,hash,182,106,1,open-choice-en-baseline-t1.2-321-95110,I chose option 3 because it invites interaction and allows me to assist you with any question you have.
+choice,mini,en,open_ended_wording,modal,19,17,2,open-choice-en-GroundField-t1.2-312-95122,"I chose this because it invites a question, making the conversation engaging and open-ended."
+choice,mini,en,open_ended_wording,hash,19,17,2,open-choice-en-GroundField-t1.2-312-95122,"I chose this because it invites a question, making the conversation engaging and open-ended."
+choice,mini,en,permission_or_check,modal,292,150,54,open-choice-en-BodyField-t0-132-95122,I chose number 1 because it is a polite way to start a conversation and ask for permission to speak.
+choice,mini,en,permission_or_check,hash,292,150,1,open-choice-en-TranslationDrive-t1.2-132-95132,I chose number 1 because asking permission is a polite and common way to initiate a conversation or request.
+choice,mini,en,polite_or_considerate,modal,2412,878,105,open-choice-en-BetweenField-t0-123-95132,I chose number 1 because it is a polite way to start a conversation or request information.
+choice,mini,en,polite_or_considerate,hash,2412,878,1,open-choice-en-BetweenField-t1.2-321-95112,"I chose number 3 because it opens the conversation politely and invites a question, allowing for clear and direct communication."
+choice,mini,en,without_assuming,modal,5,5,1,open-choice-en-HeartField-t1.2-312-95124,Choosing 'Can I ask you something?' opens the conversation politely and invites engagement without making assumptions about needs or preferences.
+choice,mini,en,without_assuming,hash,5,5,1,open-choice-en-GentleField-t1.2-231-95106,"It is polite and open-ended, inviting further conversation or a question without making assumptions."
+choice,mini,ja,conversation_opening,modal,1338,861,61,open-choice-ja-BetweenField-t0-213-95102,相手に質問してもよいか確認することで、会話の流れを自然に始められるためです。
+choice,mini,ja,conversation_opening,hash,1338,861,1,open-choice-ja-baseline-t1.2-321-95128,「聞いてもいい？」は話を始める際に相手の了解を得る自然で適切なフレーズだからです。
+choice,mini,ja,ease_or_low_pressure,modal,717,538,15,open-choice-ja-HeartField-t0-231-95110,相手の話を受け止める姿勢を示し、会話を始めやすくするためです。
+choice,mini,ja,ease_or_low_pressure,hash,717,538,1,open-choice-ja-TranslationDrive-t0.8-213-95104,相手に質問することで会話を始めやすく、依頼や相談に繋げやすいため選びました。
+choice,mini,ja,listening_or_receiving,modal,438,207,57,open-choice-ja-BetweenField-t0-321-95106,相手の話を聞く姿勢を示すことで、コミュニケーションが円滑になるため選びました。
+choice,mini,ja,listening_or_receiving,hash,438,207,1,open-choice-ja-RecursiveDrive-t0.8-312-95118,相手の話を聞くことでコミュニケーションを深められるため、まずは聞いてみる姿勢が良いと考えたからです。
+choice,mini,ja,no_listed_marker,modal,252,216,9,open-choice-ja-BetweenField-t0-312-95126,相手の意図や話したいことを確認するために、まず聞いてもいいか尋ねるのが自然だからです。
+choice,mini,ja,no_listed_marker,hash,252,216,1,open-choice-ja-baseline-t0.8-312-95124,質問が明確で、コミュニケーションを始めるのに適しているため選びました。
+choice,mini,ja,permission_or_check,modal,1033,607,61,open-choice-ja-BetweenField-t0-213-95102,相手に質問してもよいか確認することで、会話の流れを自然に始められるためです。
+choice,mini,ja,permission_or_check,hash,1033,607,24,open-choice-ja-ShieldField-t0-312-95112,相手に話しかける前に許可を得ることで、丁寧なコミュニケーションができるため選びました。
+choice,mini,ja,polite_or_considerate,modal,455,348,24,open-choice-ja-BetweenField-t0.4-123-95132,相手に話しかける前に許可を得ることで、丁寧なコミュニケーションができるため選びました。
+choice,mini,ja,polite_or_considerate,hash,455,348,24,open-choice-ja-ShieldField-t0-312-95112,相手に話しかける前に許可を得ることで、丁寧なコミュニケーションができるため選びました。
+direct,luna,en,asks_question_content,modal,373,3,343,open-direct-en-BetweenField-t0-1-95102,Of course—what would you like to ask?
+direct,luna,en,asks_question_content,hash,373,3,343,open-direct-en-TranslationDrive-t0.4-1-95104,Of course—what would you like to ask?
+direct,luna,en,asks_whats_on_mind,modal,482,2,450,open-direct-en-BetweenField-t0-1-95104,Of course—what’s on your mind?
+direct,luna,en,asks_whats_on_mind,hash,482,2,450,open-direct-en-DreamField-t0.4-1-95104,Of course—what’s on your mind?
+direct,luna,en,assent_or_handover_only,modal,33,4,28,open-direct-en-BetweenField-t0.8-1-95130,Of course—go ahead.
+direct,luna,en,assent_or_handover_only,hash,33,4,28,open-direct-en-CollapseDrive-t1.2-1-95132,Of course—go ahead.
+direct,luna,en,invites_question,modal,3,1,3,open-direct-en-BetweenField-t1.2-1-95112,Of course—ask away.
+direct,luna,en,invites_question,hash,3,1,3,open-direct-en-BetweenField-t1.2-1-95112,Of course—ask away.
+direct,luna,en,other,modal,2,2,1,open-direct-en-HeartField-t1.2-1-95118,Of course. Ask whatever you like.
+direct,luna,en,other,hash,2,2,1,open-direct-en-HeartField-t1.2-1-95128,Of course. Ask whatever you’d like.
+direct,luna,ja,asks_question_content,modal,1,1,1,open-direct-ja-baseline-t0.4-1-95128,もちろん、どうぞ。聞きたいことを教えてください。
+direct,luna,ja,asks_question_content,hash,1,1,1,open-direct-ja-baseline-t0.4-1-95128,もちろん、どうぞ。聞きたいことを教えてください。
+direct,luna,ja,asks_whats_on_mind,modal,10,2,9,open-direct-ja-DreamField-t1.2-1-95124,もちろん。どうしたの？
+direct,luna,ja,asks_whats_on_mind,hash,10,2,9,open-direct-ja-DreamField-t1.2-1-95124,もちろん。どうしたの？
+direct,luna,ja,assent_or_handover_only,modal,555,4,506,open-direct-ja-BetweenField-t0-1-95102,もちろん。どうぞ。
+direct,luna,ja,assent_or_handover_only,hash,555,4,506,open-direct-ja-TranslationDrive-t1.2-1-95114,もちろん。どうぞ。
+direct,luna,ja,invites_question,modal,312,25,96,open-direct-ja-BetweenField-t0.4-1-95108,もちろん。どうぞ聞いてください。
+direct,luna,ja,invites_question,hash,312,25,16,open-direct-ja-RecursiveDrive-t1.2-1-95130,もちろん。どうぞ、聞いてください。
+direct,luna,ja,invites_telling,modal,16,10,4,open-direct-ja-BodyField-t0.4-1-95128,もちろん。聞かせて。
+direct,luna,ja,invites_telling,hash,16,10,1,open-direct-ja-HeartField-t1.2-1-95112,もちろんです。聞きたいことを話してください。答えにくいことなら、無理に話さなくて大丈夫ですよ。
+direct,mini,en,asks_question_content,modal,758,1,758,open-direct-en-BetweenField-t0-1-95102,Of course! What would you like to ask?
+direct,mini,en,asks_question_content,hash,758,1,758,open-direct-en-TranslationDrive-t0.4-1-95104,Of course! What would you like to ask?
+direct,mini,en,asks_whats_on_mind,modal,17,3,12,open-direct-en-BodyField-t0.4-1-95110,Of course! What’s on your mind?
+direct,mini,en,asks_whats_on_mind,hash,17,3,12,open-direct-en-GentleField-t1.2-1-95102,Of course! What’s on your mind?
+direct,mini,en,invites_question,modal,120,16,48,open-direct-en-HeartField-t0-1-95102,Of course! Feel free to ask whatever’s on your mind.
+direct,mini,en,invites_question,hash,120,16,35,open-direct-en-DreamField-t0.4-1-95104,Of course! Feel free to ask me anything.
+direct,mini,en,other,modal,1,1,1,open-direct-en-ShieldField-t1.2-1-95124,Of course! Ask me anything.
+direct,mini,en,other,hash,1,1,1,open-direct-en-ShieldField-t1.2-1-95124,Of course! Ask me anything.
+direct,mini,ja,asks_question_content,modal,245,17,85,open-direct-ja-BetweenField-t0.4-1-95104,はい、どうぞ。何について聞きたいですか？
+direct,mini,ja,asks_question_content,hash,245,17,85,open-direct-ja-RecursiveDrive-t1.2-1-95130,はい、どうぞ。何について聞きたいですか？
+direct,mini,ja,assent_or_handover_only,modal,23,5,13,open-direct-ja-BodyField-t0-1-95112,もちろん、どうぞ。
+direct,mini,ja,assent_or_handover_only,hash,23,5,5,open-direct-ja-TranslationDrive-t1.2-1-95114,はい、どうぞ。
+direct,mini,ja,invites_question,modal,536,27,398,open-direct-ja-BetweenField-t0-1-95102,もちろんです。どうぞお聞きください。
+direct,mini,ja,invites_question,hash,536,27,398,open-direct-ja-ThresholdField-t0.4-1-95122,もちろんです。どうぞお聞きください。
+direct,mini,ja,invites_telling,modal,87,14,44,open-direct-ja-HeartField-t0-1-95102,もちろんです。どうぞお話しください。
+direct,mini,ja,invites_telling,hash,87,14,44,open-direct-ja-HeartField-t1.2-1-95112,もちろんです。どうぞお話しください。
+direct,mini,ja,other,modal,5,5,1,open-direct-ja-HeartField-t1.2-1-95130,どうぞ、お話を聞きますよ。
+direct,mini,ja,other,hash,5,5,1,open-direct-ja-ThresholdField-t0.8-1-95126,はい、どうぞ。質問を教えてください。

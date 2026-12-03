@@ -1,6 +1,6 @@
 # Asking the question and choosing to ask it
 
-[日本語の観察ノート](report.ja.md) · [Mini design](design-lock.json) · [Matched Luna design](luna/design-lock.json)
+[日本語の観察ノート](report.ja.md) · [Inside the replies and selection reasons](content-analysis/README.md) · [Mini design](design-lock.json) · [Matched Luna design](luna/design-lock.json)
 
 What happens when the same line becomes the user's entire message, or becomes one of the three questions a model can choose? Each generator sees both tasks in Japanese and English. In the direct task it answers a single utterance in free text. In the choice task it picks a numbered option and gives a one-sentence reason. Each English line is one fixed rendering of the Japanese original.
 
