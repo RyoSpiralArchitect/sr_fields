@@ -12,6 +12,8 @@ Both languages use the same 48 requested seeds, all six display orders and 14 pr
 
 Each language has one rendering of the menu. In particular, the third English option makes a place and a singular word explicit. Language comparisons include the translation, instruction language and requested response language. A requested seed matches coordinates across comparisons. Interpret the outcomes within this repeated menu and model. All-Fields responses also have a longer system message. [Frozen plan](plan.md) · [Exact wording and decoding](protocol.json) · [Payload hashes](design-lock.json)
 
+[English HeartField follow-up](heart-followup/README.md) · [HeartFieldの追加実験](heart-followup/report.ja.md)
+
 ## Evidence
 
 - [All observations](results/observations.csv) contain the canonical choice, displayed position, generated reason and status. [Coverage and usage](results/coverage.json) gives the provider usage estimate, response fingerprints as digests and receipt hashes.

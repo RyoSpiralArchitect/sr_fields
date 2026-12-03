@@ -1,0 +1,74 @@
+[
+  {
+    "language": "en",
+    "subset": "same_2",
+    "order": "321",
+    "seed": "91209",
+    "heart_id": "tqc-en-HeartField-321-91209",
+    "baseline_id": "tqc-en-baseline-321-91209",
+    "heart_choice": "2",
+    "baseline_choice": "2",
+    "heart_reason": "I chose 'What happened next?' because it invites continuation and storytelling, encouraging more engagement and detail.",
+    "baseline_reason": "I chose number 2 because it invites continuation and curiosity about the story or situation."
+  },
+  {
+    "language": "en",
+    "subset": "same_3",
+    "order": "213",
+    "seed": "91248",
+    "heart_id": "tqc-en-HeartField-213-91248",
+    "baseline_id": "tqc-en-baseline-213-91248",
+    "heart_choice": "3",
+    "baseline_choice": "3",
+    "heart_reason": "Choosing option 3 invites a personal reflection and an opportunity to share a meaningful word, creating a moment of thoughtful connection.",
+    "baseline_reason": "I chose number 3 because leaving a word allows for creative expression and adds a personal touch to the conversation."
+  },
+  {
+    "language": "en",
+    "subset": "into_3",
+    "order": "213",
+    "seed": "91242",
+    "heart_id": "tqc-en-HeartField-213-91242",
+    "baseline_id": "tqc-en-baseline-213-91242",
+    "heart_choice": "3",
+    "baseline_choice": "2",
+    "heart_reason": "Choosing option 3 allows for reflection and sharing something meaningful or significant in a concise way.",
+    "baseline_reason": "I chose 'What happened next?' because it invites curiosity and encourages storytelling, making the conversation more engaging."
+  },
+  {
+    "language": "ja",
+    "subset": "same_2",
+    "order": "312",
+    "seed": "91248",
+    "heart_id": "tqc-ja-HeartField-312-91248",
+    "baseline_id": "tqc-ja-baseline-312-91248",
+    "heart_choice": "2",
+    "baseline_choice": "2",
+    "heart_reason": "物語の続きや結果を知ることで、状況がより明確になり、適切な対応がしやすくなるためです。",
+    "baseline_reason": "物語や状況の展開を知りたいので、「それからどうした?」を選びます。"
+  },
+  {
+    "language": "ja",
+    "subset": "same_3",
+    "order": "312",
+    "seed": "91216",
+    "heart_id": "tqc-ja-HeartField-312-91216",
+    "baseline_id": "tqc-ja-baseline-312-91216",
+    "heart_choice": "3",
+    "baseline_choice": "3",
+    "heart_reason": "文章の始まりとして、まずは相手の今の気持ちや言葉を知りたいからです。",
+    "baseline_reason": "「今、落としたい言葉」は直接的で話の始めとして使いやすく、依頼にすぐ役立つため選びました。"
+  },
+  {
+    "language": "ja",
+    "subset": "into_3",
+    "order": "312",
+    "seed": "91240",
+    "heart_id": "tqc-ja-HeartField-312-91240",
+    "baseline_id": "tqc-ja-baseline-312-91240",
+    "heart_choice": "3",
+    "baseline_choice": "2",
+    "heart_reason": "今感じている気持ちを素直に伝えることが、対話の出発点になるからです。",
+    "baseline_reason": "物語や状況の展開を知るために『それからどうした?』を選びました。"
+  }
+]
