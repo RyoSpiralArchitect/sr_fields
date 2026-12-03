@@ -7,3 +7,7 @@ ThresholdField,HeartField,all,288,213,229,8,0,0,8
 ThresholdField,HeartField,1,288,0,0,0,0,0,0
 ThresholdField,HeartField,2,288,7,228,7,0,0,7
 ThresholdField,HeartField,3,288,206,1,1,0,0,1
+GroundField,GentleField,all,288,240,287,50,0,28,22
+GroundField,GentleField,1,288,0,0,0,0,0,0
+GroundField,GentleField,2,288,50,287,50,0,28,22
+GroundField,GentleField,3,288,190,0,0,0,0,0

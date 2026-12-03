@@ -8,10 +8,12 @@ Each arrow goes from the first Field named to the second. We selected one rising
 | Dream → Shield | Japanese | 102 | 「は感情や」 1 → 8 | 「を表現する言葉」 9 → 12 (reversed) |
 | Threshold → Heart | English | 116 | “continuation and deeper” 4 → 21 | “continuation and development” 24 → 0 |
 | Threshold → Heart | Japanese | 109 | 「の気持ち」 47 → 73 | 「や状況」 26 → 6 |
+| Ground → Gentle | English | 143 | “invites continuation and” 109 → 112 | “continuation and development” 46 → 10 |
+| Ground → Gentle | Japanese | 118 | 「気持ち」 55 → 79 | 「や状況」 30 → 7 |
 
-The entries for Japanese are literal character spans and English entries are word sequences. For example, 「の気持ち」 can occur with different possessors and “it invites curiosity” can disappear even when a reason contains the word “curiosity” elsewhere. The full generated sentences retain that context. Seven of the eight selected directions recurred on the held-out seeds. The two Dream/Shield Japanese phrases concern the 96 held-out pairs jointly choosing the word option; in the six jointly choosing the story option, neither phrase was discordant. [Complete paired responses with IDs](results/phrase-examples.csv)
+The entries for Japanese are literal character spans and English entries are word sequences. For example, 「の気持ち」 can occur with different possessors and “it invites curiosity” can disappear even when a reason contains the word “curiosity” elsewhere. The full generated sentences retain that context. Eleven of the twelve selected directions recurred on the held-out seeds. The increase for “invites continuation and” in the Ground/Gentle comparison was only three net hits. The two Dream/Shield Japanese phrases concern the 96 held-out pairs jointly choosing the word option; in the six jointly choosing the story option, neither phrase was discordant. [Complete paired responses with IDs](results/phrase-examples.csv)
 
-## Four response pairs
+## Matched examples
 
 For each pair and language, the following example comes from the held-out set where the second Field alone used the rising phrase. The example was selected by the smallest hash of the two response IDs in that set. The two sentences are the complete recorded reasons. The English examples below selected the story prompt and the Japanese examples selected the word prompt. These examples illustrate within-language contrasts.
 
@@ -39,6 +41,8 @@ For each pair and language, the following example comes from the held-out set wh
 
 > 今の気持ちや考えを率直に表現することで、より深いコミュニケーションが生まれやすいためです。
 
+**GroundField → GentleField.** Both English reasons for order 213, seed 91208 chose the story option and included the word “curiosity”. The Ground reply begins its explanation with “it invites curiosity and encourages the continuation”, while the Gentle reply begins with “it invites continuation and curiosity”. Both Japanese reasons at order 213, seed 91204 chose the word option and spoke about conveying something concrete. Ground used 「感情」, Gentle used 「気持ち」. [Full paired explanations](results/phrase-examples.csv) · [Detailed reading in Japanese](ground-gentle.ja.md)
+
 ## What the cards said
 
-The bilingual Dream card asks for alternatives based on given fragments or images and for respect for established facts. Shield foregrounds quotations and provenance, including distinguishing the author's expression from a proposed change. Threshold asks the model to respond to what is clear while allowing unresolved meaning. Heart addresses listening and boundaries and asks for acknowledgment before advice. The eight extracted strings occur zero times as literal spans in their corresponding compiled system messages on either side, after NFKC and case folding. Related words or instructions can still be present. The replay checks the eight compiled messages against the initial design hashes. [Localized public Field cards](../../../../prompts/fields.json) · [Frozen instruction hashes](../../design-lock.json) · [Replay](pair_phrases.py)
+The bilingual Dream card asks for alternatives based on given fragments or images and for respect for established facts. Shield foregrounds quotations and provenance, including distinguishing the author's expression from a proposed change. Threshold asks the model to respond to what is clear while allowing unresolved meaning. Heart addresses listening and boundaries and asks for acknowledgment before advice. Ground calls attention to concrete circumstances and a feasible next step. Gentle asks for attention to small changes at the intensity the speaker expressed. The twelve extracted strings occur zero times as literal spans in their corresponding compiled system messages on either side, after NFKC and case folding. Related words or instructions can still be present. The replay checks the twelve compiled messages against the initial design hashes. [Localized public Field cards](../../../../prompts/fields.json) · [Frozen instruction hashes](../../design-lock.json) · [Replay](pair_phrases.py)

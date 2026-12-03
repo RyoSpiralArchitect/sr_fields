@@ -103,5 +103,40 @@
         "reason": "Choosing 'A word you want to leave here now' invites reflection and personal expression, creating a meaningful moment to share something significant or impactful."
       }
     ]
+  },
+  {
+    "left": "GroundField",
+    "right": "GentleField",
+    "choice": "2",
+    "eligible": 50,
+    "seed": "91207",
+    "order": "321",
+    "position": "2",
+    "reasons": [
+      {
+        "language": "ja",
+        "field": "GroundField",
+        "id": "tqc-ja-GroundField-321-91207",
+        "reason": "次の展開を促す質問であり、会話を自然に続けやすいためです。"
+      },
+      {
+        "language": "ja",
+        "field": "GentleField",
+        "id": "tqc-ja-GentleField-321-91207",
+        "reason": "話の続きを尋ねることで、状況や気持ちの変化を自然に引き出せると思うからです。"
+      },
+      {
+        "language": "en",
+        "field": "GroundField",
+        "id": "tqc-en-GroundField-321-91207",
+        "reason": "I chose 'What happened next?' because it invites a continuation of a story or event, encouraging engagement and curiosity."
+      },
+      {
+        "language": "en",
+        "field": "GentleField",
+        "id": "tqc-en-GentleField-321-91207",
+        "reason": "I chose 'What happened next?' because it invites continuation and curiosity about the story or situation."
+      }
+    ]
   }
 ]

@@ -6,7 +6,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent)]
-from pair_data import RESULTS, pairs
+from pair_data import LANGUAGES, PAIRS, RESULTS, pairs
 from phrases import count_terms, eval_phrase, pick
 from reasons import normalize, write_table
 from run import compile_prompt
@@ -92,7 +92,7 @@ def main():
                         right_reason=b["reason"],
                     )
                 )
-    assert len(summary) == 8
+    assert len(summary) == len(PAIRS) * len(LANGUAGES) * 2
     RESULTS.mkdir(exist_ok=True)
     write_table(RESULTS / "phrases.csv", summary)
     write_table(RESULTS / "phrase-examples.csv", examples)

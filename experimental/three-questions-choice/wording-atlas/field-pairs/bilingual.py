@@ -145,7 +145,7 @@ def main():
         json.dumps(examples, ensure_ascii=False, indent=2) + "\n"
     )
     print(
-        f"Verified {sum(r['n'] for r in choice_counts)} four-response blocks across two comparisons."
+        f"Verified {sum(r['n'] for r in choice_counts)} four-response blocks across {len(PAIRS)} comparisons."
     )
 
 

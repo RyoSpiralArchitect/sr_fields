@@ -1,0 +1,13 @@
+seeds,choice,both_family_n,kanjo_to_kimochi,kimochi_to_kanjo
+all,all,173,44,9
+all,1,0,0,0
+all,2,0,0,0
+all,3,173,44,9
+even,all,86,26,3
+even,1,0,0,0
+even,2,0,0,0
+even,3,86,26,3
+odd,all,87,18,6
+odd,1,0,0,0
+odd,2,0,0,0
+odd,3,87,18,6

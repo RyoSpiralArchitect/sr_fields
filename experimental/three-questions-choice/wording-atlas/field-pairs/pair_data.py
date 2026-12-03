@@ -1,4 +1,4 @@
-"""Read the two bilingual field contrasts at matched seed and menu order."""
+"""Read the bilingual Field contrasts at matched seed and menu order."""
 
 from itertools import permutations, product
 from pathlib import Path
@@ -9,7 +9,11 @@ RESULTS = HERE / "results"
 sys.path.insert(0, str(HERE.parent))
 from atlas_common import load
 
-PAIRS = (("DreamField", "ShieldField"), ("ThresholdField", "HeartField"))
+PAIRS = (
+    ("DreamField", "ShieldField"),
+    ("ThresholdField", "HeartField"),
+    ("GroundField", "GentleField"),
+)
 LANGUAGES = ("en", "ja")
 COORDS = tuple(product(range(91201, 91249), ("".join(o) for o in permutations("123"))))
 

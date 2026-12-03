@@ -1,4 +1,4 @@
-"""Compare the two requested Field pairs directly on coincident seed and menu order."""
+"""Compare the requested Field pairs directly on coincident seed and menu order."""
 
 from collections import Counter, defaultdict
 from itertools import product

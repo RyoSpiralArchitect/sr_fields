@@ -1,6 +1,6 @@
 # Wording across the three-choice sweeps
 
-[DreamField versus ShieldField and ThresholdField versus HeartField](field-pairs/README.md) · [二組のFieldを日英で直接比較](field-pairs/report.ja.md)
+[Three direct bilingual Field comparisons](field-pairs/README.md) · [三組のFieldを日英で比較](field-pairs/report.ja.md) · [GroundFieldとGentleFieldの詳報](field-pairs/ground-gentle.ja.md)
 
 Across 21,696 recorded reasons, the intact English HeartField repeatedly shifted how GPT-4.1 mini justified choosing the same prompt. For “What happened next?” the same menu position and requested seed could yield “it invites curiosity and encourages storytelling” under common instructions and “it invites continuation and further details” under HeartField. In Japanese, repeating the selected option at the beginning fell from 129 to 20 of 225 same-choice pairs. [日本語の研究ノート](report.ja.md) · [All twelve Fields](results/all-fields.svg) · [Direct English paraphrase comparisons](results/clause-wording.svg)
 
