@@ -68,6 +68,7 @@ def did(name, both, scene, move, empty):
 def contrasts():
     out = [pair("intact-minus-baseline", "baseline", "intact")]
     by_version = {}
+    focus_by_version = {}
     for version in VERSIONS:
         grid = {}
         for scene, move in [*product(("heard", "bounds"), ("ack", "wait")), ("both", "both")]:
@@ -78,8 +79,9 @@ def contrasts():
         by_version[version] = grid
         target = grid["heard", "ack"]
         other = [grid[idx] for idx in (("heard", "wait"), ("bounds", "ack"), ("bounds", "wait"))]
-        out.append(linear(f"{version}-heard-ack-minus-mean-other",
-                          [(3, target), *((-1, x) for x in other)], 3))
+        focus_parts = [(3, target), *((-1, x) for x in other)]
+        focus_by_version[version] = focus_parts
+        out.append(linear(f"{version}-heard-ack-minus-mean-other", focus_parts, 3))
         for other_did in other:
             out.append(linear(f"{target.name}-minus-{other_did.name}",
                               [(1, target), (-1, other_did)]))
@@ -91,6 +93,8 @@ def contrasts():
     for idx, src in by_version["src"].items():
         alt = by_version["alt"][idx]
         out.append(linear(f"{alt.name}-minus-src", [(1, alt), (-1, src)]))
+    focus_difference = focus_by_version["alt"] + [(-w, c) for w, c in focus_by_version["src"]]
+    out.append(linear("alt-minus-src-heard-ack-versus-mean-other", focus_difference, 3))
     neutral = did("source-two-lines-versus-neutral-texts", "src-both-both",
                   "both-neutral", "neutral-both", "neutral-neutral")
     out.extend([neutral, linear("neutral-reference-minus-empty-reference",

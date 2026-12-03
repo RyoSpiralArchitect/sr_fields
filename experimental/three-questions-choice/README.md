@@ -14,6 +14,8 @@ Each language has one rendering of the menu. In particular, the third English op
 
 [English HeartField follow-up](heart-followup/README.md) · [HeartFieldの追加実験](heart-followup/report.ja.md)
 
+[Listening, boundaries, acknowledgment and advice](heart-clauses/README.md) · [二つの指示をさらに分けた英語追試](heart-clauses/report.ja.md)
+
 ## Evidence
 
 - [All observations](results/observations.csv) contain the canonical choice, displayed position, generated reason and status. [Coverage and usage](results/coverage.json) gives the provider usage estimate, response fingerprints as digests and receipt hashes.
