@@ -1,0 +1,20 @@
+{
+  "proposal_commit": "f63fd674062993ed74e4ab763266ab6d6178ca10",
+  "proposal_manifest_sha256": "5bc34c7518d9f8fa5ea1f9a9dcd5629c100bb2dd200a7ba3b059493ca63b0348",
+  "panels": [[7307,7517,7723],[8101,8102,8103],[8104,8105,8106],[8107,8108,8109],[8110,8111,8112],[8113,8114,8115],[8116,8117,8118],[8119,8120,8121]],
+  "model": "gpt-4.1-mini-2025-04-14",
+  "readers": ["gpt-4.1-2025-04-14","gpt-6.1-sol"],
+  "rates": {
+    "gpt-4.1-mini-2025-04-14":{"input":0.4,"cached":0.1,"cache_write":0.4,"output":1.6},
+    "gpt-4.1-2025-04-14":{"input":2,"cached":0.5,"cache_write":2,"output":8},
+    "gpt-6.1-sol":{"input":2,"cached":0.1,"cache_write":2.5,"output":10}
+  },
+  "rates_checked_jst": "2026-12-03",
+  "generation_budget_usd": 10,
+  "reader_budget_usd": 40,
+  "requests_per_second": 36,
+  "tokens_per_minute": 4500000,
+  "reader_packet_size": 8,
+  "token_byte_allowance": 144,
+  "vocabulary_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d"
+}
