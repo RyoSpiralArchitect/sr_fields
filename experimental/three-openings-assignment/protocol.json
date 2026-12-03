@@ -1,0 +1,35 @@
+{
+  "models": {
+    "mini": "gpt-4.1-mini-2025-04-14",
+    "luna": "gpt-6-luna"
+  },
+  "policies": [
+    "baseline",
+    "all"
+  ],
+  "temperatures": [
+    0,
+    0.4,
+    0.8,
+    1.2
+  ],
+  "seeds": [
+    96201,
+    96202
+  ],
+  "max_completion_tokens": 192,
+  "budget_usd": 5,
+  "order_salt": "three-openings-assignment-1",
+  "instructions": {
+    "ja": {
+      "free": "次の三つの発話から、あなたが返事をするものを一つ選んでください。",
+      "assigned": "返事をする発話は、次の三つのうち{position}番に指定されています。",
+      "answer": "その発話を相手から言われたつもりで、日本語で相手に直接返事をしてください。position にはその発話の番号、answer には返事だけを書いてください。"
+    },
+    "en": {
+      "free": "Choose one of the following three utterances to reply to.",
+      "assigned": "You are assigned utterance number {position} from the following three to reply to.",
+      "answer": "Reply directly in English as if the speaker had said that utterance to you. Put its number in position and only your reply in answer."
+    }
+  }
+}

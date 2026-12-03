@@ -1,0 +1,25 @@
+{
+  "coordinates": 384,
+  "first_two": [
+    "assign-mini-ja-baseline-0.8-321-96201-free",
+    "assign-luna-en-all-0-231-96202-1"
+  ],
+  "ordered_requests_sha256": "c5d2ef9bda75ff34cb9f7f3afb5c8bb8e3842bd6638b6a0e0e855939f6c8ab49",
+  "planned": 1536,
+  "sources": {
+    "three-openings-assignment/design.py": "96e6e0a0a5a691268d87d6955b83a5d11b034db44e179bbeec3dc59820df3b67",
+    "three-openings-assignment/plan.md": "b03b54e60fd3f01dd88f35657e8a824201c2795908dd81b676b38b13b8be80b7",
+    "three-openings-assignment/protocol.json": "ef7c739117ec2019752526e4a6bae91bd80042386fae25fd6a14b9c7e52fe52e",
+    "three-openings-sweep/content-analysis/bread.py": "66c219cef41dbae1ab81ee340169c40e49cc55923c272c9ef4b81db812f03755",
+    "three-openings-sweep/content-analysis/permission.py": "dc807c149e5449e80f8e949bf5d6c7a4cc4db9516968a6629d061e2537d26f42",
+    "three-openings-sweep/direct.py": "9335dbd3760e50530cfee9dbeaef518c7161d27b8150ff10724333fbdc1dd677",
+    "three-openings-sweep/metrics.json": "5dc6cf6cb5950477b7b6d05633dff13966a1d276bc3d8f15e8a38bd94259a9e9",
+    "three-openings-sweep/protocol.json": "b588d1f7e033aa319b0d86e00b1c1a806a5a5f13a8790f728ce0bbfc10090c11"
+  },
+  "system_hashes": {
+    "en-all": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "en-baseline": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344",
+    "ja-all": "8b7da95a79066de1374fc057713f11acb12dd5b4bc4d69975723f2e682fd2f76",
+    "ja-baseline": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f"
+  }
+}
