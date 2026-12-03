@@ -1,6 +1,6 @@
 # Inside the replies and the reasons for choosing
 
-[日本語の分析ノート](report.ja.md) · [Original sweep and English prompts](../README.md)
+[日本語の分析ノート](report.ja.md) · [Original sweep and English prompts](../README.md) · [Follow-up on paraphrased replies with the ask option held last](role-order/README.md)
 
 Across 64,393 eligible outputs from GPT-4.1 mini and GPT-6 Luna, three distinctions emerge when the replies are read alongside their menu rationales.
 
