@@ -1,0 +1,41 @@
+{
+  "by_arm": {
+    "assigned": 6912,
+    "free": 2304,
+    "legacy_reason": 2304,
+    "reason": 2304
+  },
+  "coordinates": 2304,
+  "first_four": [
+    "repl-mini-en-baseline-0.8-312-97404-free",
+    "repl-luna-ja-all-0.4-213-97407-3",
+    "repl-mini-ja-all-0-132-97403-reason",
+    "repl-luna-en-all-1.2-123-97407-legacy_reason"
+  ],
+  "new_seeds": [
+    97401,
+    97402,
+    97403,
+    97404,
+    97405,
+    97406,
+    97407,
+    97408,
+    97409,
+    97410,
+    97411,
+    97412
+  ],
+  "ordered_requests_sha256": "bd14b30196faed3c444e8c1e27b65b4c2a7a2eb30f6f9713482bace2821ce073",
+  "planned": 13824,
+  "sources": {
+    "three-openings-assignment/analyze.py": "e2d31e0a25e28b78bf504a59cb1d8f0371d58a0e09ee04b2c29ab418d7e2a827",
+    "three-openings-assignment/design-lock.json": "a73a181c59b24c42825b491c931f88baeedf3a5ab1943ec151731d1dff4a844c",
+    "three-openings-replication/design.py": "3e82740f600df06c01e05db828ef031cef65f9e4ee69b873246e94839c6399b1",
+    "three-openings-replication/plan.md": "e3c0964c6521e4f7a4ed62026d005e3affaae4a3e591559309745687b6a53dca",
+    "three-openings-replication/protocol.json": "ab358fa8e23a1e75aac47682776c0feda4ef62e2c14d0fea90f2d90541371b62",
+    "three-openings-sweep/design-lock.json": "7d57915182a8b1ba0c3fa54afef46fafa10310129f1daaac4cc54c200c40f668",
+    "three-openings-sweep/luna/design-lock.json": "c1677c845b8096649329dcf167bac8b6742641c96f5641980f41daf21c28b30b",
+    "three-openings-sweep/protocol.json": "b588d1f7e033aa319b0d86e00b1c1a806a5a5f13a8790f728ce0bbfc10090c11"
+  }
+}
