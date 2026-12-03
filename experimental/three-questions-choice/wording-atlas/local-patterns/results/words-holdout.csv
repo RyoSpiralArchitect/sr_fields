@@ -1,0 +1,11 @@
+discovery_study,language,discovery_arm,discovery_reference,canonical_choice,phrase,direction,evaluation_study,arm,reference,n_pairs,arm_hits,ref_hits,favored_only,opposite_only,distinct_favored_seeds,sign,stable
+clauses,en,alt-both-ack,src-none-none,2,engagement and detail,rises,clauses,alt-both-ack,src-none-none,94,2,0,2,0,2,same,0
+clauses,en,alt-both-none,src-none-none,2,making the conversation,falls,clauses,alt-both-none,src-none-none,93,1,4,4,1,2,same,0
+initial,en,DreamField,baseline,2,exploration of events,rises,initial,DreamField,baseline,143,10,2,10,2,7,same,1
+initial,en,BetweenField,baseline,2,storytelling or continuation,falls,initial,BetweenField,baseline,140,0,2,2,0,2,same,0
+initial,en,HeartField,baseline,2,deeper exploration,rises,initial,HeartField,baseline,115,5,0,5,0,3,same,1
+initial,en,HeartField,baseline,2,dynamic conversations,falls,initial,HeartField,baseline,115,0,1,1,0,1,same,0
+initial,ja,GentleField,baseline,3,直接聞,rises,initial,GentleField,baseline,88,4,0,4,0,3,same,1
+initial,ja,HeartField,baseline,3,メッセージ,falls,initial,HeartField,baseline,102,0,2,2,0,2,same,0
+lines,en,real-1111,baseline,2,deeper understanding,rises,lines,real-1111,baseline,81,0,0,0,0,0,tie,0
+lines,en,real-1111,baseline,2,making the conversation,falls,lines,real-1111,baseline,81,0,3,3,0,3,same,1

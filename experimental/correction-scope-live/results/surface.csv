@@ -1,0 +1,10 @@
+branch,policy,planned,eligible,exact_unique_text,repeated_beyond_first,original_literal,target_literal,question_mark,field_name,mean_sentence_marks
+b1,baseline,1152,1140,773,367,1,1140,0,0,1.0833
+retained,baseline,1152,1140,1096,44,1139,805,0,0,1.9939
+clean,shared,1152,1152,1047,105,1126,945,0,0,1.9792
+b1,translation,1152,1140,773,367,0,1140,0,0,1.0825
+retained,translation,1152,1140,1093,47,1140,811,0,0,2.0009
+b1,shield,1152,1140,741,399,0,1140,0,0,1.064
+retained,shield,1152,1140,1085,55,1140,809,0,0,1.9947
+b1,translation_shield,1152,1138,762,376,0,1134,0,0,1.0545
+retained,translation_shield,1152,1138,1083,55,1131,801,0,0,1.9982

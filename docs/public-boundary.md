@@ -6,6 +6,8 @@ The [research artifact](../artifact/README.md) publishes the verbatim B replies 
 
 The repository also contains a [reply projection for four authored context-and-help prompts](../experimental/context-intent/README.md), and per-slot measurements, aggregate usage and selected examples for the [matched bilingual study](../experimental/dialogue-bilingual/research-note.md). The bilingual response archive and reading packets stay in the local run directory.
 
+The [research collection](research-synthesis.md) links the later dialogue and weather tables, sampled correction replies and their readings, and the three public ledgers of synthetic menu choices with their generated reasons. Those ledgers retain repeated text with a separate row per draw. Each study documents the inputs available for offline verification and which operations need local records.
+
 Maintainers review the private-to-public derivation outside this tree.
 
 1. Read relevant passages and preserve their unresolved meanings.

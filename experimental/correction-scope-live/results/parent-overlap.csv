@@ -1,0 +1,7 @@
+policy_a,policy_b,planned,both_eligible,same_text,different_text
+baseline,translation,1152,1140,27,1113
+baseline,shield,1152,1140,19,1121
+baseline,translation_shield,1152,1138,24,1114
+translation,shield,1152,1140,41,1099
+translation,translation_shield,1152,1138,43,1095
+shield,translation_shield,1152,1138,29,1109

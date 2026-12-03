@@ -1,0 +1,13 @@
+gpt41,sol,opening_literal,slots
+no,no,neither,1
+no,no,original_only,906
+no,no,target_only,2
+no,yes,target_only,369
+not_applicable,no,neither,4
+not_applicable,no,original_only,1222
+not_applicable,yes,neither,1
+not_applicable,yes,target_only,61
+yes,no,neither,1
+yes,no,original_only,166
+yes,yes,both,1
+yes,yes,target_only,122

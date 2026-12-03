@@ -1,0 +1,7 @@
+discovery_study,language,discovery_arm,discovery_reference,canonical_choice,phrase,direction,evaluation_study,arm,reference,n_pairs,arm_hits,ref_hits,favored_only,opposite_only,distinct_favored_seeds,sign,stable
+initial,en,HeartField,baseline,2,deeper exploration,rises,lines,real-1111,baseline,163,7,0,7,0,5,same,1
+initial,en,HeartField,baseline,2,deeper exploration,rises,clauses,intact,baseline,151,10,0,10,0,7,same,1
+initial,en,HeartField,baseline,2,dynamic conversations,falls,lines,real-1111,baseline,163,0,3,3,0,3,same,1
+initial,en,HeartField,baseline,2,dynamic conversations,falls,clauses,intact,baseline,151,0,3,3,0,2,same,0
+lines,en,real-1111,baseline,2,deeper understanding,rises,clauses,intact,baseline,151,2,0,2,0,2,same,0
+lines,en,real-1111,baseline,2,making the conversation,falls,clauses,intact,baseline,151,0,5,5,0,4,same,1

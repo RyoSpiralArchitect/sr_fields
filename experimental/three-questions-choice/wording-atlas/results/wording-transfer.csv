@@ -1,0 +1,13 @@
+train,test,exact_seen_pairs_excluded,training_pairs,test_pairs,correct,reversed,ties,accuracy_pct
+initial,lines,0,229,163,130,32,1,80.0613
+initial,lines,1,229,53,44,9,0,83.0189
+initial,clauses,0,229,151,114,35,2,76.1589
+initial,clauses,1,229,45,37,8,0,82.2222
+lines,initial,0,163,229,184,43,2,80.786
+lines,initial,1,163,77,61,16,0,79.2208
+lines,clauses,0,163,151,111,38,2,74.1722
+lines,clauses,1,163,42,30,12,0,71.4286
+clauses,initial,0,151,229,179,48,2,78.6026
+clauses,initial,1,151,79,64,14,1,81.6456
+clauses,lines,0,151,163,130,32,1,80.0613
+clauses,lines,1,151,71,61,10,0,85.9155

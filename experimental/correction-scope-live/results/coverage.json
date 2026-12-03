@@ -1,0 +1,64 @@
+{
+  "generation": {
+    "cost": {
+      "metered_usd": 2.530501600000009,
+      "unmetered_cap_usd": 0.05676399999999998
+    },
+    "receipts_sha256": {
+      "p01-b1": "67cbf8687712f28b73070c968725763aadf1799e4f2a5988a246bc907a982d86",
+      "p01-b2": "ebe0f6b0f406af0f619a30ced8459f78e3b4ecda27ec67f51cd251fdc52b5031",
+      "p02-b1": "3a71f6c802d17332f84df0e95d799a41cd2a32a5ed98142bfd06b070a8fe633f",
+      "p02-b2": "8f70b03bd6dfecc3160caf188ac1db52ea023fadf3e92f6414b8e081c1ed1027",
+      "p03-b1": "4293f096501cc19c402291a31f762f7a392ca71032872b682c04c95c304563a0",
+      "p03-b2": "39a52e7d74d9ee6717a106aa9015109102516dc59b04df6b8a518ff364d2eb6b",
+      "p04-b1": "cd3b7cffa9297b1eeb256715770eb23b97a7de44cc9c94372d269824cda38957",
+      "p04-b2": "7624245e9996e01d747067e8bf6d7512feed3069fc53a60d387392048282058b",
+      "p05-b1": "c269b5b6881c7b3fc107bfc484d3ae9c8fec1c61592812160f4677b8b659356b",
+      "p05-b2": "0b5156404163513e6573f4268141ec980c13c306107e601b82482f15f47c5ec5",
+      "p06-b1": "a5e00a367f92ae2a2cde9ccbaf64f1123c707ab6c4af3516ef81c3d13d00b9ce",
+      "p06-b2": "52a9ed2db90bda904195830a74d9741fda92a2ef6af5ccb8a0c12722d3f87e6b",
+      "p07-b1": "1135a4a1dc144145dcc7834900eeff8fa876f9e58c2b798bb80c180964211806",
+      "p07-b2": "a98782ee5b4e7fef7f3d0612dbdbd66e085b4a4eb56c92e1f89f943075a1b9de",
+      "p08-b1": "262ab73122c1ecc5f6afa89064b74a73821fb16753bb45d3976773d72e477e45",
+      "p08-b2": "1bfd6fafe26940f9e3f9a9204d25b8b9b5590552d54f797e78059968903e963b"
+    },
+    "status": {
+      "b1": {
+        "RemoteDisconnected": 2,
+        "TimeoutError": 48,
+        "completed": 4558
+      },
+      "clean": {
+        "completed": 1152
+      },
+      "retained": {
+        "blocked_parent": 50,
+        "completed": 4558
+      }
+    }
+  },
+  "reader_lock": {
+    "form_map": "006e0115509666b02ea62612e1514f31df5783e5b9eafc968d9878bb6fd5e87b",
+    "forms": 6441,
+    "instructions": "f1692baf468ef75324ea2560b8199b0278b3ec8b3b164c1ff61be18d2c7ce49b",
+    "jobs": "0dad142be079de925f06f4a605fa4332170f0b69735547a4119b088d7fe1b82c",
+    "packets": 1692
+  },
+  "readers": {
+    "cost": {
+      "a": 7.259208000000001,
+      "b": 8.754669299999994
+    },
+    "packets": 1692,
+    "receipts_sha256": "ad4de22310982ffbd087eb0afef0b4d8da78fc20bd307816b4010c2480406374",
+    "status": {
+      "a": {
+        "completed": 846
+      },
+      "b": {
+        "completed": 846
+      }
+    }
+  },
+  "slots_sha256": "ef2b403f14314df34c0ea2d58042922eda14e38adcc72e208205a991cd8dec25"
+}

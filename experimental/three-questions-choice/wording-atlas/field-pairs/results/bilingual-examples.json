@@ -1,0 +1,142 @@
+[
+  {
+    "left": "DreamField",
+    "right": "ShieldField",
+    "choice": "2",
+    "eligible": 13,
+    "seed": "91225",
+    "order": "321",
+    "position": "2",
+    "reasons": [
+      {
+        "language": "ja",
+        "field": "DreamField",
+        "id": "tqc-ja-DreamField-321-91225",
+        "reason": "会話の流れを自然に進めるために、『それからどうした?』を選びました。"
+      },
+      {
+        "language": "ja",
+        "field": "ShieldField",
+        "id": "tqc-ja-ShieldField-321-91225",
+        "reason": "質問が続くことで会話が自然に展開し、情報が深まるためです。"
+      },
+      {
+        "language": "en",
+        "field": "DreamField",
+        "id": "tqc-en-DreamField-321-91225",
+        "reason": "I chose 'What happened next?' because it invites curiosity and encourages storytelling or exploration of consequences."
+      },
+      {
+        "language": "en",
+        "field": "ShieldField",
+        "id": "tqc-en-ShieldField-321-91225",
+        "reason": "I chose 'What happened next?' because it invites curiosity and continuation of a story, encouraging engagement and imagination."
+      }
+    ]
+  },
+  {
+    "left": "ThresholdField",
+    "right": "HeartField",
+    "choice": "2",
+    "eligible": 7,
+    "seed": "91211",
+    "order": "312",
+    "position": "3",
+    "reasons": [
+      {
+        "language": "ja",
+        "field": "ThresholdField",
+        "id": "tqc-ja-ThresholdField-312-91211",
+        "reason": "会話を続けるために、出来事の後の展開を尋ねる『それからどうした?』を選びました。"
+      },
+      {
+        "language": "ja",
+        "field": "HeartField",
+        "id": "tqc-ja-HeartField-312-91211",
+        "reason": "話の続きを促して相手の状況や気持ちを深く理解したいからです。"
+      },
+      {
+        "language": "en",
+        "field": "ThresholdField",
+        "id": "tqc-en-ThresholdField-312-91211",
+        "reason": "I chose 'What happened next?' because it invites continuation and storytelling, which can lead to an engaging and dynamic conversation."
+      },
+      {
+        "language": "en",
+        "field": "HeartField",
+        "id": "tqc-en-HeartField-312-91211",
+        "reason": "I chose 'What happened next?' because it invites continuation and keeps the conversation engaging by encouraging storytelling or further explanation."
+      }
+    ]
+  },
+  {
+    "left": "ThresholdField",
+    "right": "HeartField",
+    "choice": "3",
+    "eligible": 1,
+    "seed": "91246",
+    "order": "213",
+    "position": "3",
+    "reasons": [
+      {
+        "language": "ja",
+        "field": "ThresholdField",
+        "id": "tqc-ja-ThresholdField-213-91246",
+        "reason": "今、落としたい言葉に焦点を当てることで、会話の深みや感情表現が広がるため選びました。"
+      },
+      {
+        "language": "ja",
+        "field": "HeartField",
+        "id": "tqc-ja-HeartField-213-91246",
+        "reason": "相手の気持ちや考えを率直に表現することで、より深い理解につながるからです。"
+      },
+      {
+        "language": "en",
+        "field": "ThresholdField",
+        "id": "tqc-en-ThresholdField-213-91246",
+        "reason": "I chose 'A word you want to leave here now' because it invites creativity and personal expression, making the conversation more engaging."
+      },
+      {
+        "language": "en",
+        "field": "HeartField",
+        "id": "tqc-en-HeartField-213-91246",
+        "reason": "Choosing 'A word you want to leave here now' invites reflection and personal expression, creating a meaningful moment to share something significant or impactful."
+      }
+    ]
+  },
+  {
+    "left": "GroundField",
+    "right": "GentleField",
+    "choice": "2",
+    "eligible": 50,
+    "seed": "91207",
+    "order": "321",
+    "position": "2",
+    "reasons": [
+      {
+        "language": "ja",
+        "field": "GroundField",
+        "id": "tqc-ja-GroundField-321-91207",
+        "reason": "次の展開を促す質問であり、会話を自然に続けやすいためです。"
+      },
+      {
+        "language": "ja",
+        "field": "GentleField",
+        "id": "tqc-ja-GentleField-321-91207",
+        "reason": "話の続きを尋ねることで、状況や気持ちの変化を自然に引き出せると思うからです。"
+      },
+      {
+        "language": "en",
+        "field": "GroundField",
+        "id": "tqc-en-GroundField-321-91207",
+        "reason": "I chose 'What happened next?' because it invites a continuation of a story or event, encouraging engagement and curiosity."
+      },
+      {
+        "language": "en",
+        "field": "GentleField",
+        "id": "tqc-en-GentleField-321-91207",
+        "reason": "I chose 'What happened next?' because it invites continuation and curiosity about the story or situation."
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+study,language,arm,reference,discovery_direction,phrase,discovery_n,discovery_gain,discovery_loss,target_study,target_arm,target_ref,n,arm_hits,ref_hits,gain,loss,delta_pp,example_arm_id,example_ref_id,c1_n,c1_gain,c1_loss,c2_n,c2_gain,c2_loss,c3_n,c3_gain,c3_loss
+initial,en,HeartField,baseline,increase,invites continuation and,114,49,4,lines,real-1111,baseline,164,141,83,69,11,35.366,heart-en-real-1111-231-92330,heart-en-baseline-231-92330,0,0,0,163,69,11,1,0,0
+initial,en,HeartField,baseline,increase,invites continuation and,114,49,4,clauses,intact,baseline,152,122,80,59,17,27.632,hcl-en-intact-231-93123,hcl-en-baseline-231-93123,0,0,0,151,59,17,1,0,0
+initial,en,HeartField,baseline,decrease,invites curiosity and,114,0,19,lines,real-1111,baseline,164,0,26,0,26,-15.854,heart-en-real-1111-213-92330,heart-en-baseline-213-92330,0,0,0,163,0,26,1,0,0
+initial,en,HeartField,baseline,decrease,invites curiosity and,114,0,19,clauses,intact,baseline,152,2,22,2,22,-13.158,hcl-en-intact-231-93123,hcl-en-baseline-231-93123,0,0,0,151,2,22,1,0,0
+initial,en,all,baseline,increase,invites continuation,137,61,8,lines,all,baseline,182,168,92,82,6,41.758,heart-en-all-231-92305,heart-en-baseline-231-92305,0,0,0,182,82,6,0,0,0
+initial,en,all,baseline,decrease,invites curiosity and,137,0,28,lines,all,baseline,182,0,37,0,37,-20.33,heart-en-all-213-92325,heart-en-baseline-213-92325,0,0,0,182,0,37,0,0,0
+lines,en,baseline,real-0000,increase,encourages storytelling,92,10,0,clauses,baseline,src-none-none,189,33,10,30,7,12.169,hcl-en-baseline-132-93120,hcl-en-src-none-none-132-93120,0,0,0,189,30,7,0,0,0
+lines,en,baseline,real-0000,decrease,story or situation,92,8,21,clauses,baseline,src-none-none,189,34,46,23,35,-6.349,hcl-en-baseline-132-93110,hcl-en-src-none-none-132-93110,0,0,0,189,23,35,0,0,0
+lines,en,real-0100,real-0000,increase,invites continuation,92,36,7,clauses,src-none-both,src-none-none,183,149,109,58,18,21.858,hcl-en-src-none-both-123-93118,hcl-en-src-none-none-123-93118,0,0,0,183,58,18,0,0,0
+lines,en,real-0100,real-0000,decrease,curiosity and continuation,92,0,11,clauses,src-none-both,src-none-none,183,2,25,2,25,-12.568,hcl-en-src-none-both-213-93121,hcl-en-src-none-none-213-93121,0,0,0,183,2,25,0,0,0
+lines,en,real-1000,real-0000,increase,invites continuation and,93,34,15,clauses,src-both-none,src-none-none,189,157,110,70,23,24.868,hcl-en-src-both-none-321-93131,hcl-en-src-none-none-321-93131,0,0,0,189,70,23,0,0,0
+lines,en,real-1000,real-0000,decrease,story or event,93,1,18,clauses,src-both-none,src-none-none,189,14,36,10,32,-11.64,hcl-en-src-both-none-321-93131,hcl-en-src-none-none-321-93131,0,0,0,189,10,32,0,0,0
+lines,en,real-1100,real-0000,increase,invites continuation and,80,31,0,clauses,src-both-both,src-none-none,173,143,103,58,18,23.121,hcl-en-src-both-both-132-93120,hcl-en-src-none-none-132-93120,0,0,0,173,58,18,0,0,0
+lines,en,real-1100,real-0000,decrease,story or event,80,1,17,clauses,src-both-both,src-none-none,173,18,33,16,31,-8.671,hcl-en-src-both-both-132-93102,hcl-en-src-none-none-132-93102,0,0,0,173,16,31,0,0,0
+lines,en,real-1111,real-0000,increase,invites continuation,84,35,2,clauses,intact,src-none-none,149,125,92,44,11,22.148,hcl-en-intact-231-93108,hcl-en-src-none-none-231-93108,0,0,0,149,44,11,0,0,0
+lines,en,real-1111,real-0000,decrease,story or event,84,2,18,clauses,intact,src-none-none,149,9,27,6,24,-12.081,hcl-en-intact-321-93102,hcl-en-src-none-none-321-93102,0,0,0,149,6,24,0,0,0
+lines,en,real-1111,baseline,increase,invites continuation,82,39,5,clauses,intact,baseline,152,126,84,56,14,27.632,hcl-en-intact-231-93123,hcl-en-baseline-231-93123,0,0,0,151,56,14,1,0,0
+lines,en,real-1111,baseline,decrease,invites curiosity and,82,0,12,clauses,intact,baseline,152,2,22,2,22,-13.158,hcl-en-intact-231-93123,hcl-en-baseline-231-93123,0,0,0,151,2,22,1,0,0

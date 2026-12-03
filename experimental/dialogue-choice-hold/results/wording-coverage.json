@@ -1,0 +1,54 @@
+{
+  "elapsed_seconds": 31.377,
+  "models": {
+    "luna": {
+      "estimated_usd": 0.00970046,
+      "fingerprints": {
+        "not_returned": 240
+      },
+      "http": {
+        "200": 240
+      },
+      "snapshot": "gpt-6-luna",
+      "status": {
+        "completed": 240
+      },
+      "usage": {
+        "cache_write": 15765,
+        "cached": 212703,
+        "input": 279696,
+        "output": 960,
+        "reasoning": 0
+      }
+    },
+    "mini": {
+      "estimated_usd": 0.0761856,
+      "fingerprints": {
+        "fp_098c42e4dc": 11,
+        "fp_21a621df3c": 1,
+        "fp_35b7d2ffb7": 106,
+        "fp_9745c4c572": 112,
+        "fp_a7d69e37fe": 2,
+        "fp_b8a07eaf01": 6,
+        "fp_eb223dd53c": 1,
+        "fp_f8d7b07459": 1
+      },
+      "http": {
+        "200": 240
+      },
+      "snapshot": "gpt-4.1-mini-2025-04-14",
+      "status": {
+        "completed": 240
+      },
+      "usage": {
+        "cache_write": 0,
+        "cached": 120576,
+        "input": 279936,
+        "output": 240,
+        "reasoning": 0
+      }
+    }
+  },
+  "receipts_sha256": "20172f413cdd69b647e412b11a89efb5710c4d32b1eb539c50807a03058979c3",
+  "requests_sha256": "997f2f7abd0a04073703eb92c26045121150c40312367241d18cfd057046dcdb"
+}

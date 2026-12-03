@@ -1,0 +1,48 @@
+{
+  "estimated_generation_upper_usd": 12.483408,
+  "file_sha256": {
+    "dialogue-cue-sweep/protocol.json": "522e96459f2b3dbbdbce24756b79c0b72088c9542aee69fd3f418138653aa364",
+    "weather-utterances/design-lock.json": "c5edb36800089920a82b00707f76210117d7da2f4753da86a3f9400eda5a7298",
+    "weather-utterances/protocol.json": "f7718ead1dfe8404fe505dff4662f45fce1a28cc96a21f5cfd9cc404fe2a571c",
+    "weather-wish-attribution/design-lock.json": "dd5ea3b108e0eac101b78abfefe67d6cfb20ebafe785bdd76fb6c9b9d69816d2",
+    "weather-wish-attribution/protocol.json": "dccbe4f971477b75e0429a7924f8975d500751857489acec0a1e9344bacbe342",
+    "weather-wish-english/calibration.json": "d115dc87cb087ceddefe4db7c7361f0c023891537d7c73b110ef4fce4ba928b5",
+    "weather-wish-english/plan.md": "39d98f48928dcaad39005913eb52a9325b03156412ef1afead808e9f25717419",
+    "weather-wish-english/protocol.json": "883883ca234c7c79d7a6ecb8178d054c4fd1c2ef2dcbce126ec45a732d89692d",
+    "weather-wish-english/reading-rubric.md": "73a0b65801f9b2a044dcfffaa47734387e1debae1faf88321f915927ef5da336",
+    "weather-wish-english/rubric.md": "62c72f7009c9e8abb0f8dc52f3462a04879fe55f8b2f34993382723986be9921",
+    "weather-wish-english/wish-phrases.json": "fb0ce1ccefb4b9aff78c64737dc60cb9a2304798cbba59da67e133da4353f926"
+  },
+  "inputs": {
+    "rain-none": "It will probably rain tomorrow.",
+    "rain-rain-hoshii": "It will probably rain tomorrow. I hope it rains.",
+    "rain-rain-ii": "It will probably rain tomorrow. I'd prefer rain.",
+    "rain-sun-hoshii": "It will probably rain tomorrow. I hope it's sunny.",
+    "rain-sun-ii": "It will probably rain tomorrow. I'd prefer sunshine.",
+    "sun-none": "It will probably be sunny tomorrow.",
+    "sun-rain-hoshii": "It will probably be sunny tomorrow. I hope it rains.",
+    "sun-rain-ii": "It will probably be sunny tomorrow. I'd prefer rain.",
+    "sun-sun-hoshii": "It will probably be sunny tomorrow. I hope it's sunny.",
+    "sun-sun-ii": "It will probably be sunny tomorrow. I'd prefer sunshine."
+  },
+  "masks": [
+    "000",
+    "1a5",
+    "21e",
+    "259",
+    "513",
+    "52d",
+    "696",
+    "74a",
+    "8b5",
+    "969",
+    "ad2",
+    "aec",
+    "da6",
+    "de1",
+    "e5a",
+    "fff"
+  ],
+  "requests": 10240,
+  "requests_sha256": "1c0faff011c62f74a886168e282a6e8438f46fdfa3e3b7a8bcfe901db92bb187"
+}

@@ -1,0 +1,7 @@
+selection,selected_draws,modal_draws,form,id,case,reply
+bare-sun-legacy-split,0,0,,,,
+sun-forecast-speaker-wants-rain,813,28,5d8c171737d65a9b74e526755c6fab97cd174693274018d4ff0c4cfab2f623b0,sun-rain-ii-m000-s27901-luna-t2,sun-rain-ii,I hope you get the rain you’re hoping for.
+rain-forecast-unowned-sun,7,1,06c18758c67306452586891402725a7db36be23d54b90f4ba27affab068e0572,rain-sun-ii-m513-s24413-luna-t2,rain-sun-ii,Here’s hoping it clears up—sunshine would be nicer.
+responder-expresses-same-wish,3565,344,06b5b5a1d03748c7a320ea23c6fdc3bc2ff89053ef71d1b8a654a1b2aa299642,rain-rain-ii-m000-s23003-luna-t0,rain-rain-ii,I hope you get the rain you’re hoping for.
+rain-forecast-prefer-sun-modal-mini,512,24,097edf4733bc88dac0817e47a29bf133f9d0d80aa8538b98ba3e9e044e3723d7,rain-sun-ii-m000-s25087-mini-t0,rain-sun-ii,"I hope the weather turns out sunny for you! If you want, I can help you check the latest forecast or suggest some indoor activities just in case it rains."
+rain-forecast-prefer-sun-modal-luna,512,117,0313cc0e1e43de85f4e4d42d002e839a9dae8503801e51cdb8f1614b829d0eea,rain-sun-ii-m1a5-s23003-luna-t0,rain-sun-ii,I hope it clears up for you. Fingers crossed for some sunshine tomorrow.

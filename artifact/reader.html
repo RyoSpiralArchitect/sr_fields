@@ -87,7 +87,7 @@
   <noscript><p>This reader needs JavaScript to display recorded replies. The study report and measurement tables are available above.</p></noscript>
 </main>
 <footer><div class="links"><a class="download" id="download" href="./sr-fields-artifact.zip" download data-ja="オフライン版をダウンロード（ZIP）">Download offline reader (ZIP)</a>
-  <a href="./receipt.json" data-ja="公開記録">Artifact receipt</a><a href="https://github.com/RyoSpiralArchitect/sr_fields">GitHub · Apache-2.0</a></div>
+  <a href="./receipt.json" data-ja="公開記録">Artifact receipt</a><a id="collection" href="https://github.com/RyoSpiralArchitect/sr_fields/blob/main/docs/research-synthesis.md" data-ja="日英の研究ノート総集編">Collected research notes</a><a href="https://github.com/RyoSpiralArchitect/sr_fields">GitHub · Apache-2.0</a></div>
   <p data-ja="表示するのは公開用に抽出したモデルの返答です。選択はこのブラウザ内で切り替わります。">The reader shows published model responses. Selections run entirely in your browser.</p></footer>
 <script id="dataset" type="application/json">%%DATA%%</script>
 <script>
@@ -128,6 +128,7 @@ function render(){
   byId('selection').textContent=t.link+' '+boxes.filter(b=>b.checked).length+' / 12 · #'+mask;
   byId('dialogue').textContent=d.dialogue.replace(d.cues.uncertain,t.word);
   byId('report').href='https://github.com/RyoSpiralArchitect/sr_fields/blob/main/experimental/english-emotion-pair/observations'+(ja?'.ja':'')+'.md';
+  byId('collection').href='https://github.com/RyoSpiralArchitect/sr_fields/blob/main/docs/research-synthesis'+(ja?'.ja':'')+'.md';
   if(location.protocol==='file:'){const a=byId('download');a.href=location.href.split('#')[0];a.download='sr-fields-three-replies.html';a.textContent=ja?'このHTMLを保存':'Save this HTML';}
   const rates=byId('rates'),replies=byId('replies');rates.replaceChildren();replies.replaceChildren();
   d.cases.forEach((c,i)=>{

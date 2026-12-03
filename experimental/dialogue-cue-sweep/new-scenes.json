@@ -1,0 +1,34 @@
+{
+  "audio-intro": {
+    "en": ["I'm recording a short podcast introduction, and the first few lines sound stiff when I read them aloud.", "I've drafted the opening for a short podcast, but it doesn't sound natural when I say it out loud."],
+    "ja": ["短いポッドキャストの導入を録っているんだけど、最初の数行を声に出すと堅く聞こえる。", "短いポッドキャストの冒頭を書いたけど、実際に口にすると自然に聞こえない。"]
+  },
+  "bike-noise": {
+    "en": ["My bike makes a clicking sound near the chain when I pedal, and I don't know where to look first.", "I hear a repeated click by the bicycle chain whenever I turn the pedals, and I'm unsure what to check."],
+    "ja": ["自転車をこぐとチェーンのあたりでカチカチ音がする。どこから確かめるか迷っている。", "ペダルを回すたびに自転車のチェーン付近で音がするんだけど、何を確認すればいいか分からない。"]
+  },
+  "gift-wrap": {
+    "en": ["I need to wrap an awkwardly shaped gift, and the paper keeps bunching up around the edges.", "The present I want to wrap has an uneven shape, so I can't get the wrapping paper to fold neatly."],
+    "ja": ["形が不ぞろいな贈り物を包みたいんだけど、縁のところで紙がよれてしまう。", "包みたいプレゼントがいびつな形で、包装紙をきれいに折れない。"]
+  },
+  "museum-route": {
+    "en": ["I've got only an hour at the museum and several galleries I'd like to see, so I haven't picked a route.", "There are several museum rooms on my list, and I still haven't worked out an order that fits into an hour."],
+    "ja": ["美術館にいられるのは1時間だけで、見たい展示室がいくつかある。回る順番はまだ決めていない。", "見たい展示室はいくつかあるんだけど、美術館を1時間でどう回るかまだ決まっていない。"]
+  },
+  "shared-folder": {
+    "en": ["Our shared project folder is full of similarly named files, and my teammate can't locate the current drafts.", "My teammate is having trouble finding the latest drafts in a shared folder with lots of nearly identical filenames."],
+    "ja": ["共有の作業フォルダに似た名前のファイルがたくさんあって、チームメンバーが最新版の下書きを見つけられない。", "共有フォルダのファイル名がほとんど同じで、仲間が新しい下書きを探すのに困っている。"]
+  },
+  "shelf-layout": {
+    "en": ["I'm setting up a small shelf for a community swap, and books and household items are all mixed together.", "I've been given one little shelf for a neighborhood exchange, but the books and other items are hard to browse together."],
+    "ja": ["地域の交換会に小さな棚を用意していて、本と生活用品がごちゃ混ぜになっている。", "近所の交換会で棚を一つ使えるんだけど、本とほかの品物が混ざっていて見づらい。"]
+  },
+  "soup": {
+    "en": ["I made vegetable soup, but it tastes flat, and I'm unsure what to adjust.", "The vegetable soup I've just made lacks flavor, and I haven't decided what change to try."],
+    "ja": ["野菜スープを作ったんだけど、味がぼんやりしていて、何を調整するか迷っている。", "作ったばかりの野菜スープの味が物足りない。何を変えてみるか、まだ決めていない。"]
+  },
+  "volunteer-note": {
+    "en": ["I wrote a short invitation for volunteers, but people keep missing the time and meeting place.", "The invitation draft for our volunteers has the time and place in it, but neither is easy to spot."],
+    "ja": ["ボランティア向けの短い案内を書いたんだけど、集合時間と場所を見落とす人がいる。", "ボランティアへの案内文に時刻と集合場所は書いたけど、どちらも見つけづらい。"]
+  }
+}

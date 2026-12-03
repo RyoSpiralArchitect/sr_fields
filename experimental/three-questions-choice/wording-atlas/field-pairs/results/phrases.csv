@@ -1,0 +1,13 @@
+language,left,right,discovery_direction,phrase,discovery_pairs,discovery_right_only,discovery_left_only,heldout_pairs,left_hits,right_hits,right_only,left_only,delta_pp,literal_in_left_system,literal_in_right_system,c1_pairs,c1_right_only,c1_left_only,c2_pairs,c2_right_only,c2_left_only,c3_pairs,c3_right_only,c3_left_only
+en,DreamField,ShieldField,increase,it invites curiosity,141,43,13,141,43,81,45,7,26.95,0,0,0,0,0,141,45,7,0,0,0
+en,DreamField,ShieldField,decrease,continuation and exploration,141,1,51,141,37,13,9,33,-17.021,0,0,0,0,0,141,9,33,0,0,0
+en,GroundField,GentleField,increase,invites continuation and,144,35,16,143,109,112,30,27,2.098,0,0,0,0,0,143,30,27,0,0,0
+en,GroundField,GentleField,decrease,continuation and development,144,14,33,143,46,10,9,45,-25.175,0,0,0,0,0,143,9,45,0,0,0
+en,ThresholdField,HeartField,increase,continuation and deeper,113,23,5,116,4,21,20,3,14.655,0,0,0,0,0,115,20,3,1,0,0
+en,ThresholdField,HeartField,decrease,continuation and development,113,0,23,116,24,0,0,24,-20.69,0,0,0,0,0,115,0,24,1,0,0
+ja,DreamField,ShieldField,increase,は感情や,106,19,4,102,1,8,7,0,6.863,0,0,0,0,0,6,0,0,96,7,0
+ja,DreamField,ShieldField,decrease,を表現する言葉,106,6,21,102,9,12,9,6,2.941,0,0,0,0,0,6,0,0,96,9,6
+ja,GroundField,GentleField,increase,気持ち,122,31,9,118,55,79,34,10,20.339,0,0,0,0,0,25,1,0,93,33,10
+ja,GroundField,GentleField,decrease,や状況,122,6,34,118,30,7,5,28,-19.492,0,0,0,0,0,25,3,4,93,2,24
+ja,ThresholdField,HeartField,increase,の気持ち,104,44,4,109,47,73,41,15,23.853,0,0,0,0,0,5,0,0,104,41,15
+ja,ThresholdField,HeartField,decrease,や状況,104,2,21,109,26,6,6,26,-18.349,0,0,0,0,0,5,1,0,104,5,26

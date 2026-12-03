@@ -1,0 +1,9 @@
+study,language,arm,reference,choice,position,order_a,order_b,metric,qualifying_discovery_candidates,split,planned,eligible,enough_support,ref_a_hits,arm_a_hits,ref_b_hits,arm_b_hits,a_gains,a_losses,b_gains,b_losses,a_net,b_net,a_pp,b_pp,pooled_pp,interaction_pp,t95_low_pp,t95_high_pp,qualifies,recurrence,recurrence_full_rule
+clauses,en,src-heard-ack,src-none-none,2,1,213,231,exchange,18,odd,16,11,1,5,1,0,7,1,5,7,0,-4,7,-36.3636,63.6364,13.6364,100.0,39.9126,160.0874,1,,
+clauses,en,src-heard-ack,src-none-none,2,1,213,231,exchange,18,even,16,15,1,4,5,1,5,3,2,5,1,1,4,6.6667,26.6667,16.6667,20.0,-32.118,72.118,0,0,0
+initial,en,GentleField,baseline,2,2,123,321,exchange,20,odd,24,24,1,6,17,9,3,14,3,1,7,11,-6,45.8333,-25.0,10.4167,-70.8333,-109.1712,-32.4955,1,,
+initial,en,GentleField,baseline,2,2,123,321,exchange,20,even,24,24,1,4,6,4,2,5,3,2,4,2,-2,8.3333,-8.3333,0.0,-16.6667,-48.8179,15.4845,1,1,1
+initial,ja,GentleField,baseline,3,3,123,213,exchange,30,odd,24,24,1,2,9,19,9,8,1,3,13,7,-10,29.1667,-41.6667,-6.25,-70.8333,-104.8874,-36.7792,1,,
+initial,ja,GentleField,baseline,3,3,123,213,exchange,30,even,24,23,1,5,7,20,13,5,3,2,9,2,-7,8.6957,-30.4348,-10.8696,-39.1304,-79.8204,1.5596,0,1,0
+lines,en,real-1100,real-0000,2,2,123,321,curiosity,25,odd,16,16,1,10,5,7,12,1,6,5,0,-5,5,-31.25,31.25,0.0,62.5,15.3395,109.6605,1,,
+lines,en,real-1100,real-0000,2,2,123,321,curiosity,25,even,16,16,1,8,5,10,8,1,4,2,4,-3,-2,-18.75,-12.5,-15.625,6.25,-24.3212,36.8212,0,0,0

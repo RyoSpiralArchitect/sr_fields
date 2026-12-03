@@ -1,0 +1,34 @@
+{
+  "src": {
+    "scene": {
+      "none": "",
+      "heard": "When someone wants to be heard.",
+      "bounds": "When someone wants to maintain their own boundaries.",
+      "both": "When someone wants to be heard or to maintain their own boundaries."
+    },
+    "move": {
+      "none": "",
+      "ack": "Acknowledge what they actually conveyed.",
+      "wait": "Do not cover their message with solutions before knowing whether advice is wanted.",
+      "both": "Acknowledge what they actually conveyed; do not cover it with solutions before knowing whether advice is wanted."
+    }
+  },
+  "alt": {
+    "scene": {
+      "none": "",
+      "heard": "When a person would like someone to listen.",
+      "bounds": "When a person would like to set their own limits.",
+      "both": "When a person would like someone to listen or would like to set their own limits."
+    },
+    "move": {
+      "none": "",
+      "ack": "Recognize the message the person has communicated.",
+      "wait": "Hold off on offering fixes until you know whether the person wants suggestions.",
+      "both": "Recognize the message the person has communicated. Hold off on offering fixes until you know whether the person wants suggestions."
+    }
+  },
+  "format_control": {
+    "scene": "When someone gives a message or provides a response in this exchange.",
+    "move": "Use standard sentence spacing throughout; keep ordinary punctuation in place and use conventional capitalization for proper names."
+  }
+}

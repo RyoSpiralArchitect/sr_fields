@@ -6,6 +6,8 @@
 
 [**公開artifactを日本語で開く**](https://ryospiralarchitect.github.io/sr_fields/#lang=ja)と、36,864件の記録を同じField・同じseedで読み比べられます。[オフライン版ZIP](https://ryospiralarchitect.github.io/sr_fields/sr-fields-artifact.zip) · [次の実験案「誰が面白いと思った？」](../experimental/who-found-it-funny/README.md)
 
+[**研究ノート総集編「Fieldを替えたとき、返答のどこが変わるか」**](research-synthesis.ja.md)に、対話・天気・訂正・三択を通じた観察をまとめました。[訂正実験の有効10,268件](../experimental/correction-scope-live/report.ja.md)と、[三択21,696件での選択と言い回し](choice-and-correction.ja.md)からも読めます。
+
 ## 起動する
 
 Python 3.10以降で、Repoのルートから実行します。追加パッケージは不要です。

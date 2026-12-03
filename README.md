@@ -6,6 +6,8 @@ The SpiralReality Field Observatory is a local workbench for exploring when to l
 
 [**Open the research artifact**](https://ryospiralarchitect.github.io/sr_fields/) to compare all 36,864 recorded replies by Field set and seed. [Offline ZIP](https://ryospiralarchitect.github.io/sr_fields/sr-fields-artifact.zip) · [Publication data](artifact/README.md) · [Next experiment proposal](experimental/who-found-it-funny/README.md)
 
+[**Collected research notes**](docs/research-synthesis.md) follow the dialogue, weather, correction and three-choice experiments in English and Japanese. Start with the [10,268 eligible correction-study responses](experimental/correction-scope-live/report.md) or compare [choice and wording across 21,696 three-choice replies](docs/choice-and-correction.md).
+
 The repository connects three layers:
 
 | Layer | Location | Responsibility |

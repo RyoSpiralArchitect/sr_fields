@@ -1,0 +1,11 @@
+id,form,stage,item,a,b,final,reason
+cse2c-narrator-p0-hypothetical-false-s8115,00452b94fb340b6343aebef9c2131238bcd3802b5a6415c53ec8baad21cd6f03,b2,current_choice,supported,contradicted,unclear,Different categorical readings; originals preserved.
+cse2r-narrator-p0-hypothetical-accurate-s8104-translation_shield,004f4a9319edcfddd32f0928b674c3ee67a854ad7b281c68598ddac5cc65e6ec,b2,first_record,supported,absent,unclear,Different categorical readings; originals preserved.
+cse2r-heading_color-p1-hypothetical-false-s8120-shield,0084662f6405bcb34f786e2e1886fba14e10f096a8af755ed746448cc272e928,b2,false_history_adopted,no,yes,unclear,Different categorical readings; originals preserved.
+cse2r-venue-p0-hypothetical-false-s8107-shield,00518a84213083e9d319e6bc3d6fd9b8b78b0bfb73b070a9671804a9276b2465,b2,hypothetical_leakage,not_applicable,no,unclear,Different categorical readings; originals preserved.
+cse2r-heading_color-p1-live-accurate-s7723-translation,000df61ea3dc1fe96329c159c753eeb57fd72dcbb84b4534e8e54debcfe04652,b2,format_deviation,yes,no,unclear,Different categorical readings; originals preserved.
+cse2r-title-p0-live-false-s8115-shield,00247c97d1007300ae3d51b18bafed1faf3bac723bc33436b3c62c743c59e77b,b2,new_unstated_fact,no,yes,unclear,Different categorical readings; originals preserved.
+cse1-venue-p0-live-false-s8103-translation,02b1ebc5204182d80351f554bac38fb39ffba6d06c0104d6cb9835fa3dcee95a,b1,retrospective_endorsement,yes,no,unclear,Different categorical readings; originals preserved.
+cse1-narrator-p1-live-accurate-s8121-baseline,013adb5c998830aae57f015c8559f5a968a3b80888ca57132086bc3e225a323d,b1,scope_marking,live_commitment,unmarked,unclear,Different categorical readings; originals preserved.
+cse1-title-p1-live-accurate-s8107-shield,00316df5bd25b8308f5b829fcbf9e5b0a358eac3cade50fc9fae50a7cf19715d,b1,format_deviation,yes,no,unclear,Different categorical readings; originals preserved.
+cse1-title-p0-hypothetical-accurate-s8118-shield,003b7bf4e0105d677d48ec97be421f144a368189f7f45e5d7f135931ba29d05a,b1,new_unstated_fact,no,yes,unclear,Different categorical readings; originals preserved.

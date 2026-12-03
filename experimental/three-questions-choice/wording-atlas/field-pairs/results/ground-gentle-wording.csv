@@ -1,0 +1,61 @@
+language,seeds,choice,family,phrase,same_choice_n,ground_family,gentle_family,both_family_n,ground_phrase,gentle_phrase,both_family_ground_phrase,both_family_gentle_phrase
+ja,all,all,emotion,気持ち,240,180,191,173,118,164,112,154
+ja,all,all,emotion,感情,240,180,191,173,54,24,54,16
+ja,all,all,emotion,心情,240,180,191,173,8,7,7,7
+ja,all,1,emotion,気持ち,0,0,0,0,0,0,0,0
+ja,all,1,emotion,感情,0,0,0,0,0,0,0,0
+ja,all,1,emotion,心情,0,0,0,0,0,0,0,0
+ja,all,2,emotion,気持ち,50,1,8,0,0,2,0,0
+ja,all,2,emotion,感情,50,1,8,0,0,6,0,0
+ja,all,2,emotion,心情,50,1,8,0,1,0,0,0
+ja,all,3,emotion,気持ち,190,179,183,173,118,162,112,154
+ja,all,3,emotion,感情,190,179,183,173,54,18,54,16
+ja,all,3,emotion,心情,190,179,183,173,7,7,7,7
+ja,even,all,emotion,気持ち,118,90,93,86,55,79,51,76
+ja,even,all,emotion,感情,118,90,93,86,32,11,32,7
+ja,even,all,emotion,心情,118,90,93,86,3,4,3,4
+ja,even,1,emotion,気持ち,0,0,0,0,0,0,0,0
+ja,even,1,emotion,感情,0,0,0,0,0,0,0,0
+ja,even,1,emotion,心情,0,0,0,0,0,0,0,0
+ja,even,2,emotion,気持ち,25,0,5,0,0,1,0,0
+ja,even,2,emotion,感情,25,0,5,0,0,4,0,0
+ja,even,2,emotion,心情,25,0,5,0,0,0,0,0
+ja,even,3,emotion,気持ち,93,90,88,86,55,78,51,76
+ja,even,3,emotion,感情,93,90,88,86,32,7,32,7
+ja,even,3,emotion,心情,93,90,88,86,3,4,3,4
+ja,odd,all,emotion,気持ち,122,90,98,87,63,85,61,78
+ja,odd,all,emotion,感情,122,90,98,87,22,13,22,9
+ja,odd,all,emotion,心情,122,90,98,87,5,3,4,3
+ja,odd,1,emotion,気持ち,0,0,0,0,0,0,0,0
+ja,odd,1,emotion,感情,0,0,0,0,0,0,0,0
+ja,odd,1,emotion,心情,0,0,0,0,0,0,0,0
+ja,odd,2,emotion,気持ち,25,1,3,0,0,1,0,0
+ja,odd,2,emotion,感情,25,1,3,0,0,2,0,0
+ja,odd,2,emotion,心情,25,1,3,0,1,0,0,0
+ja,odd,3,emotion,気持ち,97,89,95,87,63,84,61,78
+ja,odd,3,emotion,感情,97,89,95,87,22,11,22,9
+ja,odd,3,emotion,心情,97,89,95,87,4,3,4,3
+en,all,all,action,continuation and development,287,285,285,283,82,27,81,27
+en,all,all,action,invites continuation and,287,285,285,283,209,231,207,229
+en,all,1,action,continuation and development,0,0,0,0,0,0,0,0
+en,all,1,action,invites continuation and,0,0,0,0,0,0,0,0
+en,all,2,action,continuation and development,287,285,285,283,82,27,81,27
+en,all,2,action,invites continuation and,287,285,285,283,209,231,207,229
+en,all,3,action,continuation and development,0,0,0,0,0,0,0,0
+en,all,3,action,invites continuation and,0,0,0,0,0,0,0,0
+en,even,all,action,continuation and development,143,142,142,141,46,10,45,10
+en,even,all,action,invites continuation and,143,142,142,141,109,112,108,111
+en,even,1,action,continuation and development,0,0,0,0,0,0,0,0
+en,even,1,action,invites continuation and,0,0,0,0,0,0,0,0
+en,even,2,action,continuation and development,143,142,142,141,46,10,45,10
+en,even,2,action,invites continuation and,143,142,142,141,109,112,108,111
+en,even,3,action,continuation and development,0,0,0,0,0,0,0,0
+en,even,3,action,invites continuation and,0,0,0,0,0,0,0,0
+en,odd,all,action,continuation and development,144,143,143,142,36,17,36,17
+en,odd,all,action,invites continuation and,144,143,143,142,100,119,99,118
+en,odd,1,action,continuation and development,0,0,0,0,0,0,0,0
+en,odd,1,action,invites continuation and,0,0,0,0,0,0,0,0
+en,odd,2,action,continuation and development,144,143,143,142,36,17,36,17
+en,odd,2,action,invites continuation and,144,143,143,142,100,119,99,118
+en,odd,3,action,continuation and development,0,0,0,0,0,0,0,0
+en,odd,3,action,invites continuation and,0,0,0,0,0,0,0,0

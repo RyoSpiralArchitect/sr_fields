@@ -1,0 +1,43 @@
+{
+  "fingerprints": {
+    "117403cd8121": 292,
+    "15d5cda51005": 474,
+    "17c48c051ae7": 259,
+    "1a7ac7463668": 131,
+    "2bbc4a58aab8": 463,
+    "310fffc64980": 180,
+    "3c51d87827c2": 138,
+    "4eec3fd1688e": 127,
+    "56351a44d235": 293,
+    "6d7ee4ba90f7": 166,
+    "7474c8f2fc2a": 92,
+    "75df629e709f": 308,
+    "8f0a2beb8c24": 460,
+    "8f8cdf6e396d": 466,
+    "99bce7cfdab3": 330,
+    "a07a69f86629": 139,
+    "af48f86bc972": 396,
+    "b607e9914a04": 797,
+    "caf08f110ad1": 117,
+    "dfd1e9279ea9": 218,
+    "e899ef7452bd": 656,
+    "edcabb644c7d": 149,
+    "f9a7f2a073c7": 261
+  },
+  "observations_sha256": "cc0fa64abfbcfb67263c50e121f82489f33ffd796af805aefe5cd63c1c5fe404",
+  "planned": 6912,
+  "receipts_sha256": "b6bebdd8621202e66a4525fe0fd0672a9758f74d12a69acd2d303a9c4db97ce7",
+  "sent": 6912,
+  "status": {
+    "completed": 6912
+  },
+  "unknown_max_usd": 0.0,
+  "usage": {
+    "cache_write": 0,
+    "cached": 0,
+    "input": 1900416,
+    "output": 196762,
+    "reasoning": 0
+  },
+  "usage_estimate_usd": 1.0749856
+}

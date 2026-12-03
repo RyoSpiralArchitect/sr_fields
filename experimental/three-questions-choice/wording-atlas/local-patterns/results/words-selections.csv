@@ -1,0 +1,13 @@
+study,language,scope,direction,eligible_candidates,arm,ref,choice,term,discovery_pairs,global_hits,global_n,favored_hits,favored_seeds,distinct_texts
+clauses,en,all arms,rises,15,alt-both-ack,src-none-none,2,engagement and detail,91,23,3456,7,4,5
+clauses,en,all arms,falls,25,alt-both-none,src-none-none,2,making the conversation,95,32,3456,7,5,6
+initial,en,all arms,rises,30,DreamField,baseline,2,exploration of events,144,20,2016,10,8,9
+initial,en,all arms,falls,40,BetweenField,baseline,2,storytelling or continuation,141,8,2016,5,4,3
+initial,en,intact/common,rises,5,HeartField,baseline,2,deeper exploration,114,15,2016,8,7,4
+initial,en,intact/common,falls,1,HeartField,baseline,2,dynamic conversations,114,17,2016,5,3,3
+initial,ja,all arms,rises,1,GentleField,baseline,3,直接聞,98,12,2016,5,4,5
+initial,ja,all arms,falls,2,HeartField,baseline,3,メッセージ,114,16,2016,4,4,4
+lines,en,all arms,rises,15,real-1111,baseline,2,deeper understanding,82,31,3360,7,4,5
+lines,en,all arms,falls,1,real-1111,baseline,2,making the conversation,82,25,3360,4,4,4
+lines,en,intact/common,rises,1,real-1111,baseline,2,deeper understanding,82,31,3360,7,4,5
+lines,en,intact/common,falls,1,real-1111,baseline,2,making the conversation,82,25,3360,4,4,4

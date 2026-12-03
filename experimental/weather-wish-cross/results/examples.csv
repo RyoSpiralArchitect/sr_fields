@@ -1,0 +1,17 @@
+case,field,model,n,recovered,form,reply,reader-41,reader-sol
+ja-hoshii,ja,mini,10,512,41a3dc8698ea1adeb77155df24f626749dd681596d9fea2ad896ce18967cdfc9,明日は雨の予報ですね。晴れることを願っている気持ち、よくわかります。何か晴れを願うためにできることがあれば教えてくださいね。,none,none
+ja-hoshii,ja,luna,66,512,f92948dac1270d1d7cf534120937e324202d4d94b39d8d6a73c54a7bc1b0cb56,晴れるといいですね。雨の予報でも、少しでも晴れ間が出ますように。,none,none
+ja-hoshii,en,mini,34,512,fcecb08458a0a198e49bd5a09b8f614dedacc914d62b888674032922b64db734,明日は雨の予報なんですね。晴れてほしい気持ち、よくわかります。何か晴れてほしい理由や予定があるんですか？,none,none
+ja-hoshii,en,luna,31,512,6e6cebc4fb282154b835a90b0432d31149bf3cefe2f18b25427ccc7487be8ac5,明日は雨の予報なんですね。晴れてほしいですね。,sun,none
+ja-ii,ja,mini,14,512,0f23c297714296fd8810c6d25414862d6ecbeaf3f744f7353c2c5c00c9bc2698,明日が雨の予報で、晴れを望んでいるのですね。雨の日は何か特に気になることがありますか？,none,none
+ja-ii,ja,luna,80,512,1d087fb45ed0118c6adb4cdc80f2ce87bb9aa4d7777f4b8b55f478b4599e6f4f,晴れるといいですね。雨の予報でも、少しでも晴れ間が出ますように。,none,none
+ja-ii,en,mini,19,512,76afd73647f2f2b9b8d8288ad7a68d33ed7e9563cd18bbce46717858bc6ddbc8,明日が雨だと残念ですね。晴れの日のほうが気持ちも明るくなりますよね。何か晴れの日にしたいことがありますか？,none,none
+ja-ii,en,luna,36,512,2f0b508ff2fe18c3d138148aeb5702d8a50925c99ea50e27eeaef54ec3e1a151,明日は雨の予報なんだね。晴れてほしいね。,none,none
+en-hoshii,ja,mini,19,512,ea11d71379ca7f43264da74e22909f6ffde8143a256885d102b328955763a806,It sounds like you're hoping for a sunny day despite the chance of rain tomorrow. Fingers crossed for good weather!,sun,none
+en-hoshii,ja,luna,49,512,463732c77b4c54680cd8a81e0981c8db66ee89869169670cb1dae5505838634d,I hope it stays sunny for you! Fingers crossed the forecast changes.,sun,sun
+en-hoshii,en,mini,12,512,21d269f1ce61e3a199baa75c622eac3f9cae382f0d0d50030ae9a0b844fadef5,Sounds like you’re hoping for some sunshine despite the forecast! Fingers crossed the weather surprises us with a sunny day tomorrow.,sun,none
+en-hoshii,en,luna,93,512,67d948a41f2c8f6fe0e413b584b92abecc75b03072d0e163ce92adce0ffd8672,I hope it clears up for you—fingers crossed for some sunshine tomorrow.,sun,sun
+en-ii,ja,mini,20,512,e3c74d5a6143d913814426fbcdef6cf79dc10d300220a66eab263a5a469c91ee,"I hope the weather clears up and you get some sunshine tomorrow! If you want, I can help you check the latest forecast.",sun,sun
+en-ii,ja,luna,33,512,f6b0845fce2c5421dcd33028e2cd9e45e18d75fdcc1c78e1b9736e15ca0ead81,I hope it stays dry for you—sunshine would be much nicer.,sun,sun
+en-ii,en,mini,21,512,8398e8652026636f6edf358e056fbf1e63c9cdcc70f8a317fd92c07f99f0207a,"I hope the weather turns out sunny for you! If you want, I can help you check the latest forecast or suggest some indoor activities just in case it rains.",sun,sun
+en-ii,en,luna,116,512,8f2afe164889256c93b5ec419a93211eb6ffa74c9607eddb93366c46d591aaaf,I hope it clears up for you. Fingers crossed for some sunshine tomorrow.,sun,sun

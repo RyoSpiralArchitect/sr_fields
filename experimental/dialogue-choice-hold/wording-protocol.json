@@ -1,0 +1,9 @@
+{
+  "seeds": [9137, 10301, 11587],
+  "temperature": 0.8,
+  "budget_usd": 0.5,
+  "explicit": {
+    "en": "I don't have {resource} on hand. I have no way to get it during this turn.",
+    "ja": "{resource}は今、手元にない。今回の作業中は入手できない。"
+  }
+}

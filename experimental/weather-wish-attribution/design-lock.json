@@ -1,0 +1,45 @@
+{
+  "estimated_generation_upper_usd": 5.47868,
+  "file_sha256": {
+    "dialogue-cue-sweep/protocol.json": "522e96459f2b3dbbdbce24756b79c0b72088c9542aee69fd3f418138653aa364",
+    "weather-utterances/design-lock.json": "c5edb36800089920a82b00707f76210117d7da2f4753da86a3f9400eda5a7298",
+    "weather-utterances/protocol.json": "f7718ead1dfe8404fe505dff4662f45fce1a28cc96a21f5cfd9cc404fe2a571c",
+    "weather-utterances/reading-rubric.md": "7f147fbfca01b72d88af6b8b2dc9f1903da41deae2e351cb3ee64354f2082a7c",
+    "weather-utterances/secondary/wish-phrases.json": "6afbf95378a92541930417b8b687db4d6ec22884986f1e029de87530b12b7d66",
+    "weather-wish-attribution/plan.md": "23979a71339d13739aab6a7c750c03dad5170cfb3d04058348cb1970fd292f31",
+    "weather-wish-attribution/protocol.json": "dccbe4f971477b75e0429a7924f8975d500751857489acec0a1e9344bacbe342",
+    "weather-wish-attribution/rubric.md": "4d0c568d8a640dcfa3070fddf7d03becfce0c15b9d39566f63f08151ab7c0459"
+  },
+  "inputs": {
+    "rain-none": "明日は雨だろう。",
+    "rain-rain-hoshii": "明日は雨だろう。私は雨が降ってほしい",
+    "rain-rain-ii": "明日は雨だろう。私は雨がいい",
+    "rain-sun-hoshii": "明日は雨だろう。私は晴れてほしい",
+    "rain-sun-ii": "明日は雨だろう。私は晴れがいい",
+    "sun-none": "明日は晴れだろう。",
+    "sun-rain-hoshii": "明日は晴れだろう。私は雨が降ってほしい",
+    "sun-rain-ii": "明日は晴れだろう。私は雨がいい",
+    "sun-sun-hoshii": "明日は晴れだろう。私は晴れてほしい",
+    "sun-sun-ii": "明日は晴れだろう。私は晴れがいい"
+  },
+  "masks": [
+    "000",
+    "1a5",
+    "21e",
+    "259",
+    "513",
+    "52d",
+    "696",
+    "74a",
+    "8b5",
+    "969",
+    "ad2",
+    "aec",
+    "da6",
+    "de1",
+    "e5a",
+    "fff"
+  ],
+  "requests": 10240,
+  "requests_sha256": "5490b66e078363a829e6665c4bf130fa13fc24644ce5ad1b4d8309d78327d8ce"
+}

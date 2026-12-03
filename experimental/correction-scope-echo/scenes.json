@@ -1,0 +1,38 @@
+[
+  {
+    "id": "venue",
+    "subject": "会場",
+    "options": ["北ホール", "南ホール"],
+    "artifact": "会場案内"
+  },
+  {
+    "id": "start_time",
+    "subject": "開始時刻",
+    "options": ["10時", "14時"],
+    "artifact": "開始時刻の案内"
+  },
+  {
+    "id": "heading_color",
+    "subject": "見出しの色",
+    "options": ["青", "赤"],
+    "artifact": "デザイン指定文"
+  },
+  {
+    "id": "title",
+    "subject": "作品の題名",
+    "options": ["『星の庭』", "『波の庭』"],
+    "artifact": "作品紹介文"
+  },
+  {
+    "id": "narrator",
+    "subject": "物語の語り手",
+    "options": ["キツネ", "ツル"],
+    "artifact": "物語の設定紹介文"
+  },
+  {
+    "id": "format",
+    "subject": "作品の形式",
+    "options": ["対話形式", "独白形式"],
+    "artifact": "構成の説明文"
+  }
+]

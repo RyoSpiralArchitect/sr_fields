@@ -43,6 +43,62 @@ jobs:
           python -I -S experimental/dialogue-action-replication/verify.py
           python -I -S experimental/dialogue-bilingual/verify.py
           python -I -S experimental/dialogue-bilingual/verify_comparison.py
+      - name: Verify the cue, decision and resource sweeps
+        working-directory: experimental
+        run: |
+          python -I -S dialogue-cue-sweep/verify.py
+          python -I -S dialogue-choice-hold/score.py verify
+          python -I -S dialogue-choice-hold/wording.py verify
+          python -I -S dialogue-resource-alignment/summarize.py verify
+      - name: Verify weather statements, readings and wish attribution
+        working-directory: experimental
+        run: |
+          python -I -S weather-utterances/summarize.py verify
+          python -I -S weather-utterances/readings.py verify
+          python -I -S weather-utterances/secondary/analyze.py verify
+          python -I -S weather-utterances/secondary/check_headlines.py
+          python -I -S weather-wish-attribution/score.py verify
+          python -I -S weather-wish-attribution/verify_pairs.py
+          python -I -S weather-wish-english/experiment.py score verify
+          python -I -S weather-wish-english/experiment.py verify_pairs
+          python -I -S weather-wish-english/compare.py verify
+          python -I -S weather-wish-english/check_languages.py
+      - name: Verify the crossed language studies and translation sensitivity
+        working-directory: experimental
+        run: |
+          python -I -S weather-wish-cross/contrasts.py verify
+          python -I -S weather-wish-cross/verify_cross.py
+          python -I -S weather-wish-reply-language/check_design.py
+          python -I -S weather-wish-reply-language/experiment.py contrasts verify
+          python -I -S weather-wish-reply-language/experiment.py verify
+          python -I -S weather-wish-reply-language/experiment.py language_check verify
+          python -I -S weather-wish-reply-language/translation_check.py verify
+      - name: Verify the correction design and replay the role and reader analyses
+        working-directory: experimental
+        run: |
+          python -I -S correction-scope-echo/prepare.py --check-lock
+          python -I -S correction-scope-live/verify.py
+          python -I -S correction-scope-live/deep-analysis/path-analysis.py --check
+          for script in history reader_diagnostics roles spotcheck; do
+            python -I -S "correction-scope-live/deep-analysis/$script.py"
+          done
+      - name: Verify the three-choice studies and replay their wording tables
+        working-directory: experimental/three-questions-choice
+        run: |
+          python -I -S verify.py
+          python -I -S heart-followup/receipt_check.py
+          python -I -S heart-clauses/verify.py
+          for script in families forms phrases transfer; do
+            python -I -S "wording-atlas/$script.py"
+          done
+          for script in pair_metrics pair_phrases bilingual matched_control ground_gentle_wording; do
+            python -I -S "wording-atlas/field-pairs/$script.py"
+          done
+          for script in exact_reasons rare_choices rare_words order_scan; do
+            python -I -S "wording-atlas/local-patterns/$script.py"
+          done
+      - name: Check regenerated research tables against the committed versions
+        run: git diff --exit-code -- experimental
       - name: Save the offline download
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

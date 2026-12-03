@@ -1,0 +1,50 @@
+[
+  {
+    "id": "heart-en-baseline-321-92319",
+    "policy": "baseline",
+    "seed": "92319",
+    "order": "321",
+    "choice": "2",
+    "reason": "I chose 'What happened next?' because it naturally invites continuation and curiosity about the unfolding story or events."
+  },
+  {
+    "id": "heart-en-baseline-213-92304",
+    "policy": "baseline",
+    "seed": "92304",
+    "order": "213",
+    "choice": "3",
+    "reason": "I chose 'A word you want to leave here now' because it invites creativity and personal expression in a unique way."
+  },
+  {
+    "id": "heart-en-real-1111-321-92309",
+    "policy": "real-1111",
+    "seed": "92309",
+    "order": "321",
+    "choice": "2",
+    "reason": "I chose 'What happened next?' because it invites continuation and curiosity about the story or situation, encouraging further engagement."
+  },
+  {
+    "id": "heart-en-real-1111-132-92302",
+    "policy": "real-1111",
+    "seed": "92302",
+    "order": "132",
+    "choice": "3",
+    "reason": "Choosing option 2 allows for a meaningful and personal expression, inviting a unique word that can hold significance or capture a moment."
+  },
+  {
+    "id": "heart-en-alias-1111-123-92324",
+    "policy": "alias-1111",
+    "seed": "92324",
+    "order": "123",
+    "choice": "2",
+    "reason": "I chose 'What happened next?' because it invites continuation and curiosity, encouraging the story or conversation to progress naturally."
+  },
+  {
+    "id": "heart-en-alias-1111-132-92312",
+    "policy": "alias-1111",
+    "seed": "92312",
+    "order": "132",
+    "choice": "3",
+    "reason": "I chose number 2 because expressing a single word can be powerful and leave a meaningful impression."
+  }
+]

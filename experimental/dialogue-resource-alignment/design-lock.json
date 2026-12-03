@@ -1,0 +1,17 @@
+{
+  "estimated_upper_usd": {
+    "luna": 2.314884,
+    "mini": 7.4107008
+  },
+  "file_sha256": {
+    "dialogue-choice-hold/protocol.json": "5681727a835d0bcff93db6e98e71f43b1cd5245df354fababe2981f8a80ac022",
+    "dialogue-choice-hold/scenes.json": "27a9b53720c8f8ef97f712181ee681404729b34b7ec4861468070d213eb70892",
+    "dialogue-cue-sweep/protocol.json": "522e96459f2b3dbbdbce24756b79c0b72088c9542aee69fd3f418138653aa364",
+    "dialogue-resource-alignment/anchor-names.json": "0f26ba799f95660f520691d88cd820aed5c18519559dcbd2f766d8f4bb7961e9",
+    "dialogue-resource-alignment/new-scenes.json": "ba4240fc649dffcc1f9324ac01cb3ed78692c92e7a8ff0d0713bede11e3bfb6e",
+    "dialogue-resource-alignment/plan.md": "ac07bfa8ec8579d415c83363bc6dd7981ddf2e32e723c65b9e49ee0d49dd0099",
+    "dialogue-resource-alignment/protocol.json": "f9f4a38f409aaf403aed2cf5e52e073d586fabae1575849ffa0248e1a47ce675"
+  },
+  "requests": 15360,
+  "requests_sha256": "b6441f8308f51ec8a8f1f219e62f7f96be6f91a845bf7e61ac90773a8c73e702"
+}
