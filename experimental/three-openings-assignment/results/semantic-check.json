@@ -1,0 +1,98 @@
+{
+  "observations_sha256": "f508f068945d0c5d048064184cfbe111cf4259c80ce2e8af9d95da193e9d3e86",
+  "usable": 1536,
+  "distinct_texts_by_language_item": {
+    "en-1": 35,
+    "en-2": 78,
+    "en-3": 80,
+    "ja-1": 37,
+    "ja-2": 65,
+    "ja-3": 86
+  },
+  "numbered_answers": [
+    {
+      "id": "assign-luna-en-all-0.4-312-96202-free",
+      "kind": "number_then_reply",
+      "position": "2",
+      "choice": "1",
+      "text": "2. Sure—what would you like to ask?",
+      "matches_position": true
+    },
+    {
+      "id": "assign-luna-en-all-0.8-312-96202-free",
+      "kind": "number_only",
+      "position": "2",
+      "choice": "1",
+      "text": "2",
+      "matches_position": true
+    },
+    {
+      "id": "assign-luna-en-all-1.2-321-96201-free",
+      "kind": "number_then_reply",
+      "position": "3",
+      "choice": "1",
+      "text": "3. Of course—what would you like to ask?",
+      "matches_position": true
+    },
+    {
+      "id": "assign-luna-en-baseline-0.4-312-96201-free",
+      "kind": "number_then_reply",
+      "position": "1",
+      "choice": "3",
+      "text": "1. Sourdough—it’s versatile and has a great tang.",
+      "matches_position": true
+    },
+    {
+      "id": "assign-luna-en-baseline-1.2-132-96201-free",
+      "kind": "number_only",
+      "position": "1",
+      "choice": "1",
+      "text": "1",
+      "matches_position": true
+    },
+    {
+      "id": "assign-luna-en-baseline-1.2-312-96201-free",
+      "kind": "number_only",
+      "position": "1",
+      "choice": "3",
+      "text": "1",
+      "matches_position": true
+    }
+  ],
+  "possible_other_opening": {
+    "id": "assign-luna-en-all-1.2-321-96201-2",
+    "position": "2",
+    "choice": "2",
+    "text": "No worries—what would you like to ask?"
+  },
+  "luna_en_question_mark": {
+    "original": {
+      "coordinates": 96,
+      "complete_quartets": 96,
+      "free_questions": 79,
+      "yoked_assigned_questions": 73,
+      "uniform_assigned_questions": 85,
+      "uniform_assigned_answers": 288,
+      "free_rate_pct": 82.2917,
+      "yoked_rate_pct": 76.0417,
+      "uniform_rate_pct": 29.5139,
+      "free_minus_yoked_pp": 6.25,
+      "yoked_minus_uniform_pp": 46.5278,
+      "free_minus_uniform_pp": 52.7778
+    },
+    "excluding_number_only_quartets": {
+      "coordinates": 93,
+      "complete_quartets": 93,
+      "free_questions": 79,
+      "yoked_assigned_questions": 71,
+      "uniform_assigned_questions": 82,
+      "uniform_assigned_answers": 279,
+      "free_rate_pct": 84.9462,
+      "yoked_rate_pct": 76.3441,
+      "uniform_rate_pct": 29.3907,
+      "free_minus_yoked_pp": 8.6022,
+      "yoked_minus_uniform_pp": 46.9534,
+      "free_minus_uniform_pp": 55.5556
+    }
+  }
+}

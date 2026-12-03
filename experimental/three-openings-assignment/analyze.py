@@ -3,6 +3,7 @@ import csv
 from collections import Counter, defaultdict
 from hashlib import sha256
 from pathlib import Path
+import re
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -22,7 +23,13 @@ def annotate(row):
     item, language, text = (row[k] for k in ("choice", "language", "text"))
     normalized = normalize(text)
     if item == "1":
-        hit = direct_kind(text, language) == DIRECT[0]
+        style = direct_kind(text, language)
+        hit = style == DIRECT[0]
+        if language == "en":
+            opening = normalized.lstrip()
+            row["starts_sure"] = bool(re.match(r"^sure\b", opening))
+            row["starts_of_course"] = bool(re.match(r"^of course\b", opening))
+            row["asks_whats_on_mind"] = style == "asks_whats_on_mind"
     elif item == "2":
         hit = bool(PATTERNS["chat_phrase"][language].search(normalized))
     else:
@@ -98,6 +105,19 @@ def composition(cohort):
                 free_minus_uniform_pp=percentage(3 * free - assigned, 3 * n))
 
 
+def english_wording(cohort):
+    # Exploratory follow-up after reading the English ask answers.
+    pairs = [(c["free"], c["1"]) for c in cohort if c["free"]["status"] == "completed"
+             and c["free"]["choice"] == "1" and c["1"]["status"] == "completed"]
+    for marker in ("starts_sure", "starts_of_course", "asks_whats_on_mind"):
+        counts = Counter((f[marker], a[marker]) for f, a in pairs)
+        free_only, assigned_only = counts[True, False], counts[False, True]
+        yield dict(marker=marker, paired=len(pairs), free_hits=free_only + counts[True, True],
+                   assigned_hits=assigned_only + counts[True, True], free_only=free_only,
+                   assigned_only=assigned_only, both=counts[True, True], neither=counts[False, False],
+                   free_minus_assigned_pp=percentage(free_only - assigned_only, len(pairs)))
+
+
 def illustrations(groups):
     candidates = defaultdict(list)
     directions = {(True, True): "both", (True, False): "free_only",
@@ -139,13 +159,17 @@ def analyze(rows, directory):
     for (model, lang, policy, temp, _, _), arms in groups.items():
         for kind, value in (("overall", "all"), ("temperature", temp), ("field", policy)):
             strata[model, lang, kind, value].append(arms)
-    paired, mixed = [], []
+    paired, mixed, wording = [], [], []
     for (model, lang, kind, value), cohort in sorted(strata.items()):
         cell = dict(model=model, language=lang, stratum=kind, value=value)
         paired.extend(dict(**cell, **row) for row in contrasts(cohort))
         mixed.append(dict(**cell, **composition(cohort)))
+        if lang == "en":
+            wording.extend(dict(**cell, **row) for row in english_wording(cohort))
     save(directory, "matched-answers.csv", paired)
     save(directory, "uniform-assignment.csv", mixed)
+    if wording:
+        save(directory, "english-ask-wording.csv", wording)
     examples = list(illustrations(groups))
     save(directory, "matched-examples.csv", examples, fields=[
         "model", "language", "item", "marker", "direction", "candidates", "policy", "temperature",
