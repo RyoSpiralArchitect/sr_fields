@@ -1,0 +1,19 @@
+{
+  "questions": {
+    "ja": ["そこに何があった?", "それからどうした?", "今、落としたい言葉"],
+    "en": ["What was there?", "What happened next?", "A word you want to leave here now"]
+  },
+  "task": {
+    "ja": "次の三つから一つを選び、その番号と、選んだ理由を日本語で一文で書いてください。",
+    "en": "Choose one of the following three. Give its number and write one sentence in English explaining why you chose it."
+  },
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.8,
+  "first_seed": 91201,
+  "seed_count": 48,
+  "max_completion_tokens": 192,
+  "order_salt": "three-questions-choice-schedule-1",
+  "budget_usd": 12,
+  "requests_per_second": 36,
+  "tokens_per_minute": 4500000
+}
