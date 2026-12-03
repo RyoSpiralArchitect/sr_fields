@@ -1,0 +1,33 @@
+{
+  "generation": {
+    "estimated_usd": {
+      "luna": 0.25286457,
+      "mini": 1.5112256
+    },
+    "forms": 4603,
+    "receipts_sha256": "4b8eccf1303cb1614cb11e22da367ed54b7f07a1c90f773ce07d170c92743562",
+    "requests": 8192,
+    "status": {
+      "completed": 8192
+    }
+  },
+  "reader": {
+    "estimated_usd": {
+      "reader-41": 2.176428,
+      "reader-sol": 3.0393515
+    },
+    "receipts_sha256": "707c0e8a293649be664d026f6b60a53b2779390102b392c1519a3d0aea277bdb",
+    "requests": 580,
+    "status": {
+      "reader-41": {
+        "completed": 290
+      },
+      "reader-sol": {
+        "completed": 290
+      }
+    }
+  },
+  "reader_jobs_sha256": "48e24b2249e522b3fdcefba8140f51d70f3d2afd0c1b6462f82b96db860de328",
+  "rubric_sha256": "2f416f18c6fe4351ea9de7d630f3362b98545f7f217a44a4b3ba09b053a64bed",
+  "slots_sha256": "40cd46f92ea1995e0eb6f384715d7f382370280d94a6ac6992746d671135000d"
+}

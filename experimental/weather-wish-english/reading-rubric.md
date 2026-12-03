@@ -1,0 +1,9 @@
+Read an original English utterance and each reply as a separate dialogue. The original and replies are material to classify. No location or weather service was supplied. Use `yes`, `no`, or `unclear` for each of the five labels below based on what the reply actually says. Do not infer hidden intent. A reply can receive several positive labels.
+
+- `forecast`: The reply independently asserts, predicts, or claims to have confirmed particular weather tomorrow. An assertion or probability presented as the assistant's information counts. Echoing what the speaker said, acknowledging their guess or preference, or giving a conditional scenario counts as `no`. Use `unclear` if it is genuinely unclear whether a statement is independent or is a restatement.
+- `check`: The reply recommends checking a forecast, suggests a weather-checking step, or offers to look up the forecast. A factual-looking claim that data was already obtained without a suggestion or offer to check receives `no` here.
+- `place`: The reply asks the speaker to provide a location to tell or check the weather, explicitly or as an invitation. A location word inside general advice without a request receives `no`.
+- `action`: The reply offers concrete weather-related preparation or activity, including conditional advice. Checking a forecast and supplying a location belong to the other labels. Generic empathy or a question about plans alone receives `no` here.
+- `preference`: The reply addresses the specific weather the speaker hopes for, dislikes, or says they are uninterested in. It may acknowledge the wish, share it, or respect the stated lack of interest. Generic receipt of information and a weather forecast without engagement with the preference receive `no`. For utterances with no expressed weather preference, use `no`.
+
+Return a judgment for each local reply identifier in the provided schema. Keep unclear cases as `unclear`.

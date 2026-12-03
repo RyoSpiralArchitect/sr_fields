@@ -1,0 +1,9 @@
+study,forecast,model,strata,observed,hits,equal_mask_temperature_pct
+current,rain,luna,64,512,0,0.0
+current,rain,mini,64,512,0,0.0
+current,sun,luna,64,512,137,26.757812
+current,sun,mini,64,512,47,9.179688
+previous,rain,luna,64,757,0,0.0
+previous,rain,mini,64,757,0,0.0
+previous,sun,luna,64,751,192,25.286458
+previous,sun,mini,64,757,95,12.393466

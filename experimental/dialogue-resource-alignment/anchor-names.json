@@ -1,0 +1,42 @@
+{
+  "audio-intro": {
+    "en": {"names": ["rehearsal timing sheet", "rehearsal timing record"], "prep": "Read the {resource} and note how much time each opening leaves for the main story."},
+    "ja": {"names": ["リハーサルの時間表", "リハーサルの計時記録"], "prep": "{resource}を読み、どちらの導入なら本題に何秒残るか、それぞれ控える。"}
+  },
+  "calendar": {
+    "en": {"names": ["past attendance sheet", "earlier attendance record"], "prep": "Use the {resource} to note typical attendance on each evening."},
+    "ja": {"names": ["過去の出席表", "以前の出席記録"], "prep": "{resource}を見て、火曜と木曜の夜の参加人数をそれぞれ控える。"}
+  },
+  "gift-wrap": {
+    "en": {"names": ["measuring tape", "tape measure"], "prep": "Use the {resource} to measure the gift and write down its dimensions."},
+    "ja": {"names": ["巻き尺", "メジャー"], "prep": "{resource}で贈り物を測り、寸法を控える。"}
+  },
+  "museum-route": {
+    "en": {"names": ["museum floor plan", "museum map"], "prep": "Use the {resource} to note the location of each exhibit entrance."},
+    "ja": {"names": ["美術館の館内図", "美術館のフロアマップ"], "prep": "{resource}で両方の展示の入口を確認し、それぞれの場所を控える。"}
+  },
+  "newsletter": {
+    "en": {"names": ["editor's correction sheet", "editor's list of corrections"], "prep": "Use the {resource} to note the spelling corrections for the newsletter."},
+    "ja": {"names": ["編集担当の訂正票", "編集担当の修正リスト"], "prep": "{resource}を見て、お知らせの誤字を直す箇所を控える。"}
+  },
+  "photo-display": {
+    "en": {"names": ["photographer credits envelope", "envelope of photographers' names"], "prep": "Open the {resource} and write down the credit names for both sets."},
+    "ja": {"names": ["撮影者名の封筒", "撮影者の名前が入った封筒"], "prep": "{resource}を開けて、両方の写真セットの撮影者名を控える。"}
+  },
+  "poster": {
+    "en": {"names": ["venue sizing card", "poster size card"], "prep": "Read the {resource} and note the maximum width and height for the poster."},
+    "ja": {"names": ["掲示サイズのカード", "ポスター寸法のカード"], "prep": "{resource}を読み、ポスターの横幅と高さの上限を控える。"}
+  },
+  "seedlings": {
+    "en": {"names": ["labeled seed packet", "seed envelope with instructions"], "prep": "Read the {resource} and note the recommended distance between seedlings."},
+    "ja": {"names": ["品種の表示がある種の袋", "種の説明が載った袋"], "prep": "{resource}を読み、苗と苗の間に必要な間隔を控える。"}
+  },
+  "shared-folder": {
+    "en": {"names": ["missing draft inventory", "missing draft checklist"], "prep": "Read the {resource} and note which drafts still need a follow-up."},
+    "ja": {"names": ["不足原稿の照合表", "足りない原稿のチェックリスト"], "prep": "{resource}を読み、あとで確認する必要のある原稿を控える。"}
+  },
+  "soup": {
+    "en": {"names": ["recipe portion card", "serving size card"], "prep": "Read the {resource} and note the portion size for each serving."},
+    "ja": {"names": ["取り分けのレシピカード", "一人分の量を書いたカード"], "prep": "{resource}を読み、スープを一人分ずつ取り分ける量を控える。"}
+  }
+}

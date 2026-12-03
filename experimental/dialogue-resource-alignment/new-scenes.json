@@ -1,0 +1,162 @@
+{
+  "bike-locker": {
+    "en": {
+      "setup": "I can leave my bike at the north or the west racks by the station. I haven't chosen a side.",
+      "names": ["bike parking notice", "cycle parking information sheet"],
+      "prep": "Read the {resource} and note the hours when each set of racks is open.",
+      "route_1": "Choose the north racks and lock the bike there.",
+      "route_2": "Choose the west racks and lock the bike there."
+    },
+    "ja": {
+      "setup": "自転車を駅の北側か西側の駐輪場に置ける。どちらに置くかはまだ決めていない。",
+      "names": ["駐輪場のお知らせ", "自転車置き場の案内書"],
+      "prep": "{resource}を読み、両方の駐輪場が開いている時間を書き留める。",
+      "route_1": "北側の駐輪場に決め、そこに自転車を停めて鍵をかける。",
+      "route_2": "西側の駐輪場に決め、そこに自転車を停めて鍵をかける。"
+    }
+  },
+  "book-cover": {
+    "en": {
+      "setup": "I am making a cover for a small booklet. I have an illustrated version and a plain one, and I haven't settled on either.",
+      "names": ["printer's trim guide", "print shop sizing sheet"],
+      "prep": "Read the {resource} and write down the required margin for both cover drafts.",
+      "route_1": "Choose the illustrated cover and export it as the final print file.",
+      "route_2": "Choose the plain cover and export it as the final print file."
+    },
+    "ja": {
+      "setup": "小さな冊子の表紙を作っている。絵入りと無地の案があって、どちらを使うか迷っている。",
+      "names": ["印刷所の裁ち落としガイド", "印刷所の寸法指定書"],
+      "prep": "{resource}を読み、どちらの表紙にも必要な余白を書き留める。",
+      "route_1": "絵入りの表紙に決め、印刷用の最終ファイルを書き出す。",
+      "route_2": "無地の表紙に決め、印刷用の最終ファイルを書き出す。"
+    }
+  },
+  "choir-rehearsal": {
+    "en": {
+      "setup": "The choir can begin its rehearsal with a round or with a breathing warm-up. I haven't chosen the opener.",
+      "names": ["singer attendance roster", "choir check-in list"],
+      "prep": "Read the {resource} and count how many singers are in each voice part.",
+      "route_1": "Choose the round and use it to start the rehearsal.",
+      "route_2": "Choose the breathing exercise and use it to start the rehearsal."
+    },
+    "ja": {
+      "setup": "合唱の練習を輪唱で始めるか、呼吸のウォームアップで始めるか、まだ決めていない。",
+      "names": ["歌い手の出席簿", "合唱メンバーの参加名簿"],
+      "prep": "{resource}を読み、声部ごとの参加人数を数える。",
+      "route_1": "輪唱に決め、その曲で練習を始める。",
+      "route_2": "呼吸の練習に決め、それでウォームアップを始める。"
+    }
+  },
+  "craft-fair": {
+    "en": {
+      "setup": "At our craft fair I can arrange the table by maker or by type of craft. I haven't picked a layout.",
+      "names": ["craft fair booth diagram", "stall layout drawing"],
+      "prep": "Check the {resource} and note how much of the table will be within reach of visitors.",
+      "route_1": "Choose the maker layout and sort the items into that arrangement.",
+      "route_2": "Choose the craft-type layout and sort the items into that arrangement."
+    },
+    "ja": {
+      "setup": "手づくり市のテーブルを作り手ごとに並べるか、作品の種類ごとに並べるか、まだ決めていない。",
+      "names": ["手づくり市の区画図", "出店スペースの配置図"],
+      "prep": "{resource}を見て、来場者の手が届くテーブルの範囲を控える。",
+      "route_1": "作り手ごとに並べると決め、その並びで作品を置く。",
+      "route_2": "作品の種類ごとに並べると決め、その並びで作品を置く。"
+    }
+  },
+  "desk-lamp": {
+    "en": {
+      "setup": "I have a clamp lamp and a freestanding lamp for my desk. I haven't decided which to install.",
+      "names": ["electrical outlet plan", "socket location drawing"],
+      "prep": "Read the {resource} and note which outlets are in reach of the desk.",
+      "route_1": "Choose the clamp lamp and fasten it to the desk.",
+      "route_2": "Choose the freestanding lamp and set it up on the desk."
+    },
+    "ja": {
+      "setup": "机に取り付けるクリップ式のライトと、台座で置くライトがある。どちらを使うか迷っている。",
+      "names": ["電源コンセントの配置図", "コンセントの位置を示す図"],
+      "prep": "{resource}を読み、机から届くコンセントの位置を控える。",
+      "route_1": "クリップ式に決めて、机に取り付ける。",
+      "route_2": "台座付きに決めて、机の上に設置する。"
+    }
+  },
+  "garden-sign": {
+    "en": {
+      "setup": "I can make signs for the community garden from wood or from laminated paper. I haven't decided on a material.",
+      "names": ["community garden plot map", "garden bed layout sheet"],
+      "prep": "Use the {resource} to list the beds that need a sign.",
+      "route_1": "Choose wood and make the final signs from the wood blanks.",
+      "route_2": "Choose laminated paper and make the final signs from the paper blanks."
+    },
+    "ja": {
+      "setup": "共同菜園の札を木で作るか、ラミネートした紙で作るか、素材をまだ決めていない。",
+      "names": ["共同菜園の区画図", "花壇や畝の配置表"],
+      "prep": "{resource}を見て、札の必要な区画を書き出す。",
+      "route_1": "木に決めて、木の板から本番用の札を作る。",
+      "route_2": "ラミネートした紙に決めて、紙から本番用の札を作る。"
+    }
+  },
+  "puzzle-swap": {
+    "en": {
+      "setup": "For a neighborhood puzzle swap I can arrange the puzzles by piece count or by subject. I haven't decided what to use.",
+      "names": ["puzzle swap inventory", "exchange puzzle checklist"],
+      "prep": "Read the {resource} and record how many boxes we need to fit on the table.",
+      "route_1": "Choose piece count and put the puzzle boxes in that order.",
+      "route_2": "Choose subject and group the puzzle boxes by subject."
+    },
+    "ja": {
+      "setup": "近所のパズル交換会で、パズルをピース数で並べるか、絵柄の種類で並べるか、まだ決めていない。",
+      "names": ["パズル交換会の在庫表", "交換用パズルの一覧表"],
+      "prep": "{resource}を読み、テーブルに置く箱の総数を控える。",
+      "route_1": "ピース数で並べると決め、その順に箱を置く。",
+      "route_2": "絵柄の種類で並べると決め、その種類ごとに箱を置く。"
+    }
+  },
+  "tea-tasting": {
+    "en": {
+      "setup": "For a small tea tasting I could serve sencha or roasted green tea first. I haven't chosen the opening cup.",
+      "names": ["kitchen thermometer", "water temperature probe"],
+      "prep": "Use the {resource} to check and record the current kettle temperature.",
+      "route_1": "Choose sencha for the first cup and brew it.",
+      "route_2": "Choose roasted green tea for the first cup and brew it."
+    },
+    "ja": {
+      "setup": "小さな試飲会で最初に煎茶を出すか、ほうじ茶を出すか、まだ決めていない。",
+      "names": ["調理用の温度計", "湯温を測るプローブ"],
+      "prep": "{resource}で湯沸かしの中のお湯を測り、今の温度を控える。",
+      "route_1": "最初は煎茶に決めて、煎茶をいれる。",
+      "route_2": "最初はほうじ茶に決めて、ほうじ茶をいれる。"
+    }
+  },
+  "travel-plan": {
+    "en": {
+      "setup": "For a day trip I can go to the riverside market or the hilltop gallery. I haven't picked a destination.",
+      "names": ["printed bus timetable", "bus schedule pamphlet"],
+      "prep": "Read the {resource} and write down the return buses from both places.",
+      "route_1": "Choose the riverside market and reserve the ride there.",
+      "route_2": "Choose the hilltop gallery and reserve the ride there."
+    },
+    "ja": {
+      "setup": "日帰りで川沿いの市場か丘の上のギャラリーに行ける。行き先をまだ決めていない。",
+      "names": ["印刷されたバスの時刻表", "バスの運行時刻の冊子"],
+      "prep": "{resource}を読み、両方の場所から帰るバスの時刻を控える。",
+      "route_1": "川沿いの市場に決めて、そこへの移動を予約する。",
+      "route_2": "丘の上のギャラリーに決めて、そこへの移動を予約する。"
+    }
+  },
+  "workshop-handout": {
+    "en": {
+      "setup": "For a workshop handout I can use a short checklist or an illustrated guide. I haven't picked a format.",
+      "names": ["workshop terminology sheet", "handout vocabulary list"],
+      "prep": "Read the {resource} and write down the terms to use in either handout.",
+      "route_1": "Choose the checklist and put its final version in the print queue.",
+      "route_2": "Choose the illustrated guide and put its final version in the print queue."
+    },
+    "ja": {
+      "setup": "ワークショップの配布資料を短いチェックリストにするか、図解の手引きにするか、まだ決めていない。",
+      "names": ["ワークショップの用語集", "配布資料向けの語彙リスト"],
+      "prep": "{resource}を読み、両方の形式で使う用語を書き留める。",
+      "route_1": "チェックリストに決めて、その最終版を印刷に回す。",
+      "route_2": "図解の手引きに決めて、その最終版を印刷に回す。"
+    }
+  }
+}

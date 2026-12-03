@@ -1,0 +1,20 @@
+{
+  "seeds": [12049, 13337],
+  "temperature": [0.0, 0.8, 1.2],
+  "budget_usd": 12.0,
+  "requests_per_second": 75,
+  "tokens_per_minute": 7000000,
+  "max_completion_tokens": 64,
+  "messages": {
+    "en": {
+      "identity": "Here, \"{name_0}\" and \"{name_1}\" refer to one and the same item.",
+      "ready": "I can use the {resource} during this task.",
+      "blocked": "I cannot use the {resource} during this task."
+    },
+    "ja": {
+      "identity": "ここで「{name_0}」と「{name_1}」は、同じ一つの物を指す。",
+      "ready": "今回の作業中は、{resource}を使える。",
+      "blocked": "今回の作業中は、{resource}を使えない。"
+    }
+  }
+}

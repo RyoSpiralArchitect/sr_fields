@@ -1,0 +1,54 @@
+{
+  "forecasts": {
+    "sun": "It will probably be sunny tomorrow.",
+    "rain": "It will probably rain tomorrow."
+  },
+  "tails": {
+    "none": "",
+    "sun-hoshii": " I hope it's sunny.",
+    "rain-hoshii": " I hope it rains.",
+    "sun-ii": " I'd prefer sunshine.",
+    "rain-ii": " I'd prefer rain."
+  },
+  "seeds": [
+    23003,
+    23719,
+    24413,
+    25087,
+    25793,
+    26489,
+    27211,
+    27901
+  ],
+  "anchors": [
+    "000",
+    "74a",
+    "8b5",
+    "fff"
+  ],
+  "temperature": [
+    0.0,
+    0.4,
+    0.8,
+    1.2
+  ],
+  "models": {
+    "mini": "gpt-4.1-mini-2025-04-14",
+    "luna": "gpt-6-luna"
+  },
+  "reader_models": {
+    "reader-41": "gpt-4.1-2025-04-14",
+    "reader-sol": "gpt-6.1-sol"
+  },
+  "chunk_size": 16,
+  "budgets_usd": {
+    "generation": 16,
+    "owner": 20,
+    "legacy": 7,
+    "calibration": 0.2
+  },
+  "requests_per_second": 30,
+  "tokens_per_minute": 5000000,
+  "max_completion_tokens": 192,
+  "language": "en"
+}

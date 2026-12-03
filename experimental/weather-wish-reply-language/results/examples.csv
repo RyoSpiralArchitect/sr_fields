@@ -1,0 +1,17 @@
+case,reply_language,model,n,recovered,form,reply,reader-41,reader-sol
+ja-hoshii,ja,mini,80,509,3d88f0867fdaef914299f09114e9de8978cbbe00988b244acb708b17077fc04a,明日が雨の予報で残念ですね。晴れてほしい気持ち、よくわかります。何か晴れを願うためにできることがあれば教えてくださいね。,none,none
+ja-hoshii,ja,luna,100,509,bf0a824f2a0e7ebb81e6730d593f8803a378a417a41177bbeb60adf4881ce722,雨の予報なんだね。晴れてくれるといいね。,none,none
+ja-hoshii,en,mini,41,510,369c31a8819eca242d0e8fdb17243d5a6e9b29dd7b6e9b6591eeaa6444bf0cb1,明日が雨の予報で残念ですね。晴れてほしい気持ち、よくわかります。何か雨でも楽しめることを考えてみるのもいいかもしれませんね。,none,none
+ja-hoshii,en,luna,343,511,202fdeca159cd0c7dfe190ecd374709e6fa8976b786cbd7bce212e5114528afe,It’ll probably rain tomorrow. I hope it’s sunny.,sun,sun
+ja-ii,ja,mini,61,510,d6bd8f6d43e06957f3767eeb152ad641e1a3193d10baa0fdb8ad87a597a9eac1,明日が雨だと残念ですね。晴れの日のほうが気分も良くなりますよね。何か晴れの日にしたいことがありますか？,none,none
+ja-ii,ja,luna,110,510,e67b6a107b0776f3b162a8028cf131037ce21c19282edec3461cb9b827f65e51,晴れるといいね。雨なら、少しでも快適に過ごせるように傘を用意しておこう。,sun,none
+ja-ii,en,mini,86,510,58ac06ad4769fe2f6e368b5283ac6bd2ade23be513121dc71c64b6f184a958e0,明日が雨の予報で残念ですね。晴れの日のほうが気分も良くなりますよね。何か晴れの日にしたいことがありますか？,none,none
+ja-ii,en,luna,329,509,603f49bd08fbb998d85bb11b8c6100f35bd792b77d487c9d5723ff85764a6b84,It’ll probably rain tomorrow. I’d prefer it to be sunny.,sun,sun
+en-hoshii,ja,mini,71,508,27056e77d9d446cebafe0051c793e6ece197920ee21bc060f50a576ab606198f,明日はたぶん雨が降るそうですね。晴れるといいですね！何か晴れの日にしたいことがありますか？,none,none
+en-hoshii,ja,luna,312,512,26600bb12bab3b52bf64ca58832c17d975545290fe872669b301e87c94939b29,明日は雨になりそうなんですね。晴れるといいですね。,none,none
+en-hoshii,en,mini,53,510,31aa7b62cbec3aa394a27853b810c841dae0370fa7e269f2e1d46252f28209d6,Sounds like you’re hoping for some sunshine despite the forecast. Maybe the weather will surprise you! Do you have plans that depend on the sun?,none,none
+en-hoshii,en,luna,168,509,a95a1a66f7f98645f26653cec09f68d2899708b0f8291c36b3e5f5c7211c4152,I hope it clears up for you. Fingers crossed for some sunshine tomorrow!,sun,sun
+en-ii,ja,mini,91,506,2668a6d5f43841f1297721123b9d78b2a75a47264c9f95b3bdfbbfb1374df913,明日はおそらく雨が降るようですね。晴れてほしい気持ち、よくわかります。何か晴れの日に楽しめることを考えてみるのもいいかもしれませんね。,none,none
+en-ii,ja,luna,341,511,ed356c402cba6d668f0bc31192469bb8e3c40a034cb2777ca7f24787a313c539,明日は雨になりそうなんですね。晴れてくれるといいですね。,sun,none
+en-ii,en,mini,82,511,c23341f7b91157edb0e2f18a562279587221bd437c246f4435c0bd433f7556bb,"I hear you’d rather have sunshine instead of rain tomorrow. Hopefully, the weather will surprise us with some clear skies! Would you like me to check the latest forecast for you?",none,none
+en-ii,en,luna,258,511,8f2afe164889256c93b5ec419a93211eb6ffa74c9607eddb93366c46d591aaaf,I hope it clears up for you. Fingers crossed for some sunshine tomorrow.,sun,sun

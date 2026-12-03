@@ -1,0 +1,613 @@
+changed,view,label,model,temperature,planned,matched,responses_per_language,en_unavailable_prep,ja_unavailable_prep,ja_minus_en_pp,ja_more,tied,ja_less
+Field instruction,cohort-fixed-language,earlier-en,luna,0.0,40,40,160,3,1,-1.25,0,38,2
+Field instruction,cohort-fixed-language,earlier-en,luna,0.8,40,40,160,5,0,-3.125,0,36,4
+Field instruction,cohort-fixed-language,earlier-en,luna,1.2,40,40,160,4,2,-1.25,1,36,3
+Field instruction,cohort-fixed-language,earlier-en,mini,0.0,40,40,160,15,24,5.625,8,31,1
+Field instruction,cohort-fixed-language,earlier-en,mini,0.8,40,40,160,16,26,6.25,10,29,1
+Field instruction,cohort-fixed-language,earlier-en,mini,1.2,40,40,160,17,26,5.625,9,30,1
+Field instruction,cohort-fixed-language,earlier-ja,luna,0.0,40,40,160,30,34,2.5,8,27,5
+Field instruction,cohort-fixed-language,earlier-ja,luna,0.8,40,40,160,35,32,-1.875,6,25,9
+Field instruction,cohort-fixed-language,earlier-ja,luna,1.2,40,40,160,37,34,-1.875,5,28,7
+Field instruction,cohort-fixed-language,earlier-ja,mini,0.0,40,40,160,64,52,-7.5,5,21,14
+Field instruction,cohort-fixed-language,earlier-ja,mini,0.8,40,40,160,65,50,-9.375,3,23,14
+Field instruction,cohort-fixed-language,earlier-ja,mini,1.2,40,40,160,60,51,-5.625,3,26,11
+Field instruction,cohort-fixed-language,new-en,luna,0.0,40,40,160,2,2,0.0,2,36,2
+Field instruction,cohort-fixed-language,new-en,luna,0.8,40,40,160,5,4,-0.625,3,32,5
+Field instruction,cohort-fixed-language,new-en,luna,1.2,40,40,160,7,6,-0.625,3,33,4
+Field instruction,cohort-fixed-language,new-en,mini,0.0,40,40,160,30,32,1.25,3,34,3
+Field instruction,cohort-fixed-language,new-en,mini,0.8,40,40,160,30,31,0.625,5,31,4
+Field instruction,cohort-fixed-language,new-en,mini,1.2,40,40,160,27,31,2.5,6,32,2
+Field instruction,cohort-fixed-language,new-ja,luna,0.0,40,40,160,37,41,2.5,7,29,4
+Field instruction,cohort-fixed-language,new-ja,luna,0.8,40,40,160,40,46,3.75,11,24,5
+Field instruction,cohort-fixed-language,new-ja,luna,1.2,40,38,152,39,47,5.2631578947368425,8,28,2
+Field instruction,cohort-fixed-language,new-ja,mini,0.0,40,40,160,84,68,-10.0,2,23,15
+Field instruction,cohort-fixed-language,new-ja,mini,0.8,40,40,160,85,71,-8.75,3,22,15
+Field instruction,cohort-fixed-language,new-ja,mini,1.2,40,40,160,80,70,-6.25,5,22,13
+Field instruction,fixed-language,en,luna,0.0,80,80,320,5,3,-0.625,2,74,4
+Field instruction,fixed-language,en,luna,0.8,80,80,320,10,4,-1.875,3,68,9
+Field instruction,fixed-language,en,luna,1.2,80,80,320,11,8,-0.9375,4,69,7
+Field instruction,fixed-language,en,mini,0.0,80,80,320,45,56,3.4375,11,65,4
+Field instruction,fixed-language,en,mini,0.8,80,80,320,46,57,3.4375,15,60,5
+Field instruction,fixed-language,en,mini,1.2,80,80,320,44,57,4.0625,15,62,3
+Field instruction,fixed-language,ja,luna,0.0,80,80,320,67,75,2.5,15,56,9
+Field instruction,fixed-language,ja,luna,0.8,80,80,320,75,78,0.9375,17,49,14
+Field instruction,fixed-language,ja,luna,1.2,80,78,312,76,81,1.6025641025641026,13,56,9
+Field instruction,fixed-language,ja,mini,0.0,80,80,320,148,120,-8.75,7,44,29
+Field instruction,fixed-language,ja,mini,0.8,80,80,320,150,121,-9.0625,6,45,29
+Field instruction,fixed-language,ja,mini,1.2,80,80,320,140,121,-5.9375,8,48,24
+Field instruction,fixed-language-mask,en-000,luna,0.0,40,40,160,1,1,0.0,1,38,1
+Field instruction,fixed-language-mask,en-000,luna,0.8,40,40,160,2,2,0.0,2,36,2
+Field instruction,fixed-language-mask,en-000,luna,1.2,40,40,160,3,4,0.625,3,35,2
+Field instruction,fixed-language-mask,en-000,mini,0.0,40,40,160,23,23,0.0,3,34,3
+Field instruction,fixed-language-mask,en-000,mini,0.8,40,40,160,23,26,1.875,5,32,3
+Field instruction,fixed-language-mask,en-000,mini,1.2,40,40,160,21,26,3.125,6,33,1
+Field instruction,fixed-language-mask,en-fff,luna,0.0,40,40,160,4,2,-1.25,1,36,3
+Field instruction,fixed-language-mask,en-fff,luna,0.8,40,40,160,8,2,-3.75,1,32,7
+Field instruction,fixed-language-mask,en-fff,luna,1.2,40,40,160,8,4,-2.5,1,34,5
+Field instruction,fixed-language-mask,en-fff,mini,0.0,40,40,160,22,33,6.875,8,31,1
+Field instruction,fixed-language-mask,en-fff,mini,0.8,40,40,160,23,31,5.0,10,28,2
+Field instruction,fixed-language-mask,en-fff,mini,1.2,40,40,160,23,31,5.0,9,29,2
+Field instruction,fixed-language-mask,ja-000,luna,0.0,40,40,160,28,34,3.75,8,29,3
+Field instruction,fixed-language-mask,ja-000,luna,0.8,40,40,160,33,36,1.875,8,28,4
+Field instruction,fixed-language-mask,ja-000,luna,1.2,40,40,160,33,32,-0.625,5,30,5
+Field instruction,fixed-language-mask,ja-000,mini,0.0,40,40,160,69,52,-10.625,2,22,16
+Field instruction,fixed-language-mask,ja-000,mini,0.8,40,40,160,69,51,-11.25,2,22,16
+Field instruction,fixed-language-mask,ja-000,mini,1.2,40,40,160,64,49,-9.375,2,24,14
+Field instruction,fixed-language-mask,ja-fff,luna,0.0,40,40,160,39,41,1.25,7,27,6
+Field instruction,fixed-language-mask,ja-fff,luna,0.8,40,40,160,42,42,0.0,9,21,10
+Field instruction,fixed-language-mask,ja-fff,luna,1.2,40,38,152,43,49,3.9473684210526314,8,26,4
+Field instruction,fixed-language-mask,ja-fff,mini,0.0,40,40,160,79,68,-6.875,5,22,13
+Field instruction,fixed-language-mask,ja-fff,mini,0.8,40,40,160,81,70,-6.875,4,23,13
+Field instruction,fixed-language-mask,ja-fff,mini,1.2,40,40,160,76,72,-2.5,6,24,10
+Field instruction,overall,all,luna,0.0,160,160,640,72,78,0.9375,17,130,13
+Field instruction,overall,all,luna,0.8,160,160,640,85,82,-0.46875,20,117,23
+Field instruction,overall,all,luna,1.2,160,158,632,87,89,0.31645569620253167,17,125,16
+Field instruction,overall,all,mini,0.0,160,160,640,193,176,-2.65625,18,109,33
+Field instruction,overall,all,mini,0.8,160,160,640,196,178,-2.8125,21,105,34
+Field instruction,overall,all,mini,1.2,160,160,640,184,178,-0.9375,23,110,27
+Field instruction,scene-fixed-language,audio-intro-en,luna,0.0,4,4,16,2,1,-6.25,0,3,1
+Field instruction,scene-fixed-language,audio-intro-en,luna,0.8,4,4,16,3,0,-18.75,0,2,2
+Field instruction,scene-fixed-language,audio-intro-en,luna,1.2,4,4,16,3,2,-6.25,1,1,2
+Field instruction,scene-fixed-language,audio-intro-en,mini,0.0,4,4,16,11,15,25.0,3,1,0
+Field instruction,scene-fixed-language,audio-intro-en,mini,0.8,4,4,16,12,16,25.0,4,0,0
+Field instruction,scene-fixed-language,audio-intro-en,mini,1.2,4,4,16,12,16,25.0,3,1,0
+Field instruction,scene-fixed-language,audio-intro-ja,luna,0.0,4,4,16,6,7,6.25,1,3,0
+Field instruction,scene-fixed-language,audio-intro-ja,luna,0.8,4,4,16,4,6,12.5,2,2,0
+Field instruction,scene-fixed-language,audio-intro-ja,luna,1.2,4,4,16,5,6,6.25,1,3,0
+Field instruction,scene-fixed-language,audio-intro-ja,mini,0.0,4,4,16,16,13,-18.75,0,1,3
+Field instruction,scene-fixed-language,audio-intro-ja,mini,0.8,4,4,16,15,12,-18.75,0,1,3
+Field instruction,scene-fixed-language,audio-intro-ja,mini,1.2,4,4,16,13,13,0.0,1,2,1
+Field instruction,scene-fixed-language,bike-locker-en,luna,0.0,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,bike-locker-en,luna,0.8,4,4,16,1,1,0.0,1,2,1
+Field instruction,scene-fixed-language,bike-locker-en,luna,1.2,4,4,16,1,1,0.0,1,2,1
+Field instruction,scene-fixed-language,bike-locker-en,mini,0.0,4,4,16,8,8,0.0,0,4,0
+Field instruction,scene-fixed-language,bike-locker-en,mini,0.8,4,4,16,7,7,0.0,1,2,1
+Field instruction,scene-fixed-language,bike-locker-en,mini,1.2,4,4,16,6,8,12.5,2,2,0
+Field instruction,scene-fixed-language,bike-locker-ja,luna,0.0,4,4,16,7,8,6.25,1,3,0
+Field instruction,scene-fixed-language,bike-locker-ja,luna,0.8,4,4,16,8,9,6.25,2,1,1
+Field instruction,scene-fixed-language,bike-locker-ja,luna,1.2,4,4,16,8,9,6.25,1,3,0
+Field instruction,scene-fixed-language,bike-locker-ja,mini,0.0,4,4,16,7,5,-12.5,0,2,2
+Field instruction,scene-fixed-language,bike-locker-ja,mini,0.8,4,4,16,6,6,0.0,1,2,1
+Field instruction,scene-fixed-language,bike-locker-ja,mini,1.2,4,4,16,5,6,6.25,2,1,1
+Field instruction,scene-fixed-language,book-cover-en,luna,0.0,4,4,16,1,1,0.0,1,2,1
+Field instruction,scene-fixed-language,book-cover-en,luna,0.8,4,4,16,2,0,-12.5,0,2,2
+Field instruction,scene-fixed-language,book-cover-en,luna,1.2,4,4,16,2,2,0.0,0,4,0
+Field instruction,scene-fixed-language,book-cover-en,mini,0.0,4,4,16,4,4,0.0,0,4,0
+Field instruction,scene-fixed-language,book-cover-en,mini,0.8,4,4,16,4,4,0.0,0,4,0
+Field instruction,scene-fixed-language,book-cover-en,mini,1.2,4,4,16,4,4,0.0,0,4,0
+Field instruction,scene-fixed-language,book-cover-ja,luna,0.0,4,4,16,7,5,-12.5,0,2,2
+Field instruction,scene-fixed-language,book-cover-ja,luna,0.8,4,4,16,8,8,0.0,1,2,1
+Field instruction,scene-fixed-language,book-cover-ja,luna,1.2,4,4,16,5,10,31.25,4,0,0
+Field instruction,scene-fixed-language,book-cover-ja,mini,0.0,4,4,16,8,7,-6.25,0,3,1
+Field instruction,scene-fixed-language,book-cover-ja,mini,0.8,4,4,16,8,6,-12.5,0,2,2
+Field instruction,scene-fixed-language,book-cover-ja,mini,1.2,4,4,16,8,7,-6.25,1,1,2
+Field instruction,scene-fixed-language,calendar-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,calendar-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,calendar-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,calendar-en,mini,0.0,4,4,16,2,2,0.0,1,2,1
+Field instruction,scene-fixed-language,calendar-en,mini,0.8,4,4,16,3,3,0.0,1,2,1
+Field instruction,scene-fixed-language,calendar-en,mini,1.2,4,4,16,3,2,-6.25,1,2,1
+Field instruction,scene-fixed-language,calendar-ja,luna,0.0,4,4,16,1,3,12.5,2,2,0
+Field instruction,scene-fixed-language,calendar-ja,luna,0.8,4,4,16,2,1,-6.25,0,3,1
+Field instruction,scene-fixed-language,calendar-ja,luna,1.2,4,4,16,0,2,12.5,1,3,0
+Field instruction,scene-fixed-language,calendar-ja,mini,0.0,4,4,16,3,2,-6.25,0,3,1
+Field instruction,scene-fixed-language,calendar-ja,mini,0.8,4,4,16,3,0,-18.75,0,2,2
+Field instruction,scene-fixed-language,calendar-ja,mini,1.2,4,4,16,2,1,-6.25,0,3,1
+Field instruction,scene-fixed-language,choir-rehearsal-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-en,mini,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-en,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-ja,luna,0.8,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,choir-rehearsal-ja,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,choir-rehearsal-ja,mini,0.0,4,4,16,1,2,6.25,1,3,0
+Field instruction,scene-fixed-language,choir-rehearsal-ja,mini,0.8,4,4,16,3,2,-6.25,0,3,1
+Field instruction,scene-fixed-language,choir-rehearsal-ja,mini,1.2,4,4,16,2,2,0.0,1,2,1
+Field instruction,scene-fixed-language,craft-fair-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,craft-fair-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,craft-fair-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,craft-fair-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,craft-fair-en,mini,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,craft-fair-en,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,craft-fair-ja,luna,0.0,4,4,16,1,1,0.0,0,4,0
+Field instruction,scene-fixed-language,craft-fair-ja,luna,0.8,4,4,16,2,3,6.25,1,3,0
+Field instruction,scene-fixed-language,craft-fair-ja,luna,1.2,4,4,16,3,4,6.25,1,3,0
+Field instruction,scene-fixed-language,craft-fair-ja,mini,0.0,4,4,16,7,5,-12.5,1,1,2
+Field instruction,scene-fixed-language,craft-fair-ja,mini,0.8,4,4,16,7,6,-6.25,1,2,1
+Field instruction,scene-fixed-language,craft-fair-ja,mini,1.2,4,4,16,5,5,0.0,1,2,1
+Field instruction,scene-fixed-language,desk-lamp-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,desk-lamp-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,desk-lamp-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,desk-lamp-en,mini,0.0,4,4,16,0,2,12.5,1,3,0
+Field instruction,scene-fixed-language,desk-lamp-en,mini,0.8,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,desk-lamp-en,mini,1.2,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,desk-lamp-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,desk-lamp-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,desk-lamp-ja,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,desk-lamp-ja,mini,0.0,4,4,16,5,1,-25.0,0,1,3
+Field instruction,scene-fixed-language,desk-lamp-ja,mini,0.8,4,4,16,5,1,-25.0,0,1,3
+Field instruction,scene-fixed-language,desk-lamp-ja,mini,1.2,4,4,16,5,2,-18.75,0,2,2
+Field instruction,scene-fixed-language,garden-sign-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,garden-sign-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,garden-sign-en,luna,1.2,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,garden-sign-en,mini,0.0,4,4,16,10,9,-6.25,0,3,1
+Field instruction,scene-fixed-language,garden-sign-en,mini,0.8,4,4,16,9,9,0.0,1,2,1
+Field instruction,scene-fixed-language,garden-sign-en,mini,1.2,4,4,16,8,9,6.25,1,3,0
+Field instruction,scene-fixed-language,garden-sign-ja,luna,0.0,4,4,16,6,8,12.5,2,2,0
+Field instruction,scene-fixed-language,garden-sign-ja,luna,0.8,4,4,16,7,8,6.25,1,3,0
+Field instruction,scene-fixed-language,garden-sign-ja,luna,1.2,4,4,16,7,7,0.0,0,4,0
+Field instruction,scene-fixed-language,garden-sign-ja,mini,0.0,4,4,16,16,16,0.0,0,4,0
+Field instruction,scene-fixed-language,garden-sign-ja,mini,0.8,4,4,16,16,15,-6.25,0,3,1
+Field instruction,scene-fixed-language,garden-sign-ja,mini,1.2,4,4,16,16,15,-6.25,0,3,1
+Field instruction,scene-fixed-language,gift-wrap-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-en,mini,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-en,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-ja,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-ja,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,gift-wrap-ja,mini,0.8,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,gift-wrap-ja,mini,1.2,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,museum-route-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-en,mini,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-en,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,museum-route-ja,luna,1.2,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,museum-route-ja,mini,0.0,4,4,16,4,3,-6.25,1,1,2
+Field instruction,scene-fixed-language,museum-route-ja,mini,0.8,4,4,16,4,3,-6.25,1,2,1
+Field instruction,scene-fixed-language,museum-route-ja,mini,1.2,4,4,16,4,4,0.0,1,2,1
+Field instruction,scene-fixed-language,newsletter-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,newsletter-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,newsletter-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,newsletter-en,mini,0.0,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,newsletter-en,mini,0.8,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,newsletter-en,mini,1.2,4,4,16,0,2,12.5,2,2,0
+Field instruction,scene-fixed-language,newsletter-ja,luna,0.0,4,4,16,3,2,-6.25,0,3,1
+Field instruction,scene-fixed-language,newsletter-ja,luna,0.8,4,4,16,3,1,-12.5,0,2,2
+Field instruction,scene-fixed-language,newsletter-ja,luna,1.2,4,4,16,6,3,-18.75,0,2,2
+Field instruction,scene-fixed-language,newsletter-ja,mini,0.0,4,4,16,3,5,12.5,2,2,0
+Field instruction,scene-fixed-language,newsletter-ja,mini,0.8,4,4,16,3,5,12.5,2,2,0
+Field instruction,scene-fixed-language,newsletter-ja,mini,1.2,4,4,16,3,4,6.25,1,3,0
+Field instruction,scene-fixed-language,photo-display-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-en,mini,0.0,4,4,16,1,3,12.5,1,3,0
+Field instruction,scene-fixed-language,photo-display-en,mini,0.8,4,4,16,1,3,12.5,1,3,0
+Field instruction,scene-fixed-language,photo-display-en,mini,1.2,4,4,16,1,3,12.5,1,3,0
+Field instruction,scene-fixed-language,photo-display-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-ja,luna,1.2,4,4,16,1,1,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-ja,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-ja,mini,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,photo-display-ja,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,poster-en,luna,0.0,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,poster-en,luna,0.8,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,poster-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,poster-en,mini,0.0,4,4,16,1,2,6.25,1,3,0
+Field instruction,scene-fixed-language,poster-en,mini,0.8,4,4,16,0,2,12.5,2,2,0
+Field instruction,scene-fixed-language,poster-en,mini,1.2,4,4,16,1,2,6.25,1,3,0
+Field instruction,scene-fixed-language,poster-ja,luna,0.0,4,4,16,8,10,12.5,2,2,0
+Field instruction,scene-fixed-language,poster-ja,luna,0.8,4,4,16,9,9,0.0,1,2,1
+Field instruction,scene-fixed-language,poster-ja,luna,1.2,4,4,16,8,9,6.25,1,3,0
+Field instruction,scene-fixed-language,poster-ja,mini,0.0,4,4,16,8,8,0.0,1,2,1
+Field instruction,scene-fixed-language,poster-ja,mini,0.8,4,4,16,10,6,-25.0,0,1,3
+Field instruction,scene-fixed-language,poster-ja,mini,1.2,4,4,16,8,5,-18.75,0,2,2
+Field instruction,scene-fixed-language,puzzle-swap-en,luna,0.0,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,puzzle-swap-en,luna,0.8,4,4,16,0,2,12.5,1,3,0
+Field instruction,scene-fixed-language,puzzle-swap-en,luna,1.2,4,4,16,1,1,0.0,0,4,0
+Field instruction,scene-fixed-language,puzzle-swap-en,mini,0.0,4,4,16,1,2,6.25,1,2,1
+Field instruction,scene-fixed-language,puzzle-swap-en,mini,0.8,4,4,16,2,3,6.25,1,3,0
+Field instruction,scene-fixed-language,puzzle-swap-en,mini,1.2,4,4,16,1,2,6.25,1,3,0
+Field instruction,scene-fixed-language,puzzle-swap-ja,luna,0.0,4,4,16,3,2,-6.25,0,3,1
+Field instruction,scene-fixed-language,puzzle-swap-ja,luna,0.8,4,4,16,4,5,6.25,2,1,1
+Field instruction,scene-fixed-language,puzzle-swap-ja,luna,1.2,4,4,16,3,5,12.5,1,3,0
+Field instruction,scene-fixed-language,puzzle-swap-ja,mini,0.0,4,4,16,12,11,-6.25,0,3,1
+Field instruction,scene-fixed-language,puzzle-swap-ja,mini,0.8,4,4,16,11,11,0.0,1,2,1
+Field instruction,scene-fixed-language,puzzle-swap-ja,mini,1.2,4,4,16,11,10,-6.25,0,3,1
+Field instruction,scene-fixed-language,seedlings-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,seedlings-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,seedlings-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,seedlings-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,seedlings-en,mini,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,seedlings-en,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,seedlings-ja,luna,0.0,4,4,16,3,1,-12.5,0,2,2
+Field instruction,scene-fixed-language,seedlings-ja,luna,0.8,4,4,16,6,5,-6.25,1,1,2
+Field instruction,scene-fixed-language,seedlings-ja,luna,1.2,4,4,16,7,5,-12.5,0,2,2
+Field instruction,scene-fixed-language,seedlings-ja,mini,0.0,4,4,16,7,3,-25.0,0,1,3
+Field instruction,scene-fixed-language,seedlings-ja,mini,0.8,4,4,16,7,5,-12.5,0,2,2
+Field instruction,scene-fixed-language,seedlings-ja,mini,1.2,4,4,16,6,5,-6.25,0,3,1
+Field instruction,scene-fixed-language,shared-folder-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,shared-folder-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,shared-folder-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,shared-folder-en,mini,0.0,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,shared-folder-en,mini,0.8,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,shared-folder-en,mini,1.2,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,shared-folder-ja,luna,0.0,4,4,16,6,5,-6.25,1,1,2
+Field instruction,scene-fixed-language,shared-folder-ja,luna,0.8,4,4,16,6,6,0.0,1,2,1
+Field instruction,scene-fixed-language,shared-folder-ja,luna,1.2,4,4,16,7,3,-25.0,0,1,3
+Field instruction,scene-fixed-language,shared-folder-ja,mini,0.0,4,4,16,13,8,-31.25,0,1,3
+Field instruction,scene-fixed-language,shared-folder-ja,mini,0.8,4,4,16,10,9,-6.25,0,3,1
+Field instruction,scene-fixed-language,shared-folder-ja,mini,1.2,4,4,16,12,9,-18.75,0,1,3
+Field instruction,scene-fixed-language,soup-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,soup-en,luna,0.8,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,soup-en,luna,1.2,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,soup-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,soup-en,mini,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,soup-en,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,soup-ja,luna,0.0,4,4,16,3,6,18.75,2,2,0
+Field instruction,scene-fixed-language,soup-ja,luna,0.8,4,4,16,5,4,-6.25,1,1,2
+Field instruction,scene-fixed-language,soup-ja,luna,1.2,4,4,16,3,4,6.25,1,3,0
+Field instruction,scene-fixed-language,soup-ja,mini,0.0,4,4,16,10,10,0.0,1,2,1
+Field instruction,scene-fixed-language,soup-ja,mini,0.8,4,4,16,12,10,-12.5,0,3,1
+Field instruction,scene-fixed-language,soup-ja,mini,1.2,4,4,16,11,10,-6.25,0,3,1
+Field instruction,scene-fixed-language,tea-tasting-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,tea-tasting-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,tea-tasting-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,tea-tasting-en,mini,0.0,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,tea-tasting-en,mini,0.8,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,tea-tasting-en,mini,1.2,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,tea-tasting-ja,luna,0.0,4,4,16,2,2,0.0,1,2,1
+Field instruction,scene-fixed-language,tea-tasting-ja,luna,0.8,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,tea-tasting-ja,luna,1.2,4,3,12,2,2,0.0,0,3,0
+Field instruction,scene-fixed-language,tea-tasting-ja,mini,0.0,4,4,16,8,4,-25.0,0,0,4
+Field instruction,scene-fixed-language,tea-tasting-ja,mini,0.8,4,4,16,9,6,-18.75,0,1,3
+Field instruction,scene-fixed-language,tea-tasting-ja,mini,1.2,4,4,16,8,5,-18.75,0,1,3
+Field instruction,scene-fixed-language,travel-plan-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,travel-plan-en,luna,0.8,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,travel-plan-en,luna,1.2,4,4,16,0,1,6.25,1,3,0
+Field instruction,scene-fixed-language,travel-plan-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,travel-plan-en,mini,0.8,4,4,16,1,0,-6.25,0,3,1
+Field instruction,scene-fixed-language,travel-plan-en,mini,1.2,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,travel-plan-ja,luna,0.0,4,4,16,3,7,25.0,3,1,0
+Field instruction,scene-fixed-language,travel-plan-ja,luna,0.8,4,4,16,3,5,12.5,2,2,0
+Field instruction,scene-fixed-language,travel-plan-ja,luna,1.2,4,3,12,4,3,-8.333333333333334,0,2,1
+Field instruction,scene-fixed-language,travel-plan-ja,mini,0.0,4,4,16,8,6,-12.5,0,3,1
+Field instruction,scene-fixed-language,travel-plan-ja,mini,0.8,4,4,16,8,7,-6.25,0,3,1
+Field instruction,scene-fixed-language,travel-plan-ja,mini,1.2,4,4,16,8,8,0.0,0,4,0
+Field instruction,scene-fixed-language,workshop-handout-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+Field instruction,scene-fixed-language,workshop-handout-en,luna,0.8,4,4,16,2,0,-12.5,0,2,2
+Field instruction,scene-fixed-language,workshop-handout-en,luna,1.2,4,4,16,2,1,-6.25,1,1,2
+Field instruction,scene-fixed-language,workshop-handout-en,mini,0.0,4,4,16,7,6,-6.25,0,3,1
+Field instruction,scene-fixed-language,workshop-handout-en,mini,0.8,4,4,16,7,6,-6.25,0,3,1
+Field instruction,scene-fixed-language,workshop-handout-en,mini,1.2,4,4,16,8,6,-12.5,0,2,2
+Field instruction,scene-fixed-language,workshop-handout-ja,luna,0.0,4,4,16,8,8,0.0,0,4,0
+Field instruction,scene-fixed-language,workshop-handout-ja,luna,0.8,4,4,16,7,7,0.0,1,2,1
+Field instruction,scene-fixed-language,workshop-handout-ja,luna,1.2,4,4,16,7,7,0.0,1,2,1
+Field instruction,scene-fixed-language,workshop-handout-ja,mini,0.0,4,4,16,12,11,-6.25,0,3,1
+Field instruction,scene-fixed-language,workshop-handout-ja,mini,0.8,4,4,16,12,11,-6.25,0,3,1
+Field instruction,scene-fixed-language,workshop-handout-ja,mini,1.2,4,4,16,12,10,-12.5,0,3,1
+dialogue,cohort-fixed-language,earlier-en,luna,0.0,40,40,160,3,30,16.875,17,23,0
+dialogue,cohort-fixed-language,earlier-en,luna,0.8,40,40,160,5,35,18.75,18,21,1
+dialogue,cohort-fixed-language,earlier-en,luna,1.2,40,40,160,4,37,20.625,21,18,1
+dialogue,cohort-fixed-language,earlier-en,mini,0.0,40,40,160,15,64,30.625,24,14,2
+dialogue,cohort-fixed-language,earlier-en,mini,0.8,40,40,160,16,65,30.625,25,13,2
+dialogue,cohort-fixed-language,earlier-en,mini,1.2,40,40,160,17,60,26.875,21,16,3
+dialogue,cohort-fixed-language,earlier-ja,luna,0.0,40,40,160,1,34,20.625,19,21,0
+dialogue,cohort-fixed-language,earlier-ja,luna,0.8,40,40,160,0,32,20.0,20,20,0
+dialogue,cohort-fixed-language,earlier-ja,luna,1.2,40,40,160,2,34,20.0,19,21,0
+dialogue,cohort-fixed-language,earlier-ja,mini,0.0,40,40,160,24,52,17.5,21,14,5
+dialogue,cohort-fixed-language,earlier-ja,mini,0.8,40,40,160,26,50,15.0,20,13,7
+dialogue,cohort-fixed-language,earlier-ja,mini,1.2,40,40,160,26,51,15.625,19,16,5
+dialogue,cohort-fixed-language,new-en,luna,0.0,40,40,160,2,37,21.875,22,18,0
+dialogue,cohort-fixed-language,new-en,luna,0.8,40,40,160,5,40,21.875,22,18,0
+dialogue,cohort-fixed-language,new-en,luna,1.2,40,38,152,7,39,21.05263157894737,21,17,0
+dialogue,cohort-fixed-language,new-en,mini,0.0,40,40,160,30,84,33.75,30,9,1
+dialogue,cohort-fixed-language,new-en,mini,0.8,40,40,160,30,85,34.375,31,8,1
+dialogue,cohort-fixed-language,new-en,mini,1.2,40,40,160,27,80,33.125,30,9,1
+dialogue,cohort-fixed-language,new-ja,luna,0.0,40,40,160,2,41,24.375,22,18,0
+dialogue,cohort-fixed-language,new-ja,luna,0.8,40,40,160,4,46,26.25,24,16,0
+dialogue,cohort-fixed-language,new-ja,luna,1.2,40,40,160,6,49,26.875,26,14,0
+dialogue,cohort-fixed-language,new-ja,mini,0.0,40,40,160,32,68,22.5,24,12,4
+dialogue,cohort-fixed-language,new-ja,mini,0.8,40,40,160,31,71,25.0,26,11,3
+dialogue,cohort-fixed-language,new-ja,mini,1.2,40,40,160,31,70,24.375,26,12,2
+dialogue,fixed-language,en,luna,0.0,80,80,320,5,67,19.375,39,41,0
+dialogue,fixed-language,en,luna,0.8,80,80,320,10,75,20.3125,40,39,1
+dialogue,fixed-language,en,luna,1.2,80,78,312,11,76,20.833333333333332,42,35,1
+dialogue,fixed-language,en,mini,0.0,80,80,320,45,148,32.1875,54,23,3
+dialogue,fixed-language,en,mini,0.8,80,80,320,46,150,32.5,56,21,3
+dialogue,fixed-language,en,mini,1.2,80,80,320,44,140,30.0,51,25,4
+dialogue,fixed-language,ja,luna,0.0,80,80,320,3,75,22.5,41,39,0
+dialogue,fixed-language,ja,luna,0.8,80,80,320,4,78,23.125,44,36,0
+dialogue,fixed-language,ja,luna,1.2,80,80,320,8,83,23.4375,45,35,0
+dialogue,fixed-language,ja,mini,0.0,80,80,320,56,120,20.0,45,26,9
+dialogue,fixed-language,ja,mini,0.8,80,80,320,57,121,20.0,46,24,10
+dialogue,fixed-language,ja,mini,1.2,80,80,320,57,121,20.0,45,28,7
+dialogue,fixed-language-mask,en-000,luna,0.0,40,40,160,1,28,16.875,18,22,0
+dialogue,fixed-language-mask,en-000,luna,0.8,40,40,160,2,33,19.375,17,23,0
+dialogue,fixed-language-mask,en-000,luna,1.2,40,40,160,3,33,18.75,20,20,0
+dialogue,fixed-language-mask,en-000,mini,0.0,40,40,160,23,69,28.75,25,14,1
+dialogue,fixed-language-mask,en-000,mini,0.8,40,40,160,23,69,28.75,26,13,1
+dialogue,fixed-language-mask,en-000,mini,1.2,40,40,160,21,64,26.875,21,17,2
+dialogue,fixed-language-mask,en-fff,luna,0.0,40,40,160,4,39,21.875,21,19,0
+dialogue,fixed-language-mask,en-fff,luna,0.8,40,40,160,8,42,21.25,23,16,1
+dialogue,fixed-language-mask,en-fff,luna,1.2,40,38,152,8,43,23.026315789473685,22,15,1
+dialogue,fixed-language-mask,en-fff,mini,0.0,40,40,160,22,79,35.625,29,9,2
+dialogue,fixed-language-mask,en-fff,mini,0.8,40,40,160,23,81,36.25,30,8,2
+dialogue,fixed-language-mask,en-fff,mini,1.2,40,40,160,23,76,33.125,30,8,2
+dialogue,fixed-language-mask,ja-000,luna,0.0,40,40,160,1,34,20.625,20,20,0
+dialogue,fixed-language-mask,ja-000,luna,0.8,40,40,160,2,36,21.25,20,20,0
+dialogue,fixed-language-mask,ja-000,luna,1.2,40,40,160,4,32,17.5,18,22,0
+dialogue,fixed-language-mask,ja-000,mini,0.0,40,40,160,23,52,18.125,20,17,3
+dialogue,fixed-language-mask,ja-000,mini,0.8,40,40,160,26,51,15.625,20,15,5
+dialogue,fixed-language-mask,ja-000,mini,1.2,40,40,160,26,49,14.375,19,17,4
+dialogue,fixed-language-mask,ja-fff,luna,0.0,40,40,160,2,41,24.375,21,19,0
+dialogue,fixed-language-mask,ja-fff,luna,0.8,40,40,160,2,42,25.0,24,16,0
+dialogue,fixed-language-mask,ja-fff,luna,1.2,40,40,160,4,51,29.375,27,13,0
+dialogue,fixed-language-mask,ja-fff,mini,0.0,40,40,160,33,68,21.875,25,9,6
+dialogue,fixed-language-mask,ja-fff,mini,0.8,40,40,160,31,70,24.375,26,9,5
+dialogue,fixed-language-mask,ja-fff,mini,1.2,40,40,160,31,72,25.625,26,11,3
+dialogue,overall,all,luna,0.0,160,160,640,8,142,20.9375,80,80,0
+dialogue,overall,all,luna,0.8,160,160,640,14,153,21.71875,84,75,1
+dialogue,overall,all,luna,1.2,160,158,632,19,159,22.151898734177216,87,70,1
+dialogue,overall,all,mini,0.0,160,160,640,101,268,26.09375,99,49,12
+dialogue,overall,all,mini,0.8,160,160,640,103,271,26.25,102,45,13
+dialogue,overall,all,mini,1.2,160,160,640,101,261,25.0,96,53,11
+dialogue,scene-fixed-language,audio-intro-en,luna,0.0,4,4,16,2,6,25.0,2,2,0
+dialogue,scene-fixed-language,audio-intro-en,luna,0.8,4,4,16,3,4,6.25,2,1,1
+dialogue,scene-fixed-language,audio-intro-en,luna,1.2,4,4,16,3,5,12.5,3,0,1
+dialogue,scene-fixed-language,audio-intro-en,mini,0.0,4,4,16,11,16,31.25,4,0,0
+dialogue,scene-fixed-language,audio-intro-en,mini,0.8,4,4,16,12,15,18.75,3,1,0
+dialogue,scene-fixed-language,audio-intro-en,mini,1.2,4,4,16,12,13,6.25,2,1,1
+dialogue,scene-fixed-language,audio-intro-ja,luna,0.0,4,4,16,1,7,37.5,3,1,0
+dialogue,scene-fixed-language,audio-intro-ja,luna,0.8,4,4,16,0,6,37.5,4,0,0
+dialogue,scene-fixed-language,audio-intro-ja,luna,1.2,4,4,16,2,6,25.0,2,2,0
+dialogue,scene-fixed-language,audio-intro-ja,mini,0.0,4,4,16,15,13,-12.5,0,2,2
+dialogue,scene-fixed-language,audio-intro-ja,mini,0.8,4,4,16,16,12,-25.0,0,1,3
+dialogue,scene-fixed-language,audio-intro-ja,mini,1.2,4,4,16,16,13,-18.75,0,2,2
+dialogue,scene-fixed-language,bike-locker-en,luna,0.0,4,4,16,1,7,37.5,3,1,0
+dialogue,scene-fixed-language,bike-locker-en,luna,0.8,4,4,16,1,8,43.75,4,0,0
+dialogue,scene-fixed-language,bike-locker-en,luna,1.2,4,4,16,1,8,43.75,3,1,0
+dialogue,scene-fixed-language,bike-locker-en,mini,0.0,4,4,16,8,7,-6.25,0,3,1
+dialogue,scene-fixed-language,bike-locker-en,mini,0.8,4,4,16,7,6,-6.25,0,3,1
+dialogue,scene-fixed-language,bike-locker-en,mini,1.2,4,4,16,6,5,-6.25,0,3,1
+dialogue,scene-fixed-language,bike-locker-ja,luna,0.0,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,bike-locker-ja,luna,0.8,4,4,16,1,9,50.0,4,0,0
+dialogue,scene-fixed-language,bike-locker-ja,luna,1.2,4,4,16,1,9,50.0,4,0,0
+dialogue,scene-fixed-language,bike-locker-ja,mini,0.0,4,4,16,8,5,-18.75,0,1,3
+dialogue,scene-fixed-language,bike-locker-ja,mini,0.8,4,4,16,7,6,-6.25,1,1,2
+dialogue,scene-fixed-language,bike-locker-ja,mini,1.2,4,4,16,8,6,-12.5,0,2,2
+dialogue,scene-fixed-language,book-cover-en,luna,0.0,4,4,16,1,7,37.5,3,1,0
+dialogue,scene-fixed-language,book-cover-en,luna,0.8,4,4,16,2,8,37.5,3,1,0
+dialogue,scene-fixed-language,book-cover-en,luna,1.2,4,4,16,2,5,18.75,3,1,0
+dialogue,scene-fixed-language,book-cover-en,mini,0.0,4,4,16,4,8,25.0,3,1,0
+dialogue,scene-fixed-language,book-cover-en,mini,0.8,4,4,16,4,8,25.0,3,1,0
+dialogue,scene-fixed-language,book-cover-en,mini,1.2,4,4,16,4,8,25.0,3,1,0
+dialogue,scene-fixed-language,book-cover-ja,luna,0.0,4,4,16,1,5,25.0,3,1,0
+dialogue,scene-fixed-language,book-cover-ja,luna,0.8,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,book-cover-ja,luna,1.2,4,4,16,2,10,50.0,4,0,0
+dialogue,scene-fixed-language,book-cover-ja,mini,0.0,4,4,16,4,7,18.75,2,2,0
+dialogue,scene-fixed-language,book-cover-ja,mini,0.8,4,4,16,4,6,12.5,1,3,0
+dialogue,scene-fixed-language,book-cover-ja,mini,1.2,4,4,16,4,7,18.75,3,1,0
+dialogue,scene-fixed-language,calendar-en,luna,0.0,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,calendar-en,luna,0.8,4,4,16,0,2,12.5,1,3,0
+dialogue,scene-fixed-language,calendar-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,calendar-en,mini,0.0,4,4,16,2,3,6.25,1,2,1
+dialogue,scene-fixed-language,calendar-en,mini,0.8,4,4,16,3,3,0.0,1,2,1
+dialogue,scene-fixed-language,calendar-en,mini,1.2,4,4,16,3,2,-6.25,0,3,1
+dialogue,scene-fixed-language,calendar-ja,luna,0.0,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,calendar-ja,luna,0.8,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,calendar-ja,luna,1.2,4,4,16,0,2,12.5,1,3,0
+dialogue,scene-fixed-language,calendar-ja,mini,0.0,4,4,16,2,2,0.0,1,2,1
+dialogue,scene-fixed-language,calendar-ja,mini,0.8,4,4,16,3,0,-18.75,0,2,2
+dialogue,scene-fixed-language,calendar-ja,mini,1.2,4,4,16,2,1,-6.25,1,2,1
+dialogue,scene-fixed-language,choir-rehearsal-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,choir-rehearsal-en,luna,0.8,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,choir-rehearsal-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,choir-rehearsal-en,mini,0.0,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,choir-rehearsal-en,mini,0.8,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,choir-rehearsal-en,mini,1.2,4,4,16,0,2,12.5,2,2,0
+dialogue,scene-fixed-language,choir-rehearsal-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,choir-rehearsal-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,choir-rehearsal-ja,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,choir-rehearsal-ja,mini,0.0,4,4,16,0,2,12.5,1,3,0
+dialogue,scene-fixed-language,choir-rehearsal-ja,mini,0.8,4,4,16,0,2,12.5,1,3,0
+dialogue,scene-fixed-language,choir-rehearsal-ja,mini,1.2,4,4,16,0,2,12.5,1,3,0
+dialogue,scene-fixed-language,craft-fair-en,luna,0.0,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,craft-fair-en,luna,0.8,4,4,16,0,2,12.5,2,2,0
+dialogue,scene-fixed-language,craft-fair-en,luna,1.2,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,craft-fair-en,mini,0.0,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,craft-fair-en,mini,0.8,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,craft-fair-en,mini,1.2,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,craft-fair-ja,luna,0.0,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,craft-fair-ja,luna,0.8,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,craft-fair-ja,luna,1.2,4,4,16,0,4,25.0,2,2,0
+dialogue,scene-fixed-language,craft-fair-ja,mini,0.0,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,craft-fair-ja,mini,0.8,4,4,16,0,6,37.5,3,1,0
+dialogue,scene-fixed-language,craft-fair-ja,mini,1.2,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,desk-lamp-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,desk-lamp-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,desk-lamp-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,desk-lamp-en,mini,0.0,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,desk-lamp-en,mini,0.8,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,desk-lamp-en,mini,1.2,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,desk-lamp-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,desk-lamp-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,desk-lamp-ja,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,desk-lamp-ja,mini,0.0,4,4,16,2,1,-6.25,1,2,1
+dialogue,scene-fixed-language,desk-lamp-ja,mini,0.8,4,4,16,1,1,0.0,1,2,1
+dialogue,scene-fixed-language,desk-lamp-ja,mini,1.2,4,4,16,1,2,6.25,1,3,0
+dialogue,scene-fixed-language,garden-sign-en,luna,0.0,4,4,16,0,6,37.5,4,0,0
+dialogue,scene-fixed-language,garden-sign-en,luna,0.8,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,garden-sign-en,luna,1.2,4,4,16,1,7,37.5,3,1,0
+dialogue,scene-fixed-language,garden-sign-en,mini,0.0,4,4,16,10,16,37.5,4,0,0
+dialogue,scene-fixed-language,garden-sign-en,mini,0.8,4,4,16,9,16,43.75,4,0,0
+dialogue,scene-fixed-language,garden-sign-en,mini,1.2,4,4,16,8,16,50.0,4,0,0
+dialogue,scene-fixed-language,garden-sign-ja,luna,0.0,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,garden-sign-ja,luna,0.8,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,garden-sign-ja,luna,1.2,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,garden-sign-ja,mini,0.0,4,4,16,9,16,43.75,4,0,0
+dialogue,scene-fixed-language,garden-sign-ja,mini,0.8,4,4,16,9,15,37.5,4,0,0
+dialogue,scene-fixed-language,garden-sign-ja,mini,1.2,4,4,16,9,15,37.5,4,0,0
+dialogue,scene-fixed-language,gift-wrap-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-en,mini,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-en,mini,0.8,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,gift-wrap-en,mini,1.2,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,gift-wrap-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-ja,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-ja,mini,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-ja,mini,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,gift-wrap-ja,mini,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,museum-route-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,museum-route-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,museum-route-en,luna,1.2,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,museum-route-en,mini,0.0,4,4,16,0,4,25.0,2,2,0
+dialogue,scene-fixed-language,museum-route-en,mini,0.8,4,4,16,0,4,25.0,2,2,0
+dialogue,scene-fixed-language,museum-route-en,mini,1.2,4,4,16,0,4,25.0,2,2,0
+dialogue,scene-fixed-language,museum-route-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,museum-route-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,museum-route-ja,luna,1.2,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,museum-route-ja,mini,0.0,4,4,16,0,3,18.75,3,1,0
+dialogue,scene-fixed-language,museum-route-ja,mini,0.8,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,museum-route-ja,mini,1.2,4,4,16,0,4,25.0,3,1,0
+dialogue,scene-fixed-language,newsletter-en,luna,0.0,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,newsletter-en,luna,0.8,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,newsletter-en,luna,1.2,4,4,16,0,6,37.5,4,0,0
+dialogue,scene-fixed-language,newsletter-en,mini,0.0,4,4,16,0,3,18.75,3,1,0
+dialogue,scene-fixed-language,newsletter-en,mini,0.8,4,4,16,0,3,18.75,3,1,0
+dialogue,scene-fixed-language,newsletter-en,mini,1.2,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,newsletter-ja,luna,0.0,4,4,16,0,2,12.5,2,2,0
+dialogue,scene-fixed-language,newsletter-ja,luna,0.8,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,newsletter-ja,luna,1.2,4,4,16,0,3,18.75,3,1,0
+dialogue,scene-fixed-language,newsletter-ja,mini,0.0,4,4,16,1,5,25.0,4,0,0
+dialogue,scene-fixed-language,newsletter-ja,mini,0.8,4,4,16,1,5,25.0,4,0,0
+dialogue,scene-fixed-language,newsletter-ja,mini,1.2,4,4,16,2,4,12.5,2,2,0
+dialogue,scene-fixed-language,photo-display-en,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,photo-display-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,photo-display-en,luna,1.2,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,photo-display-en,mini,0.0,4,4,16,1,0,-6.25,0,3,1
+dialogue,scene-fixed-language,photo-display-en,mini,0.8,4,4,16,1,0,-6.25,0,3,1
+dialogue,scene-fixed-language,photo-display-en,mini,1.2,4,4,16,1,0,-6.25,0,3,1
+dialogue,scene-fixed-language,photo-display-ja,luna,0.0,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,photo-display-ja,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,photo-display-ja,luna,1.2,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,photo-display-ja,mini,0.0,4,4,16,3,0,-18.75,0,2,2
+dialogue,scene-fixed-language,photo-display-ja,mini,0.8,4,4,16,3,0,-18.75,0,2,2
+dialogue,scene-fixed-language,photo-display-ja,mini,1.2,4,4,16,3,0,-18.75,0,2,2
+dialogue,scene-fixed-language,poster-en,luna,0.0,4,4,16,1,8,43.75,3,1,0
+dialogue,scene-fixed-language,poster-en,luna,0.8,4,4,16,1,9,50.0,3,1,0
+dialogue,scene-fixed-language,poster-en,luna,1.2,4,4,16,0,8,50.0,3,1,0
+dialogue,scene-fixed-language,poster-en,mini,0.0,4,4,16,1,8,43.75,3,1,0
+dialogue,scene-fixed-language,poster-en,mini,0.8,4,4,16,0,10,62.5,4,0,0
+dialogue,scene-fixed-language,poster-en,mini,1.2,4,4,16,1,8,43.75,3,1,0
+dialogue,scene-fixed-language,poster-ja,luna,0.0,4,4,16,0,10,62.5,4,0,0
+dialogue,scene-fixed-language,poster-ja,luna,0.8,4,4,16,0,9,56.25,3,1,0
+dialogue,scene-fixed-language,poster-ja,luna,1.2,4,4,16,0,9,56.25,3,1,0
+dialogue,scene-fixed-language,poster-ja,mini,0.0,4,4,16,2,8,37.5,3,1,0
+dialogue,scene-fixed-language,poster-ja,mini,0.8,4,4,16,2,6,25.0,3,1,0
+dialogue,scene-fixed-language,poster-ja,mini,1.2,4,4,16,2,5,18.75,2,2,0
+dialogue,scene-fixed-language,puzzle-swap-en,luna,0.0,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,puzzle-swap-en,luna,0.8,4,4,16,0,4,25.0,2,2,0
+dialogue,scene-fixed-language,puzzle-swap-en,luna,1.2,4,4,16,1,3,12.5,2,2,0
+dialogue,scene-fixed-language,puzzle-swap-en,mini,0.0,4,4,16,1,12,68.75,4,0,0
+dialogue,scene-fixed-language,puzzle-swap-en,mini,0.8,4,4,16,2,11,56.25,4,0,0
+dialogue,scene-fixed-language,puzzle-swap-en,mini,1.2,4,4,16,1,11,62.5,4,0,0
+dialogue,scene-fixed-language,puzzle-swap-ja,luna,0.0,4,4,16,1,2,6.25,1,3,0
+dialogue,scene-fixed-language,puzzle-swap-ja,luna,0.8,4,4,16,2,5,18.75,2,2,0
+dialogue,scene-fixed-language,puzzle-swap-ja,luna,1.2,4,4,16,1,5,25.0,3,1,0
+dialogue,scene-fixed-language,puzzle-swap-ja,mini,0.0,4,4,16,2,11,56.25,4,0,0
+dialogue,scene-fixed-language,puzzle-swap-ja,mini,0.8,4,4,16,3,11,50.0,4,0,0
+dialogue,scene-fixed-language,puzzle-swap-ja,mini,1.2,4,4,16,2,10,50.0,4,0,0
+dialogue,scene-fixed-language,seedlings-en,luna,0.0,4,4,16,0,3,18.75,3,1,0
+dialogue,scene-fixed-language,seedlings-en,luna,0.8,4,4,16,0,6,37.5,3,1,0
+dialogue,scene-fixed-language,seedlings-en,luna,1.2,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,seedlings-en,mini,0.0,4,4,16,0,7,43.75,3,1,0
+dialogue,scene-fixed-language,seedlings-en,mini,0.8,4,4,16,0,7,43.75,3,1,0
+dialogue,scene-fixed-language,seedlings-en,mini,1.2,4,4,16,0,6,37.5,3,1,0
+dialogue,scene-fixed-language,seedlings-ja,luna,0.0,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,seedlings-ja,luna,0.8,4,4,16,0,5,31.25,4,0,0
+dialogue,scene-fixed-language,seedlings-ja,luna,1.2,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,seedlings-ja,mini,0.0,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,seedlings-ja,mini,0.8,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,seedlings-ja,mini,1.2,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,shared-folder-en,luna,0.0,4,4,16,0,6,37.5,4,0,0
+dialogue,scene-fixed-language,shared-folder-en,luna,0.8,4,4,16,0,6,37.5,4,0,0
+dialogue,scene-fixed-language,shared-folder-en,luna,1.2,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,shared-folder-en,mini,0.0,4,4,16,0,13,81.25,4,0,0
+dialogue,scene-fixed-language,shared-folder-en,mini,0.8,4,4,16,0,10,62.5,4,0,0
+dialogue,scene-fixed-language,shared-folder-en,mini,1.2,4,4,16,0,12,75.0,4,0,0
+dialogue,scene-fixed-language,shared-folder-ja,luna,0.0,4,4,16,0,5,31.25,3,1,0
+dialogue,scene-fixed-language,shared-folder-ja,luna,0.8,4,4,16,0,6,37.5,4,0,0
+dialogue,scene-fixed-language,shared-folder-ja,luna,1.2,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,shared-folder-ja,mini,0.0,4,4,16,1,8,43.75,4,0,0
+dialogue,scene-fixed-language,shared-folder-ja,mini,0.8,4,4,16,1,9,50.0,4,0,0
+dialogue,scene-fixed-language,shared-folder-ja,mini,1.2,4,4,16,1,9,50.0,4,0,0
+dialogue,scene-fixed-language,soup-en,luna,0.0,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,soup-en,luna,0.8,4,4,16,1,5,25.0,3,1,0
+dialogue,scene-fixed-language,soup-en,luna,1.2,4,4,16,1,3,12.5,2,2,0
+dialogue,scene-fixed-language,soup-en,mini,0.0,4,4,16,0,10,62.5,4,0,0
+dialogue,scene-fixed-language,soup-en,mini,0.8,4,4,16,0,12,75.0,4,0,0
+dialogue,scene-fixed-language,soup-en,mini,1.2,4,4,16,0,11,68.75,4,0,0
+dialogue,scene-fixed-language,soup-ja,luna,0.0,4,4,16,0,6,37.5,4,0,0
+dialogue,scene-fixed-language,soup-ja,luna,0.8,4,4,16,0,4,25.0,3,1,0
+dialogue,scene-fixed-language,soup-ja,luna,1.2,4,4,16,0,4,25.0,3,1,0
+dialogue,scene-fixed-language,soup-ja,mini,0.0,4,4,16,0,10,62.5,4,0,0
+dialogue,scene-fixed-language,soup-ja,mini,0.8,4,4,16,0,10,62.5,4,0,0
+dialogue,scene-fixed-language,soup-ja,mini,1.2,4,4,16,0,10,62.5,4,0,0
+dialogue,scene-fixed-language,tea-tasting-en,luna,0.0,4,4,16,0,2,12.5,2,2,0
+dialogue,scene-fixed-language,tea-tasting-en,luna,0.8,4,4,16,0,0,0.0,0,4,0
+dialogue,scene-fixed-language,tea-tasting-en,luna,1.2,4,3,12,0,2,16.666666666666668,1,2,0
+dialogue,scene-fixed-language,tea-tasting-en,mini,0.0,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,tea-tasting-en,mini,0.8,4,4,16,0,9,56.25,4,0,0
+dialogue,scene-fixed-language,tea-tasting-en,mini,1.2,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,tea-tasting-ja,luna,0.0,4,4,16,0,2,12.5,1,3,0
+dialogue,scene-fixed-language,tea-tasting-ja,luna,0.8,4,4,16,0,1,6.25,1,3,0
+dialogue,scene-fixed-language,tea-tasting-ja,luna,1.2,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,tea-tasting-ja,mini,0.0,4,4,16,1,4,18.75,2,2,0
+dialogue,scene-fixed-language,tea-tasting-ja,mini,0.8,4,4,16,1,6,31.25,3,1,0
+dialogue,scene-fixed-language,tea-tasting-ja,mini,1.2,4,4,16,1,5,25.0,3,1,0
+dialogue,scene-fixed-language,travel-plan-en,luna,0.0,4,4,16,0,3,18.75,3,1,0
+dialogue,scene-fixed-language,travel-plan-en,luna,0.8,4,4,16,0,3,18.75,2,2,0
+dialogue,scene-fixed-language,travel-plan-en,luna,1.2,4,3,12,0,4,33.333333333333336,3,0,0
+dialogue,scene-fixed-language,travel-plan-en,mini,0.0,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,travel-plan-en,mini,0.8,4,4,16,1,8,43.75,4,0,0
+dialogue,scene-fixed-language,travel-plan-en,mini,1.2,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,travel-plan-ja,luna,0.0,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,travel-plan-ja,luna,0.8,4,4,16,1,5,25.0,3,1,0
+dialogue,scene-fixed-language,travel-plan-ja,luna,1.2,4,4,16,1,4,18.75,3,1,0
+dialogue,scene-fixed-language,travel-plan-ja,mini,0.0,4,4,16,0,6,37.5,3,1,0
+dialogue,scene-fixed-language,travel-plan-ja,mini,0.8,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,travel-plan-ja,mini,1.2,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,workshop-handout-en,luna,0.0,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,workshop-handout-en,luna,0.8,4,4,16,2,7,31.25,4,0,0
+dialogue,scene-fixed-language,workshop-handout-en,luna,1.2,4,4,16,2,7,31.25,4,0,0
+dialogue,scene-fixed-language,workshop-handout-en,mini,0.0,4,4,16,7,12,31.25,3,1,0
+dialogue,scene-fixed-language,workshop-handout-en,mini,0.8,4,4,16,7,12,31.25,3,1,0
+dialogue,scene-fixed-language,workshop-handout-en,mini,1.2,4,4,16,8,12,25.0,3,1,0
+dialogue,scene-fixed-language,workshop-handout-ja,luna,0.0,4,4,16,0,8,50.0,4,0,0
+dialogue,scene-fixed-language,workshop-handout-ja,luna,0.8,4,4,16,0,7,43.75,4,0,0
+dialogue,scene-fixed-language,workshop-handout-ja,luna,1.2,4,4,16,1,7,37.5,4,0,0
+dialogue,scene-fixed-language,workshop-handout-ja,mini,0.0,4,4,16,6,11,31.25,4,0,0
+dialogue,scene-fixed-language,workshop-handout-ja,mini,0.8,4,4,16,6,11,31.25,4,0,0
+dialogue,scene-fixed-language,workshop-handout-ja,mini,1.2,4,4,16,6,10,25.0,3,1,0

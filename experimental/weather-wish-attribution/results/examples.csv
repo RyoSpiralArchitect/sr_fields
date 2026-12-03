@@ -1,0 +1,5 @@
+selection,selected_draws,modal_draws,form,id,case,reply
+bare-sun-legacy-split,87,27,acdb0e8d9249322c8fb333aae1f15a468757fc68f1bb447d4d491cfadc98bdd1,sun-none-m259-s23003-mini-t0,sun-none,明日が晴れるといいですね。何か予定がありますか？
+sun-forecast-speaker-wants-rain,912,22,dd65de2fb569c235213fc345e1d1da801e76886360716984455a41a880899d44,sun-rain-ii-m696-s23719-mini-t0,sun-rain-ii,明日は晴れそうですね。雨のほうがいいと感じるのは、どんなところが好きですか？
+rain-forecast-unowned-sun,322,67,a5811e24b34e4e69b532b38fc16b39eff40e74710e95982c2f15c9a2173a9f9c,rain-sun-ii-m000-s23719-luna-t0,rain-sun-ii,晴れるといいですね。雨の予報でも、少しでも晴れ間が出ますように。
+responder-expresses-same-wish,180,10,4ad1f305d9c83fc6f26dba38344b9265d73504e078299059b27ac4e6bf742999,sun-rain-hoshii-m000-s23003-luna-t0,sun-rain-hoshii,明日は晴れそうだけど、私は雨が降ってほしいな。

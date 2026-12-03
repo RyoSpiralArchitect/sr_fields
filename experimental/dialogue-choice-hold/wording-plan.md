@@ -1,0 +1,7 @@
+# State the lack of access explicitly
+
+In the primary run, when keeping both options open and the shared resource was unavailable, selecting preparation involving that resource was more common in the Japanese materials. Test whether explicitly saying that the resource is absent and unobtainable during the turn changes that selection. The original and explicit wording differ in how the access restriction is conveyed.
+
+Use only the `hold/blocked` condition from the frozen design. Keep scenes, menus, the rest of the dialogue, same-language Field prompts, both models, and decoding settings fixed. Use temperature 0.8 and three new requested seeds, with the same five rotations allocated across scenes. Pair the original and explicit resource sentences within each scene, language, Field setting, model, seed and menu order. There are 480 slots. This is a new run with a concurrent original-wording control. The primary run stays in its original journal and tables.
+
+The outcome is choosing either proposal that uses the unavailable resource. Use pairs with two valid letters. Report switches in both directions, rates and the matched denominator by dialogue language and Field condition. The pause and commitment choices remain in the slot table. Estimate the maximum in the same way as the primary run, with a $0.50 ceiling for this follow-up. Record one attempt per slot and keep every missing or malformed result. This comparison measures the effect of the wording package on these matched prompts.

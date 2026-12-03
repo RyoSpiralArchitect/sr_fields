@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "luna": 24576,
+    "mini": 24576
+  },
+  "estimated_upper_usd": {
+    "luna": 4.87896,
+    "mini": 15.6225024
+  },
+  "plan_sha256": "ff3f22a31cef88eac3d83f1958b86754ac96016ee0a8e0ba494c6c8c3f44e93a",
+  "protocol_sha256": "522e96459f2b3dbbdbce24756b79c0b72088c9542aee69fd3f418138653aa364",
+  "requests": 49152,
+  "requests_sha256": "2af24c4c307f91622156b54c02f970277c54cef2620390a25f4f34096e71bdef"
+}
