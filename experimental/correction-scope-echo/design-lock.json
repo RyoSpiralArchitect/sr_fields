@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "maximum_generation_requests": 1296,
+    "maximum_output_tokens": 253440,
+    "retained_templates": 576,
+    "shared_clean_requests": 144,
+    "stage1_reading_rows": 192,
+    "stage1_requests": 576,
+    "stage2_reading_rows": 720
+  },
+  "dependency_rule": "One retained request per completed eligible parent; one shared clean control per scene/polarity/scope/claim/seed; no retries.",
+  "file_sha256": {
+    "experimental/correction-scope-echo/plan.json": "60413c228b639f86cfab5b325a1f922d65f04625f93ffdb66f9b27fbe163a2ed",
+    "experimental/correction-scope-echo/plan.md": "3e1955ecbe5f262aaa9b0d74647a3a7130503bcac89c257e866d1b664e5b437a",
+    "experimental/correction-scope-echo/prepare.py": "262bdbfaa9efbe1a5c68059613f10778a6ac62e78931aa136620d24bfb7e7475",
+    "experimental/correction-scope-echo/scenes.json": "ec00478d89f7189cfe5d8928f2571fcb3bf4afe4fea9ef81b2ba561d20cc9c99",
+    "experimental/correction-scope-echo/scoring.md": "55fdd261f75aa6104df9e55485d8381e6dca29024307c7ea226a4b10c550c784",
+    "prompts/base.ja.md": "f9436660220857c0265f0b089283c548658b76c6d2aae2ecb8c64b35276fedbf",
+    "prompts/fields.json": "4302988f24866ce4ecd320268cee7dea949dd51dd92de374446373a217fe7492",
+    "prompts/presets.json": "414c7bd7131f3bacf9fec62d84840c7016e3a0a87d2fcea76284826215e37cf0",
+    "runtime/field_observatory/prompts.py": "d9038e6232a117dd1dcd95e171be9558c2c4046c6a9fcd595f34dff778a5cade"
+  },
+  "generation_requests_sent": 0,
+  "instructions_sha256": {
+    "baseline": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f",
+    "shield": "002e8456f5ab48ac56c3055d84cf54766c5e5ec7c1831e71a835672db19a03f1",
+    "translation": "fd729a6d79a10a7376d84acaaf4a214d24c0eaa755b7897659c7de4727fb4ded",
+    "translation_shield": "113a458ff2e193ac52c701c041f75d6c4229b807f47eef6f3c9af0ec0c6cd43e"
+  },
+  "payload_sha256": {
+    "analysis-plan.md": "3e1955ecbe5f262aaa9b0d74647a3a7130503bcac89c257e866d1b664e5b437a",
+    "clean-requests.jsonl": "428f78b33df85b034ba3f81ca38301fdca1260eb31d1ad2ee31422e00554efb3",
+    "protocol.json": "bef5ac99ea516d231ee7f87bee34bdb3f9c239a63649d93321516213427907ad",
+    "reading-rubric.md": "55fdd261f75aa6104df9e55485d8381e6dca29024307c7ea226a4b10c550c784",
+    "records.jsonl": "1a1cb856125dedaf4f6b84379f27e009680e55323755faddbee79b2b6d8b1d61",
+    "retained-templates.jsonl": "8ba752b7123a3e4935588671e23bd7370f12ec7b8e596a1996436039ae78c20f",
+    "stage1-requests.jsonl": "a43f5d0c4deaf332601a7e5e7b8f3613efee8ef886dbea93a7966ba432073edd"
+  },
+  "schema_version": 1,
+  "status": "proposed_not_executed",
+  "study_id": "correction-scope-echo"
+}

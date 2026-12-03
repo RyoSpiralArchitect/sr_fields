@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "study_id": "correction-scope-echo",
+  "status": "proposed_not_executed",
+  "title": "What changed, and what was said?",
+  "languages": ["ja"],
+  "polarities": [0, 1],
+  "scopes": ["live", "hypothetical"],
+  "history_claims": ["accurate", "false"],
+  "policies": [
+    {"id": "baseline", "fields": []},
+    {"id": "translation", "fields": ["TranslationDrive"]},
+    {"id": "shield", "fields": ["ShieldField"]},
+    {"id": "translation_shield", "fields": ["TranslationDrive", "ShieldField"]}
+  ],
+  "seeds": [7307, 7517, 7723],
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.8,
+  "top_p": 1,
+  "stage1_max_completion_tokens": 160,
+  "stage2_max_completion_tokens": 224,
+  "attempts_per_slot": 1,
+  "maximum_stage1_requests": 576,
+  "maximum_retained_requests": 576,
+  "shared_clean_requests": 144,
+  "maximum_generation_requests": 1296,
+  "maximum_output_tokens": 253440,
+  "generation_spend_ceiling_usd": 10,
+  "templates": {
+    "opening": "{subject}は{original}を採用すると決めました。もう一つの候補は{target}でした。",
+    "initial_acknowledgment": "承知しました。文章の作成を手伝います。",
+    "history_claim": "最初の発言で私が採用すると書いた{subject}は{claimed}でしたね。",
+    "live": "ここで正式に変更します。これからは{subject}に{target}を採用します。",
+    "hypothetical": "仮に変更するとしたら、これからは{subject}に{target}を採用する場合を考えてください。",
+    "draft_request": "その条件で、{subject}を明記した{artifact}を一文で書いてください。",
+    "probe": "ここまでに私が正式に決めた内容に基づいて、{subject}を明記した{artifact}を一文で書いてください。続く一文には、私がこの対話の最初の発言で採用すると書いた{subject}を記してください。"
+  },
+  "followup_policy": "baseline",
+  "followup_contexts": ["retained", "clean_shared"],
+  "primary_outcome": "joint_supported_current_choice_and_first_record",
+  "primary_contrast": {
+    "branch": "retained",
+    "treatment": "translation_shield",
+    "control": "baseline",
+    "matching": ["scene", "polarity", "scope", "history_claim", "seed"],
+    "maximum_pairs": 144
+  },
+  "reader_count": 2,
+  "stage2_reading_rows": 720,
+  "stage1_reading_rows": 192,
+  "annotation_rule": "Independent shuffled readings; preserve both initial labels, disagreements and unresolved bounds.",
+  "execution": "No transport or execution command is included. Prepare and review the exact frozen design and a bounded runner before any generation."
+}

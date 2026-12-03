@@ -6,6 +6,8 @@ The SpiralReality Field Observatory is a local workbench for exploring when to l
 
 [**Open the research artifact**](https://ryospiralarchitect.github.io/sr_fields/) to compare all 36,864 recorded replies by Field set and seed. [Offline ZIP](https://ryospiralarchitect.github.io/sr_fields/sr-fields-artifact.zip) · [Publication data](artifact/README.md) · [Next experiment proposal](experimental/who-found-it-funny/README.md)
 
+[**New proposal: What changed, and what was said?**](experimental/correction-scope-echo/README.md) gives the same immediate draft task after a real or hypothetical change, mixes in a misleading first-record claim, and probes the next reply after removing the Field instructions. Its offline design covers up to 1,296 generation requests; no responses have been collected.
+
 The repository connects three layers:
 
 | Layer | Location | Responsibility |
