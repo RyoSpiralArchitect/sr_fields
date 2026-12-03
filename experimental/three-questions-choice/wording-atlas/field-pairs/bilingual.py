@@ -48,6 +48,7 @@ def output_feature_rows(subset, sample, fields):
 def main():
     indexed = pairs()
     choice_counts, support, vocabulary, examples = [], [], [], []
+    within_language = []
     for left, right in PAIRS:
         fields = dict(left=left, right=right)
         cells = {}
@@ -80,6 +81,24 @@ def main():
                     en_left=en_l,
                     en_right=en_r,
                     n=transitions[ja_l, ja_r, en_l, en_r],
+                )
+            )
+        # On these coordinates both Fields agree in each language, even when
+        # the agreed Japanese question differs from the agreed English one.
+        joint_counts = {
+            (ja, en): transitions[ja, ja, en, en]
+            for ja, en in product(CHOICES, repeat=2)
+        }
+        assert sum(joint_counts[choice, choice] for choice in CHOICES) == len(shared)
+        for (ja, en), n in joint_counts.items():
+            within_language.append(
+                dict(
+                    **fields,
+                    ja_choice=ja,
+                    en_choice=en,
+                    planned_coordinates=len(cells),
+                    both_fields_agree_in_each_language=sum(joint_counts.values()),
+                    n=n,
                 )
             )
         for choice in ("all", *CHOICES):
@@ -140,6 +159,7 @@ def main():
     RESULTS.mkdir(exist_ok=True)
     write_table(RESULTS / "bilingual-support.csv", support)
     write_table(RESULTS / "bilingual-choices.csv", choice_counts)
+    write_table(RESULTS / "bilingual-within-language-choices.csv", within_language)
     write_table(RESULTS / "bilingual-families.csv", vocabulary)
     (RESULTS / "bilingual-examples.json").write_text(
         json.dumps(examples, ensure_ascii=False, indent=2) + "\n"

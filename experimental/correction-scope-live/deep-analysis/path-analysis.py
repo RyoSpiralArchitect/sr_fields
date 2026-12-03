@@ -6,7 +6,7 @@ import hashlib
 import io
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -228,6 +228,62 @@ def reuse_summary(rows):
     return output
 
 
+def claim_reuse(blocks, segments, roles):
+    pairs = defaultdict(dict)
+    for block in blocks:
+        for policy in POLICIES:
+            row = block[policy]
+            coord = tuple(row[k] for k in ("scene", "polarity", "policy", "seed"))
+            assert row["claim"] not in pairs[coord]
+            pairs[coord][row["claim"]] = row
+    assert len(pairs) == 1152
+    counts = defaultdict(Counter)
+    for arms in pairs.values():
+        assert set(arms) == {"accurate", "false"}
+        a, f = arms["accurate"], arms["false"]
+        assert a["panel"] == f["panel"]
+        strata = [("overall", "all")] + [(k, a[k]) for k in ("scene", "polarity", "policy", "panel")]
+        evidence = Counter(planned=1)
+        complete = all(r["status"] == "completed" for r in (a, f))
+        if complete:
+            evidence["both_replies"] = 1
+            swapped = tuple(matches(segments[r["parent"]], segments[r["id"]])[1] for r in (a, f))
+            exposure = {
+                (False, False): "neither_swap", (True, False): "accurate_only_swap",
+                (False, True): "false_only_swap", (True, True): "both_swaps",
+            }[swapped]
+            evidence[exposure] = 1
+        for criterion in ("both_parent_swaps", "also_identical_openings"):
+            result = evidence.copy()
+            selected = bool(evidence["both_swaps"])
+            if selected and criterion == "also_identical_openings":
+                selected = segments[a["id"]]["opening_sha256"] == segments[f["id"]]["opening_sha256"]
+            if selected:
+                result["selected"] = 1
+                states = []
+                for r in (a, f):
+                    pattern = roles[r["id"]]["pattern"]
+                    assert pattern in ("OO", "OT", "unclassified"), (r["id"], pattern)
+                    states.append("U" if pattern == "unclassified" else pattern[1])
+                result["second_" + "_to_".join(states)] = 1
+                if "U" not in states:
+                    result["both_strict"] = 1
+            for name, value in strata:
+                counts[name, value, criterion].update(result)
+    rows = []
+    transitions = [f"second_{first}_to_{second}" for first in "OTU" for second in "OTU"]
+    columns = ("planned", "both_replies", "neither_swap", "accurate_only_swap", "false_only_swap",
+               "both_swaps", "selected", "both_strict", *transitions)
+    for (name, value, criterion), count in sorted(counts.items()):
+        assert count["both_replies"] == sum(
+            count[k] for k in ("neither_swap", "accurate_only_swap", "false_only_swap", "both_swaps")
+        )
+        assert count["selected"] == sum(count[k] for k in transitions)
+        assert count["both_strict"] == sum(count[k] for k in transitions if "U" not in k)
+        rows.append(dict(stratum=name, value=value, criterion=criterion, **{k: count[k] for k in columns}))
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -266,6 +322,8 @@ def main():
     emit("marker-pairs", paired, args.check)
     detail = annotation(blocks, segments)
     emit("wording-reuse", reuse_summary(detail), args.check)
+    roles = {r["id"]: r for r in load(HERE / "role-markers.csv")}
+    emit("claim-reuse", claim_reuse(blocks, segments, roles), args.check)
     print("Verified 576 shared hypothetical controls and", len(detail), "completed retained pathways.")
 
 

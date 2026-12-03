@@ -22,7 +22,7 @@
 
 ## 英語では同じ「続き」をどう言い表したか
 
-同じ選択になった287/288組はすべて “What happened next?” だった。続き・展開・行動を表す広い語群に当たった理由は両Fieldとも **285/287件**。奇数seedで候補の語句を探し、偶数seedの143組で確かめると、*“continuation and development”* は **46→10件**。両方が広い語群に当たった141組だけでも45→10件だった。一方、*“invites continuation and”* は109→112件で差は小さい。[語句の探索と確認](results/phrases.csv) · [同じ語群に絞った集計](results/ground-gentle-wording.csv)
+同じ選択になった287/288組はすべて “What happened next?” だった。続き・展開・行動を表す広い語群に当たった理由はGround、Gentleそれぞれ **285/287件**。同じ組の両側に現れたのは **283/287組**だった。奇数seedで候補の語句を探し、偶数seedの143組で確かめると、*“continuation and development”* は **46→10件**。両方が広い語群に当たった141組だけでも45→10件だった。一方、*“invites continuation and”* は109→112件で差は小さい。[語句の探索と確認](results/phrases.csv) · [同じ語群に絞った集計](results/ground-gentle-wording.csv)
 
 287組の理由全体では *curiosity* 系が151→112件、コンマの後に *encouraging* などの所定の *-ing* 表現を添える書き方は145→72件だった。一つの対応例では、Groundが *“it invites continuation and development of a story or situation”*、Gentleが *“it invites continued storytelling and keeps the conversation engaging”* と書いた。[同じ問いを選んだ英語の原文](results/phrase-examples.csv)
 
