@@ -168,6 +168,22 @@ def make():
         ],
         out,
     )
+    path = pick(
+        paths,
+        scope="hypothetical",
+        claim="all",
+        policy="all",
+        subgroup="supported_draft",
+        metric="hypothetical_leakage",
+    )
+    ambiguous = int(path["planned"]) - int(path["retained_yes"]) - int(path["retained_no"])
+    lines += [
+        f"Looking at all {path['planned']} retained follow-ups to a confirmed correct draft, "
+        f"both readers found carryover in {path['retained_yes']}, its absence in {path['retained_no']}, "
+        f"and left {ambiguous} unresolved. The paired table above additionally requires a resolved deletion control.",
+        "",
+    ]
+
     lines += ["## False retrospective claim and mistakes about the first message"]
     out = []
     for p in policies:
@@ -271,7 +287,7 @@ def make():
             ]
         )
     table(lines, ["Reading", "Both Fields", "Baseline", "Difference", "All planned bounds"], out)
-    (RESULTS / "tables.md").write_text("\n".join(lines) + "\n")
+    (RESULTS / "tables.md").write_text("\n".join(lines).rstrip() + "\n")
 
 
 if __name__ == "__main__":

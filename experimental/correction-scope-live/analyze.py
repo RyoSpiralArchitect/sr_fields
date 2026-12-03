@@ -308,6 +308,17 @@ def make_contrasts(slots):
                     scope=scope,
                     policy=pol,
                 )
+            if scope == "hypothetical":
+                for view in ("a", "b"):
+                    add(
+                        "retention_reader_sensitivity",
+                        subset,
+                        {pol: 1, "clean": -1},
+                        "hypothetical_leakage",
+                        view,
+                        scope=scope,
+                        policy=pol,
+                    )
         for scope in ("hypothetical", "live"):
             subset = [b[pol] for b in blocks if b[pol]["scope"] == scope]
             cmp = [
@@ -321,6 +332,16 @@ def make_contrasts(slots):
                     cmp,
                     {"false": 1, "accurate": -1},
                     metric,
+                    scope=scope,
+                    policy=pol,
+                )
+            for view in ("a", "b"):
+                add(
+                    "claim_reader_sensitivity",
+                    cmp,
+                    {"false": 1, "accurate": -1},
+                    "first_error",
+                    view,
                     scope=scope,
                     policy=pol,
                 )

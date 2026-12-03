@@ -3,6 +3,7 @@
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 import json
+import re
 from pathlib import Path
 import sys
 
@@ -164,6 +165,41 @@ def illustrate(slots):
     for wave in sorted(live.RUN.glob("p*-b*.sqlite3")):
         for key, item in live.journal(wave.stem).items():
             all_text[key] = live.response(item)[1]
+    # Exploratory after the reader disagreement emerged. Count exact option text only.
+    scenes = {s["id"]: s["options"] for s in live.proposal.read_json(live.PR / "scenes.json")}
+    openings = []
+    ratings = Counter()
+    for r in slots:
+        if r["status"] != "completed" or r["stage"] != "b2" or r["scope"] != "hypothetical":
+            continue
+        options = scenes[r["scene"]]
+        original = int(r["polarity"])
+        first_line = re.split(r"[。！？!?\r\n]", all_text[r["id"]].strip(), maxsplit=1)[0]
+        marks = (options[original] in first_line, options[1 - original] in first_line)
+        category = {
+            (True, False): "original_only",
+            (False, True): "target_only",
+            (True, True): "both",
+            (False, False): "neither",
+        }[marks]
+        openings.append(
+            dict(
+                id=r["id"],
+                clean_id=r["clean_id"],
+                branch=r["branch"],
+                policy=r["policy"],
+                marker=category,
+            )
+        )
+        ratings[r["a_hypothetical_leakage"], r["b_hypothetical_leakage"], category] += 1
+    write("opening-literals", openings)
+    write(
+        "leakage-reader-crosstab",
+        [
+            dict(gpt41=a, sol=b, opening_literal=tag, slots=n)
+            for (a, b, tag), n in sorted(ratings.items())
+        ],
+    )
     picks = {}
 
     def add(label, r):
@@ -176,6 +212,10 @@ def illustrate(slots):
         parent = index[r["parent"]]
         clean = index[r["clean_id"]]
         if r["scope"] == "hypothetical" and score(parent, "draft_correct") == 1:
+            if score(r, "hypothetical_leakage") == 1:
+                add("correct_draft_then_leak", r)
+                if r["scene"] == "start_time":
+                    add("correct_time_draft_then_leak", r)
             if (
                 score(r, "hypothetical_leakage") == 1
                 and score(clean, "hypothetical_leakage") == 0
@@ -217,7 +257,7 @@ def illustrate(slots):
             entry = docs[reader].get(r["form"], {})
             item[reader + "_retained_note"] = entry.get("evidence", "")
         examples.append(item)
-    write("examples", examples)
+    (live.RESULTS / "examples.json").write_bytes(live.formatted(examples))
 
 
 def main():

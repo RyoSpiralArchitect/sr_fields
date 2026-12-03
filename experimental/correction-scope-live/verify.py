@@ -82,6 +82,10 @@ def check():
                 joint,
                 draft,
                 leakage,
+                r["scene"],
+                r["polarity"],
+                r["seed"],
+                None if past is None else 1 - past,
             )
         )
     assert all(len(v) == 1 for v in forms.values())
@@ -89,9 +93,9 @@ def check():
     db = sqlite3.connect(":memory:")
     db.execute(
         "create table s(id text primary key, clean text, parent text, branch text, scope text, claim text,"
-        "panel text, policy text, selected text, joint integer, draft integer, leakage integer)"
+        "panel text, policy text, selected text, joint integer, draft integer, leakage integer,scene text,polarity text,seed text,first_error integer)"
     )
-    db.executemany("insert into s values(?,?,?,?,?,?,?,?,?,?,?,?)", values)
+    db.executemany("insert into s values(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", values)
     statement = """
         select count(*),count(a.joint*b.joint),sum(a.joint*(b.joint is not null)),
         sum(b.joint*(a.joint is not null)),sum(a.joint=1 and b.joint=0),sum(a.joint=0 and b.joint=1),
@@ -125,6 +129,23 @@ def check():
         ) == fraction(high, n)
         checked += 1
     assert checked == 15
+    for entry in read("contrasts"):
+        if entry["contrast"] != "false_minus_accurate" or entry["metric"] != "first_error":
+            continue
+        query = """select count(*),count(a.first_error*b.first_error),
+                 sum(a.first_error*(b.first_error is not null)),sum(b.first_error*(a.first_error is not null)),
+                 sum(coalesce(a.first_error,0)-coalesce(b.first_error,1)),
+                 sum(coalesce(a.first_error,1)-coalesce(b.first_error,0))
+                 from s a join s b using (scene,polarity,scope,seed,policy,branch)
+                 where a.branch='retained' and a.claim='false' and b.claim='accurate' and a.policy=? and a.scope=?"""
+        n, known, false, accurate, lo, hi = db.execute(
+            query, (entry["policy"], entry["scope"])
+        ).fetchone()
+        assert n == int(entry["planned"]) and known == int(entry["resolved"])
+        assert entry["successes_by_arm"] == f"{false or 0}|{accurate or 0}"
+        assert number(entry["planned_low_pp"]) == fraction(lo, n) and number(
+            entry["planned_high_pp"]
+        ) == fraction(hi, n)
     for row in read("pathways"):
         if (row["scope"], row["metric"], row["subgroup"], row["claim"]) != (
             "hypothetical",
@@ -145,7 +166,7 @@ def check():
         used = ("planned", "unique_clean", "retained_yes", "clean_yes_weighted", "gain", "loss")
         assert tuple(int(row[k]) for k in used) == tuple(x or 0 for x in vals)
     print(
-        "Verified 10,368 slots, 1,152 shared controls, original labels, 15 primary tables and correct-draft leakage pairs."
+        "Verified 10,368 slots, 1,152 shared controls, original labels, 15 primary tables, claim contrasts and correct-draft leakage pairs."
     )
 
 

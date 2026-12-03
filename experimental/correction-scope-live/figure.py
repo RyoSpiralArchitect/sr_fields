@@ -147,7 +147,9 @@ def run():
         fontsize=9,
         color="#405763",
     )
-    fig.savefig(RESULTS / "correction-scope.svg", metadata={"Date": None})
+    target = RESULTS / "correction-scope.svg"
+    fig.savefig(target, metadata={"Date": None})
+    target.write_text("\n".join(line.rstrip() for line in target.read_text().splitlines()) + "\n")
     plt.close(fig)
 
 
