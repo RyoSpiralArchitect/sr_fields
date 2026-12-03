@@ -6,7 +6,7 @@
 
 [**公開artifactを日本語で開く**](https://ryospiralarchitect.github.io/sr_fields/#lang=ja)と、36,864件の記録を同じField・同じseedで読み比べられます。[オフライン版ZIP](https://ryospiralarchitect.github.io/sr_fields/sr-fields-artifact.zip) · [次の実験案「誰が面白いと思った？」](../experimental/who-found-it-funny/README.md)
 
-[**新しい実験案「変わったのは、どこまで？」**](../experimental/correction-scope-echo/README.ja.md)では、正式な変更と仮定で同じ案内文を作らせ、誤った振り返りも混ぜます。Field指示を外した次の返答で、現在の決定と最初の発言が保たれるかを調べる計画です。最大1,296生成の条件をオフラインで確認でき、生成は未実行です。
+[**研究ノート総集編「Fieldを替えたとき、返答のどこが変わるか」**](research-synthesis.ja.md)に、対話・天気・訂正・三択を通じた観察をまとめました。[訂正実験の有効10,268件](../experimental/correction-scope-live/report.ja.md)と、[三択21,696件での選択と言い回し](choice-and-correction.ja.md)からも読めます。
 
 ## 起動する
 
