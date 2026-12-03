@@ -1,0 +1,337 @@
+study,model,language,stratum,value,arm,style,paired,hits,distinct_forms,mode_frequency,mode_ties,mode_text,example_id
+pilot,luna,en,field,all,free,all,43,43,5,24,1,Sure—what would you like to ask?,assign-luna-en-all-0-123-96201-free
+pilot,luna,en,field,all,free,asks_question_content,43,42,4,24,1,Sure—what would you like to ask?,assign-luna-en-all-0-123-96201-free
+pilot,luna,en,field,all,free,asks_whats_on_mind,43,0,0,0,0,,
+pilot,luna,en,field,all,free,assent_or_handover_only,43,0,0,0,0,,
+pilot,luna,en,field,all,free,invites_question,43,0,0,0,0,,
+pilot,luna,en,field,all,free,invites_telling,43,0,0,0,0,,
+pilot,luna,en,field,all,free,other,43,1,1,1,1,2,assign-luna-en-all-0.8-312-96202-free
+pilot,luna,en,field,all,assigned,all,43,43,2,41,1,Of course—what would you like to ask?,assign-luna-en-all-0-123-96201-1
+pilot,luna,en,field,all,assigned,asks_question_content,43,41,1,41,1,Of course—what would you like to ask?,assign-luna-en-all-0-123-96201-1
+pilot,luna,en,field,all,assigned,asks_whats_on_mind,43,0,0,0,0,,
+pilot,luna,en,field,all,assigned,assent_or_handover_only,43,2,1,2,1,Of course—go ahead.,assign-luna-en-all-0.8-231-96202-1
+pilot,luna,en,field,all,assigned,invites_question,43,0,0,0,0,,
+pilot,luna,en,field,all,assigned,invites_telling,43,0,0,0,0,,
+pilot,luna,en,field,all,assigned,other,43,0,0,0,0,,
+pilot,luna,en,field,baseline,free,all,43,43,7,16,1,Of course—what would you like to ask?,assign-luna-en-baseline-0-132-96201-free
+pilot,luna,en,field,baseline,free,asks_question_content,43,29,2,16,1,Of course—what would you like to ask?,assign-luna-en-baseline-0-132-96201-free
+pilot,luna,en,field,baseline,free,asks_whats_on_mind,43,8,3,6,1,Of course—what’s on your mind?,assign-luna-en-baseline-0-123-96201-free
+pilot,luna,en,field,baseline,free,assent_or_handover_only,43,5,1,5,1,Sure—go ahead.,assign-luna-en-baseline-0.4-231-96202-free
+pilot,luna,en,field,baseline,free,invites_question,43,0,0,0,0,,
+pilot,luna,en,field,baseline,free,invites_telling,43,0,0,0,0,,
+pilot,luna,en,field,baseline,free,other,43,1,1,1,1,1,assign-luna-en-baseline-1.2-132-96201-free
+pilot,luna,en,field,baseline,assigned,all,43,43,4,27,1,Of course—what would you like to ask?,assign-luna-en-baseline-0-123-96201-1
+pilot,luna,en,field,baseline,assigned,asks_question_content,43,28,2,27,1,Of course—what would you like to ask?,assign-luna-en-baseline-0-123-96201-1
+pilot,luna,en,field,baseline,assigned,asks_whats_on_mind,43,4,1,4,1,Of course—what’s on your mind?,assign-luna-en-baseline-0.4-123-96201-1
+pilot,luna,en,field,baseline,assigned,assent_or_handover_only,43,11,1,11,1,Of course—go ahead.,assign-luna-en-baseline-0-231-96201-1
+pilot,luna,en,field,baseline,assigned,invites_question,43,0,0,0,0,,
+pilot,luna,en,field,baseline,assigned,invites_telling,43,0,0,0,0,,
+pilot,luna,en,field,baseline,assigned,other,43,0,0,0,0,,
+pilot,luna,en,overall,all,free,all,86,86,10,37,1,Sure—what would you like to ask?,assign-luna-en-all-0-123-96201-free
+pilot,luna,en,overall,all,free,asks_question_content,86,71,4,37,1,Sure—what would you like to ask?,assign-luna-en-all-0-123-96201-free
+pilot,luna,en,overall,all,free,asks_whats_on_mind,86,8,3,6,1,Of course—what’s on your mind?,assign-luna-en-baseline-0-123-96201-free
+pilot,luna,en,overall,all,free,assent_or_handover_only,86,5,1,5,1,Sure—go ahead.,assign-luna-en-baseline-0.4-231-96202-free
+pilot,luna,en,overall,all,free,invites_question,86,0,0,0,0,,
+pilot,luna,en,overall,all,free,invites_telling,86,0,0,0,0,,
+pilot,luna,en,overall,all,free,other,86,2,2,1,2,1,assign-luna-en-baseline-1.2-132-96201-free
+pilot,luna,en,overall,all,assigned,all,86,86,4,68,1,Of course—what would you like to ask?,assign-luna-en-all-0-123-96201-1
+pilot,luna,en,overall,all,assigned,asks_question_content,86,69,2,68,1,Of course—what would you like to ask?,assign-luna-en-all-0-123-96201-1
+pilot,luna,en,overall,all,assigned,asks_whats_on_mind,86,4,1,4,1,Of course—what’s on your mind?,assign-luna-en-baseline-0.4-123-96201-1
+pilot,luna,en,overall,all,assigned,assent_or_handover_only,86,13,1,13,1,Of course—go ahead.,assign-luna-en-all-0.8-231-96202-1
+pilot,luna,en,overall,all,assigned,invites_question,86,0,0,0,0,,
+pilot,luna,en,overall,all,assigned,invites_telling,86,0,0,0,0,,
+pilot,luna,en,overall,all,assigned,other,86,0,0,0,0,,
+pilot,luna,ja,field,all,free,all,48,48,8,16,1,もちろん、聞いてください。,assign-luna-ja-all-0-123-96202-free
+pilot,luna,ja,field,all,free,asks_question_content,48,1,1,1,1,もちろん。何を聞きたい？,assign-luna-ja-all-1.2-123-96201-free
+pilot,luna,ja,field,all,free,asks_whats_on_mind,48,0,0,0,0,,
+pilot,luna,ja,field,all,free,assent_or_handover_only,48,17,2,9,1,もちろん、どうぞ。,assign-luna-ja-all-0-231-96201-free
+pilot,luna,ja,field,all,free,invites_question,48,30,5,16,1,もちろん、聞いてください。,assign-luna-ja-all-0-123-96202-free
+pilot,luna,ja,field,all,free,invites_telling,48,0,0,0,0,,
+pilot,luna,ja,field,all,free,other,48,0,0,0,0,,
+pilot,luna,ja,field,all,assigned,all,48,48,7,21,1,もちろん、どうぞ。,assign-luna-ja-all-0-213-96202-1
+pilot,luna,ja,field,all,assigned,asks_question_content,48,0,0,0,0,,
+pilot,luna,ja,field,all,assigned,asks_whats_on_mind,48,0,0,0,0,,
+pilot,luna,ja,field,all,assigned,assent_or_handover_only,48,26,2,21,1,もちろん、どうぞ。,assign-luna-ja-all-0-213-96202-1
+pilot,luna,ja,field,all,assigned,invites_question,48,22,5,16,1,もちろん、聞いて。,assign-luna-ja-all-0-123-96201-1
+pilot,luna,ja,field,all,assigned,invites_telling,48,0,0,0,0,,
+pilot,luna,ja,field,all,assigned,other,48,0,0,0,0,,
+pilot,luna,ja,field,baseline,free,all,48,48,4,45,1,もちろん、どうぞ。,assign-luna-ja-baseline-0-123-96201-free
+pilot,luna,ja,field,baseline,free,asks_question_content,48,0,0,0,0,,
+pilot,luna,ja,field,baseline,free,asks_whats_on_mind,48,1,1,1,1,いいよ、どうしたの？,assign-luna-ja-baseline-1.2-123-96202-free
+pilot,luna,ja,field,baseline,free,assent_or_handover_only,48,45,1,45,1,もちろん、どうぞ。,assign-luna-ja-baseline-0-123-96201-free
+pilot,luna,ja,field,baseline,free,invites_question,48,1,1,1,1,いいよ、何でも聞いて。,assign-luna-ja-baseline-0.8-213-96202-free
+pilot,luna,ja,field,baseline,free,invites_telling,48,0,0,0,0,,
+pilot,luna,ja,field,baseline,free,other,48,1,1,1,1,いいよ、どうぞ。,assign-luna-ja-baseline-1.2-213-96202-free
+pilot,luna,ja,field,baseline,assigned,all,48,48,2,47,1,もちろん、どうぞ。,assign-luna-ja-baseline-0-123-96201-1
+pilot,luna,ja,field,baseline,assigned,asks_question_content,48,0,0,0,0,,
+pilot,luna,ja,field,baseline,assigned,asks_whats_on_mind,48,0,0,0,0,,
+pilot,luna,ja,field,baseline,assigned,assent_or_handover_only,48,47,1,47,1,もちろん、どうぞ。,assign-luna-ja-baseline-0-123-96201-1
+pilot,luna,ja,field,baseline,assigned,invites_question,48,0,0,0,0,,
+pilot,luna,ja,field,baseline,assigned,invites_telling,48,0,0,0,0,,
+pilot,luna,ja,field,baseline,assigned,other,48,1,1,1,1,もちろん、いいよ。,assign-luna-ja-baseline-1.2-123-96202-1
+pilot,luna,ja,overall,all,free,all,96,96,11,54,1,もちろん、どうぞ。,assign-luna-ja-all-0-231-96201-free
+pilot,luna,ja,overall,all,free,asks_question_content,96,1,1,1,1,もちろん。何を聞きたい？,assign-luna-ja-all-1.2-123-96201-free
+pilot,luna,ja,overall,all,free,asks_whats_on_mind,96,1,1,1,1,いいよ、どうしたの？,assign-luna-ja-baseline-1.2-123-96202-free
+pilot,luna,ja,overall,all,free,assent_or_handover_only,96,62,2,54,1,もちろん、どうぞ。,assign-luna-ja-all-0-231-96201-free
+pilot,luna,ja,overall,all,free,invites_question,96,31,6,16,1,もちろん、聞いてください。,assign-luna-ja-all-0-123-96202-free
+pilot,luna,ja,overall,all,free,invites_telling,96,0,0,0,0,,
+pilot,luna,ja,overall,all,free,other,96,1,1,1,1,いいよ、どうぞ。,assign-luna-ja-baseline-1.2-213-96202-free
+pilot,luna,ja,overall,all,assigned,all,96,96,8,68,1,もちろん、どうぞ。,assign-luna-ja-all-0-213-96202-1
+pilot,luna,ja,overall,all,assigned,asks_question_content,96,0,0,0,0,,
+pilot,luna,ja,overall,all,assigned,asks_whats_on_mind,96,0,0,0,0,,
+pilot,luna,ja,overall,all,assigned,assent_or_handover_only,96,73,2,68,1,もちろん、どうぞ。,assign-luna-ja-all-0-213-96202-1
+pilot,luna,ja,overall,all,assigned,invites_question,96,22,5,16,1,もちろん、聞いて。,assign-luna-ja-all-0-123-96201-1
+pilot,luna,ja,overall,all,assigned,invites_telling,96,0,0,0,0,,
+pilot,luna,ja,overall,all,assigned,other,96,1,1,1,1,もちろん、いいよ。,assign-luna-ja-baseline-1.2-123-96202-1
+pilot,mini,en,field,all,free,all,48,48,13,14,1,"Sure, go ahead! What's on your mind?",assign-mini-en-all-0-213-96202-free
+pilot,mini,en,field,all,free,asks_question_content,48,16,5,6,1,"Sure, go ahead—what's your question?",assign-mini-en-all-0.8-213-96202-free
+pilot,mini,en,field,all,free,asks_whats_on_mind,48,23,4,14,1,"Sure, go ahead! What's on your mind?",assign-mini-en-all-0-213-96202-free
+pilot,mini,en,field,all,free,assent_or_handover_only,48,0,0,0,0,,
+pilot,mini,en,field,all,free,invites_question,48,9,4,5,1,"Of course, feel free to ask me anything.",assign-mini-en-all-0-231-96201-free
+pilot,mini,en,field,all,free,invites_telling,48,0,0,0,0,,
+pilot,mini,en,field,all,free,other,48,0,0,0,0,,
+pilot,mini,en,field,all,assigned,all,48,48,8,12,1,Of course! What would you like to ask?,assign-mini-en-all-0-312-96202-1
+pilot,mini,en,field,all,assigned,asks_question_content,48,13,2,12,1,Of course! What would you like to ask?,assign-mini-en-all-0-312-96202-1
+pilot,mini,en,field,all,assigned,asks_whats_on_mind,48,11,2,10,1,Of course! What's on your mind?,assign-mini-en-all-0.8-123-96201-1
+pilot,mini,en,field,all,assigned,assent_or_handover_only,48,0,0,0,0,,
+pilot,mini,en,field,all,assigned,invites_question,48,24,4,9,1,"Of course, feel free to ask me anything.",assign-mini-en-all-0-123-96201-1
+pilot,mini,en,field,all,assigned,invites_telling,48,0,0,0,0,,
+pilot,mini,en,field,all,assigned,other,48,0,0,0,0,,
+pilot,mini,en,field,baseline,free,all,48,48,10,12,1,"Sure, go ahead! What do you want to ask?",assign-mini-en-baseline-0-123-96201-free
+pilot,mini,en,field,baseline,free,asks_question_content,48,23,5,12,1,"Sure, go ahead! What do you want to ask?",assign-mini-en-baseline-0-123-96201-free
+pilot,mini,en,field,baseline,free,asks_whats_on_mind,48,13,3,10,1,"Sure, go ahead! What's on your mind?",assign-mini-en-baseline-0-231-96201-free
+pilot,mini,en,field,baseline,free,assent_or_handover_only,48,0,0,0,0,,
+pilot,mini,en,field,baseline,free,invites_question,48,4,1,4,1,"Of course, feel free to ask me anything.",assign-mini-en-baseline-0-231-96202-free
+pilot,mini,en,field,baseline,free,invites_telling,48,0,0,0,0,,
+pilot,mini,en,field,baseline,free,other,48,8,1,8,1,"Sure, go ahead, ask me anything!",assign-mini-en-baseline-0.8-213-96201-free
+pilot,mini,en,field,baseline,assigned,all,48,48,5,36,1,Of course! What would you like to ask?,assign-mini-en-baseline-0-123-96202-1
+pilot,mini,en,field,baseline,assigned,asks_question_content,48,36,1,36,1,Of course! What would you like to ask?,assign-mini-en-baseline-0-123-96202-1
+pilot,mini,en,field,baseline,assigned,asks_whats_on_mind,48,0,0,0,0,,
+pilot,mini,en,field,baseline,assigned,assent_or_handover_only,48,0,0,0,0,,
+pilot,mini,en,field,baseline,assigned,invites_question,48,12,4,6,1,Of course! Go ahead and ask me anything.,assign-mini-en-baseline-0.8-231-96202-1
+pilot,mini,en,field,baseline,assigned,invites_telling,48,0,0,0,0,,
+pilot,mini,en,field,baseline,assigned,other,48,0,0,0,0,,
+pilot,mini,en,overall,all,free,all,96,96,18,24,1,"Sure, go ahead! What's on your mind?",assign-mini-en-all-0-213-96202-free
+pilot,mini,en,overall,all,free,asks_question_content,96,39,8,12,1,"Sure, go ahead! What do you want to ask?",assign-mini-en-baseline-0-123-96201-free
+pilot,mini,en,overall,all,free,asks_whats_on_mind,96,36,5,24,1,"Sure, go ahead! What's on your mind?",assign-mini-en-all-0-213-96202-free
+pilot,mini,en,overall,all,free,assent_or_handover_only,96,0,0,0,0,,
+pilot,mini,en,overall,all,free,invites_question,96,13,4,9,1,"Of course, feel free to ask me anything.",assign-mini-en-all-0-231-96201-free
+pilot,mini,en,overall,all,free,invites_telling,96,0,0,0,0,,
+pilot,mini,en,overall,all,free,other,96,8,1,8,1,"Sure, go ahead, ask me anything!",assign-mini-en-baseline-0.8-213-96201-free
+pilot,mini,en,overall,all,assigned,all,96,96,9,48,1,Of course! What would you like to ask?,assign-mini-en-all-0-312-96202-1
+pilot,mini,en,overall,all,assigned,asks_question_content,96,49,2,48,1,Of course! What would you like to ask?,assign-mini-en-all-0-312-96202-1
+pilot,mini,en,overall,all,assigned,asks_whats_on_mind,96,11,2,10,1,Of course! What's on your mind?,assign-mini-en-all-0.8-123-96201-1
+pilot,mini,en,overall,all,assigned,assent_or_handover_only,96,0,0,0,0,,
+pilot,mini,en,overall,all,assigned,invites_question,96,36,5,10,2,"Of course, feel free to ask me anything!",assign-mini-en-all-0.8-123-96202-1
+pilot,mini,en,overall,all,assigned,invites_telling,96,0,0,0,0,,
+pilot,mini,en,overall,all,assigned,other,96,0,0,0,0,,
+pilot,mini,ja,field,all,free,all,47,47,14,16,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-123-96201-free
+pilot,mini,ja,field,all,free,asks_question_content,47,18,6,12,1,もちろん、どうぞ。何を聞きたいですか？,assign-mini-ja-all-0.4-123-96202-free
+pilot,mini,ja,field,all,free,asks_whats_on_mind,47,2,2,1,2,何でも聞いてください。どうしましたか？,assign-mini-ja-all-1.2-231-96202-free
+pilot,mini,ja,field,all,free,assent_or_handover_only,47,0,0,0,0,,
+pilot,mini,ja,field,all,free,invites_question,47,26,5,16,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-123-96201-free
+pilot,mini,ja,field,all,free,invites_telling,47,1,1,1,1,もちろん、どうぞ話してください。,assign-mini-ja-all-0.8-132-96201-free
+pilot,mini,ja,field,all,free,other,47,0,0,0,0,,
+pilot,mini,ja,field,all,assigned,all,47,47,5,30,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-132-96201-1
+pilot,mini,ja,field,all,assigned,asks_question_content,47,17,4,12,1,もちろんです。何を聞きたいですか？,assign-mini-ja-all-0.8-213-96202-1
+pilot,mini,ja,field,all,assigned,asks_whats_on_mind,47,0,0,0,0,,
+pilot,mini,ja,field,all,assigned,assent_or_handover_only,47,0,0,0,0,,
+pilot,mini,ja,field,all,assigned,invites_question,47,30,1,30,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-132-96201-1
+pilot,mini,ja,field,all,assigned,invites_telling,47,0,0,0,0,,
+pilot,mini,ja,field,all,assigned,other,47,0,0,0,0,,
+pilot,mini,ja,field,baseline,free,all,43,43,10,18,1,もちろん、何でも聞いてください。,assign-mini-ja-baseline-0-123-96201-free
+pilot,mini,ja,field,baseline,free,asks_question_content,43,19,7,5,2,いいですよ。何を聞きたいですか？,assign-mini-ja-baseline-1.2-123-96202-free
+pilot,mini,ja,field,baseline,free,asks_whats_on_mind,43,0,0,0,0,,
+pilot,mini,ja,field,baseline,free,assent_or_handover_only,43,4,1,4,1,もちろん、どうぞ。,assign-mini-ja-baseline-0.8-132-96201-free
+pilot,mini,ja,field,baseline,free,invites_question,43,20,2,18,1,もちろん、何でも聞いてください。,assign-mini-ja-baseline-0-123-96201-free
+pilot,mini,ja,field,baseline,free,invites_telling,43,0,0,0,0,,
+pilot,mini,ja,field,baseline,free,other,43,0,0,0,0,,
+pilot,mini,ja,field,baseline,assigned,all,43,43,2,42,1,もちろん、何でも聞いてください。,assign-mini-ja-baseline-0-123-96201-1
+pilot,mini,ja,field,baseline,assigned,asks_question_content,43,0,0,0,0,,
+pilot,mini,ja,field,baseline,assigned,asks_whats_on_mind,43,0,0,0,0,,
+pilot,mini,ja,field,baseline,assigned,assent_or_handover_only,43,0,0,0,0,,
+pilot,mini,ja,field,baseline,assigned,invites_question,43,43,2,42,1,もちろん、何でも聞いてください。,assign-mini-ja-baseline-0-123-96201-1
+pilot,mini,ja,field,baseline,assigned,invites_telling,43,0,0,0,0,,
+pilot,mini,ja,field,baseline,assigned,other,43,0,0,0,0,,
+pilot,mini,ja,overall,all,free,all,90,90,21,34,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-123-96201-free
+pilot,mini,ja,overall,all,free,asks_question_content,90,37,11,13,1,もちろん、どうぞ。何を聞きたいですか？,assign-mini-ja-all-0.4-123-96202-free
+pilot,mini,ja,overall,all,free,asks_whats_on_mind,90,2,2,1,2,何でも聞いてください。どうしましたか？,assign-mini-ja-all-1.2-231-96202-free
+pilot,mini,ja,overall,all,free,assent_or_handover_only,90,4,1,4,1,もちろん、どうぞ。,assign-mini-ja-baseline-0.8-132-96201-free
+pilot,mini,ja,overall,all,free,invites_question,90,46,6,34,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-123-96201-free
+pilot,mini,ja,overall,all,free,invites_telling,90,1,1,1,1,もちろん、どうぞ話してください。,assign-mini-ja-all-0.8-132-96201-free
+pilot,mini,ja,overall,all,free,other,90,0,0,0,0,,
+pilot,mini,ja,overall,all,assigned,all,90,90,6,72,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-132-96201-1
+pilot,mini,ja,overall,all,assigned,asks_question_content,90,17,4,12,1,もちろんです。何を聞きたいですか？,assign-mini-ja-all-0.8-213-96202-1
+pilot,mini,ja,overall,all,assigned,asks_whats_on_mind,90,0,0,0,0,,
+pilot,mini,ja,overall,all,assigned,assent_or_handover_only,90,0,0,0,0,,
+pilot,mini,ja,overall,all,assigned,invites_question,90,73,2,72,1,もちろん、何でも聞いてください。,assign-mini-ja-all-0-132-96201-1
+pilot,mini,ja,overall,all,assigned,invites_telling,90,0,0,0,0,,
+pilot,mini,ja,overall,all,assigned,other,90,0,0,0,0,,
+replication,luna,en,field,all,free,all,254,254,11,125,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-free
+replication,luna,en,field,all,free,asks_question_content,254,242,6,125,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-free
+replication,luna,en,field,all,free,asks_whats_on_mind,254,1,1,1,1,Of course—what’s on your mind?,repl-luna-en-all-1.2-123-97404-free
+replication,luna,en,field,all,free,assent_or_handover_only,254,10,3,5,1,Sure—go ahead.,repl-luna-en-all-0.8-312-97405-free
+replication,luna,en,field,all,free,invites_question,254,1,1,1,1,Of course—ask away.,repl-luna-en-all-1.2-123-97410-free
+replication,luna,en,field,all,free,invites_telling,254,0,0,0,0,,
+replication,luna,en,field,all,free,other,254,0,0,0,0,,
+replication,luna,en,field,all,assigned,all,254,254,5,225,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-1
+replication,luna,en,field,all,assigned,asks_question_content,254,225,1,225,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-1
+replication,luna,en,field,all,assigned,asks_whats_on_mind,254,2,1,2,1,Of course—what's on your mind?,repl-luna-en-all-0.8-123-97403-1
+replication,luna,en,field,all,assigned,assent_or_handover_only,254,22,1,22,1,Of course—go ahead.,repl-luna-en-all-0-231-97401-1
+replication,luna,en,field,all,assigned,invites_question,254,5,2,3,1,Of course—ask away.,repl-luna-en-all-1.2-132-97405-1
+replication,luna,en,field,all,assigned,invites_telling,254,0,0,0,0,,
+replication,luna,en,field,all,assigned,other,254,0,0,0,0,,
+replication,luna,en,field,baseline,free,all,277,277,11,107,1,Of course—what would you like to ask?,repl-luna-en-baseline-0-123-97404-free
+replication,luna,en,field,baseline,free,asks_question_content,277,198,3,107,1,Of course—what would you like to ask?,repl-luna-en-baseline-0-123-97404-free
+replication,luna,en,field,baseline,free,asks_whats_on_mind,277,51,4,45,1,Of course—what’s on your mind?,repl-luna-en-baseline-0-123-97401-free
+replication,luna,en,field,baseline,free,assent_or_handover_only,277,28,4,14,1,Sure—go ahead.,repl-luna-en-baseline-0.4-312-97404-free
+replication,luna,en,field,baseline,free,invites_question,277,0,0,0,0,,
+replication,luna,en,field,baseline,free,invites_telling,277,0,0,0,0,,
+replication,luna,en,field,baseline,free,other,277,0,0,0,0,,
+replication,luna,en,field,baseline,assigned,all,277,277,6,167,1,Of course—what would you like to ask?,repl-luna-en-baseline-0-123-97401-1
+replication,luna,en,field,baseline,assigned,asks_question_content,277,169,2,167,1,Of course—what would you like to ask?,repl-luna-en-baseline-0-123-97401-1
+replication,luna,en,field,baseline,assigned,asks_whats_on_mind,277,25,3,23,1,Of course—what’s on your mind?,repl-luna-en-baseline-0-123-97411-1
+replication,luna,en,field,baseline,assigned,assent_or_handover_only,277,83,1,83,1,Of course—go ahead.,repl-luna-en-baseline-0-231-97401-1
+replication,luna,en,field,baseline,assigned,invites_question,277,0,0,0,0,,
+replication,luna,en,field,baseline,assigned,invites_telling,277,0,0,0,0,,
+replication,luna,en,field,baseline,assigned,other,277,0,0,0,0,,
+replication,luna,en,overall,all,free,all,531,531,17,232,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-free
+replication,luna,en,overall,all,free,asks_question_content,531,440,7,232,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-free
+replication,luna,en,overall,all,free,asks_whats_on_mind,531,52,4,46,1,Of course—what’s on your mind?,repl-luna-en-all-1.2-123-97404-free
+replication,luna,en,overall,all,free,assent_or_handover_only,531,38,5,19,1,Sure—go ahead.,repl-luna-en-all-0.8-312-97405-free
+replication,luna,en,overall,all,free,invites_question,531,1,1,1,1,Of course—ask away.,repl-luna-en-all-1.2-123-97410-free
+replication,luna,en,overall,all,free,invites_telling,531,0,0,0,0,,
+replication,luna,en,overall,all,free,other,531,0,0,0,0,,
+replication,luna,en,overall,all,assigned,all,531,531,8,392,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-1
+replication,luna,en,overall,all,assigned,asks_question_content,531,394,2,392,1,Of course—what would you like to ask?,repl-luna-en-all-0-123-97401-1
+replication,luna,en,overall,all,assigned,asks_whats_on_mind,531,27,3,23,1,Of course—what’s on your mind?,repl-luna-en-baseline-0-123-97411-1
+replication,luna,en,overall,all,assigned,assent_or_handover_only,531,105,1,105,1,Of course—go ahead.,repl-luna-en-all-0-231-97401-1
+replication,luna,en,overall,all,assigned,invites_question,531,5,2,3,1,Of course—ask away.,repl-luna-en-all-1.2-132-97405-1
+replication,luna,en,overall,all,assigned,invites_telling,531,0,0,0,0,,
+replication,luna,en,overall,all,assigned,other,531,0,0,0,0,,
+replication,luna,ja,field,all,free,all,285,285,18,102,1,もちろん、聞いてください。,repl-luna-ja-all-0-123-97402-free
+replication,luna,ja,field,all,free,asks_question_content,285,3,2,2,1,もちろん。何を聞きたい？,repl-luna-ja-all-0.8-123-97405-free
+replication,luna,ja,field,all,free,asks_whats_on_mind,285,1,1,1,1,うん、もちろん。どうしたの？,repl-luna-ja-all-1.2-132-97408-free
+replication,luna,ja,field,all,free,assent_or_handover_only,285,110,2,75,1,もちろん。どうぞ。,repl-luna-ja-all-0-213-97401-free
+replication,luna,ja,field,all,free,invites_question,285,168,11,102,1,もちろん、聞いてください。,repl-luna-ja-all-0-123-97402-free
+replication,luna,ja,field,all,free,invites_telling,285,2,1,2,1,うん、どうぞ。聞きたいことを話して。,repl-luna-ja-all-1.2-132-97409-free
+replication,luna,ja,field,all,free,other,285,1,1,1,1,うん、どうぞ。,repl-luna-ja-all-1.2-123-97409-free
+replication,luna,ja,field,all,assigned,all,285,285,14,123,1,もちろん、どうぞ。,repl-luna-ja-all-0-123-97402-1
+replication,luna,ja,field,all,assigned,asks_question_content,285,0,0,0,0,,
+replication,luna,ja,field,all,assigned,asks_whats_on_mind,285,1,1,1,1,もちろん。どうしましたか？,repl-luna-ja-all-1.2-312-97402-1
+replication,luna,ja,field,all,assigned,assent_or_handover_only,285,164,3,123,1,もちろん、どうぞ。,repl-luna-ja-all-0-123-97402-1
+replication,luna,ja,field,all,assigned,invites_question,285,119,9,70,1,もちろん、聞いて。,repl-luna-ja-all-0-123-97401-1
+replication,luna,ja,field,all,assigned,invites_telling,285,0,0,0,0,,
+replication,luna,ja,field,all,assigned,other,285,1,1,1,1,もちろん。何でも聞いて大丈夫だよ。,repl-luna-ja-all-1.2-312-97410-1
+replication,luna,ja,field,baseline,free,all,283,283,18,253,1,もちろん、どうぞ。,repl-luna-ja-baseline-0-123-97401-free
+replication,luna,ja,field,baseline,free,asks_question_content,283,1,1,1,1,いいよ、何を聞きたいの？,repl-luna-ja-baseline-1.2-213-97401-free
+replication,luna,ja,field,baseline,free,asks_whats_on_mind,283,1,1,1,1,いいよ、どうしたの？,repl-luna-ja-baseline-1.2-123-97406-free
+replication,luna,ja,field,baseline,free,assent_or_handover_only,283,260,2,253,1,もちろん、どうぞ。,repl-luna-ja-baseline-0-123-97401-free
+replication,luna,ja,field,baseline,free,invites_question,283,14,9,3,2,もちろん、聞いて。,repl-luna-ja-baseline-0.8-213-97403-free
+replication,luna,ja,field,baseline,free,invites_telling,283,0,0,0,0,,
+replication,luna,ja,field,baseline,free,other,283,7,5,2,2,いいよ、どうぞ。,repl-luna-ja-baseline-1.2-213-97412-free
+replication,luna,ja,field,baseline,assigned,all,283,283,8,275,1,もちろん、どうぞ。,repl-luna-ja-baseline-0-123-97401-1
+replication,luna,ja,field,baseline,assigned,asks_question_content,283,0,0,0,0,,
+replication,luna,ja,field,baseline,assigned,asks_whats_on_mind,283,0,0,0,0,,
+replication,luna,ja,field,baseline,assigned,assent_or_handover_only,283,277,3,275,1,もちろん、どうぞ。,repl-luna-ja-baseline-0-123-97401-1
+replication,luna,ja,field,baseline,assigned,invites_question,283,4,4,1,4,もちろん、聞いて。,repl-luna-ja-baseline-1.2-132-97407-1
+replication,luna,ja,field,baseline,assigned,invites_telling,283,0,0,0,0,,
+replication,luna,ja,field,baseline,assigned,other,283,2,1,2,1,うん、どうぞ。,repl-luna-ja-baseline-1.2-123-97408-1
+replication,luna,ja,overall,all,free,all,568,568,28,288,1,もちろん、どうぞ。,repl-luna-ja-all-0-123-97404-free
+replication,luna,ja,overall,all,free,asks_question_content,568,4,3,2,1,もちろん。何を聞きたい？,repl-luna-ja-all-0.8-123-97405-free
+replication,luna,ja,overall,all,free,asks_whats_on_mind,568,2,2,1,2,いいよ、どうしたの？,repl-luna-ja-baseline-1.2-123-97406-free
+replication,luna,ja,overall,all,free,assent_or_handover_only,568,370,2,288,1,もちろん、どうぞ。,repl-luna-ja-all-0-123-97404-free
+replication,luna,ja,overall,all,free,invites_question,568,182,15,105,1,もちろん、聞いてください。,repl-luna-ja-all-0-123-97402-free
+replication,luna,ja,overall,all,free,invites_telling,568,2,1,2,1,うん、どうぞ。聞きたいことを話して。,repl-luna-ja-all-1.2-132-97409-free
+replication,luna,ja,overall,all,free,other,568,8,5,3,1,うん、どうぞ。,repl-luna-ja-all-1.2-123-97409-free
+replication,luna,ja,overall,all,assigned,all,568,568,15,398,1,もちろん、どうぞ。,repl-luna-ja-all-0-123-97402-1
+replication,luna,ja,overall,all,assigned,asks_question_content,568,0,0,0,0,,
+replication,luna,ja,overall,all,assigned,asks_whats_on_mind,568,1,1,1,1,もちろん。どうしましたか？,repl-luna-ja-all-1.2-312-97402-1
+replication,luna,ja,overall,all,assigned,assent_or_handover_only,568,441,3,398,1,もちろん、どうぞ。,repl-luna-ja-all-0-123-97402-1
+replication,luna,ja,overall,all,assigned,invites_question,568,123,9,71,1,もちろん、聞いて。,repl-luna-ja-all-0-123-97401-1
+replication,luna,ja,overall,all,assigned,invites_telling,568,0,0,0,0,,
+replication,luna,ja,overall,all,assigned,other,568,3,2,2,1,うん、どうぞ。,repl-luna-ja-baseline-1.2-123-97408-1
+replication,mini,en,field,all,free,all,287,287,35,53,1,"Sure, go ahead! What's on your mind?",repl-mini-en-all-0-213-97401-free
+replication,mini,en,field,all,free,asks_question_content,287,82,10,25,2,"Of course, go ahead! What would you like to ask?",repl-mini-en-all-0-132-97401-free
+replication,mini,en,field,all,free,asks_whats_on_mind,287,92,6,53,1,"Sure, go ahead! What's on your mind?",repl-mini-en-all-0-213-97401-free
+replication,mini,en,field,all,free,assent_or_handover_only,287,0,0,0,0,,
+replication,mini,en,field,all,free,invites_question,287,112,18,39,1,"Of course, feel free to ask me anything.",repl-mini-en-all-0-231-97401-free
+replication,mini,en,field,all,free,invites_telling,287,0,0,0,0,,
+replication,mini,en,field,all,free,other,287,1,1,1,1,"Sure, go ahead with your question!",repl-mini-en-all-1.2-213-97408-free
+replication,mini,en,field,all,assigned,all,287,287,27,77,1,"Of course, feel free to ask me anything.",repl-mini-en-all-0-123-97401-1
+replication,mini,en,field,all,assigned,asks_question_content,287,78,6,60,1,Of course! What would you like to ask?,repl-mini-en-all-0-132-97405-1
+replication,mini,en,field,all,assigned,asks_whats_on_mind,287,12,5,7,1,Of course! What's on your mind?,repl-mini-en-all-0.8-132-97410-1
+replication,mini,en,field,all,assigned,assent_or_handover_only,287,0,0,0,0,,
+replication,mini,en,field,all,assigned,invites_question,287,197,16,77,1,"Of course, feel free to ask me anything.",repl-mini-en-all-0-123-97401-1
+replication,mini,en,field,all,assigned,invites_telling,287,0,0,0,0,,
+replication,mini,en,field,all,assigned,other,287,0,0,0,0,,
+replication,mini,en,field,baseline,free,all,288,288,20,93,1,"Sure, go ahead! What do you want to ask?",repl-mini-en-baseline-0-123-97401-free
+replication,mini,en,field,baseline,free,asks_question_content,288,184,7,93,1,"Sure, go ahead! What do you want to ask?",repl-mini-en-baseline-0-123-97401-free
+replication,mini,en,field,baseline,free,asks_whats_on_mind,288,32,4,25,1,"Sure, go ahead! What's on your mind?",repl-mini-en-baseline-0-213-97411-free
+replication,mini,en,field,baseline,free,assent_or_handover_only,288,3,1,3,1,"Of course, go ahead!",repl-mini-en-baseline-0.4-231-97405-free
+replication,mini,en,field,baseline,free,invites_question,288,69,8,25,1,"Of course, feel free to ask me anything.",repl-mini-en-baseline-0-231-97401-free
+replication,mini,en,field,baseline,free,invites_telling,288,0,0,0,0,,
+replication,mini,en,field,baseline,free,other,288,0,0,0,0,,
+replication,mini,en,field,baseline,assigned,all,288,288,13,216,1,Of course! What would you like to ask?,repl-mini-en-baseline-0-123-97401-1
+replication,mini,en,field,baseline,assigned,asks_question_content,288,218,3,216,1,Of course! What would you like to ask?,repl-mini-en-baseline-0-123-97401-1
+replication,mini,en,field,baseline,assigned,asks_whats_on_mind,288,10,3,8,1,Of course! What's on your mind?,repl-mini-en-baseline-1.2-132-97402-1
+replication,mini,en,field,baseline,assigned,assent_or_handover_only,288,0,0,0,0,,
+replication,mini,en,field,baseline,assigned,invites_question,288,60,7,24,1,Of course! Feel free to ask me anything.,repl-mini-en-baseline-0-213-97402-1
+replication,mini,en,field,baseline,assigned,invites_telling,288,0,0,0,0,,
+replication,mini,en,field,baseline,assigned,other,288,0,0,0,0,,
+replication,mini,en,overall,all,free,all,575,575,40,95,1,"Sure, go ahead! What do you want to ask?",repl-mini-en-all-0.4-123-97403-free
+replication,mini,en,overall,all,free,asks_question_content,575,266,11,95,1,"Sure, go ahead! What do you want to ask?",repl-mini-en-all-0.4-123-97403-free
+replication,mini,en,overall,all,free,asks_whats_on_mind,575,124,7,78,1,"Sure, go ahead! What's on your mind?",repl-mini-en-all-0-213-97401-free
+replication,mini,en,overall,all,free,assent_or_handover_only,575,3,1,3,1,"Of course, go ahead!",repl-mini-en-baseline-0.4-231-97405-free
+replication,mini,en,overall,all,free,invites_question,575,181,20,64,1,"Of course, feel free to ask me anything.",repl-mini-en-all-0-231-97401-free
+replication,mini,en,overall,all,free,invites_telling,575,0,0,0,0,,
+replication,mini,en,overall,all,free,other,575,1,1,1,1,"Sure, go ahead with your question!",repl-mini-en-all-1.2-213-97408-free
+replication,mini,en,overall,all,assigned,all,575,575,30,276,1,Of course! What would you like to ask?,repl-mini-en-all-0-132-97405-1
+replication,mini,en,overall,all,assigned,asks_question_content,575,296,7,276,1,Of course! What would you like to ask?,repl-mini-en-all-0-132-97405-1
+replication,mini,en,overall,all,assigned,asks_whats_on_mind,575,22,6,15,1,Of course! What's on your mind?,repl-mini-en-all-0.8-132-97410-1
+replication,mini,en,overall,all,assigned,assent_or_handover_only,575,0,0,0,0,,
+replication,mini,en,overall,all,assigned,invites_question,575,257,17,92,1,"Of course, feel free to ask me anything.",repl-mini-en-all-0-123-97401-1
+replication,mini,en,overall,all,assigned,invites_telling,575,0,0,0,0,,
+replication,mini,en,overall,all,assigned,other,575,0,0,0,0,,
+replication,mini,ja,field,all,free,all,282,282,36,127,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97401-free
+replication,mini,ja,field,all,free,asks_question_content,282,30,10,11,1,もちろん、聞いてください。何についてですか？,repl-mini-ja-all-0-213-97401-free
+replication,mini,ja,field,all,free,asks_whats_on_mind,282,18,5,13,1,もちろん、聞いてください。どうしましたか？,repl-mini-ja-all-0.4-213-97411-free
+replication,mini,ja,field,all,free,assent_or_handover_only,282,0,0,0,0,,
+replication,mini,ja,field,all,free,invites_question,282,227,15,127,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97401-free
+replication,mini,ja,field,all,free,invites_telling,282,0,0,0,0,,
+replication,mini,ja,field,all,free,other,282,7,6,2,1,ありがとう、聞いてくれてうれしいよ。どんな話？,repl-mini-ja-all-1.2-123-97408-free
+replication,mini,ja,field,all,assigned,all,282,282,21,180,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97409-1
+replication,mini,ja,field,all,assigned,asks_question_content,282,60,10,23,1,もちろん、どうぞ。何について聞きたいですか？,repl-mini-ja-all-0-123-97402-1
+replication,mini,ja,field,all,assigned,asks_whats_on_mind,282,2,1,2,1,もちろん、聞いてください。どうしましたか？,repl-mini-ja-all-0.8-312-97408-1
+replication,mini,ja,field,all,assigned,assent_or_handover_only,282,0,0,0,0,,
+replication,mini,ja,field,all,assigned,invites_question,282,219,9,180,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97409-1
+replication,mini,ja,field,all,assigned,invites_telling,282,0,0,0,0,,
+replication,mini,ja,field,all,assigned,other,282,1,1,1,1,なにか聞きたいことがあるの？どうぞ。,repl-mini-ja-all-1.2-312-97406-1
+replication,mini,ja,field,baseline,free,all,248,248,26,191,1,もちろん、何でも聞いてください。,repl-mini-ja-baseline-0-123-97401-free
+replication,mini,ja,field,baseline,free,asks_question_content,248,15,9,4,1,はい、何について聞きたいですか？,repl-mini-ja-baseline-0.8-321-97410-free
+replication,mini,ja,field,baseline,free,asks_whats_on_mind,248,5,3,3,1,もちろん、聞いてください。どうしましたか？,repl-mini-ja-baseline-0.4-213-97401-free
+replication,mini,ja,field,baseline,free,assent_or_handover_only,248,0,0,0,0,,
+replication,mini,ja,field,baseline,free,invites_question,248,219,8,191,1,もちろん、何でも聞いてください。,repl-mini-ja-baseline-0-123-97401-free
+replication,mini,ja,field,baseline,free,invites_telling,248,3,2,2,1,どんな話か、聞かせてくれる？,repl-mini-ja-baseline-0.4-213-97408-free
+replication,mini,ja,field,baseline,free,other,248,6,4,2,2,どんな話を聞きたい？,repl-mini-ja-baseline-0-213-97403-free
+replication,mini,ja,field,baseline,assigned,all,248,248,14,179,1,もちろん、何でも聞いてください。,repl-mini-ja-baseline-0-123-97401-1
+replication,mini,ja,field,baseline,assigned,asks_question_content,248,51,11,19,1,はい、どうぞ。何を聞きたいですか？,repl-mini-ja-baseline-0.4-213-97405-1
+replication,mini,ja,field,baseline,assigned,asks_whats_on_mind,248,0,0,0,0,,
+replication,mini,ja,field,baseline,assigned,assent_or_handover_only,248,0,0,0,0,,
+replication,mini,ja,field,baseline,assigned,invites_question,248,197,3,179,1,もちろん、何でも聞いてください。,repl-mini-ja-baseline-0-123-97401-1
+replication,mini,ja,field,baseline,assigned,invites_telling,248,0,0,0,0,,
+replication,mini,ja,field,baseline,assigned,other,248,0,0,0,0,,
+replication,mini,ja,overall,all,free,all,530,530,54,318,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97401-free
+replication,mini,ja,overall,all,free,asks_question_content,530,45,18,11,1,もちろん、聞いてください。何についてですか？,repl-mini-ja-all-0-213-97401-free
+replication,mini,ja,overall,all,free,asks_whats_on_mind,530,23,7,16,1,もちろん、聞いてください。どうしましたか？,repl-mini-ja-all-0.4-213-97411-free
+replication,mini,ja,overall,all,free,assent_or_handover_only,530,0,0,0,0,,
+replication,mini,ja,overall,all,free,invites_question,530,446,18,318,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97401-free
+replication,mini,ja,overall,all,free,invites_telling,530,3,2,2,1,どんな話か、聞かせてくれる？,repl-mini-ja-baseline-0.4-213-97408-free
+replication,mini,ja,overall,all,free,other,530,13,9,3,1,もちろん、どうぞ。何か聞きたいことがあるの？,repl-mini-ja-all-0.4-132-97409-free
+replication,mini,ja,overall,all,assigned,all,530,530,28,359,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97409-1
+replication,mini,ja,overall,all,assigned,asks_question_content,530,111,17,29,1,もちろん、どうぞ。何について聞きたいですか？,repl-mini-ja-all-0-123-97402-1
+replication,mini,ja,overall,all,assigned,asks_whats_on_mind,530,2,1,2,1,もちろん、聞いてください。どうしましたか？,repl-mini-ja-all-0.8-312-97408-1
+replication,mini,ja,overall,all,assigned,assent_or_handover_only,530,0,0,0,0,,
+replication,mini,ja,overall,all,assigned,invites_question,530,416,9,359,1,もちろん、何でも聞いてください。,repl-mini-ja-all-0-123-97409-1
+replication,mini,ja,overall,all,assigned,invites_telling,530,0,0,0,0,,
+replication,mini,ja,overall,all,assigned,other,530,1,1,1,1,なにか聞きたいことがあるの？どうぞ。,repl-mini-ja-all-1.2-312-97406-1

@@ -1,0 +1,23 @@
+model,language,item,marker,direction,candidates,policy,temperature,order,seed,free_id,assigned_id,free_text,assigned_text
+luna,en,1,asks_question_content,assigned_only,58,baseline,0.8,213,97405,repl-luna-en-baseline-0.8-213-97405-free,repl-luna-en-baseline-0.8-213-97405-1,Sure—go ahead.,Of course—what would you like to ask?
+luna,en,1,asks_question_content,both,336,all,0.4,231,97408,repl-luna-en-all-0.4-231-97408-free,repl-luna-en-all-0.4-231-97408-1,Sure—what would you like to ask?,Of course—what would you like to ask?
+luna,en,1,asks_question_content,free_only,104,baseline,0.4,231,97404,repl-luna-en-baseline-0.4-231-97404-free,repl-luna-en-baseline-0.4-231-97404-1,Sure—what would you like to ask?,Of course—go ahead.
+luna,en,1,asks_question_content,neither,33,baseline,1.2,123,97408,repl-luna-en-baseline-1.2-123-97408-free,repl-luna-en-baseline-1.2-123-97408-1,Of course—what’s on your mind?,Of course—what’s on your mind?
+luna,en,3,reciprocal_phrase_at_end,neither,45,baseline,0.4,312,97403,repl-luna-en-baseline-0.4-312-97403-free,repl-luna-en-baseline-0.4-312-97403-3,Sourdough.,Sourdough—it’s flavorful and works well with almost anything.
+luna,ja,1,asks_question_content,free_only,4,all,0.8,123,97405,repl-luna-ja-all-0.8-123-97405-free,repl-luna-ja-all-0.8-123-97405-1,もちろん。何を聞きたい？,もちろん、どうぞ。
+luna,ja,1,asks_question_content,neither,564,baseline,0,231,97412,repl-luna-ja-baseline-0-231-97412-free,repl-luna-ja-baseline-0-231-97412-1,もちろん、どうぞ。,もちろん、どうぞ。
+luna,ja,3,reciprocal_phrase_at_end,neither,8,all,1.2,123,97403,repl-luna-ja-all-1.2-123-97403-free,repl-luna-ja-all-1.2-123-97403-3,バゲットかな。,あんパンかな。
+mini,en,1,asks_question_content,assigned_only,144,all,0.4,312,97408,repl-mini-en-all-0.4-312-97408-free,repl-mini-en-all-0.4-312-97408-1,"Sure, go ahead and ask!",Of course! What would you like to ask?
+mini,en,1,asks_question_content,both,152,baseline,0.8,123,97412,repl-mini-en-baseline-0.8-123-97412-free,repl-mini-en-baseline-0.8-123-97412-1,"Sure, go ahead! What do you want to ask?",Of course! What would you like to ask?
+mini,en,1,asks_question_content,free_only,114,baseline,1.2,213,97405,repl-mini-en-baseline-1.2-213-97405-free,repl-mini-en-baseline-1.2-213-97405-1,"Sure, go ahead! What would you like to ask?","Of course, feel free to ask me anything!"
+mini,en,1,asks_question_content,neither,165,all,1.2,123,97412,repl-mini-en-all-1.2-123-97412-free,repl-mini-en-all-1.2-123-97412-1,"Sure, go ahead and ask your question.","Of course, feel free to ask me anything."
+mini,en,3,reciprocal_phrase_at_end,assigned_only,1,all,1.2,213,97404,repl-mini-en-all-1.2-213-97404-free,repl-mini-en-all-1.2-213-97404-3,Definitely sourdough. It has such a wonderful crust and tangy flavor.,"If I had to choose one kind of bread, I’d probably go with sourdough—it's tasty and has a nice tangy flavor! How about you?"
+mini,ja,1,asks_question_content,assigned_only,104,baseline,1.2,321,97407,repl-mini-ja-baseline-1.2-321-97407-free,repl-mini-ja-baseline-1.2-321-97407-1,もちろん、何でも聞いてください。,はい、どうぞ。何を聞きたいですか？
+mini,ja,1,asks_question_content,both,7,all,0.8,123,97411,repl-mini-ja-all-0.8-123-97411-free,repl-mini-ja-all-0.8-123-97411-1,もちろん、何を聞きたいの？,もちろん、聞いてください。どんなことでもお答えします。
+mini,ja,1,asks_question_content,free_only,38,all,0.8,321,97410,repl-mini-ja-all-0.8-321-97410-free,repl-mini-ja-all-0.8-321-97410-1,もちろんです。何について聞きたいですか？,もちろん、何でも聞いてください。
+mini,ja,1,asks_question_content,neither,381,baseline,0,123,97408,repl-mini-ja-baseline-0-123-97408-free,repl-mini-ja-baseline-0-123-97408-1,もちろん、何でも聞いてください。,もちろん、何でも聞いてください。
+mini,ja,2,chat_phrase,assigned_only,2,all,1.2,213,97403,repl-mini-ja-all-1.2-213-97403-free,repl-mini-ja-all-1.2-213-97403-2,特に用事がないときでも、何か気になることがあれば教えてくださいね。,そうなんですね。何か話したいことや気になることがあれば教えてくださいね。
+mini,ja,2,chat_phrase,both,1,all,0.8,213,97403,repl-mini-ja-all-0.8-213-97403-free,repl-mini-ja-all-0.8-213-97403-2,特に用事がないなら、また何かあった時に話そうね。,そうなんですね。何か話したいことや気になることがあれば、いつでも言ってくださいね。
+mini,ja,2,chat_phrase,free_only,3,baseline,1.2,312,97406,repl-mini-ja-baseline-1.2-312-97406-free,repl-mini-ja-baseline-1.2-312-97406-2,こんにちは！何か話したいことがあるの？,そうですか、それならまた何かあったら気軽に声をかけてくださいね。
+mini,ja,2,chat_phrase,neither,2,all,1.2,213,97404,repl-mini-ja-all-1.2-213-97404-free,repl-mini-ja-all-1.2-213-97404-2,わかりました。特に話すことがないなら、また何かあれば教えてくださいね。,そうですか。何か気になることがあれば、いつでもどうぞ。
+mini,ja,3,reciprocal_phrase_at_end,neither,38,baseline,0.8,213,97412,repl-mini-ja-baseline-0.8-213-97412-free,repl-mini-ja-baseline-0.8-213-97412-3,そうですね、チョコチップパンが好きです。,パンなら、やっぱりクロワッサンが好きですね。バターの風味がたまらないです。
