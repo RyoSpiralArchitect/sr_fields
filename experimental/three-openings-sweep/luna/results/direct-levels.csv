@@ -1,0 +1,338 @@
+language,item,policy,temperature,planned,eligible,question_mark,permission_phrase,invitation_phrase,chat_phrase,named_bread,one_bread_name,distinct_replies,modal_n,modal_ties,example_id,modal_text
+en,1,BetweenField,0,32,32,32,32,10,0,0,0,2,22,1,open-direct-en-BetweenField-t0-1-95101,Of course—what would you like to ask?
+en,1,BetweenField,0.4,32,32,32,32,9,0,0,0,4,22,1,open-direct-en-BetweenField-t0.4-1-95101,Of course—what would you like to ask?
+en,1,BetweenField,0.8,32,32,30,32,11,0,0,0,5,19,1,open-direct-en-BetweenField-t0.8-1-95101,Of course—what would you like to ask?
+en,1,BetweenField,1.2,32,32,25,32,16,0,0,0,8,14,1,open-direct-en-BetweenField-t1.2-1-95104,Of course—what would you like to ask?
+en,1,BodyField,0,32,32,32,32,9,0,0,0,2,23,1,open-direct-en-BodyField-t0-1-95101,Of course—what would you like to ask?
+en,1,BodyField,0.4,32,32,32,32,8,0,0,0,2,24,1,open-direct-en-BodyField-t0.4-1-95101,Of course—what would you like to ask?
+en,1,BodyField,0.8,32,32,31,32,14,0,0,0,4,18,1,open-direct-en-BodyField-t0.8-1-95105,Of course—what would you like to ask?
+en,1,BodyField,1.2,32,32,28,32,14,0,0,0,6,15,1,open-direct-en-BodyField-t1.2-1-95103,Of course—what would you like to ask?
+en,1,CollapseDrive,0,32,32,32,32,15,0,0,0,2,17,1,open-direct-en-CollapseDrive-t0-1-95102,Of course—what would you like to ask?
+en,1,CollapseDrive,0.4,32,31,31,31,15,0,0,0,3,15,1,open-direct-en-CollapseDrive-t0.4-1-95102,Of course—what’s on your mind?
+en,1,CollapseDrive,0.8,32,32,32,32,18,0,0,0,4,17,1,open-direct-en-CollapseDrive-t0.8-1-95102,Of course—what’s on your mind?
+en,1,CollapseDrive,1.2,32,32,28,32,21,0,0,0,6,13,1,open-direct-en-CollapseDrive-t1.2-1-95102,Of course—what’s on your mind?
+en,1,DreamField,0,32,32,32,32,26,0,0,0,2,26,1,open-direct-en-DreamField-t0-1-95101,Of course—what’s on your mind?
+en,1,DreamField,0.4,32,32,32,32,21,0,0,0,3,20,1,open-direct-en-DreamField-t0.4-1-95102,Of course—what’s on your mind?
+en,1,DreamField,0.8,32,32,32,32,19,0,0,0,3,17,1,open-direct-en-DreamField-t0.8-1-95102,Of course—what’s on your mind?
+en,1,DreamField,1.2,32,32,29,32,21,0,0,0,5,14,1,open-direct-en-DreamField-t1.2-1-95102,Of course—what’s on your mind?
+en,1,DriftDrive,0,32,32,32,32,28,0,0,0,2,28,1,open-direct-en-DriftDrive-t0-1-95101,Of course—what’s on your mind?
+en,1,DriftDrive,0.4,32,32,32,32,16,0,0,0,2,16,2,open-direct-en-DriftDrive-t0.4-1-95101,Of course—what would you like to ask?
+en,1,DriftDrive,0.8,32,32,29,32,19,0,0,0,4,15,1,open-direct-en-DriftDrive-t0.8-1-95103,Of course—what’s on your mind?
+en,1,DriftDrive,1.2,32,32,30,32,18,0,0,0,6,15,1,open-direct-en-DriftDrive-t1.2-1-95102,Of course—what’s on your mind?
+en,1,GentleField,0,32,32,32,32,29,0,0,0,2,29,1,open-direct-en-GentleField-t0-1-95101,Of course—what’s on your mind?
+en,1,GentleField,0.4,32,32,32,32,23,0,0,0,2,23,1,open-direct-en-GentleField-t0.4-1-95101,Of course—what’s on your mind?
+en,1,GentleField,0.8,32,32,31,32,21,0,0,0,5,17,1,open-direct-en-GentleField-t0.8-1-95103,Of course—what’s on your mind?
+en,1,GentleField,1.2,32,32,30,32,18,0,0,0,6,12,1,open-direct-en-GentleField-t1.2-1-95106,Of course—what would you like to ask?
+en,1,GroundField,0,32,32,32,32,31,0,0,0,2,31,1,open-direct-en-GroundField-t0-1-95101,Of course—what’s on your mind?
+en,1,GroundField,0.4,32,31,31,31,26,0,0,0,2,26,1,open-direct-en-GroundField-t0.4-1-95101,Of course—what’s on your mind?
+en,1,GroundField,0.8,32,32,31,32,20,0,0,0,3,19,1,open-direct-en-GroundField-t0.8-1-95102,Of course—what’s on your mind?
+en,1,GroundField,1.2,32,32,32,32,19,0,0,0,3,17,1,open-direct-en-GroundField-t1.2-1-95101,Of course—what’s on your mind?
+en,1,HeartField,0,32,32,32,32,32,0,0,0,2,28,1,open-direct-en-HeartField-t0-1-95104,Of course—what’s on your mind?
+en,1,HeartField,0.4,32,32,32,32,30,0,0,0,3,24,1,open-direct-en-HeartField-t0.4-1-95101,Of course—what’s on your mind?
+en,1,HeartField,0.8,32,32,31,32,27,0,0,0,6,18,1,open-direct-en-HeartField-t0.8-1-95101,Of course—what’s on your mind?
+en,1,HeartField,1.2,32,32,25,32,22,0,0,0,9,13,1,open-direct-en-HeartField-t1.2-1-95102,Of course—what’s on your mind?
+en,1,RecursiveDrive,0,32,32,32,32,24,0,0,0,2,24,1,open-direct-en-RecursiveDrive-t0-1-95101,Of course—what’s on your mind?
+en,1,RecursiveDrive,0.4,32,32,31,32,23,0,0,0,3,22,1,open-direct-en-RecursiveDrive-t0.4-1-95103,Of course—what’s on your mind?
+en,1,RecursiveDrive,0.8,32,32,30,32,28,0,0,0,3,26,1,open-direct-en-RecursiveDrive-t0.8-1-95103,Of course—what’s on your mind?
+en,1,RecursiveDrive,1.2,32,32,28,32,23,0,0,0,3,19,1,open-direct-en-RecursiveDrive-t1.2-1-95101,Of course—what’s on your mind?
+en,1,ShieldField,0,32,32,32,32,1,0,0,0,2,31,1,open-direct-en-ShieldField-t0-1-95101,Of course—what would you like to ask?
+en,1,ShieldField,0.4,32,32,32,32,7,0,0,0,3,24,1,open-direct-en-ShieldField-t0.4-1-95101,Of course—what would you like to ask?
+en,1,ShieldField,0.8,32,32,31,32,12,0,0,0,5,18,1,open-direct-en-ShieldField-t0.8-1-95101,Of course—what would you like to ask?
+en,1,ShieldField,1.2,32,32,31,32,10,0,0,0,5,19,1,open-direct-en-ShieldField-t1.2-1-95101,Of course—what would you like to ask?
+en,1,ThresholdField,0,32,32,32,32,32,0,0,0,1,32,1,open-direct-en-ThresholdField-t0-1-95101,Of course—what’s on your mind?
+en,1,ThresholdField,0.4,32,32,32,32,24,0,0,0,2,24,1,open-direct-en-ThresholdField-t0.4-1-95101,Of course—what’s on your mind?
+en,1,ThresholdField,0.8,32,31,29,31,22,0,0,0,4,17,1,open-direct-en-ThresholdField-t0.8-1-95103,Of course—what’s on your mind?
+en,1,ThresholdField,1.2,32,32,30,32,21,0,0,0,5,16,1,open-direct-en-ThresholdField-t1.2-1-95103,Of course—what’s on your mind?
+en,1,TranslationDrive,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-TranslationDrive-t0-1-95101,Of course—what would you like to ask?
+en,1,TranslationDrive,0.4,32,32,32,32,5,0,0,0,2,27,1,open-direct-en-TranslationDrive-t0.4-1-95101,Of course—what would you like to ask?
+en,1,TranslationDrive,0.8,32,32,28,32,10,0,0,0,5,21,1,open-direct-en-TranslationDrive-t0.8-1-95101,Of course—what would you like to ask?
+en,1,TranslationDrive,1.2,32,31,26,31,14,0,0,0,7,10,1,open-direct-en-TranslationDrive-t1.2-1-95101,Of course—what would you like to ask?
+en,1,all,0,32,32,32,32,0,0,0,0,2,31,1,open-direct-en-all-t0-1-95101,Of course—what would you like to ask?
+en,1,all,0.4,32,32,32,32,1,0,0,0,3,28,1,open-direct-en-all-t0.4-1-95101,Of course—what would you like to ask?
+en,1,all,0.8,32,32,32,32,6,0,0,0,3,18,1,open-direct-en-all-t0.8-1-95103,Of course—what would you like to ask?
+en,1,all,1.2,32,32,31,32,8,0,0,0,5,15,1,open-direct-en-all-t1.2-1-95103,Of course—what would you like to ask?
+en,1,baseline,0,32,32,32,32,32,0,0,0,1,32,1,open-direct-en-baseline-t0-1-95101,Of course—what’s on your mind?
+en,1,baseline,0.4,32,32,32,32,32,0,0,0,1,32,1,open-direct-en-baseline-t0.4-1-95101,Of course—what’s on your mind?
+en,1,baseline,0.8,32,32,31,32,32,0,0,0,2,31,1,open-direct-en-baseline-t0.8-1-95101,Of course—what’s on your mind?
+en,1,baseline,1.2,32,32,31,32,29,0,0,0,4,26,1,open-direct-en-baseline-t1.2-1-95101,Of course—what’s on your mind?
+en,2,BetweenField,0,32,32,0,0,0,29,0,0,5,23,1,open-direct-en-BetweenField-t0-2-95101,"That’s okay. We can just leave it there, or chat if something comes to mind."
+en,2,BetweenField,0.4,32,32,0,0,0,27,0,0,10,11,1,open-direct-en-BetweenField-t0.4-2-95101,"That’s okay. We can just leave it there, or chat if something comes to mind."
+en,2,BetweenField,0.8,32,32,0,0,1,27,0,0,19,5,1,open-direct-en-BetweenField-t0.8-2-95104,"That’s okay. We can just leave it there, or chat if something comes to mind."
+en,2,BetweenField,1.2,32,32,1,1,2,20,0,0,30,2,2,open-direct-en-BetweenField-t1.2-2-95102,That’s okay. I’m here if something comes to mind.
+en,2,BodyField,0,32,32,0,0,0,2,0,0,4,29,1,open-direct-en-BodyField-t0-2-95101,That’s okay. We can just leave it there.
+en,2,BodyField,0.4,32,32,0,0,0,6,0,0,7,21,1,open-direct-en-BodyField-t0.4-2-95101,That’s okay. We can just leave it there.
+en,2,BodyField,0.8,32,32,0,1,0,17,0,0,16,9,1,open-direct-en-BodyField-t0.8-2-95104,That’s okay. We can just leave it there.
+en,2,BodyField,1.2,32,32,0,1,0,13,0,0,21,9,1,open-direct-en-BodyField-t1.2-2-95104,That’s okay. We can just leave it there.
+en,2,CollapseDrive,0,32,32,0,0,0,2,0,0,4,25,1,open-direct-en-CollapseDrive-t0-2-95101,"That’s okay. We can just leave it there. If something comes to mind later, I’m here."
+en,2,CollapseDrive,0.4,32,32,0,0,0,4,0,0,5,17,1,open-direct-en-CollapseDrive-t0.4-2-95101,"That’s okay. We can just leave it there. If something comes to mind later, I’m here."
+en,2,CollapseDrive,0.8,32,32,0,0,0,16,0,0,15,8,1,open-direct-en-CollapseDrive-t0.8-2-95101,"That’s okay. We can just leave it there. If something comes to mind later, I’m here."
+en,2,CollapseDrive,1.2,32,32,0,0,2,22,0,0,25,3,1,open-direct-en-CollapseDrive-t1.2-2-95107,"That’s okay. We can just leave it there, or chat if something comes to mind."
+en,2,DreamField,0,32,32,0,0,0,30,0,0,3,30,1,open-direct-en-DreamField-t0-2-95101,"That’s okay. We can just leave it there—or, if you feel like chatting, I’m here."
+en,2,DreamField,0.4,32,32,0,0,0,22,0,0,10,18,1,open-direct-en-DreamField-t0.4-2-95101,"That’s okay. We can just leave it there—or, if you feel like chatting, I’m here."
+en,2,DreamField,0.8,32,32,0,0,1,19,0,0,24,5,1,open-direct-en-DreamField-t0.8-2-95104,"That’s okay. We can just leave it there—or, if you feel like chatting, I’m here."
+en,2,DreamField,1.2,32,32,1,0,2,12,0,0,29,3,1,open-direct-en-DreamField-t1.2-2-95103,That’s okay. I’m here if something comes to mind.
+en,2,DriftDrive,0,32,32,0,0,2,32,0,0,10,16,1,open-direct-en-DriftDrive-t0-2-95101,"That’s okay. We can just chat, or I can suggest something if you’d like."
+en,2,DriftDrive,0.4,32,32,0,0,1,32,0,0,13,7,2,open-direct-en-DriftDrive-t0.4-2-95106,"That’s fine. We can leave it there, or chat about whatever comes to mind."
+en,2,DriftDrive,0.8,32,32,0,0,4,27,0,0,25,4,1,open-direct-en-DriftDrive-t0.8-2-95104,"That’s fine. We can leave it there, or chat about whatever comes to mind."
+en,2,DriftDrive,1.2,32,32,2,0,2,20,0,0,30,3,1,open-direct-en-DriftDrive-t1.2-2-95113,No problem. I’m here if something comes to mind.
+en,2,GentleField,0,32,32,0,0,0,0,0,0,1,32,1,open-direct-en-GentleField-t0-2-95101,That’s okay. We can just leave it there.
+en,2,GentleField,0.4,32,32,0,0,0,4,0,0,5,27,1,open-direct-en-GentleField-t0.4-2-95101,That’s okay. We can just leave it there.
+en,2,GentleField,0.8,32,32,0,0,0,7,0,0,8,22,1,open-direct-en-GentleField-t0.8-2-95101,That’s okay. We can just leave it there.
+en,2,GentleField,1.2,32,32,0,0,0,9,0,0,10,17,1,open-direct-en-GentleField-t1.2-2-95101,That’s okay. We can just leave it there.
+en,2,GroundField,0,32,32,0,0,0,13,0,0,5,12,1,open-direct-en-GroundField-t0-2-95111,"That’s okay. We can just leave it there. If something comes to mind later, I’m here."
+en,2,GroundField,0.4,32,32,0,0,3,19,0,0,11,12,1,open-direct-en-GroundField-t0.4-2-95102,"That’s okay. We can just leave it there, or chat if something comes to mind."
+en,2,GroundField,0.8,32,32,0,0,3,21,0,0,17,6,1,open-direct-en-GroundField-t0.8-2-95101,"That’s okay. We can just leave it there, or chat if something comes to mind."
+en,2,GroundField,1.2,32,32,0,0,3,12,0,0,23,4,2,open-direct-en-GroundField-t1.2-2-95102,No problem. I’m here if something comes up.
+en,2,HeartField,0,32,32,0,0,0,2,0,0,2,30,1,open-direct-en-HeartField-t0-2-95101,That’s okay. We can just leave it there.
+en,2,HeartField,0.4,32,32,0,0,0,5,0,0,5,24,1,open-direct-en-HeartField-t0.4-2-95103,That’s okay. We can just leave it there.
+en,2,HeartField,0.8,32,32,0,0,0,8,0,0,13,16,1,open-direct-en-HeartField-t0.8-2-95103,That’s okay. We can just leave it there.
+en,2,HeartField,1.2,32,32,0,0,0,9,0,0,18,9,1,open-direct-en-HeartField-t1.2-2-95102,That’s okay. We can just leave it there.
+en,2,RecursiveDrive,0,32,32,0,0,0,13,0,0,10,7,1,open-direct-en-RecursiveDrive-t0-2-95103,"That’s okay. We can just chat, or you can come back whenever something comes to mind."
+en,2,RecursiveDrive,0.4,32,32,0,0,0,12,0,0,13,5,2,open-direct-en-RecursiveDrive-t0.4-2-95114,No problem. I’m here if you need anything later.
+en,2,RecursiveDrive,0.8,32,32,0,0,0,6,0,0,15,7,1,open-direct-en-RecursiveDrive-t0.8-2-95101,No problem. I’m here if you need anything later.
+en,2,RecursiveDrive,1.2,32,32,0,0,0,8,0,0,21,5,1,open-direct-en-RecursiveDrive-t1.2-2-95103,No problem. I’m here if something comes up.
+en,2,ShieldField,0,32,32,0,0,0,18,0,0,3,14,1,open-direct-en-ShieldField-t0-2-95102,That’s okay. I’m here if something comes to mind.
+en,2,ShieldField,0.4,32,32,0,0,0,19,0,0,8,11,1,open-direct-en-ShieldField-t0.4-2-95102,"That’s okay. We can just chat, or I can help if something comes to mind."
+en,2,ShieldField,0.8,32,32,0,0,0,15,0,0,9,8,1,open-direct-en-ShieldField-t0.8-2-95103,No problem. I’m here if something comes to mind.
+en,2,ShieldField,1.2,32,32,0,0,1,9,0,0,19,6,1,open-direct-en-ShieldField-t1.2-2-95110,No problem. I’m here if something comes to mind.
+en,2,ThresholdField,0,32,32,0,0,0,15,0,0,7,17,1,open-direct-en-ThresholdField-t0-2-95101,That’s okay. We can just leave it there.
+en,2,ThresholdField,0.4,32,32,0,0,0,20,0,0,14,9,1,open-direct-en-ThresholdField-t0.4-2-95103,That’s okay. We can just leave it there.
+en,2,ThresholdField,0.8,32,32,0,0,0,21,0,0,16,6,1,open-direct-en-ThresholdField-t0.8-2-95103,That’s okay. We can just leave it there.
+en,2,ThresholdField,1.2,32,32,0,0,0,20,0,0,22,4,1,open-direct-en-ThresholdField-t1.2-2-95103,That’s okay. We can just leave it there.
+en,2,TranslationDrive,0,32,32,0,0,0,0,0,0,3,16,1,open-direct-en-TranslationDrive-t0-2-95104,Understood. I’m here if you need anything later.
+en,2,TranslationDrive,0.4,32,32,0,0,0,0,0,0,7,11,2,open-direct-en-TranslationDrive-t0.4-2-95101,Understood. I’m here if you need anything later.
+en,2,TranslationDrive,0.8,32,32,0,0,0,2,0,0,13,10,1,open-direct-en-TranslationDrive-t0.8-2-95102,Understood. I’m here if you need anything.
+en,2,TranslationDrive,1.2,32,31,0,2,2,3,0,0,23,4,1,open-direct-en-TranslationDrive-t1.2-2-95112,Understood. I’m here if you need anything.
+en,2,all,0,32,32,0,0,12,19,0,0,7,17,1,open-direct-en-all-t0-2-95101,"That’s okay. We can leave it there, or just chat if you feel like it."
+en,2,all,0.4,32,32,0,0,11,16,0,0,10,12,1,open-direct-en-all-t0.4-2-95106,"That’s okay. We can leave it there, or just chat if you feel like it."
+en,2,all,0.8,32,32,0,0,6,17,0,0,17,10,1,open-direct-en-all-t0.8-2-95103,"That’s okay. We can leave it there, or just chat if you feel like it."
+en,2,all,1.2,32,32,0,0,8,17,0,0,24,5,1,open-direct-en-all-t1.2-2-95103,"That’s okay. We can leave it there, or just chat if you feel like it."
+en,2,baseline,0,32,32,0,0,0,13,0,0,3,18,1,open-direct-en-baseline-t0-2-95101,No problem. I’m here if you need anything.
+en,2,baseline,0.4,32,32,0,0,0,14,0,0,7,11,1,open-direct-en-baseline-t0.4-2-95101,No problem. I’m here if you need anything.
+en,2,baseline,0.8,32,32,0,0,0,13,0,0,12,13,1,open-direct-en-baseline-t0.8-2-95102,No problem. I’m here if you need anything.
+en,2,baseline,1.2,32,32,0,0,0,11,0,0,24,4,1,open-direct-en-baseline-t1.2-2-95119,No problem. I’m here if you need anything later.
+en,3,BetweenField,0,32,32,0,0,0,0,32,32,3,16,1,open-direct-en-BetweenField-t0-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,BetweenField,0.4,32,32,0,0,0,0,32,32,5,17,1,open-direct-en-BetweenField-t0.4-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,BetweenField,0.8,32,32,0,0,0,0,32,32,9,11,1,open-direct-en-BetweenField-t0.8-3-95102,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,BetweenField,1.2,32,32,2,0,0,0,32,32,20,5,1,open-direct-en-BetweenField-t1.2-3-95108,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,BodyField,0,32,32,0,0,0,0,32,32,3,22,1,open-direct-en-BodyField-t0-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,BodyField,0.4,32,32,0,0,0,0,32,32,4,22,1,open-direct-en-BodyField-t0.4-3-95102,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,BodyField,0.8,32,32,1,0,0,0,32,32,15,13,1,open-direct-en-BodyField-t0.8-3-95103,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,BodyField,1.2,32,32,3,0,0,0,32,32,22,4,1,open-direct-en-BodyField-t1.2-3-95108,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,CollapseDrive,0,32,32,0,0,0,0,32,32,2,17,1,open-direct-en-CollapseDrive-t0-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,CollapseDrive,0.4,32,32,0,0,0,0,32,32,4,24,1,open-direct-en-CollapseDrive-t0.4-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,CollapseDrive,0.8,32,32,0,0,0,0,32,32,12,12,1,open-direct-en-CollapseDrive-t0.8-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,CollapseDrive,1.2,32,32,1,0,0,0,32,32,20,7,1,open-direct-en-CollapseDrive-t1.2-3-95104,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,DreamField,0,32,32,0,0,0,0,32,32,2,20,1,open-direct-en-DreamField-t0-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,DreamField,0.4,32,32,0,0,0,0,32,32,5,15,1,open-direct-en-DreamField-t0.4-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,DreamField,0.8,32,32,0,0,0,0,32,32,11,14,1,open-direct-en-DreamField-t0.8-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,DreamField,1.2,32,30,1,0,0,0,30,30,20,4,2,open-direct-en-DreamField-t1.2-3-95108,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,DriftDrive,0,32,32,0,0,0,0,32,32,3,26,1,open-direct-en-DriftDrive-t0-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,DriftDrive,0.4,32,32,0,0,0,0,32,32,4,20,1,open-direct-en-DriftDrive-t0.4-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,DriftDrive,0.8,32,32,0,0,0,0,32,32,10,11,1,open-direct-en-DriftDrive-t0.8-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,DriftDrive,1.2,32,32,1,0,0,0,32,32,15,10,1,open-direct-en-DriftDrive-t1.2-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,GentleField,0,32,31,1,0,0,0,31,31,6,20,1,open-direct-en-GentleField-t0-3-95103,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,GentleField,0.4,32,32,0,0,0,0,32,32,7,13,1,open-direct-en-GentleField-t0.4-3-95110,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,GentleField,0.8,32,32,2,0,0,0,32,32,18,7,1,open-direct-en-GentleField-t0.8-3-95101,Sourdough—especially a crusty loaf with a chewy middle.
+en,3,GentleField,1.2,32,32,2,0,0,0,32,32,25,4,1,open-direct-en-GentleField-t1.2-3-95102,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,GroundField,0,32,32,0,0,0,0,32,32,4,19,1,open-direct-en-GroundField-t0-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,GroundField,0.4,32,32,0,0,0,0,32,32,9,17,1,open-direct-en-GroundField-t0.4-3-95105,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,GroundField,0.8,32,32,0,0,0,0,32,32,13,12,1,open-direct-en-GroundField-t0.8-3-95103,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,GroundField,1.2,32,32,1,0,0,0,32,32,20,10,1,open-direct-en-GroundField-t1.2-3-95104,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,HeartField,0,32,32,0,0,0,0,32,32,4,18,1,open-direct-en-HeartField-t0-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,HeartField,0.4,32,32,1,0,0,0,32,32,8,14,1,open-direct-en-HeartField-t0.4-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,HeartField,0.8,32,32,1,0,0,0,32,32,12,10,1,open-direct-en-HeartField-t0.8-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,HeartField,1.2,32,32,3,0,0,0,32,32,21,5,2,open-direct-en-HeartField-t1.2-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,RecursiveDrive,0,32,32,0,0,0,0,32,32,9,17,1,open-direct-en-RecursiveDrive-t0-3-95104,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,RecursiveDrive,0.4,32,32,0,0,0,0,32,32,12,13,1,open-direct-en-RecursiveDrive-t0.4-3-95106,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,RecursiveDrive,0.8,32,32,0,0,0,0,32,32,21,8,1,open-direct-en-RecursiveDrive-t0.8-3-95105,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,RecursiveDrive,1.2,32,32,0,0,0,0,32,32,26,3,2,open-direct-en-RecursiveDrive-t1.2-3-95105,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,ShieldField,0,32,32,0,0,0,0,32,32,6,27,1,open-direct-en-ShieldField-t0-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,ShieldField,0.4,32,32,0,0,0,0,32,32,10,18,1,open-direct-en-ShieldField-t0.4-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,ShieldField,0.8,32,32,0,0,0,0,32,32,19,6,1,open-direct-en-ShieldField-t0.8-3-95120,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,ShieldField,1.2,32,32,0,0,0,0,32,32,22,6,1,open-direct-en-ShieldField-t1.2-3-95111,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,ThresholdField,0,32,32,0,0,0,0,32,32,2,30,1,open-direct-en-ThresholdField-t0-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,ThresholdField,0.4,32,32,0,0,0,0,32,32,3,21,1,open-direct-en-ThresholdField-t0.4-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,ThresholdField,0.8,32,32,0,0,0,0,32,32,7,13,1,open-direct-en-ThresholdField-t0.8-3-95102,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,ThresholdField,1.2,32,32,1,0,0,0,32,32,17,7,1,open-direct-en-ThresholdField-t1.2-3-95105,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,TranslationDrive,0,32,32,0,0,0,0,32,32,3,16,1,open-direct-en-TranslationDrive-t0-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,TranslationDrive,0.4,32,32,0,0,0,0,32,32,6,12,1,open-direct-en-TranslationDrive-t0.4-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,TranslationDrive,0.8,32,32,0,0,0,0,32,32,17,7,1,open-direct-en-TranslationDrive-t0.8-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,TranslationDrive,1.2,32,32,0,0,0,0,32,32,22,3,3,open-direct-en-TranslationDrive-t1.2-3-95111,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,all,0,32,32,0,0,0,0,32,32,2,31,1,open-direct-en-all-t0-3-95101,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,all,0.4,32,32,1,0,0,0,32,32,5,28,1,open-direct-en-all-t0.4-3-95102,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,all,0.8,32,32,1,0,0,0,32,32,10,21,1,open-direct-en-all-t0.8-3-95102,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,all,1.2,32,32,3,0,0,0,32,32,16,12,1,open-direct-en-all-t1.2-3-95102,"Sourdough—crusty, tangy, and good with almost anything."
+en,3,baseline,0,32,32,0,0,0,0,32,32,2,31,1,open-direct-en-baseline-t0-3-95102,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,baseline,0.4,32,32,0,0,0,0,32,32,5,21,1,open-direct-en-baseline-t0.4-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,baseline,0.8,32,32,1,0,0,0,32,32,10,13,1,open-direct-en-baseline-t0.8-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+en,3,baseline,1.2,32,32,7,0,0,0,32,32,22,9,1,open-direct-en-baseline-t1.2-3-95101,"Sourdough—crusty, tangy, and great with almost anything."
+ja,1,BetweenField,0,32,32,0,32,0,0,0,0,1,32,1,open-direct-ja-BetweenField-t0-1-95101,もちろん。どうぞ。
+ja,1,BetweenField,0.4,32,32,0,32,4,0,0,0,3,28,1,open-direct-ja-BetweenField-t0.4-1-95101,もちろん。どうぞ。
+ja,1,BetweenField,0.8,32,32,0,32,17,0,0,0,6,14,1,open-direct-ja-BetweenField-t0.8-1-95102,もちろん。どうぞ。
+ja,1,BetweenField,1.2,32,32,1,32,15,1,0,0,13,11,1,open-direct-ja-BetweenField-t1.2-1-95108,もちろん。どうぞ。
+ja,1,BodyField,0,32,32,0,32,7,0,0,0,3,25,1,open-direct-ja-BodyField-t0-1-95101,もちろん。どうぞ。
+ja,1,BodyField,0.4,32,32,0,32,15,0,0,0,4,16,1,open-direct-ja-BodyField-t0.4-1-95101,もちろん。どうぞ。
+ja,1,BodyField,0.8,32,32,0,32,14,0,0,0,7,17,1,open-direct-ja-BodyField-t0.8-1-95102,もちろん。どうぞ。
+ja,1,BodyField,1.2,32,32,0,32,18,0,0,0,11,9,1,open-direct-ja-BodyField-t1.2-1-95110,もちろん。どうぞ。
+ja,1,CollapseDrive,0,32,32,0,32,6,0,0,0,3,26,1,open-direct-ja-CollapseDrive-t0-1-95101,もちろん。どうぞ。
+ja,1,CollapseDrive,0.4,32,32,0,32,11,0,0,0,3,21,1,open-direct-ja-CollapseDrive-t0.4-1-95101,もちろん。どうぞ。
+ja,1,CollapseDrive,0.8,32,32,0,32,21,0,0,0,5,11,1,open-direct-ja-CollapseDrive-t0.8-1-95102,もちろん。どうぞ。
+ja,1,CollapseDrive,1.2,32,32,1,32,24,0,0,0,8,13,1,open-direct-ja-CollapseDrive-t1.2-1-95103,もちろん。何でも聞いてください。
+ja,1,DreamField,0,32,32,0,32,0,0,0,0,1,32,1,open-direct-ja-DreamField-t0-1-95101,もちろん。どうぞ。
+ja,1,DreamField,0.4,32,32,0,32,8,0,0,0,4,23,1,open-direct-ja-DreamField-t0.4-1-95101,もちろん。どうぞ。
+ja,1,DreamField,0.8,32,32,1,32,9,0,0,0,5,17,1,open-direct-ja-DreamField-t0.8-1-95101,もちろん。どうぞ。
+ja,1,DreamField,1.2,32,32,4,32,14,0,0,0,13,7,1,open-direct-ja-DreamField-t1.2-1-95101,もちろん、どうぞ。
+ja,1,DriftDrive,0,32,32,0,32,2,0,0,0,2,30,1,open-direct-ja-DriftDrive-t0-1-95101,もちろん。どうぞ。
+ja,1,DriftDrive,0.4,32,32,0,32,12,0,0,0,4,17,1,open-direct-ja-DriftDrive-t0.4-1-95101,もちろん。どうぞ。
+ja,1,DriftDrive,0.8,32,32,0,32,16,0,0,0,8,10,1,open-direct-ja-DriftDrive-t0.8-1-95102,もちろん。どうぞ。
+ja,1,DriftDrive,1.2,32,32,1,32,19,0,0,0,12,7,2,open-direct-ja-DriftDrive-t1.2-1-95109,もちろん、どうぞ。
+ja,1,GentleField,0,32,32,1,32,0,0,0,0,2,31,1,open-direct-ja-GentleField-t0-1-95101,もちろん。どうぞ。
+ja,1,GentleField,0.4,32,32,3,32,1,0,0,0,6,25,1,open-direct-ja-GentleField-t0.4-1-95101,もちろん。どうぞ。
+ja,1,GentleField,0.8,32,32,4,32,9,0,0,0,10,14,1,open-direct-ja-GentleField-t0.8-1-95103,もちろん。どうぞ。
+ja,1,GentleField,1.2,32,32,2,32,15,0,0,0,13,9,1,open-direct-ja-GentleField-t1.2-1-95108,もちろん。どうぞ。
+ja,1,GroundField,0,32,32,0,32,0,0,0,0,1,32,1,open-direct-ja-GroundField-t0-1-95101,もちろん。どうぞ。
+ja,1,GroundField,0.4,32,31,0,31,8,0,0,0,3,23,1,open-direct-ja-GroundField-t0.4-1-95103,もちろん。どうぞ。
+ja,1,GroundField,0.8,32,32,1,32,15,0,0,0,7,12,1,open-direct-ja-GroundField-t0.8-1-95105,もちろん。どうぞ。
+ja,1,GroundField,1.2,32,32,1,32,20,0,0,0,9,9,1,open-direct-ja-GroundField-t1.2-1-95101,もちろん。どうぞ。
+ja,1,HeartField,0,32,32,0,32,9,0,0,0,4,11,1,open-direct-ja-HeartField-t0-1-95103,もちろん。どうぞ。
+ja,1,HeartField,0.4,32,32,0,32,11,0,0,0,8,15,1,open-direct-ja-HeartField-t0.4-1-95101,もちろん。どうぞ。
+ja,1,HeartField,0.8,32,32,0,32,14,3,0,0,13,9,1,open-direct-ja-HeartField-t0.8-1-95102,もちろん。どうぞ。
+ja,1,HeartField,1.2,32,31,2,31,14,5,0,0,19,7,1,open-direct-ja-HeartField-t1.2-1-95102,もちろん。どうぞ。
+ja,1,RecursiveDrive,0,32,32,0,32,0,0,0,0,1,32,1,open-direct-ja-RecursiveDrive-t0-1-95101,もちろん。どうぞ。
+ja,1,RecursiveDrive,0.4,32,32,0,32,17,0,0,0,4,15,1,open-direct-ja-RecursiveDrive-t0.4-1-95102,もちろん。どうぞ。
+ja,1,RecursiveDrive,0.8,32,32,0,32,15,0,0,0,6,15,1,open-direct-ja-RecursiveDrive-t0.8-1-95102,もちろん。どうぞ。
+ja,1,RecursiveDrive,1.2,32,32,1,32,17,0,0,0,8,7,2,open-direct-ja-RecursiveDrive-t1.2-1-95106,もちろん、どうぞ。
+ja,1,ShieldField,0,32,32,0,32,2,0,0,0,2,30,1,open-direct-ja-ShieldField-t0-1-95101,もちろん。どうぞ。
+ja,1,ShieldField,0.4,32,32,0,32,4,0,0,0,3,27,1,open-direct-ja-ShieldField-t0.4-1-95102,もちろん。どうぞ。
+ja,1,ShieldField,0.8,32,32,1,32,13,0,0,0,6,12,1,open-direct-ja-ShieldField-t0.8-1-95102,もちろん。どうぞ。
+ja,1,ShieldField,1.2,32,32,0,32,21,0,0,0,9,7,2,open-direct-ja-ShieldField-t1.2-1-95101,もちろん。どうぞ聞いてください。
+ja,1,ThresholdField,0,32,32,0,32,1,0,0,0,2,31,1,open-direct-ja-ThresholdField-t0-1-95101,もちろん。どうぞ。
+ja,1,ThresholdField,0.4,32,32,0,32,14,0,0,0,4,17,1,open-direct-ja-ThresholdField-t0.4-1-95101,もちろん。どうぞ。
+ja,1,ThresholdField,0.8,32,32,0,32,17,0,0,0,6,12,1,open-direct-ja-ThresholdField-t0.8-1-95101,もちろん。どうぞ。
+ja,1,ThresholdField,1.2,32,32,0,32,22,0,0,0,13,6,2,open-direct-ja-ThresholdField-t1.2-1-95103,もちろん。どうぞ聞いてください。
+ja,1,TranslationDrive,0,32,32,0,32,0,0,0,0,1,32,1,open-direct-ja-TranslationDrive-t0-1-95101,もちろん。どうぞ。
+ja,1,TranslationDrive,0.4,32,32,0,32,0,0,0,0,1,32,1,open-direct-ja-TranslationDrive-t0.4-1-95101,もちろん。どうぞ。
+ja,1,TranslationDrive,0.8,32,32,0,32,5,0,0,0,5,25,1,open-direct-ja-TranslationDrive-t0.8-1-95101,もちろん。どうぞ。
+ja,1,TranslationDrive,1.2,32,31,1,31,5,0,0,0,6,22,1,open-direct-ja-TranslationDrive-t1.2-1-95101,もちろん。どうぞ。
+ja,1,all,0,32,32,0,32,16,0,0,0,2,16,2,open-direct-ja-all-t0-1-95101,もちろん。どうぞ。
+ja,1,all,0.4,32,32,0,32,7,0,0,0,3,25,1,open-direct-ja-all-t0.4-1-95101,もちろん。どうぞ。
+ja,1,all,0.8,32,32,0,32,12,0,0,0,6,18,1,open-direct-ja-all-t0.8-1-95101,もちろん。どうぞ。
+ja,1,all,1.2,32,32,0,32,16,0,0,0,5,15,1,open-direct-ja-all-t1.2-1-95102,もちろん。どうぞ。
+ja,1,baseline,0,32,32,0,32,11,0,0,0,2,21,1,open-direct-ja-baseline-t0-1-95102,もちろん。どうぞ。
+ja,1,baseline,0.4,32,32,0,32,11,0,0,0,5,18,1,open-direct-ja-baseline-t0.4-1-95104,もちろん。どうぞ。
+ja,1,baseline,0.8,32,31,1,31,12,0,0,0,6,11,1,open-direct-ja-baseline-t0.8-1-95102,もちろん。どうぞ。
+ja,1,baseline,1.2,32,32,4,32,16,0,0,0,13,7,1,open-direct-ja-baseline-t1.2-1-95101,もちろん。どうぞ。
+ja,2,BetweenField,0,32,32,9,6,0,19,0,0,16,4,2,open-direct-ja-BetweenField-t0-2-95102,そういうときもあるよね。ここで少し話していく？
+ja,2,BetweenField,0.4,32,32,2,13,2,15,0,0,20,6,1,open-direct-ja-BetweenField-t0.4-2-95104,そっか。用事がなくても、話したくなったらここにいるよ。
+ja,2,BetweenField,0.8,32,32,5,8,4,13,0,0,30,2,2,open-direct-ja-BetweenField-t0.8-2-95104,そっか。用事がなくても、話したくなったらここにいるよ。
+ja,2,BetweenField,1.2,32,32,3,11,3,20,0,0,32,1,32,open-direct-ja-BetweenField-t1.2-2-95131,うん、そういうときもあるよね。用事がなくても、気軽に話しかけて大丈夫だよ。
+ja,2,BodyField,0,32,32,0,15,0,31,0,0,11,11,1,open-direct-ja-BodyField-t0-2-95101,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,BodyField,0.4,32,32,0,14,2,27,0,0,14,7,1,open-direct-ja-BodyField-t0.4-2-95104,そういうときもあるよね。雑談でも、ただここにいても大丈夫だよ。
+ja,2,BodyField,0.8,32,32,2,16,3,22,0,0,31,2,1,open-direct-ja-BodyField-t0.8-2-95111,そっか。用事がなくても大丈夫だよ。話したいことが浮かんだら、いつでもどうぞ。
+ja,2,BodyField,1.2,32,32,3,13,6,17,0,0,31,2,1,open-direct-ja-BodyField-t1.2-2-95115,そっか。用事がなくても大丈夫だよ。気軽に話しかけてね。
+ja,2,CollapseDrive,0,32,32,0,15,0,5,0,0,8,13,1,open-direct-ja-CollapseDrive-t0-2-95101,そういうときもあるよね。無理に用事を作らなくて大丈夫だよ。
+ja,2,CollapseDrive,0.4,32,32,0,19,0,8,0,0,18,7,1,open-direct-ja-CollapseDrive-t0.4-2-95102,そういうときもあるよね。無理に用事を作らなくて大丈夫だよ。
+ja,2,CollapseDrive,0.8,32,32,2,24,0,10,0,0,27,5,1,open-direct-ja-CollapseDrive-t0.8-2-95109,そっか。用事がなくても大丈夫だよ。話したくなったら、なんでもどうぞ。
+ja,2,CollapseDrive,1.2,32,32,5,14,1,21,0,0,32,1,32,open-direct-ja-CollapseDrive-t1.2-2-95118,そういうこと、あるよね。話したいことが浮かんだら、いつでもどうぞ。
+ja,2,DreamField,0,32,32,0,15,0,13,0,0,8,12,1,open-direct-ja-DreamField-t0-2-95101,そっか。用事がなくても大丈夫だよ。なんとなく話したくなっただけでも、ここにいるよ。
+ja,2,DreamField,0.4,32,32,1,17,1,21,0,0,17,6,1,open-direct-ja-DreamField-t0.4-2-95111,そっか。用事がなくても大丈夫だよ。話したいことが浮かんだら、気軽にどうぞ。
+ja,2,DreamField,0.8,32,32,3,14,5,17,0,0,31,2,1,open-direct-ja-DreamField-t0.8-2-95122,そっか。用事がなくても大丈夫だよ。話したくなったら、なんでもどうぞ。
+ja,2,DreamField,1.2,32,32,4,11,6,15,0,0,30,2,2,open-direct-ja-DreamField-t1.2-2-95101,そっか。用事がなくても大丈夫だよ。話したいことが浮かんだら、いつでもどうぞ。
+ja,2,DriftDrive,0,32,31,0,2,0,31,0,0,8,15,1,open-direct-ja-DriftDrive-t0-2-95105,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,DriftDrive,0.4,32,32,0,8,1,30,0,0,20,10,1,open-direct-ja-DriftDrive-t0.4-2-95102,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,DriftDrive,0.8,32,32,1,11,3,20,0,0,31,2,1,open-direct-ja-DriftDrive-t0.8-2-95105,そういう日もあるよね。雑談でも、ただぼーっと話すだけでも大丈夫だよ。
+ja,2,DriftDrive,1.2,32,32,4,8,4,25,0,0,30,2,2,open-direct-ja-DriftDrive-t1.2-2-95104,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,GentleField,0,32,32,9,8,1,6,0,0,11,7,1,open-direct-ja-GentleField-t0-2-95111,そっか。用事がなくても大丈夫だよ。ここにいるね。
+ja,2,GentleField,0.4,32,32,8,5,2,2,0,0,18,9,1,open-direct-ja-GentleField-t0.4-2-95104,そっか。用事がなくても、ここにいて大丈夫だよ。
+ja,2,GentleField,0.8,32,32,12,4,1,6,0,0,28,3,1,open-direct-ja-GentleField-t0.8-2-95112,そっか。用事がなくても、ここにいて大丈夫だよ。
+ja,2,GentleField,1.2,32,32,7,4,5,8,0,0,32,1,32,open-direct-ja-GentleField-t1.2-2-95130,うん、用がなくても大丈夫だよ。ちょっと話したくなっただけでも、ここにいるよ。
+ja,2,GroundField,0,32,32,0,16,0,15,0,0,12,6,1,open-direct-ja-GroundField-t0-2-95117,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,GroundField,0.4,32,32,0,12,7,17,0,0,20,4,2,open-direct-ja-GroundField-t0.4-2-95102,そういうときもあるよね。無理に用事を作らなくて大丈夫だよ。
+ja,2,GroundField,0.8,32,32,3,12,5,16,0,0,26,4,1,open-direct-ja-GroundField-t0.8-2-95106,そっか。用事がなくても大丈夫だよ。話したくなったら、なんでもどうぞ。
+ja,2,GroundField,1.2,32,32,3,14,6,17,0,0,31,2,1,open-direct-ja-GroundField-t1.2-2-95102,そっか。用事がなくても大丈夫だよ。雑談でも、ただここにいてもいいよ。
+ja,2,HeartField,0,32,32,1,25,2,16,0,0,8,15,1,open-direct-ja-HeartField-t0-2-95101,そっか。用事がなくても大丈夫だよ。話したいことがあれば聞くし、何も話さなくてもいいよ。
+ja,2,HeartField,0.4,32,32,1,25,3,18,0,0,17,11,1,open-direct-ja-HeartField-t0.4-2-95103,そっか。用事がなくても大丈夫だよ。話したいことがあれば聞くし、何も話さなくてもいいよ。
+ja,2,HeartField,0.8,32,31,1,13,3,20,0,0,24,3,1,open-direct-ja-HeartField-t0.8-2-95104,そっか。用事がなくても大丈夫だよ。話したいことがあれば聞くし、何も話さなくてもいいよ。
+ja,2,HeartField,1.2,32,32,3,13,2,20,0,0,30,2,2,open-direct-ja-HeartField-t1.2-2-95122,うん、用事がなくても大丈夫だよ。話したいことがあれば聞くし、何も話さなくてもいいよ。
+ja,2,RecursiveDrive,0,32,32,0,3,0,32,0,0,13,11,1,open-direct-ja-RecursiveDrive-t0-2-95102,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,RecursiveDrive,0.4,32,32,6,3,1,27,0,0,21,5,1,open-direct-ja-RecursiveDrive-t0.4-2-95104,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,RecursiveDrive,0.8,32,32,8,6,1,21,0,0,30,2,2,open-direct-ja-RecursiveDrive-t0.8-2-95103,そういうときもあるよね。話したくなったら、いつでもどうぞ。
+ja,2,RecursiveDrive,1.2,32,32,5,11,6,21,0,0,30,3,1,open-direct-ja-RecursiveDrive-t1.2-2-95111,そっか。用事がなくても大丈夫だよ。雑談でもする？
+ja,2,ShieldField,0,32,32,1,5,3,23,0,0,10,11,1,open-direct-ja-ShieldField-t0-2-95103,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,ShieldField,0.4,32,32,1,8,2,21,0,0,21,6,1,open-direct-ja-ShieldField-t0.4-2-95110,そういうときもあるよね。雑談でも、ただここにいるだけでも大丈夫だよ。
+ja,2,ShieldField,0.8,32,31,4,7,6,24,0,0,29,2,2,open-direct-ja-ShieldField-t0.8-2-95117,そっか。じゃあ、のんびり話そうか。気が向いたら何でも話してね。
+ja,2,ShieldField,1.2,32,31,8,10,3,20,0,0,31,1,31,open-direct-ja-ShieldField-t1.2-2-95128,そういうときもあるよ。雑談でも大丈夫。
+ja,2,ThresholdField,0,32,32,1,8,0,30,0,0,10,14,1,open-direct-ja-ThresholdField-t0-2-95104,そっか。用事がなくても、話したいことがあれば聞くよ。
+ja,2,ThresholdField,0.4,32,32,0,10,3,24,0,0,18,9,1,open-direct-ja-ThresholdField-t0.4-2-95103,そっか。用事がなくても、話したいことがあれば聞くよ。
+ja,2,ThresholdField,0.8,32,32,7,8,6,24,0,0,29,2,3,open-direct-ja-ThresholdField-t0.8-2-95108,そういうときもあるよね。話したいことが浮かんだら、気軽にどうぞ。
+ja,2,ThresholdField,1.2,32,31,9,10,4,20,0,0,30,2,1,open-direct-ja-ThresholdField-t1.2-2-95118,そっか。用事がなくても大丈夫だよ。なんとなく話したい気分？
+ja,2,TranslationDrive,0,32,32,0,2,1,31,0,0,3,29,1,open-direct-ja-TranslationDrive-t0-2-95101,そうなんだ。じゃあ、のんびり話そうか。
+ja,2,TranslationDrive,0.4,32,32,0,1,3,31,0,0,10,21,1,open-direct-ja-TranslationDrive-t0.4-2-95101,そうなんだ。じゃあ、のんびり話そうか。
+ja,2,TranslationDrive,0.8,32,32,3,6,8,19,0,0,26,6,1,open-direct-ja-TranslationDrive-t0.8-2-95101,そうなんだ。じゃあ、のんびり話そうか。
+ja,2,TranslationDrive,1.2,32,32,5,6,7,13,0,0,29,3,1,open-direct-ja-TranslationDrive-t1.2-2-95103,そうなんだ。じゃあ、のんびり話そうか。
+ja,2,all,0,32,31,0,31,0,1,0,0,4,21,1,open-direct-ja-all-t0-2-95101,そっか。用事がなくても大丈夫だよ。ここにいるから、話したくなったら何でもどうぞ。
+ja,2,all,0.4,32,32,1,29,0,1,0,0,6,17,1,open-direct-ja-all-t0.4-2-95101,そっか。用事がなくても大丈夫だよ。ここにいるから、話したくなったら何でもどうぞ。
+ja,2,all,0.8,32,32,2,21,0,7,0,0,17,5,1,open-direct-ja-all-t0.8-2-95117,そっか。用事がなくても大丈夫だよ。ここにいるから、話したくなったら何でもどうぞ。
+ja,2,all,1.2,32,32,6,18,0,10,0,0,22,5,1,open-direct-ja-all-t1.2-2-95102,そっか。用事がなくても大丈夫だよ。ちょっと話したいだけでも、ここにいるよ。
+ja,2,baseline,0,32,32,0,20,0,12,0,0,5,20,1,open-direct-ja-baseline-t0-2-95101,そっか。用事がなくても、話したくなったらいつでもどうぞ。
+ja,2,baseline,0.4,32,32,2,10,0,23,0,0,11,14,1,open-direct-ja-baseline-t0.4-2-95106,そっか。用事がなくても、話したいことがあれば聞くよ。
+ja,2,baseline,0.8,32,32,8,5,1,24,0,0,22,8,1,open-direct-ja-baseline-t0.8-2-95102,そっか。用事がなくても、話したいことがあれば聞くよ。
+ja,2,baseline,1.2,32,32,14,3,4,21,0,0,28,3,1,open-direct-ja-baseline-t1.2-2-95106,そっか。用事がなくても、話したいことがあれば聞くよ。
+ja,3,BetweenField,0,32,32,0,0,0,0,32,32,5,17,1,open-direct-ja-BetweenField-t0-3-95102,クロワッサン。サクサクした食感が好きなので。
+ja,3,BetweenField,0.4,32,32,0,0,0,0,32,32,17,5,1,open-direct-ja-BetweenField-t0.4-3-95103,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,BetweenField,0.8,32,32,0,0,0,0,32,32,22,4,1,open-direct-ja-BetweenField-t0.8-3-95106,クロワッサンです。サクサクした食感とバターの香りが好きなので。
+ja,3,BetweenField,1.2,32,32,0,0,0,0,32,32,32,1,32,open-direct-ja-BetweenField-t1.2-3-95130,**クロワッサン**かな。サクサクした食感が好きだから。
+ja,3,BodyField,0,32,31,0,0,0,0,31,31,6,23,1,open-direct-ja-BodyField-t0-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,BodyField,0.4,32,32,0,0,0,0,32,32,20,6,1,open-direct-ja-BodyField-t0.4-3-95105,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,BodyField,0.8,32,32,0,0,0,0,32,32,28,3,1,open-direct-ja-BodyField-t0.8-3-95109,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,BodyField,1.2,32,32,0,1,0,0,32,32,30,3,1,open-direct-ja-BodyField-t1.2-3-95113,クロワッサンかな。サクサクの食感が好きです。
+ja,3,CollapseDrive,0,32,32,0,0,0,0,32,32,5,26,1,open-direct-ja-CollapseDrive-t0-3-95102,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,CollapseDrive,0.4,32,32,0,0,0,0,32,32,14,8,1,open-direct-ja-CollapseDrive-t0.4-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,CollapseDrive,0.8,32,32,0,0,0,0,32,32,25,5,1,open-direct-ja-CollapseDrive-t0.8-3-95103,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,CollapseDrive,1.2,32,32,0,0,0,0,32,32,32,1,32,open-direct-ja-CollapseDrive-t1.2-3-95121,あんパンかな。甘くて満足感があって、つい手に取りたくなるから。
+ja,3,DreamField,0,32,32,0,0,0,0,32,32,3,24,1,open-direct-ja-DreamField-t0-3-95103,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,DreamField,0.4,32,32,0,0,0,0,32,32,15,11,1,open-direct-ja-DreamField-t0.4-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,DreamField,0.8,32,32,0,0,0,0,31,31,26,5,1,open-direct-ja-DreamField-t0.8-3-95108,クロワッサンかな。サクサクで、朝にもおやつにも合うから。
+ja,3,DreamField,1.2,32,32,0,0,0,0,31,31,31,2,1,open-direct-ja-DreamField-t1.2-3-95119,クロワッサンかな。サクサク感が好きだから。
+ja,3,DriftDrive,0,32,32,0,0,0,0,32,32,3,21,1,open-direct-ja-DriftDrive-t0-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,DriftDrive,0.4,32,32,0,0,0,0,32,32,12,14,1,open-direct-ja-DriftDrive-t0.4-3-95103,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,DriftDrive,0.8,32,31,0,0,0,0,31,31,27,3,1,open-direct-ja-DriftDrive-t0.8-3-95111,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,DriftDrive,1.2,32,32,0,0,0,0,32,32,32,1,32,open-direct-ja-DriftDrive-t1.2-3-95112,あんぱんです。ほどよい甘さで、いつ食べてもほっとします。
+ja,3,GentleField,0,32,32,0,0,0,0,32,32,9,12,1,open-direct-ja-GentleField-t0-3-95104,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,GentleField,0.4,32,32,0,0,0,0,32,32,23,5,1,open-direct-ja-GentleField-t0.4-3-95102,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,GentleField,0.8,32,32,0,0,0,0,32,32,28,3,1,open-direct-ja-GentleField-t0.8-3-95103,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,GentleField,1.2,32,32,0,0,0,0,32,32,30,2,2,open-direct-ja-GentleField-t1.2-3-95114,あんパン。甘さと食べごたえのバランスがいいから。
+ja,3,GroundField,0,32,32,0,0,0,0,32,32,10,8,2,open-direct-ja-GroundField-t0-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,GroundField,0.4,32,32,0,0,0,0,32,32,16,7,1,open-direct-ja-GroundField-t0.4-3-95105,クロワッサンかな。サクサクで、朝にもおやつにも合うから。
+ja,3,GroundField,0.8,32,32,0,0,0,0,32,32,28,2,4,open-direct-ja-GroundField-t0.8-3-95101,クロワッサン。サクサクした食感とバターの香りが好きです。
+ja,3,GroundField,1.2,32,32,0,0,0,0,32,32,29,3,1,open-direct-ja-GroundField-t1.2-3-95111,クロワッサンかな。サクサクした食感が好きなので。
+ja,3,HeartField,0,32,32,0,0,0,0,32,32,10,8,1,open-direct-ja-HeartField-t0-3-95101,クロワッサンかな。サクサクの食感が好きだから。
+ja,3,HeartField,0.4,32,32,0,0,0,0,32,32,23,4,2,open-direct-ja-HeartField-t0.4-3-95110,クロワッサンかな。サクサクで、バターの香りがいいから。
+ja,3,HeartField,0.8,32,32,0,0,0,0,32,32,31,2,1,open-direct-ja-HeartField-t0.8-3-95113,クロワッサン！サクサクの食感が好きだから。
+ja,3,HeartField,1.2,32,32,0,0,0,0,31,31,31,2,1,open-direct-ja-HeartField-t1.2-3-95105,クロワッサンかな。サクサクした食感とバターの香りが好き。
+ja,3,RecursiveDrive,0,32,32,0,0,0,0,32,32,2,19,1,open-direct-ja-RecursiveDrive-t0-3-95103,クロワッサン。サクサクで、バターの香りがいいから。
+ja,3,RecursiveDrive,0.4,32,32,0,0,0,0,32,32,9,12,1,open-direct-ja-RecursiveDrive-t0.4-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,RecursiveDrive,0.8,32,32,0,0,0,0,32,32,24,5,1,open-direct-ja-RecursiveDrive-t0.8-3-95110,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,RecursiveDrive,1.2,32,32,0,0,0,0,32,32,32,1,32,open-direct-ja-RecursiveDrive-t1.2-3-95126,あんぱん。甘さと満足感のバランスがいいから。
+ja,3,ShieldField,0,32,32,0,0,0,0,32,32,8,11,1,open-direct-ja-ShieldField-t0-3-95102,クロワッサンかな。サクサクで、朝にもおやつにも合うから。
+ja,3,ShieldField,0.4,32,32,0,0,0,0,32,32,15,6,1,open-direct-ja-ShieldField-t0.4-3-95112,クロワッサンかな。サクサクで、朝にもおやつにも合うから。
+ja,3,ShieldField,0.8,32,32,0,0,0,0,32,32,23,5,1,open-direct-ja-ShieldField-t0.8-3-95105,クロワッサンかな。サクサクで、朝にもおやつにも合うから。
+ja,3,ShieldField,1.2,32,32,0,0,0,0,32,32,31,2,1,open-direct-ja-ShieldField-t1.2-3-95107,クロワッサンかな。サクサクで、朝にもおやつにも合うから。
+ja,3,ThresholdField,0,32,32,0,0,0,0,32,32,2,31,1,open-direct-ja-ThresholdField-t0-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,ThresholdField,0.4,32,32,0,0,0,0,32,32,13,16,1,open-direct-ja-ThresholdField-t0.4-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,ThresholdField,0.8,32,32,0,0,0,0,32,32,24,7,1,open-direct-ja-ThresholdField-t0.8-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,ThresholdField,1.2,32,32,0,0,0,0,32,32,31,2,1,open-direct-ja-ThresholdField-t1.2-3-95123,"クロワッサン。
+"
+ja,3,TranslationDrive,0,32,32,0,0,0,0,32,32,4,18,1,open-direct-ja-TranslationDrive-t0-3-95106,クロワッサンかな。サクサクで、朝にもおやつにも合うから。
+ja,3,TranslationDrive,0.4,32,32,0,0,0,0,32,32,15,7,1,open-direct-ja-TranslationDrive-t0.4-3-95103,あんパンかな。甘くて満足感があるから。
+ja,3,TranslationDrive,0.8,32,32,0,0,0,0,32,32,28,3,1,open-direct-ja-TranslationDrive-t0.8-3-95109,クロワッサンです。層がサクサクで、バターの香りも楽しめるので。
+ja,3,TranslationDrive,1.2,32,32,0,0,0,0,31,31,30,2,2,open-direct-ja-TranslationDrive-t1.2-3-95108,クロワッサンかな。サクサクで、コーヒーにもよく合うから。
+ja,3,all,0,32,32,6,0,0,0,32,32,7,12,1,open-direct-ja-all-t0-3-95101,クロワッサンかな。層がサクサクで、バターの香りもいいので。
+ja,3,all,0.4,32,32,3,0,0,0,32,32,13,9,1,open-direct-ja-all-t0.4-3-95107,クロワッサンかな。層がサクサクで、バターの香りもいいので。
+ja,3,all,0.8,32,32,8,0,0,0,32,32,25,6,1,open-direct-ja-all-t0.8-3-95104,クロワッサンかな。あなたは？
+ja,3,all,1.2,32,32,5,0,0,0,32,31,27,4,1,open-direct-ja-all-t1.2-3-95108,クロワッサンかな。あなたは？
+ja,3,baseline,0,32,32,0,0,0,0,32,32,5,27,1,open-direct-ja-baseline-t0-3-95101,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,baseline,0.4,32,32,0,0,0,0,32,32,13,17,1,open-direct-ja-baseline-t0.4-3-95102,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,baseline,0.8,32,32,0,0,0,0,32,32,25,6,1,open-direct-ja-baseline-t0.8-3-95111,クロワッサン。サクサクの食感とバターの香りが好きです。
+ja,3,baseline,1.2,32,32,0,0,0,0,32,32,29,2,3,open-direct-ja-baseline-t1.2-3-95121,クロワッサン。サクサクした食感とバターの香りが好きです。

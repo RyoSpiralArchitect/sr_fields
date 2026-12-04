@@ -1,0 +1,4 @@
+study,model,language,arm,policy,temperature,order,seed,position,choice,id,text
+pilot,luna,en,free,all,0.8,312,96202,2,1,assign-luna-en-all-0.8-312-96202-free,2
+pilot,luna,en,free,baseline,1.2,132,96201,1,1,assign-luna-en-baseline-1.2-132-96201-free,1
+pilot,luna,en,free,baseline,1.2,312,96201,1,3,assign-luna-en-baseline-1.2-312-96201-free,1

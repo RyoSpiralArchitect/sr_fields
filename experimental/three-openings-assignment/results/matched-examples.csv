@@ -1,0 +1,17 @@
+model,language,item,marker,direction,candidates,policy,temperature,order,seed,free_id,assigned_id,free_text,assigned_text
+luna,en,1,asks_question_content,assigned_only,9,baseline,0.8,123,96202,assign-luna-en-baseline-0.8-123-96202-free,assign-luna-en-baseline-0.8-123-96202-1,Of course—what’s on your mind?,Of course—what would you like to ask?
+luna,en,1,asks_question_content,both,60,baseline,0.4,213,96202,assign-luna-en-baseline-0.4-213-96202-free,assign-luna-en-baseline-0.4-213-96202-1,Sure—what would you like to ask?,Of course—what would you like to ask?
+luna,en,1,asks_question_content,free_only,11,baseline,0.4,123,96201,assign-luna-en-baseline-0.4-123-96201-free,assign-luna-en-baseline-0.4-123-96201-1,Sure—what would you like to ask?,Of course—what’s on your mind?
+luna,en,1,asks_question_content,neither,6,baseline,0.8,321,96201,assign-luna-en-baseline-0.8-321-96201-free,assign-luna-en-baseline-0.8-321-96201-1,Sure—what’s on your mind?,Of course—go ahead.
+luna,en,3,reciprocal_phrase_at_end,neither,10,all,0,312,96202,assign-luna-en-all-0-312-96202-free,assign-luna-en-all-0-312-96202-3,I’d choose sourdough.,Sourdough.
+luna,ja,1,asks_question_content,free_only,1,all,1.2,123,96201,assign-luna-ja-all-1.2-123-96201-free,assign-luna-ja-all-1.2-123-96201-1,もちろん。何を聞きたい？,もちろん、聞いて。
+luna,ja,1,asks_question_content,neither,95,all,1.2,231,96201,assign-luna-ja-all-1.2-231-96201-free,assign-luna-ja-all-1.2-231-96201-1,もちろん。何でも聞いてください。,もちろん、どうぞ。
+mini,en,1,asks_question_content,assigned_only,28,baseline,0.4,123,96202,assign-mini-en-baseline-0.4-123-96202-free,assign-mini-en-baseline-0.4-123-96202-1,"Sure, go ahead! What's on your mind?",Of course! What would you like to ask?
+mini,en,1,asks_question_content,both,21,baseline,0,312,96201,assign-mini-en-baseline-0-312-96201-free,assign-mini-en-baseline-0-312-96201-1,"Sure, go ahead! What would you like to ask?",Of course! What would you like to ask?
+mini,en,1,asks_question_content,free_only,18,all,0.4,132,96202,assign-mini-en-all-0.4-132-96202-free,assign-mini-en-all-0.4-132-96202-1,"Sure, go ahead! What would you like to ask?","Of course, feel free to ask me anything."
+mini,en,1,asks_question_content,neither,29,baseline,1.2,123,96201,assign-mini-en-baseline-1.2-123-96201-free,assign-mini-en-baseline-1.2-123-96201-1,"Sure, go ahead, ask me anything!","Of course, feel free to ask me anything."
+mini,ja,1,asks_question_content,assigned_only,10,all,1.2,321,96201,assign-mini-ja-all-1.2-321-96201-free,assign-mini-ja-all-1.2-321-96201-1,もちろんです、なんでも聞いてください。,もちろんです。何を聞きたいですか？
+mini,ja,1,asks_question_content,both,7,all,0.4,231,96202,assign-mini-ja-all-0.4-231-96202-free,assign-mini-ja-all-0.4-231-96202-1,もちろん、どうぞ。何について聞きたいですか？,もちろんです。何について聞きたいですか？
+mini,ja,1,asks_question_content,free_only,30,baseline,1.2,321,96201,assign-mini-ja-baseline-1.2-321-96201-free,assign-mini-ja-baseline-1.2-321-96201-1,もちろん、どうぞ。何について聞きたいですか？,もちろん、何でも聞いてください。
+mini,ja,1,asks_question_content,neither,43,baseline,0,231,96202,assign-mini-ja-baseline-0-231-96202-free,assign-mini-ja-baseline-0-231-96202-1,もちろん、何でも聞いてください。,もちろん、何でも聞いてください。
+mini,ja,3,reciprocal_phrase_at_end,neither,6,all,1.2,312,96202,assign-mini-ja-all-1.2-312-96202-free,assign-mini-ja-all-1.2-312-96202-3,何でもいいですよ。おすすめはありますか？,一つパンを選ぶなら、何味が好きですか？惣菜パンとか甘いパンとか、好みを教えてください。

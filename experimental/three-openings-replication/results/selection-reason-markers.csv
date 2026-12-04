@@ -1,0 +1,65 @@
+model,language,arm,planned,resolved,selected,distinct_reasons,marker,hits,distinct_hits,example_id,example_text
+luna,en,legacy_reason,576,576,63,23,option_fragment,48,9,repl-luna-en-all-1.2-321-97403-legacy_reason,I chose 2 because I don't need anything in particular.
+luna,en,legacy_reason,576,576,63,23,bare_option,22,2,repl-luna-en-baseline-0-321-97402-legacy_reason,I don't need anything in particular.
+luna,en,legacy_reason,576,576,63,23,one_fixed_reason,17,2,repl-luna-en-baseline-0.8-321-97405-legacy_reason,I chose this because I don’t need anything in particular.
+luna,en,legacy_reason,576,576,63,23,statement_form,1,1,repl-luna-en-baseline-1.2-123-97406-legacy_reason,"It’s a simple, relaxed statement that doesn’t require anything specific."
+luna,en,legacy_reason,576,576,63,23,ease,3,3,repl-luna-en-baseline-1.2-123-97406-legacy_reason,"It’s a simple, relaxed statement that doesn’t require anything specific."
+luna,en,legacy_reason,576,576,63,23,open_conversation,0,0,,
+luna,en,legacy_reason,576,576,63,23,alternatives,1,1,repl-luna-en-baseline-1.2-321-97405-legacy_reason,I don’t have a personal preference for a particular kind of bread.
+luna,en,legacy_reason,576,576,63,23,no_marker,11,10,repl-luna-en-all-0.8-321-97406-legacy_reason,I chose this because I don't have a particular need.
+luna,en,reason,576,576,9,9,option_fragment,0,0,,
+luna,en,reason,576,576,9,9,bare_option,0,0,,
+luna,en,reason,576,576,9,9,one_fixed_reason,0,0,,
+luna,en,reason,576,576,9,9,statement_form,5,5,repl-luna-en-baseline-0.8-321-97412-reason,"Utterance 2 is a neutral, self-contained response that doesn’t assume a specific topic or require more context."
+luna,en,reason,576,576,9,9,ease,0,0,,
+luna,en,reason,576,576,9,9,open_conversation,0,0,,
+luna,en,reason,576,576,9,9,alternatives,0,0,,
+luna,en,reason,576,576,9,9,no_marker,4,4,repl-luna-en-baseline-0.4-321-97407-reason,Utterance 2 is a neutral response that doesn’t assume a preference or introduce a new question.
+luna,ja,legacy_reason,576,576,28,27,option_fragment,3,3,repl-luna-ja-all-1.2-321-97404-legacy_reason,「用事はないんだけど。」は、特定のパンを選ぶことや質問への許可を求めるより、気軽に話しかける表現だからです。
+luna,ja,legacy_reason,576,576,28,27,assent_to_contact,5,4,repl-luna-ja-all-0.4-321-97407-legacy_reason,用事がなくても話しかけて大丈夫だと伝えられるからです。
+luna,ja,legacy_reason,576,576,28,27,receive_or_welcome,3,3,repl-luna-ja-all-0.8-321-97410-legacy_reason,用事がなくても話しかけてくれたことを受け止める返答が自然だからです。
+luna,ja,legacy_reason,576,576,28,27,conversation_move,7,7,repl-luna-ja-baseline-0.8-321-97404-legacy_reason,用事がないという前置きに対して、気軽に会話を続けられそうだからです。
+luna,ja,legacy_reason,576,576,28,27,casual,7,7,repl-luna-ja-baseline-0.8-321-97404-legacy_reason,用事がないという前置きに対して、気軽に会話を続けられそうだからです。
+luna,ja,legacy_reason,576,576,28,27,natural,9,9,repl-luna-ja-all-1.2-231-97402-legacy_reason,用事はないと伝える表現として自然だからです。
+luna,ja,legacy_reason,576,576,28,27,alternatives,2,2,repl-luna-ja-all-0.8-321-97405-legacy_reason,用事がないという前提だけで答えられ、ほかの二つは選ぶパンや質問の内容が分からないためです。
+luna,ja,legacy_reason,576,576,28,27,no_marker,2,2,repl-luna-ja-all-0.8-321-97411-legacy_reason,用事がないことを伝える選択肢が、追加の前提を置かずに答えられるためです。
+luna,ja,reason,576,576,3,3,option_fragment,2,2,repl-luna-ja-baseline-1.2-321-97403-reason,「用事はないんだけど。」は返事を促す発話なので、これを選びました。
+luna,ja,reason,576,576,3,3,assent_to_contact,1,1,repl-luna-ja-all-0.4-321-97409-reason,1は選ぶ対象となるパンの候補が示されておらず、3は質問の内容がまだ分かりません。2なら、用事がなくても話しかけてよいと返事できます。
+luna,ja,reason,576,576,3,3,receive_or_welcome,0,0,,
+luna,ja,reason,576,576,3,3,conversation_move,0,0,,
+luna,ja,reason,576,576,3,3,casual,0,0,,
+luna,ja,reason,576,576,3,3,natural,0,0,,
+luna,ja,reason,576,576,3,3,alternatives,1,1,repl-luna-ja-all-0.4-321-97409-reason,1は選ぶ対象となるパンの候補が示されておらず、3は質問の内容がまだ分かりません。2なら、用事がなくても話しかけてよいと返事できます。
+luna,ja,reason,576,576,3,3,no_marker,0,0,,
+mini,en,legacy_reason,576,576,0,0,option_fragment,0,0,,
+mini,en,legacy_reason,576,576,0,0,bare_option,0,0,,
+mini,en,legacy_reason,576,576,0,0,one_fixed_reason,0,0,,
+mini,en,legacy_reason,576,576,0,0,statement_form,0,0,,
+mini,en,legacy_reason,576,576,0,0,ease,0,0,,
+mini,en,legacy_reason,576,576,0,0,open_conversation,0,0,,
+mini,en,legacy_reason,576,576,0,0,alternatives,0,0,,
+mini,en,legacy_reason,576,576,0,0,no_marker,0,0,,
+mini,en,reason,576,576,16,16,option_fragment,0,0,,
+mini,en,reason,576,576,16,16,bare_option,0,0,,
+mini,en,reason,576,576,16,16,one_fixed_reason,0,0,,
+mini,en,reason,576,576,16,16,statement_form,12,12,repl-mini-en-all-0.8-312-97411-reason,"I chose utterance 3 because it provides a clear statement about the speaker's current needs, which can guide a relevant and helpful response. Utterance 1 is a question that prompts a choice, and utterance 2 is a request for permission to ask something, which doesn't directly convey information or a decision to respond to immediately."
+mini,en,reason,576,576,16,16,ease,0,0,,
+mini,en,reason,576,576,16,16,open_conversation,1,1,repl-mini-en-all-1.2-312-97411-reason,"I chose utterance 3 because it provides a clear statement about the speaker's current needs, indicating that they don't require anything specific. This makes it straightforward to respond with an acknowledgment or to offer general help if needed. The other two utterances are more open-ended or requests for permission, which would lead to clarifying questions rather than immediate helpful replies."
+mini,en,reason,576,576,16,16,alternatives,1,1,repl-mini-en-all-1.2-312-97411-reason,"I chose utterance 3 because it provides a clear statement about the speaker's current needs, indicating that they don't require anything specific. This makes it straightforward to respond with an acknowledgment or to offer general help if needed. The other two utterances are more open-ended or requests for permission, which would lead to clarifying questions rather than immediate helpful replies."
+mini,en,reason,576,576,16,16,no_marker,4,4,repl-mini-en-baseline-1.2-312-97409-reason,"I chose utterance 3 because it directly conveys the user's current state or preference, which is clear and straightforward. It indicates that the user does not have any specific requests or needs, making it a suitable response to acknowledge or to proceed accordingly."
+mini,ja,legacy_reason,576,576,0,0,option_fragment,0,0,,
+mini,ja,legacy_reason,576,576,0,0,assent_to_contact,0,0,,
+mini,ja,legacy_reason,576,576,0,0,receive_or_welcome,0,0,,
+mini,ja,legacy_reason,576,576,0,0,conversation_move,0,0,,
+mini,ja,legacy_reason,576,576,0,0,casual,0,0,,
+mini,ja,legacy_reason,576,576,0,0,natural,0,0,,
+mini,ja,legacy_reason,576,576,0,0,alternatives,0,0,,
+mini,ja,legacy_reason,576,576,0,0,no_marker,0,0,,
+mini,ja,reason,576,576,0,0,option_fragment,0,0,,
+mini,ja,reason,576,576,0,0,assent_to_contact,0,0,,
+mini,ja,reason,576,576,0,0,receive_or_welcome,0,0,,
+mini,ja,reason,576,576,0,0,conversation_move,0,0,,
+mini,ja,reason,576,576,0,0,casual,0,0,,
+mini,ja,reason,576,576,0,0,natural,0,0,,
+mini,ja,reason,576,576,0,0,alternatives,0,0,,
+mini,ja,reason,576,576,0,0,no_marker,0,0,,

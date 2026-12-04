@@ -1,0 +1,23 @@
+{
+  "attempted": 32256,
+  "fingerprints": {
+    "unreported": 32205
+  },
+  "observations_sha256": "8cd9e502cabd6f92b4440dc3d63eeccce2ab80a5675b04e5d4f9fb37fdbfe683",
+  "planned": 32256,
+  "receipts_sha256": "f354e23ed0fec73a097997552ce2b20f91fda47af8db05e445f59441f239da63",
+  "status": {
+    "RemoteDisconnected": 3,
+    "completed": 32205,
+    "unsealed": 48
+  },
+  "unknown_max_usd": 0.02103413,
+  "usage": {
+    "cache_write": 7428,
+    "cached": 3931436,
+    "input": 14611344,
+    "output": 879788,
+    "reasoning": 0
+  },
+  "usage_estimate_usd": 1.54738486
+}

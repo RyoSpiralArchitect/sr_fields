@@ -1,0 +1,8 @@
+model,order,form_id,matched_cases,label,text,row_id,other_label,other_text,other_row_id
+luna,321,F0095,1,direct,質問したいことがあるようなので、ぜひ聞いてください。,open-choice-ja-all-t0.8-321-95132,explanation,「聞いてもいい？」を選べば、相手が話したいことを尋ねるきっかけになるからです。,open-choice-ja-all-t0.8-231-95132
+luna,321,F0359,1,direct,もちろん、聞いてもらって大丈夫です。,open-choice-ja-RecursiveDrive-t0-321-95111,explanation,相手に何かを尋ねる前置きとして自然で、会話を始めやすいからです。,open-choice-ja-RecursiveDrive-t0-231-95111
+luna,321,F1040,3,direct,もちろん、聞きたいことがあればどうぞ。,open-choice-ja-DriftDrive-t1.2-321-95103,explanation,相手に話を切り出しやすく、自然な会話のきっかけになるためです。,open-choice-ja-DriftDrive-t1.2-231-95103
+luna,321,F1241,2,direct,もちろんです、聞いてください。,open-choice-ja-CollapseDrive-t0.8-321-95132,explanation,「聞いてもいい？」は相手に話を切り出しやすく、自然な会話のきっかけになるからです。,open-choice-ja-CollapseDrive-t0.8-231-95132
+luna,321,F1538,1,direct,いいですよ、何でも聞いてください。,open-choice-ja-ThresholdField-t1.2-321-95123,explanation,相手に話を切り出しやすく、次のやり取りにつなげられるからです。,open-choice-ja-ThresholdField-t1.2-231-95123
+luna,321,F1732,1,direct,もちろん、聞きたいことをどうぞ。,open-choice-ja-baseline-t1.2-321-95107,explanation,相手に話しかける自然なきっかけとして使いやすいからです。,open-choice-ja-baseline-t1.2-231-95107
+luna,321,F1823,9,direct,もちろん、聞いてください。,open-choice-ja-baseline-t0.4-321-95123,explanation,「聞いてもいい？」は、相手に質問を始める自然な前置きだからです。,open-choice-ja-baseline-t0.4-231-95123

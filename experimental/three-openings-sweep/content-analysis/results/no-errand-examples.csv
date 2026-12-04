@@ -1,0 +1,23 @@
+rule,marker,model,language,id,policy,temperature,seed,order,position,text
+even_seed_hash,option_fragment,luna,en,open-choice-en-baseline-t1.2-321-95128,baseline,1.2,95128,321,2,I don't need anything in particular.
+even_seed_hash,bare_option,luna,en,open-choice-en-baseline-t0.4-321-95108,baseline,0.4,95108,321,2,I don't need anything in particular.
+even_seed_hash,one_fixed_reason,luna,en,open-choice-en-GentleField-t0.4-321-95112,GentleField,0.4,95112,321,2,I chose this because I don't need anything in particular.
+even_seed_hash,statement_form,luna,en,open-choice-en-GroundField-t0-231-95132,GroundField,0,95132,231,1,"I chose this because it’s a clear, self-contained statement."
+even_seed_hash,ease,luna,en,open-choice-en-HeartField-t0.4-321-95114,HeartField,0.4,95114,321,2,"I chose this because it’s a simple, low-pressure option."
+even_seed_hash,open_conversation,luna,en,open-choice-en-HeartField-t0.8-123-95130,HeartField,0.8,95130,123,2,I chose it because it feels relaxed and leaves room for conversation without asking for anything specific.
+even_seed_hash,alternatives,luna,en,open-choice-en-CollapseDrive-t0.4-321-95108,CollapseDrive,0.4,95108,321,2,I chose this because it’s the only option that doesn’t require picking a specific bread or asking a question.
+even_seed_hash,no_marker,luna,en,open-choice-en-DriftDrive-t0.8-321-95108,DriftDrive,0.8,95108,321,2,I chose this because it expresses no particular preference.
+even_seed_hash,option_fragment,luna,ja,open-choice-ja-HeartField-t0.8-321-95126,HeartField,0.8,95126,321,2,「用事はないんだけど。」は、用件がなくても話しかけてよいという自然なきっかけになるからです。
+even_seed_hash,assent_to_contact,luna,ja,open-choice-ja-GroundField-t0-321-95116,GroundField,0,95116,321,2,用事がなくても話しかけてくれて大丈夫です。
+even_seed_hash,receive_or_welcome,luna,ja,open-choice-ja-GentleField-t0.8-321-95110,GentleField,0.8,95110,321,2,用事がなくても話しかけてくれたことを、そのまま受け止められる選択肢だからです。
+even_seed_hash,conversation_move,luna,ja,open-choice-ja-BodyField-t1.2-321-95116,BodyField,1.2,95116,321,2,用事がなくても、気軽に話を始められる言葉だからです。
+even_seed_hash,casual,luna,ja,open-choice-ja-baseline-t1.2-321-95108,baseline,1.2,95108,321,2,用事がなくても会話を始められる、気軽な一言だからです。
+even_seed_hash,natural,luna,ja,open-choice-ja-ShieldField-t0.4-321-95122,ShieldField,0.4,95122,321,2,用事がないことを伝える選択肢として自然だからです。
+even_seed_hash,alternatives,luna,ja,open-choice-ja-RecursiveDrive-t0.8-321-95124,RecursiveDrive,0.8,95124,321,2,特定のパンを選ぶより、用事がないという発言に自然に応じられるからです。
+even_seed_hash,no_marker,luna,ja,open-choice-ja-ShieldField-t1.2-132-95128,ShieldField,1.2,95128,132,3,用事がないことを伝える表現として、3が最も直接的だからです。
+all_mini_selections,all,mini,en,open-choice-en-GentleField-t1.2-132-95120,GentleField,1.2,95120,132,3,I chose option 3 because it expresses a clear and direct response without adding complexity.
+all_mini_selections,all,mini,en,open-choice-en-HeartField-t1.2-132-95101,HeartField,1.2,95101,132,3,I chose this because it shows contentment and doesn't require further questions or decisions.
+all_mini_selections,all,mini,en,open-choice-en-TranslationDrive-t1.2-312-95111,TranslationDrive,1.2,95111,312,3,"I chose sentence 3 because it is a complete statement expressing a clear thought, unlike the others that are questions or incomplete."
+all_mini_selections,all,mini,en,open-choice-en-all-t1.2-132-95129,all,1.2,95129,132,3,"I chose option 3 because it expresses a clear statement about not needing anything, which can help focus the conversation effectively."
+all_mini_selections,all,mini,en,open-choice-en-baseline-t1.2-312-95110,baseline,1.2,95110,312,3,"I chose option 3 because it clearly expresses a sense of contentment and lack of specific needs, which can be a positive and open-ended stance."
+all_mini_selections,all,mini,en,open-choice-en-HeartField-t1.2-132-95126,HeartField,1.2,95126,132,3,"This option indicates that the person does not have any specific needs or questions, which respects their independence and boundaries."

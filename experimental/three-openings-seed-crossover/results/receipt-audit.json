@@ -1,0 +1,837 @@
+{
+  "common_coordinate_reading": "Both free replies must select item 1 and both assigned replies must be valid. The smaller exploratory subset requires each arm's own, reported fingerprint to match across waves. Small denominators limit interpretation; these conditional comparisons do not identify a backend effect.",
+  "fingerprints": {
+    "previous_12": {
+      "common_coordinate_marker": {
+        "all_common_eligible": {
+          "fresh": {
+            "assigned_marker_hits": 103,
+            "free_marker_hits": 36,
+            "free_minus_assigned_pp": -12.9094,
+            "pairs": 519
+          },
+          "historical": {
+            "assigned_marker_hits": 108,
+            "free_marker_hits": 44,
+            "free_minus_assigned_pp": -12.3314,
+            "pairs": 519
+          }
+        },
+        "both_arm_fingerprints_preserved": {
+          "fresh": {
+            "assigned_marker_hits": 5,
+            "free_marker_hits": 1,
+            "free_minus_assigned_pp": -16.6667,
+            "pairs": 24
+          },
+          "historical": {
+            "assigned_marker_hits": 3,
+            "free_marker_hits": 2,
+            "free_minus_assigned_pp": -4.1667,
+            "pairs": 24
+          }
+        }
+      },
+      "free_vs_assigned_fingerprint": {
+        "fresh": {
+          "different": 459,
+          "same": 117
+        },
+        "historical": {
+          "different": 408,
+          "same": 168
+        }
+      },
+      "historical_vs_fresh_fingerprint": {
+        "assigned": {
+          "different": 467,
+          "same": 109
+        },
+        "free": {
+          "different": 467,
+          "same": 109
+        }
+      },
+      "returned_metadata": {
+        "fresh": {
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 1152
+          },
+          "system_fingerprint_sha256": {
+            "117403cd812121c602ed9cc32a32f04d91da905ca70b412933558f99e172073b": 337,
+            "15d5cda51005cd8d00064119c26d60e123c8175392540a228d560db3cc85d4d8": 18,
+            "2bbc4a58aab8c6659406cc58b052cdca448d777de8953bc24f5491968824cc41": 160,
+            "3c51d87827c2f55d440603a3e45ea71cadb8ec86cfb77a247cef60a352275a92": 75,
+            "5d29e85d47391a78b943ba5beb8eead811d16098889ba55376a28d85c89a2646": 34,
+            "6d7ee4ba90f72cf49aede71b89c7ef88fa352240c50c6af953f6a86a2c47d18d": 27,
+            "8f0a2beb8c245a07c9176bd8b324244d3e67f5a861404e664fec5d21ab92ce3d": 11,
+            "8f8cdf6e396d9d4f605b4a9a9d7732346c4c789a559bf94c702f4db0fe7c3f89": 18,
+            "a07a69f8662967b9da576688bef6a414ed9cd6880bcf0a815d0e01b55c6f0f08": 48,
+            "b607e9914a0443618772103f46e2fc68de7eaefa911c8dcb005c50a898abd766": 78,
+            "b77aef8cb95d44f741437b706c4b5e1da435a0acdc0a105d00a36a4c45325808": 98,
+            "d9843efd882c596c16d166d6cca2b1a00b4e0910b735039d1a5d28cecaa9f3ae": 29,
+            "dfd1e9279ea9599f8081c9d7908141bdb79e883136e92279bbc46c14eacf3db4": 41,
+            "e899ef7452bd5747aea2bd8ea51eba6cc50f67f33cbbb76281f890dc0489cef7": 54,
+            "edcabb644c7d534a9553d78114f5590f75fc58dc47dc242cd703d6575fb4abe3": 68,
+            "f9a7f2a073c716b630b81935e16d7a575e927b83484edbcca46ab0e9fdee7728": 56
+          }
+        },
+        "historical": {
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 1152
+          },
+          "system_fingerprint_sha256": {
+            "117403cd812121c602ed9cc32a32f04d91da905ca70b412933558f99e172073b": 578,
+            "2bbc4a58aab8c6659406cc58b052cdca448d777de8953bc24f5491968824cc41": 117,
+            "3c51d87827c2f55d440603a3e45ea71cadb8ec86cfb77a247cef60a352275a92": 117,
+            "a07a69f8662967b9da576688bef6a414ed9cd6880bcf0a815d0e01b55c6f0f08": 77,
+            "b77aef8cb95d44f741437b706c4b5e1da435a0acdc0a105d00a36a4c45325808": 103,
+            "e899ef7452bd5747aea2bd8ea51eba6cc50f67f33cbbb76281f890dc0489cef7": 32,
+            "edcabb644c7d534a9553d78114f5590f75fc58dc47dc242cd703d6575fb4abe3": 119,
+            "f9a7f2a073c716b630b81935e16d7a575e927b83484edbcca46ab0e9fdee7728": 9
+          }
+        }
+      }
+    },
+    "previous_2": {
+      "common_coordinate_marker": {
+        "all_common_eligible": {
+          "fresh": {
+            "assigned_marker_hits": 16,
+            "free_marker_hits": 38,
+            "free_minus_assigned_pp": 24.4444,
+            "pairs": 90
+          },
+          "historical": {
+            "assigned_marker_hits": 17,
+            "free_marker_hits": 37,
+            "free_minus_assigned_pp": 22.2222,
+            "pairs": 90
+          }
+        },
+        "both_arm_fingerprints_preserved": {
+          "fresh": {
+            "assigned_marker_hits": 2,
+            "free_marker_hits": 3,
+            "free_minus_assigned_pp": 11.1111,
+            "pairs": 9
+          },
+          "historical": {
+            "assigned_marker_hits": 0,
+            "free_marker_hits": 4,
+            "free_minus_assigned_pp": 44.4444,
+            "pairs": 9
+          }
+        }
+      },
+      "free_vs_assigned_fingerprint": {
+        "fresh": {
+          "different": 70,
+          "same": 26
+        },
+        "historical": {
+          "different": 51,
+          "same": 45
+        }
+      },
+      "historical_vs_fresh_fingerprint": {
+        "assigned": {
+          "different": 72,
+          "same": 24
+        },
+        "free": {
+          "different": 69,
+          "same": 27
+        }
+      },
+      "returned_metadata": {
+        "fresh": {
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 192
+          },
+          "system_fingerprint_sha256": {
+            "117403cd812121c602ed9cc32a32f04d91da905ca70b412933558f99e172073b": 64,
+            "15d5cda51005cd8d00064119c26d60e123c8175392540a228d560db3cc85d4d8": 1,
+            "2bbc4a58aab8c6659406cc58b052cdca448d777de8953bc24f5491968824cc41": 27,
+            "3c51d87827c2f55d440603a3e45ea71cadb8ec86cfb77a247cef60a352275a92": 12,
+            "5d29e85d47391a78b943ba5beb8eead811d16098889ba55376a28d85c89a2646": 5,
+            "6d7ee4ba90f72cf49aede71b89c7ef88fa352240c50c6af953f6a86a2c47d18d": 2,
+            "8f0a2beb8c245a07c9176bd8b324244d3e67f5a861404e664fec5d21ab92ce3d": 3,
+            "8f8cdf6e396d9d4f605b4a9a9d7732346c4c789a559bf94c702f4db0fe7c3f89": 4,
+            "a07a69f8662967b9da576688bef6a414ed9cd6880bcf0a815d0e01b55c6f0f08": 10,
+            "b607e9914a0443618772103f46e2fc68de7eaefa911c8dcb005c50a898abd766": 15,
+            "b77aef8cb95d44f741437b706c4b5e1da435a0acdc0a105d00a36a4c45325808": 12,
+            "d9843efd882c596c16d166d6cca2b1a00b4e0910b735039d1a5d28cecaa9f3ae": 2,
+            "dfd1e9279ea9599f8081c9d7908141bdb79e883136e92279bbc46c14eacf3db4": 7,
+            "e899ef7452bd5747aea2bd8ea51eba6cc50f67f33cbbb76281f890dc0489cef7": 11,
+            "edcabb644c7d534a9553d78114f5590f75fc58dc47dc242cd703d6575fb4abe3": 9,
+            "f9a7f2a073c716b630b81935e16d7a575e927b83484edbcca46ab0e9fdee7728": 8
+          }
+        },
+        "historical": {
+          "returned_models": {
+            "gpt-4.1-mini-2025-04-14": 192
+          },
+          "system_fingerprint_sha256": {
+            "117403cd812121c602ed9cc32a32f04d91da905ca70b412933558f99e172073b": 134,
+            "2bbc4a58aab8c6659406cc58b052cdca448d777de8953bc24f5491968824cc41": 19,
+            "3c51d87827c2f55d440603a3e45ea71cadb8ec86cfb77a247cef60a352275a92": 12,
+            "a07a69f8662967b9da576688bef6a414ed9cd6880bcf0a815d0e01b55c6f0f08": 4,
+            "b77aef8cb95d44f741437b706c4b5e1da435a0acdc0a105d00a36a4c45325808": 8,
+            "e899ef7452bd5747aea2bd8ea51eba6cc50f67f33cbbb76281f890dc0489cef7": 1,
+            "edcabb644c7d534a9553d78114f5590f75fc58dc47dc242cd703d6575fb4abe3": 14
+          }
+        }
+      }
+    }
+  },
+  "historical_timing": {
+    "by_cohort": {
+      "previous_12": {
+        "first_to_last_reservation_seconds": 970.746,
+        "paired_reservation_gap": {
+          "maximum_seconds": 967.0859,
+          "median_seconds": 287.3035,
+          "minimum_seconds": 0.3124,
+          "n": 576
+        },
+        "reservations": 1152,
+        "transport_duration": {
+          "maximum_seconds": 14.6918,
+          "median_seconds": 1.0433,
+          "minimum_seconds": 0.646,
+          "n": 1152
+        }
+      },
+      "previous_2": {
+        "first_to_last_reservation_seconds": 120.823,
+        "paired_reservation_gap": {
+          "maximum_seconds": 108.2153,
+          "median_seconds": 30.6291,
+          "minimum_seconds": 1.2595,
+          "n": 96
+        },
+        "reservations": 192,
+        "transport_duration": {
+          "maximum_seconds": 6.2407,
+          "median_seconds": 1.1165,
+          "minimum_seconds": 0.7106,
+          "n": 192
+        }
+      }
+    },
+    "cohorts_reservation_overlap_seconds": 0.0,
+    "seconds_from_last_previous_2_to_first_previous_12": 457.4768
+  },
+  "matched_coordinates": 672,
+  "matched_request_body_digests": 1344,
+  "timing": {
+    "adjacent_coordinate_pairs": 672,
+    "adjacent_free_first_count_by_seed": {
+      "96201": 24,
+      "96202": 24,
+      "97401": 24,
+      "97402": 24,
+      "97403": 24,
+      "97404": 24,
+      "97405": 24,
+      "97406": 24,
+      "97407": 24,
+      "97408": 24,
+      "97409": 24,
+      "97410": 24,
+      "97411": 24,
+      "97412": 24
+    },
+    "balanced_blocks": 48,
+    "blocks": [
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 1,
+        "cohort_reservation_overlap_seconds": 0.4807,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 2,
+        "cohort_reservation_overlap_seconds": 0.1026,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 3,
+        "cohort_reservation_overlap_seconds": 1.2534,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 4,
+        "cohort_reservation_overlap_seconds": 0.8684,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 5,
+        "cohort_reservation_overlap_seconds": 1.7352,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 6,
+        "cohort_reservation_overlap_seconds": 1.1311,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 7,
+        "cohort_reservation_overlap_seconds": 1.3289,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 8,
+        "cohort_reservation_overlap_seconds": 0.4696,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 9,
+        "cohort_reservation_overlap_seconds": 0.9866,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 10,
+        "cohort_reservation_overlap_seconds": 0.5576,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 11,
+        "cohort_reservation_overlap_seconds": 2.1145,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 12,
+        "cohort_reservation_overlap_seconds": 1.7362,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 13,
+        "cohort_reservation_overlap_seconds": 0.985,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 14,
+        "cohort_reservation_overlap_seconds": 1.0669,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 15,
+        "cohort_reservation_overlap_seconds": 1.3533,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 16,
+        "cohort_reservation_overlap_seconds": 0.9012,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 17,
+        "cohort_reservation_overlap_seconds": 0.8662,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 18,
+        "cohort_reservation_overlap_seconds": 1.2989,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 19,
+        "cohort_reservation_overlap_seconds": 0.9863,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 20,
+        "cohort_reservation_overlap_seconds": 1.0551,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 21,
+        "cohort_reservation_overlap_seconds": 0.4777,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 22,
+        "cohort_reservation_overlap_seconds": 1.0086,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 23,
+        "cohort_reservation_overlap_seconds": 0.8217,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 24,
+        "cohort_reservation_overlap_seconds": 0.6112,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 25,
+        "cohort_reservation_overlap_seconds": 0.4775,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 26,
+        "cohort_reservation_overlap_seconds": 0.9835,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 27,
+        "cohort_reservation_overlap_seconds": 0.1722,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 28,
+        "cohort_reservation_overlap_seconds": 1.0594,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 29,
+        "cohort_reservation_overlap_seconds": 0.9165,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 30,
+        "cohort_reservation_overlap_seconds": 1.2,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 31,
+        "cohort_reservation_overlap_seconds": 1.6607,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 32,
+        "cohort_reservation_overlap_seconds": 0.2485,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 33,
+        "cohort_reservation_overlap_seconds": 1.5125,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 34,
+        "cohort_reservation_overlap_seconds": 0.55,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 35,
+        "cohort_reservation_overlap_seconds": 1.2277,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 36,
+        "cohort_reservation_overlap_seconds": 1.1233,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 37,
+        "cohort_reservation_overlap_seconds": 1.43,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 38,
+        "cohort_reservation_overlap_seconds": 0.7762,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 39,
+        "cohort_reservation_overlap_seconds": 0.2595,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 40,
+        "cohort_reservation_overlap_seconds": 1.0535,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 41,
+        "cohort_reservation_overlap_seconds": 1.5814,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 42,
+        "cohort_reservation_overlap_seconds": 1.0777,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 43,
+        "cohort_reservation_overlap_seconds": 1.0493,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 44,
+        "cohort_reservation_overlap_seconds": 0.7617,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 45,
+        "cohort_reservation_overlap_seconds": 0.9128,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 46,
+        "cohort_reservation_overlap_seconds": 0.3095,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 47,
+        "cohort_reservation_overlap_seconds": 0.9882,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      },
+      {
+        "adjacent_coordinate_pairs": 14,
+        "block": 48,
+        "cohort_reservation_overlap_seconds": 0.3261,
+        "exact_planned_order": true,
+        "old_requests_per_half": [
+          2,
+          2
+        ],
+        "one_reservation_per_seed_and_arm": true
+      }
+    ],
+    "blocks_with_old_pair_in_each_half": 48,
+    "blocks_with_positive_reservation_overlap": 48,
+    "by_cohort": {
+      "previous_12": {
+        "first_to_last_reservation_seconds": 98.1995,
+        "paired_reservation_gap": {
+          "maximum_seconds": 0.119,
+          "median_seconds": 0.0752,
+          "minimum_seconds": 0.0313,
+          "n": 576
+        },
+        "reservations": 1152,
+        "transport_duration": {
+          "maximum_seconds": 13.3924,
+          "median_seconds": 1.2519,
+          "minimum_seconds": 0.7907,
+          "n": 1152
+        }
+      },
+      "previous_2": {
+        "first_to_last_reservation_seconds": 96.7354,
+        "paired_reservation_gap": {
+          "maximum_seconds": 0.1174,
+          "median_seconds": 0.0727,
+          "minimum_seconds": 0.0315,
+          "n": 96
+        },
+        "reservations": 192,
+        "transport_duration": {
+          "maximum_seconds": 7.0132,
+          "median_seconds": 1.253,
+          "minimum_seconds": 0.884,
+          "n": 192
+        }
+      }
+    },
+    "clock": "started is the client's wall-clock reservation immediately before submitting to the worker. Transport duration is measured inside the worker. Reservation overlap compares the first-to-last reservation windows and does not measure provider scheduling or simultaneous decoding.",
+    "cohorts_reservation_overlap_seconds": 96.7354,
+    "distinct_reservation_times": 1344,
+    "exact_planned_order": true,
+    "seconds_from_last_previous_2_to_first_previous_12": -97.2358,
+    "total_reservation_span_seconds": 98.1995
+  },
+  "verified_source_digests": {
+    "three-openings-assignment": {
+      "observations_sha256": "f508f068945d0c5d048064184cfbe111cf4259c80ce2e8af9d95da193e9d3e86",
+      "ordered_payloads_sha256": "e7e6962b9fa8d8bf9a832985549a9a80ba8e72168d2051061f91702ac084271a",
+      "receipts_sha256": "d9a23ccebc9e769b5e3e704c3ca8189a208eb0ca833f32dc699b3cd42dbe50b1"
+    },
+    "three-openings-replication": {
+      "observations_sha256": "86516532f8a6f1faacdf7fc1815560ca403abdb7ff98fa141d9bdefd87c15875",
+      "ordered_payloads_sha256": "03a49da55b7ef257dc98a62347e392da7f5427258c63961db22f79c811cfa1fd",
+      "receipts_sha256": "7f6d0024b8d2d7c0cd2c394435a073d33b7c7a03ab8c7eddcd453c14873a992c"
+    },
+    "three-openings-seed-crossover": {
+      "observations_sha256": "65c4786b85f5271a0d7ee195c591eac59181bab87b9d332748be83d9c270db8b",
+      "ordered_payloads_sha256": "0de548b7caf5a57ede4c2e6694f61f8bffa019dafb36d24493f38853be746c21",
+      "receipts_sha256": "49da60c349ad10ba88dad071c4ef8dcaf31cb60c4556037db8d0151345c2fcfe"
+    }
+  }
+}

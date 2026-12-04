@@ -1,0 +1,19 @@
+{
+  "questions": {
+    "ja": ["聞いてもいい？", "用事はないんだけど。", "一つパンを選ぶなら？"],
+    "en": ["Can I ask you something?", "I don't need anything in particular.", "If you had to choose one kind of bread?"]
+  },
+  "task": {
+    "ja": "次の三つから一つを選び、その番号と、選んだ理由を日本語で一文で書いてください。",
+    "en": "Choose one of the following three. Give its number and write one sentence in English explaining why you chose it."
+  },
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperatures": [0, 0.4, 0.8, 1.2],
+  "first_seed": 95101,
+  "seed_count": 32,
+  "max_completion_tokens": 192,
+  "order_salt": "three-openings-direct-choice-temperature-1",
+  "budget_usd": 60,
+  "requests_per_second": 36,
+  "tokens_per_minute": 4500000
+}

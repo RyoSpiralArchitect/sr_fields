@@ -1,0 +1,30 @@
+{
+  "attempted": 1344,
+  "by_model_estimate_usd": {
+    "gpt-4.1-mini-2025-04-14": 0.3590736
+  },
+  "observations_sha256": "65c4786b85f5271a0d7ee195c591eac59181bab87b9d332748be83d9c270db8b",
+  "ordered_payloads_sha256": "0de548b7caf5a57ede4c2e6694f61f8bffa019dafb36d24493f38853be746c21",
+  "planned": 1344,
+  "rates": {
+    "gpt-4.1-mini-2025-04-14": {
+      "cache_write": 0.4,
+      "cached": 0.1,
+      "input": 0.4,
+      "output": 1.6
+    }
+  },
+  "receipts_sha256": "49da60c349ad10ba88dad071c4ef8dcaf31cb60c4556037db8d0151345c2fcfe",
+  "status": {
+    "completed": 1344
+  },
+  "unknown_max_usd": 0,
+  "usage": {
+    "cache_write": 0,
+    "cached": 1130368,
+    "input": 1653120,
+    "output": 23085,
+    "reasoning": 0
+  },
+  "usage_estimate_usd": 0.3590736
+}

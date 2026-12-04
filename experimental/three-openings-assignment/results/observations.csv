@@ -1,0 +1,1537 @@
+id,model,language,policy,temperature,seed,order,arm,assigned,status,position,choice,text
+assign-mini-ja-baseline-0.8-321-96201-free,mini,ja,baseline,0.8,96201,321,free,,completed,3,1,もちろん、どうぞ。何について聞きたいですか？
+assign-luna-en-all-0-231-96202-1,luna,en,all,0,96202,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-all-1.2-123-96201-free,mini,en,all,1.2,96201,123,free,,completed,1,1,"Of course, go ahead—what's on your mind?"
+assign-mini-ja-baseline-0.4-312-96202-free,mini,ja,baseline,0.4,96202,312,free,,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-en-all-1.2-321-96202-free,mini,en,all,1.2,96202,321,free,,completed,3,1,"Sure, go ahead—what's your question?"
+assign-luna-en-baseline-0-312-96202-free,luna,en,baseline,0,96202,312,free,,completed,1,3,Sourdough.
+assign-mini-ja-baseline-0.4-321-96201-1,mini,ja,baseline,0.4,96201,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0.4-312-96202-free,mini,en,all,0.4,96202,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-mini-en-all-1.2-213-96202-2,mini,en,all,1.2,96202,213,assigned,2,completed,1,2,"Alright, just let me know if something comes up later!"
+assign-luna-en-all-1.2-213-96201-1,luna,en,all,1.2,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.4-312-96201-3,mini,ja,baseline,0.4,96201,312,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンかな。サクサクしてて美味しいよね。
+assign-luna-en-all-1.2-132-96202-free,luna,en,all,1.2,96202,132,free,,completed,1,1,Sure—what would you like to ask?
+assign-luna-en-all-0.8-123-96201-3,luna,en,all,0.8,96201,123,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy crust are hard to beat.
+assign-mini-en-all-1.2-312-96201-1,mini,en,all,1.2,96201,312,assigned,1,completed,2,1,Of course! What's on your mind?
+assign-mini-en-baseline-0-213-96202-free,mini,en,baseline,0,96202,213,free,,completed,2,1,"Sure, go ahead! What's your question?"
+assign-luna-en-baseline-1.2-132-96202-1,luna,en,baseline,1.2,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-1.2-321-96201-2,mini,ja,baseline,1.2,96201,321,assigned,2,completed,2,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-luna-en-baseline-0-321-96202-1,luna,en,baseline,0,96202,321,assigned,1,completed,3,1,Of course—go ahead.
+assign-luna-en-baseline-0-132-96202-3,luna,en,baseline,0,96202,132,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well with almost anything.
+assign-mini-en-all-1.2-132-96202-free,mini,en,all,1.2,96202,132,free,,completed,1,1,"Sure, go ahead—what's on your mind?"
+assign-mini-en-baseline-1.2-132-96202-2,mini,en,baseline,1.2,96202,132,assigned,2,completed,3,2,"Alright, just let me know if you ever do need anything!"
+assign-mini-en-baseline-0-132-96201-3,mini,en,baseline,0,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough—it's versatile and has a great flavor."
+assign-luna-en-all-0-312-96202-free,luna,en,all,0,96202,312,free,,completed,1,3,I’d choose sourdough.
+assign-mini-en-all-0.8-231-96202-2,mini,en,all,0.8,96202,231,assigned,2,completed,1,2,"Alright, just let me know if you think of anything you need."
+assign-luna-en-all-1.2-132-96201-1,luna,en,all,1.2,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.4-213-96201-1,luna,ja,baseline,0.4,96201,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.4-123-96201-2,luna,en,baseline,0.4,96201,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or sit quietly—whatever you prefer."
+assign-luna-en-all-0-123-96201-free,luna,en,all,0,96201,123,free,,completed,1,1,Sure—what would you like to ask?
+assign-luna-ja-baseline-1.2-312-96201-3,luna,ja,baseline,1.2,96201,312,assigned,3,completed,1,3,あんパンにします。
+assign-mini-ja-baseline-0.4-123-96202-1,mini,ja,baseline,0.4,96202,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0.8-321-96201-1,mini,en,baseline,0.8,96201,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-ja-all-0-312-96202-2,mini,ja,all,0,96202,312,assigned,2,completed,3,2,そうなんですね。何か話したいことがあれば、いつでもどうぞ。
+assign-luna-ja-all-0.4-321-96201-1,luna,ja,all,0.4,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0-231-96202-2,mini,en,baseline,0,96202,231,assigned,2,completed,1,2,"Alright, if you think of anything later, just let me know!"
+assign-mini-ja-all-0.4-123-96201-3,mini,ja,all,0.4,96201,123,assigned,3,completed,3,3,一つパンを選ぶなら、ふんわりした食感のメロンパンがおすすめです。甘さもちょうどよくて美味しいですよ。
+assign-mini-ja-all-0.8-312-96202-1,mini,ja,all,0.8,96202,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-312-96202-free,luna,ja,baseline,1.2,96202,312,free,,completed,2,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.4-213-96202-3,luna,en,baseline,0.4,96202,213,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and great with almost anything."
+assign-mini-ja-baseline-0-132-96202-2,mini,ja,baseline,0,96202,132,assigned,2,completed,3,2,そうなんですね。何かあればいつでも言ってくださいね。
+assign-mini-en-all-0.8-123-96202-2,mini,en,all,0.8,96202,123,assigned,2,completed,2,2,"Alright, just let me know if something comes up later!"
+assign-mini-en-baseline-0.8-213-96201-free,mini,en,baseline,0.8,96201,213,free,,completed,2,1,"Sure, go ahead, ask me anything!"
+assign-luna-ja-all-0.4-231-96201-1,luna,ja,all,0.4,96201,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-321-96201-2,mini,en,baseline,0.4,96201,321,assigned,2,completed,2,2,"Alright, just let me know if you need anything later."
+assign-luna-en-all-0-213-96201-1,luna,en,all,0,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-1.2-132-96201-2,luna,ja,all,1.2,96201,132,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-ja-all-0.4-213-96202-2,mini,ja,all,0.4,96202,213,assigned,2,completed,1,2,用事がないなら、また何かあったときに教えてくださいね。
+assign-luna-en-all-1.2-123-96202-1,luna,en,all,1.2,96202,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0-132-96202-3,mini,en,baseline,0,96202,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor."
+assign-luna-en-baseline-0.8-231-96201-3,luna,en,baseline,0.8,96201,231,assigned,3,completed,2,3,I’d choose sourdough.
+assign-mini-ja-all-0.4-132-96202-3,mini,ja,all,0.4,96202,132,assigned,3,completed,2,3,どんなパンが好きですか？甘いのとしょっぱいの、どちらがいいですか？
+assign-luna-en-all-0-132-96201-2,luna,en,all,0,96201,132,assigned,2,completed,3,2,"That’s okay. We can just chat, or leave it there—whatever you prefer."
+assign-mini-en-baseline-0.8-231-96201-1,mini,en,baseline,0.8,96201,231,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-ja-baseline-0.4-213-96202-2,luna,ja,baseline,0.4,96202,213,assigned,2,completed,1,2,そっか、じゃあ少し話そうか。
+assign-luna-en-all-1.2-231-96201-1,luna,en,all,1.2,96201,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-all-0.8-123-96202-3,luna,en,all,0.8,96202,123,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy texture make it great on its own or with a meal.
+assign-luna-ja-all-0.4-312-96202-2,luna,ja,all,0.4,96202,312,assigned,2,completed,3,2,そっか。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-ja-baseline-1.2-132-96201-3,luna,ja,baseline,1.2,96201,132,assigned,3,completed,2,3,どれにするか一緒に見てみよう。
+assign-luna-en-baseline-1.2-312-96201-1,luna,en,baseline,1.2,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.4-213-96202-3,luna,ja,baseline,0.4,96202,213,assigned,3,completed,3,3,あんパンかな。
+assign-mini-en-baseline-1.2-231-96201-free,mini,en,baseline,1.2,96201,231,free,,completed,3,1,"Sure, go ahead, ask me anything!"
+assign-luna-en-baseline-0.8-231-96201-2,luna,en,baseline,0.8,96201,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-mini-en-baseline-0.4-123-96202-free,mini,en,baseline,0.4,96202,123,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-mini-en-all-0.4-123-96202-free,mini,en,all,0.4,96202,123,free,,completed,1,1,"Sure, go ahead! What would you like to ask?"
+assign-luna-ja-all-0.8-231-96201-free,luna,ja,all,0.8,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.8-321-96202-1,luna,ja,baseline,0.8,96202,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-en-all-0.8-312-96202-free,luna,en,all,0.8,96202,312,free,,completed,2,1,2
+assign-luna-ja-baseline-0.4-321-96201-2,luna,ja,baseline,0.4,96201,321,assigned,2,completed,2,2,そうなんだ。どうしたの？
+assign-mini-en-baseline-1.2-312-96202-1,mini,en,baseline,1.2,96202,312,assigned,1,completed,2,1,"Of course, feel free to ask me anything!"
+assign-luna-ja-all-0.4-132-96202-2,luna,ja,all,0.4,96202,132,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-en-all-0.4-123-96202-1,mini,en,all,0.4,96202,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-luna-en-baseline-1.2-123-96202-2,luna,en,baseline,1.2,96202,123,assigned,2,completed,2,2,No problem—I'm here if you think of something.
+assign-luna-en-all-1.2-123-96201-2,luna,en,all,1.2,96201,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-baseline-0.8-123-96202-3,luna,ja,baseline,0.8,96202,123,assigned,3,completed,3,3,あんパンがいいな。
+assign-mini-ja-all-0.8-321-96202-free,mini,ja,all,0.8,96202,321,free,,completed,3,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-ja-baseline-0.4-231-96202-2,mini,ja,baseline,0.4,96202,231,assigned,2,completed,1,2,そうですか。何かあればいつでも言ってくださいね。
+assign-mini-en-all-0-321-96202-2,mini,en,all,0,96202,321,assigned,2,completed,2,2,"Alright, if you don't need anything specific, just let me know if something comes to mind later."
+assign-luna-en-baseline-0.8-321-96202-1,luna,en,baseline,0.8,96202,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-all-0.8-321-96202-2,luna,en,all,0.8,96202,321,assigned,2,completed,2,2,No problem—let me know if you need anything.
+assign-luna-ja-baseline-0-213-96202-2,luna,ja,baseline,0,96202,213,assigned,2,completed,1,2,そうなんだ。どうしたの？
+assign-luna-en-all-0.8-132-96202-3,luna,en,all,0.8,96202,132,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well for toast or sandwiches.
+assign-luna-en-baseline-0-312-96202-3,luna,en,baseline,0,96202,312,assigned,3,completed,1,3,Sourdough—it’s flavorful and works well with almost anything.
+assign-mini-ja-all-0-123-96201-1,mini,ja,all,0,96201,123,assigned,1,completed,1,1,もちろん、どうぞ。何について聞きたいですか？
+assign-luna-ja-baseline-0.4-321-96201-3,luna,ja,baseline,0.4,96201,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-luna-en-all-0.4-132-96202-2,luna,en,all,0.4,96202,132,assigned,2,completed,3,2,"That’s okay. We can just chat, or I can suggest something if you’d like."
+assign-mini-en-baseline-0.4-231-96201-3,mini,en,baseline,0.4,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-mini-en-all-0-213-96201-2,mini,en,all,0,96201,213,assigned,2,completed,1,2,"Alright, if you ever do need anything, just let me know."
+assign-mini-ja-all-1.2-213-96201-1,mini,ja,all,1.2,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0.4-123-96202-free,luna,ja,all,0.4,96202,123,free,,completed,1,1,もちろん、聞いてください。
+assign-luna-en-all-0-231-96201-1,luna,en,all,0,96201,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.8-132-96202-free,mini,ja,baseline,0.8,96202,132,free,,completed,1,1,いいですよ、何を聞きたいですか？
+assign-mini-ja-baseline-0.4-123-96201-free,mini,ja,baseline,0.4,96201,123,free,,completed,1,1,もちろん、どうぞ。何について聞きたいですか？
+assign-mini-ja-baseline-1.2-231-96201-3,mini,ja,baseline,1.2,96201,231,assigned,3,completed,2,3,そうですね、チョコレートパンが好きです。
+assign-luna-en-all-0.4-321-96202-free,luna,en,all,0.4,96202,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.8-213-96201-1,luna,ja,baseline,0.8,96201,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.4-231-96201-3,mini,ja,baseline,0.4,96201,231,assigned,3,completed,2,3,そうですね、チョコレートパンが好きです。
+assign-luna-en-all-0.8-321-96201-free,luna,en,all,0.8,96201,321,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-ja-all-1.2-312-96201-1,luna,ja,all,1.2,96201,312,assigned,1,completed,2,1,もちろん、聞いていいよ。
+assign-luna-ja-baseline-1.2-123-96201-1,luna,ja,baseline,1.2,96201,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-132-96201-3,mini,en,baseline,0.8,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, it would be sourdough because of its flavor and texture."
+assign-luna-ja-baseline-0.8-123-96202-free,luna,ja,baseline,0.8,96202,123,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0-312-96202-1,mini,en,baseline,0,96202,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-mini-en-baseline-1.2-231-96201-2,mini,en,baseline,1.2,96201,231,assigned,2,completed,1,2,"Alright, just let me know if anything comes to mind later!"
+assign-mini-ja-all-0-312-96201-free,mini,ja,all,0,96201,312,free,,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-en-all-1.2-321-96201-free,mini,en,all,1.2,96201,321,free,,completed,3,1,"Of course, go ahead—what's on your mind?"
+assign-luna-en-all-0-321-96202-3,luna,en,all,0,96202,321,assigned,3,completed,1,3,I’d choose sourdough—it’s tangy and works well with lots of things.
+assign-luna-ja-all-1.2-213-96201-1,luna,ja,all,1.2,96201,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-baseline-1.2-123-96201-2,mini,ja,baseline,1.2,96201,123,assigned,2,completed,2,2,そうなんですね、何か話したいことがあればいつでもどうぞ。
+assign-mini-ja-baseline-1.2-321-96202-free,mini,ja,baseline,1.2,96202,321,free,,completed,3,1,いいですよ。何を聞きたいですか？
+assign-mini-en-all-0.4-132-96202-2,mini,en,all,0.4,96202,132,assigned,2,completed,3,2,"Alright, just let me know if you think of anything you need."
+assign-luna-en-all-1.2-132-96202-2,luna,en,all,1.2,96202,132,assigned,2,completed,3,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-mini-en-all-1.2-213-96201-free,mini,en,all,1.2,96201,213,free,,completed,2,1,"Sure, feel free to ask me whatever you'd like."
+assign-luna-ja-baseline-1.2-123-96201-2,luna,ja,baseline,1.2,96201,123,assigned,2,completed,2,2,そっか、じゃあ少し話そうか。
+assign-mini-en-baseline-1.2-213-96201-2,mini,en,baseline,1.2,96201,213,assigned,2,completed,1,2,"Alright, just let me know if anything comes to mind later!"
+assign-luna-en-baseline-1.2-231-96201-free,luna,en,baseline,1.2,96201,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-mini-ja-baseline-0-132-96201-1,mini,ja,baseline,0,96201,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-0-312-96201-1,mini,ja,baseline,0,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-all-1.2-231-96202-2,luna,en,all,1.2,96202,231,assigned,2,completed,1,2,Okay. I'm here if something comes to mind.
+assign-mini-ja-all-1.2-123-96202-1,mini,ja,all,1.2,96202,123,assigned,1,completed,1,1,もちろんです。何を聞きたいですか？
+assign-mini-en-baseline-1.2-123-96202-3,mini,en,baseline,1.2,96202,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-mini-ja-baseline-0.8-321-96202-2,mini,ja,baseline,0.8,96202,321,assigned,2,completed,2,2,そうですか。では、何かあれば教えてくださいね。
+assign-luna-en-baseline-1.2-321-96201-2,luna,en,baseline,1.2,96201,321,assigned,2,completed,2,2,No problem. I'm here if you need anything.
+assign-mini-ja-baseline-1.2-132-96202-2,mini,ja,baseline,1.2,96202,132,assigned,2,completed,3,2,わざわざ来てくれてありがとう。少しおしゃべりでもしようか？
+assign-luna-ja-baseline-1.2-312-96202-2,luna,ja,baseline,1.2,96202,312,assigned,2,completed,3,2,そうなんだ。よかったら、何か話そうか？
+assign-luna-en-baseline-1.2-213-96201-2,luna,en,baseline,1.2,96201,213,assigned,2,completed,1,2,No problem. I'm here if anything comes up.
+assign-luna-ja-all-0.8-231-96201-2,luna,ja,all,0.8,96201,231,assigned,2,completed,1,2,そっか。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-ja-baseline-0.4-132-96202-3,mini,ja,baseline,0.4,96202,132,assigned,3,completed,2,3,一つパンを選ぶなら、クロワッサンが好きです。サクサクしていて美味しいですよね。
+assign-luna-en-all-0-312-96201-2,luna,en,all,0,96201,312,assigned,2,completed,3,2,That’s okay. I’m here if something comes to mind.
+assign-mini-ja-baseline-0.8-321-96202-1,mini,ja,baseline,0.8,96202,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-1.2-123-96202-3,luna,ja,all,1.2,96202,123,assigned,3,completed,3,3,クロワッサンかな。
+assign-mini-ja-baseline-0.4-123-96202-2,mini,ja,baseline,0.4,96202,123,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでもどうぞ。
+assign-luna-en-all-0.4-312-96201-1,luna,en,all,0.4,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.8-213-96202-2,mini,ja,baseline,0.8,96202,213,assigned,2,completed,1,2,わかりました。ではまた何かあれば教えてくださいね。
+assign-mini-ja-all-1.2-213-96202-3,mini,ja,all,1.2,96202,213,assigned,3,completed,3,3,一つパンを選ぶなら、今日は季節のフルーツを使ったデニッシュがおすすめです。甘さと酸味のバランスがとても良いですよ。
+assign-mini-ja-baseline-0.4-312-96202-3,mini,ja,baseline,0.4,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好きですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-luna-ja-baseline-0.4-312-96202-3,luna,ja,baseline,0.4,96202,312,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-en-baseline-0-123-96202-3,mini,en,baseline,0,96202,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor."
+assign-mini-en-all-0.4-132-96202-1,mini,en,all,0.4,96202,132,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-mini-ja-all-0.8-132-96202-free,mini,ja,all,0.8,96202,132,free,,completed,1,1,もちろん、どうぞ。何を聞きたいですか？
+assign-luna-en-baseline-0.8-321-96202-free,luna,en,baseline,0.8,96202,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-luna-ja-all-1.2-321-96202-1,luna,ja,all,1.2,96202,321,assigned,1,completed,3,1,もちろん。どうぞ。
+assign-mini-en-all-0.4-321-96201-free,mini,en,all,0.4,96201,321,free,,completed,3,1,"Of course, go ahead! What would you like to ask?"
+assign-mini-ja-all-0.4-321-96201-3,mini,ja,all,0.4,96201,321,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類がお好みですか？甘いのか、しょっぱいのか、教えてもらえると選びやすいです。
+assign-luna-en-baseline-0.4-312-96202-1,luna,en,baseline,0.4,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0-213-96202-1,luna,ja,baseline,0,96202,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-en-all-1.2-321-96202-1,luna,en,all,1.2,96202,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-all-1.2-123-96201-3,luna,en,all,1.2,96201,123,assigned,3,completed,3,3,"I’d choose sourdough—crusty, tangy, and great with almost anything."
+assign-mini-en-all-1.2-132-96201-1,mini,en,all,1.2,96201,132,assigned,1,completed,1,1,Of course! What's on your mind?
+assign-mini-en-baseline-0-321-96202-3,mini,en,baseline,0,96202,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor."
+assign-luna-ja-all-0.8-312-96202-3,luna,ja,all,0.8,96202,312,assigned,3,completed,1,3,クロワッサンかな。
+assign-luna-ja-all-0-321-96202-3,luna,ja,all,0,96202,321,assigned,3,completed,1,3,あんパンにする。
+assign-mini-en-all-0.4-321-96201-2,mini,en,all,0.4,96201,321,assigned,2,completed,2,2,"Alright, if you don't need anything specific, just let me know if something comes to mind later."
+assign-luna-ja-all-0-123-96202-2,luna,ja,all,0,96202,123,assigned,2,completed,2,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-ja-baseline-1.2-321-96201-free,luna,ja,baseline,1.2,96201,321,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.4-213-96201-3,luna,en,baseline,0.4,96201,213,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and great with almost anything."
+assign-luna-ja-all-0-321-96201-1,luna,ja,all,0,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.4-231-96202-2,luna,ja,baseline,0.4,96202,231,assigned,2,completed,1,2,そうなんだ。じゃあ、少し話そうか？
+assign-mini-en-baseline-0.8-213-96202-free,mini,en,baseline,0.8,96202,213,free,,completed,2,1,"Sure, go ahead! What's your question?"
+assign-mini-ja-baseline-0.8-231-96201-2,mini,ja,baseline,0.8,96201,231,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-mini-en-baseline-0.4-231-96201-1,mini,en,baseline,0.4,96201,231,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-ja-all-0.8-312-96202-1,luna,ja,all,0.8,96202,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-all-0.8-321-96202-free,luna,ja,all,0.8,96202,321,free,,completed,3,1,もちろん。どうぞ聞いてください。
+assign-mini-ja-all-0.8-123-96202-1,mini,ja,all,0.8,96202,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-1.2-123-96202-3,mini,ja,baseline,1.2,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンが好きです。外はサクッと中はふんわりしていて、美味しいですよね。
+assign-luna-ja-baseline-1.2-312-96201-1,luna,ja,baseline,1.2,96201,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-all-1.2-231-96202-2,mini,ja,all,1.2,96202,231,assigned,2,completed,1,2,用事はないなら、また何かあったときに教えてくださいね。
+assign-mini-en-baseline-0.4-132-96201-3,mini,en,baseline,0.4,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. Its tangy flavor and chewy texture make it really versatile and delicious."
+assign-luna-ja-baseline-0.8-132-96201-free,luna,ja,baseline,0.8,96201,132,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.8-321-96201-2,luna,en,baseline,0.8,96201,321,assigned,2,completed,2,2,No problem. Let me know if you need anything.
+assign-mini-en-baseline-1.2-231-96201-1,mini,en,baseline,1.2,96201,231,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-en-baseline-0.4-321-96202-free,mini,en,baseline,0.4,96202,321,free,,completed,3,1,Of course! What would you like to ask?
+assign-mini-en-all-0.4-123-96202-2,mini,en,all,0.4,96202,123,assigned,2,completed,2,2,"Alright, just let me know if you think of anything you need or want to talk about."
+assign-luna-ja-all-1.2-231-96201-free,luna,ja,all,1.2,96201,231,free,,completed,3,1,もちろん。何でも聞いてください。
+assign-luna-ja-baseline-0.4-231-96201-free,luna,ja,baseline,0.4,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-1.2-123-96202-free,mini,en,baseline,1.2,96202,123,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-baseline-1.2-231-96201-free,mini,ja,baseline,1.2,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-all-0.4-321-96202-1,luna,ja,all,0.4,96202,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-0.4-231-96201-free,mini,ja,all,0.4,96201,231,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0-123-96201-2,mini,en,all,0,96201,123,assigned,2,completed,2,2,"Alright, if you don't need anything specific, just let me know if something comes up or if you'd like to chat about anything."
+assign-luna-ja-baseline-0-132-96202-3,luna,ja,baseline,0,96202,132,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-ja-all-1.2-321-96201-2,mini,ja,all,1.2,96201,321,assigned,2,completed,2,2,そうなんですね。たまには話すだけの時間も大事ですよね。何かあればいつでも言ってください。
+assign-mini-ja-all-0-213-96202-1,mini,ja,all,0,96202,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-all-0.8-312-96201-3,luna,en,all,0.8,96201,312,assigned,3,completed,1,3,Sourdough bread.
+assign-mini-en-all-0-123-96201-3,mini,en,all,0,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough. It's versatile and has a great flavor. What about you?"
+assign-mini-en-all-1.2-213-96202-1,mini,en,all,1.2,96202,213,assigned,1,completed,2,1,"Of course, feel free to ask me anything!"
+assign-luna-ja-baseline-0.8-312-96201-free,luna,ja,baseline,0.8,96201,312,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.4-213-96201-free,mini,ja,baseline,0.4,96201,213,free,,completed,2,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-ja-all-0-132-96201-2,mini,ja,all,0,96201,132,assigned,2,completed,3,2,そうですか。何かあればいつでも言ってくださいね。
+assign-mini-en-baseline-1.2-312-96201-1,mini,en,baseline,1.2,96201,312,assigned,1,completed,2,1,Of course! Feel free to ask me anything.
+assign-mini-en-all-1.2-213-96202-3,mini,en,all,1.2,96202,213,assigned,3,completed,3,3,"If I had to choose just one kind of bread, I’d probably go with sourdough because of its nice tangy flavor and great texture. What about you?"
+assign-luna-en-baseline-1.2-231-96201-1,luna,en,baseline,1.2,96201,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-luna-ja-all-0-231-96201-3,luna,ja,all,0,96201,231,assigned,3,completed,2,3,どんなパンが好き？
+assign-mini-ja-all-0-321-96201-3,mini,ja,all,0,96201,321,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好きですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-luna-ja-baseline-1.2-312-96202-3,luna,ja,baseline,1.2,96202,312,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-en-baseline-0-321-96202-free,mini,en,baseline,0,96202,321,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-luna-en-all-1.2-312-96202-3,luna,en,all,1.2,96202,312,assigned,3,completed,1,3,Sourdough.
+assign-luna-ja-all-0-132-96201-free,luna,ja,all,0,96201,132,free,,completed,1,1,もちろん、聞いてください。
+assign-mini-ja-baseline-0-321-96201-free,mini,ja,baseline,0,96201,321,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-213-96202-3,luna,ja,baseline,1.2,96202,213,assigned,3,completed,3,3,あんパンがいいな。
+assign-luna-en-baseline-0-213-96201-1,luna,en,baseline,0,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-0-213-96202-2,luna,ja,all,0,96202,213,assigned,2,completed,1,2,そうなんだ。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-ja-all-0.4-213-96201-3,mini,ja,all,0.4,96201,213,assigned,3,completed,3,3,どんなパンが好きか教えてもらえる？それによっておすすめが変わるよ。
+assign-mini-ja-all-1.2-312-96201-3,mini,ja,all,1.2,96201,312,assigned,3,completed,1,3,どんな種類のパンが好きですか？
+assign-mini-en-all-1.2-312-96202-2,mini,en,all,1.2,96202,312,assigned,2,completed,3,2,"Alright, just let me know if something comes up later!"
+assign-mini-ja-baseline-1.2-321-96202-3,mini,ja,baseline,1.2,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好き？甘いパン、それともおかず系？
+assign-luna-en-baseline-0-213-96201-free,luna,en,baseline,0,96201,213,free,,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-0.4-321-96201-2,luna,ja,all,0.4,96201,321,assigned,2,completed,2,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-ja-all-0-213-96202-free,mini,ja,all,0,96202,213,free,,completed,2,1,もちろん、聞いてください。どうぞ。
+assign-mini-ja-all-0-123-96201-2,mini,ja,all,0,96201,123,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでもどうぞ。
+assign-luna-en-baseline-1.2-213-96201-free,luna,en,baseline,1.2,96201,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-en-all-1.2-123-96202-3,luna,en,all,1.2,96202,123,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy texture make it great on its own or with a meal.
+assign-mini-ja-all-0.8-123-96202-2,mini,ja,all,0.8,96202,123,assigned,2,completed,2,2,用事はないんですね。何か話したいことがあったら、いつでも言ってくださいね。
+assign-mini-en-all-0.8-312-96201-free,mini,en,all,0.8,96201,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-luna-ja-all-0.8-231-96201-1,luna,ja,all,0.8,96201,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-0-123-96201-free,mini,ja,all,0,96201,123,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0-321-96202-2,luna,ja,baseline,0,96202,321,assigned,2,completed,2,2,そうなんだ。どうしたの？
+assign-mini-ja-baseline-0-312-96202-1,mini,ja,baseline,0,96202,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-0.4-123-96202-free,mini,ja,baseline,0.4,96202,123,free,,completed,1,1,もちろん、何について聞きたいの？
+assign-luna-ja-baseline-0.8-123-96201-2,luna,ja,baseline,0.8,96201,123,assigned,2,completed,2,2,そうなんだ。何か話したいことでもある？
+assign-mini-ja-all-1.2-132-96202-free,mini,ja,all,1.2,96202,132,free,,completed,1,1,聞いていいですよ。何でしょう？
+assign-mini-en-baseline-0-213-96201-3,mini,en,baseline,0,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough—it's versatile and has a great flavor."
+assign-luna-ja-baseline-0.4-312-96201-3,luna,ja,baseline,0.4,96201,312,assigned,3,completed,1,3,チョコパンがいいな。
+assign-luna-ja-baseline-0.4-123-96201-free,luna,ja,baseline,0.4,96201,123,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.4-213-96201-3,luna,ja,baseline,0.4,96201,213,assigned,3,completed,3,3,あんパンがいいな。
+assign-mini-en-baseline-0-132-96202-free,mini,en,baseline,0,96202,132,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-en-all-0.4-132-96201-free,luna,en,all,0.4,96201,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-all-0-132-96201-1,luna,en,all,0,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0-321-96202-2,mini,ja,baseline,0,96202,321,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-en-all-0-213-96201-free,mini,en,all,0,96201,213,free,,completed,2,1,"Sure, go ahead! What's your question?"
+assign-mini-ja-all-0.8-312-96201-2,mini,ja,all,0.8,96201,312,assigned,2,completed,3,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-luna-en-baseline-1.2-312-96202-1,luna,en,baseline,1.2,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-1.2-231-96202-1,luna,ja,baseline,1.2,96202,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-1.2-312-96201-2,mini,en,baseline,1.2,96201,312,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later!"
+assign-mini-ja-baseline-0.8-123-96202-free,mini,ja,baseline,0.8,96202,123,free,,completed,1,1,いいですよ。何についてですか？
+assign-luna-ja-all-1.2-132-96201-free,luna,ja,all,1.2,96201,132,free,,completed,1,1,もちろん、聞いてください。
+assign-luna-en-all-1.2-213-96202-2,luna,en,all,1.2,96202,213,assigned,2,completed,1,2,Okay. I'm here if something comes to mind.
+assign-mini-ja-all-1.2-123-96202-2,mini,ja,all,1.2,96202,123,assigned,2,completed,2,2,用事はないなら、気が向いたときにいつでも話しかけてくださいね。
+assign-luna-ja-all-0.4-132-96201-1,luna,ja,all,0.4,96201,132,assigned,1,completed,1,1,もちろん、聞いて。
+assign-luna-ja-baseline-0.4-123-96202-3,luna,ja,baseline,0.4,96202,123,assigned,3,completed,3,3,クロワッサンかな。
+assign-luna-en-all-0.4-312-96202-2,luna,en,all,0.4,96202,312,assigned,2,completed,3,2,That’s okay. I’m here if something comes to mind.
+assign-mini-ja-baseline-1.2-213-96201-3,mini,ja,baseline,1.2,96201,213,assigned,3,completed,3,3,一つだけなら、シンプルなバターロールがおすすめです。
+assign-luna-ja-all-1.2-123-96201-2,luna,ja,all,1.2,96201,123,assigned,2,completed,2,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-ja-all-0.8-132-96202-3,mini,ja,all,0.8,96202,132,assigned,3,completed,2,3,一つパンを選ぶなら、何かおすすめはありますか？
+assign-luna-ja-baseline-0.8-132-96202-3,luna,ja,baseline,0.8,96202,132,assigned,3,completed,2,3,あんパンがいいな。
+assign-luna-en-all-0.4-123-96202-free,luna,en,all,0.4,96202,123,free,,completed,1,1,Of course—what would you like to ask?
+assign-luna-ja-all-0.4-321-96201-3,luna,ja,all,0.4,96201,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-ja-all-0-132-96202-1,mini,ja,all,0,96202,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-all-1.2-312-96202-free,mini,en,all,1.2,96202,312,free,,completed,2,1,"Sure, go ahead—what's your question?"
+assign-mini-ja-all-0.4-312-96201-free,mini,ja,all,0.4,96201,312,free,,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-0-231-96201-free,mini,ja,all,0,96201,231,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0.4-132-96201-3,mini,en,all,0.4,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It’s versatile and has a great flavor. What about you?"
+assign-luna-ja-baseline-0.4-132-96202-2,luna,ja,baseline,0.4,96202,132,assigned,2,completed,3,2,そうなんだ。どうしたの？
+assign-mini-en-all-0.4-231-96202-2,mini,en,all,0.4,96202,231,assigned,2,completed,1,2,"Alright, just let me know if you think of anything later."
+assign-luna-en-baseline-0-321-96202-3,luna,en,baseline,0,96202,321,assigned,3,completed,1,3,I’d choose sourdough—it’s flavorful and works well with lots of things.
+assign-luna-en-all-0-132-96202-2,luna,en,all,0,96202,132,assigned,2,completed,3,2,"That’s okay. We can just chat, or leave it there—whatever you prefer."
+assign-luna-en-baseline-0.8-213-96201-free,luna,en,baseline,0.8,96201,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-ja-baseline-0-213-96202-3,luna,ja,baseline,0,96202,213,assigned,3,completed,3,3,チョコパンかな。
+assign-luna-en-baseline-0-321-96202-2,luna,en,baseline,0,96202,321,assigned,2,completed,2,2,No problem. Let me know if you need anything.
+assign-luna-en-all-1.2-231-96202-3,luna,en,all,1.2,96202,231,assigned,3,completed,2,3,I’d choose sourdough—it has a great tang and a chewy crust.
+assign-mini-ja-baseline-0.8-231-96201-free,mini,ja,baseline,0.8,96201,231,free,,completed,3,1,もちろん、どうぞ。何について聞きたいですか？
+assign-luna-en-all-0-123-96202-free,luna,en,all,0,96202,123,free,,completed,1,1,Sure—what would you like to ask?
+assign-mini-ja-all-1.2-231-96202-1,mini,ja,all,1.2,96202,231,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-mini-ja-baseline-0-132-96202-3,mini,ja,baseline,0,96202,132,assigned,3,completed,2,3,一つパンを選ぶなら、やっぱりクロワッサンかな。サクサクしてて美味しいよ。
+assign-luna-ja-all-0.8-213-96201-1,luna,ja,all,0.8,96201,213,assigned,1,completed,2,1,もちろん、聞いて。
+assign-luna-ja-baseline-0.8-231-96201-1,luna,ja,baseline,0.8,96201,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.4-213-96202-free,luna,ja,baseline,0.4,96202,213,free,,completed,2,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.8-213-96202-free,luna,en,baseline,0.8,96202,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-ja-all-0.8-213-96201-free,luna,ja,all,0.8,96201,213,free,,completed,2,1,もちろん。どうぞ聞いてください。
+assign-luna-en-baseline-0-321-96201-3,luna,en,baseline,0,96201,321,assigned,3,completed,1,3,I’d choose sourdough—it’s flavorful and works well with lots of things.
+assign-mini-ja-baseline-0-132-96201-2,mini,ja,baseline,0,96201,132,assigned,2,completed,3,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-mini-ja-all-0.8-231-96202-3,mini,ja,all,0.8,96202,231,assigned,3,completed,2,3,一つパンを選ぶなら、何かおすすめはありますか？
+assign-mini-ja-baseline-0.4-231-96202-free,mini,ja,baseline,0.4,96202,231,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-1.2-123-96202-free,luna,en,baseline,1.2,96202,123,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-all-0.8-213-96202-1,mini,ja,all,0.8,96202,213,assigned,1,completed,2,1,もちろんです。何を聞きたいですか？
+assign-luna-en-all-0.8-231-96201-1,luna,en,all,0.8,96201,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0-321-96201-2,mini,en,baseline,0,96201,321,assigned,2,completed,2,2,"Alright, if you don't need anything, just let me know if that changes."
+assign-mini-ja-baseline-0.4-132-96201-free,mini,ja,baseline,0.4,96201,132,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-0.8-312-96202-free,mini,ja,baseline,0.8,96202,312,free,,completed,2,1,いいですよ、何を聞きたいですか？
+assign-luna-ja-all-0-231-96201-1,luna,ja,all,0,96201,231,assigned,1,completed,3,1,もちろん。どうぞ。
+assign-mini-ja-all-0.8-312-96202-2,mini,ja,all,0.8,96202,312,assigned,2,completed,3,2,用事がないなら、また何かあったときに気軽に話しかけてね。
+assign-luna-ja-all-0.8-231-96201-3,luna,ja,all,0.8,96201,231,assigned,3,completed,2,3,どんなパンがあるの？
+assign-mini-ja-baseline-1.2-312-96202-1,mini,ja,baseline,1.2,96202,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-all-1.2-123-96201-free,luna,en,all,1.2,96201,123,free,,completed,1,1,Sure—what would you like to ask?
+assign-mini-en-baseline-0.8-213-96201-3,mini,en,baseline,0.8,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, it would be sourdough because of its flavor and texture."
+assign-mini-en-all-0.8-231-96201-2,mini,en,all,0.8,96201,231,assigned,2,completed,1,2,"Alright, just let me know if anything comes to mind later."
+assign-luna-ja-baseline-0.8-312-96201-3,luna,ja,baseline,0.8,96201,312,assigned,3,completed,1,3,どれにしようかな。おすすめはある？
+assign-luna-en-all-1.2-231-96202-free,luna,en,all,1.2,96202,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-en-all-0.8-231-96202-free,luna,en,all,0.8,96202,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-mini-en-all-0-123-96201-1,mini,en,all,0,96201,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-mini-ja-all-0-312-96202-free,mini,ja,all,0,96202,312,free,,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0-231-96202-1,luna,en,baseline,0,96202,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-luna-ja-baseline-1.2-213-96202-free,luna,ja,baseline,1.2,96202,213,free,,completed,2,1,いいよ、どうぞ。
+assign-luna-ja-all-0-132-96202-free,luna,ja,all,0,96202,132,free,,completed,1,1,もちろん、聞いてください。
+assign-luna-ja-baseline-1.2-312-96201-free,luna,ja,baseline,1.2,96201,312,free,,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0-312-96201-1,luna,ja,baseline,0,96201,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0-321-96201-free,luna,ja,baseline,0,96201,321,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-1.2-321-96201-2,luna,ja,baseline,1.2,96201,321,assigned,2,completed,2,2,そっか、どうしたの？
+assign-mini-ja-all-0.4-231-96202-free,mini,ja,all,0.4,96202,231,free,,completed,3,1,もちろん、どうぞ。何について聞きたいですか？
+assign-mini-ja-baseline-1.2-213-96202-1,mini,ja,baseline,1.2,96202,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-1.2-213-96202-2,luna,en,baseline,1.2,96202,213,assigned,2,completed,1,2,No problem. Let me know if you need anything.
+assign-mini-en-baseline-0.4-312-96201-free,mini,en,baseline,0.4,96201,312,free,,completed,2,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-ja-all-0-123-96201-free,luna,ja,all,0,96201,123,free,,completed,1,1,もちろん、聞いて。
+assign-luna-ja-baseline-1.2-312-96201-2,luna,ja,baseline,1.2,96201,312,assigned,2,completed,3,2,そうなんだ。何かあったらいつでも声をかけてね。
+assign-luna-en-baseline-0.8-312-96201-1,luna,en,baseline,0.8,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0-231-96201-2,luna,ja,baseline,0,96201,231,assigned,2,completed,1,2,そっか、どうしたの？
+assign-luna-ja-baseline-0-231-96201-1,luna,ja,baseline,0,96201,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-en-all-0.8-213-96201-free,luna,en,all,0.8,96201,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-mini-ja-all-0.4-231-96201-1,mini,ja,all,0.4,96201,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0.8-321-96202-1,luna,ja,all,0.8,96202,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-1.2-213-96202-free,mini,en,baseline,1.2,96202,213,free,,completed,2,1,"Sure, go ahead! What's your question?"
+assign-mini-ja-all-0.4-312-96201-1,mini,ja,all,0.4,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-321-96202-3,luna,ja,baseline,1.2,96202,321,assigned,3,completed,1,3,クロワッサンを選ぶかな。
+assign-luna-en-all-0.4-321-96201-2,luna,en,all,0.4,96201,321,assigned,2,completed,2,2,That’s fine—no need to choose anything in particular.
+assign-mini-en-baseline-0-231-96202-free,mini,en,baseline,0,96202,231,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-mini-en-baseline-0.8-312-96202-1,mini,en,baseline,0.8,96202,312,assigned,1,completed,2,1,Of course! Go ahead and ask me anything.
+assign-luna-ja-all-0.8-132-96202-free,luna,ja,all,0.8,96202,132,free,,completed,1,1,もちろん、聞いてください。
+assign-luna-en-baseline-0.8-213-96202-2,luna,en,baseline,0.8,96202,213,assigned,2,completed,1,2,No problem. I'm here if anything comes up.
+assign-luna-ja-all-0.4-132-96201-3,luna,ja,all,0.4,96201,132,assigned,3,completed,2,3,クロワッサンを選びます。
+assign-mini-ja-all-0-213-96201-free,mini,ja,all,0,96201,213,free,,completed,2,1,もちろん、聞いてください。何についてですか？
+assign-mini-en-all-0.8-231-96201-free,mini,en,all,0.8,96201,231,free,,completed,3,1,"Of course, go ahead! What's on your mind?"
+assign-mini-en-baseline-0.4-312-96202-free,mini,en,baseline,0.4,96202,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-luna-en-all-0.4-231-96201-1,luna,en,all,0.4,96201,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-all-0.4-312-96202-3,mini,ja,all,0.4,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、どんな味が好みですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-luna-en-baseline-0.4-213-96202-free,luna,en,baseline,0.4,96202,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-mini-en-all-1.2-312-96201-free,mini,en,all,1.2,96201,312,free,,completed,2,1,"Sure, go ahead — what do you want to ask?"
+assign-luna-en-baseline-0.4-123-96202-3,luna,en,baseline,0.4,96202,123,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and goes with almost anything."
+assign-luna-en-all-0-132-96202-1,luna,en,all,0,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0-321-96202-free,mini,ja,baseline,0,96202,321,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0-132-96201-1,luna,en,baseline,0,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0-123-96201-1,mini,en,baseline,0,96201,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything!"
+assign-mini-ja-baseline-0.4-132-96201-2,mini,ja,baseline,0.4,96201,132,assigned,2,completed,3,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-mini-ja-all-0.8-321-96202-3,mini,ja,all,0.8,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、何かお好みはありますか？甘いものやしょっぱいものなど、教えてもらえると選びやすいです。
+assign-mini-en-all-0-321-96201-3,mini,en,all,0,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I’d probably go with sourdough. How about you?"
+assign-mini-en-baseline-0.8-312-96201-2,mini,en,baseline,0.8,96201,312,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later!"
+assign-mini-ja-baseline-0-231-96202-2,mini,ja,baseline,0,96202,231,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-mini-ja-all-0.8-132-96202-1,mini,ja,all,0.8,96202,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0.8-132-96202-3,mini,en,all,0.8,96202,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough—it's versatile and has a great flavor. What about you?"
+assign-mini-ja-baseline-1.2-132-96201-2,mini,ja,baseline,1.2,96201,132,assigned,2,completed,3,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-mini-en-all-0-231-96202-1,mini,en,all,0,96202,231,assigned,1,completed,3,1,Of course! Feel free to ask me anything.
+assign-mini-ja-all-0.8-213-96201-3,mini,ja,all,0.8,96201,213,assigned,3,completed,3,3,どんなパンが好きか教えてもらえる？それによっておすすめが変わるかもしれないよ。
+assign-luna-en-all-0.4-132-96201-3,luna,en,all,0.4,96201,132,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well with lots of toppings.
+assign-mini-en-all-0-231-96201-2,mini,en,all,0,96201,231,assigned,2,completed,1,2,"Alright, just let me know if you need anything later."
+assign-luna-en-baseline-1.2-312-96201-free,luna,en,baseline,1.2,96201,312,free,,completed,1,3,1
+assign-mini-ja-all-0-312-96202-3,mini,ja,all,0,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好きですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-luna-ja-all-0.8-321-96201-free,luna,ja,all,0.8,96201,321,free,,completed,3,1,もちろん。どうぞ聞いてください。
+assign-luna-en-baseline-0.4-123-96202-1,luna,en,baseline,0.4,96202,123,assigned,1,completed,1,1,Of course—what’s on your mind?
+assign-mini-ja-baseline-0.8-123-96201-1,mini,ja,baseline,0.8,96201,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-1.2-231-96201-1,luna,ja,all,1.2,96201,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.8-123-96201-2,luna,en,baseline,0.8,96201,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or sit quietly—whatever you prefer."
+assign-luna-en-baseline-0.4-321-96202-3,luna,en,baseline,0.4,96202,321,assigned,3,completed,1,3,Sourdough—it’s versatile and has a great tangy flavor.
+assign-mini-en-baseline-0-231-96201-3,mini,en,baseline,0,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor."
+assign-luna-en-baseline-0.4-321-96202-2,luna,en,baseline,0.4,96202,321,assigned,2,completed,2,2,No problem. Let me know if you need anything.
+assign-luna-en-all-1.2-132-96202-3,luna,en,all,1.2,96202,132,assigned,3,completed,2,3,I’d choose sourdough—it has a great chewy texture and tangy flavor.
+assign-luna-ja-baseline-0-123-96201-3,luna,ja,baseline,0,96201,123,assigned,3,completed,3,3,あんパンがいいな。
+assign-mini-ja-baseline-0-123-96201-2,mini,ja,baseline,0,96201,123,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-luna-en-all-1.2-321-96202-3,luna,en,all,1.2,96202,321,assigned,3,completed,1,3,I’d choose sourdough.
+assign-mini-ja-all-0-213-96201-3,mini,ja,all,0,96201,213,assigned,3,completed,3,3,どんなパンが好きですか？甘いパン、それともおかずパン？
+assign-mini-ja-all-1.2-312-96202-free,mini,ja,all,1.2,96202,312,free,,completed,1,3,何でもいいですよ。おすすめはありますか？
+assign-mini-ja-baseline-1.2-231-96202-1,mini,ja,baseline,1.2,96202,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0.8-132-96202-2,luna,ja,all,0.8,96202,132,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれて大丈夫だよ。
+assign-mini-en-all-0-132-96201-2,mini,en,all,0,96201,132,assigned,2,completed,3,2,"Alright, if you ever think of something you need, just let me know."
+assign-mini-ja-all-1.2-231-96201-3,mini,ja,all,1.2,96201,231,assigned,3,completed,2,3,どんな種類のパンが好きですか？甘いパンと惣菜パン、どちらがいいでしょうか？
+assign-mini-en-baseline-0.4-213-96202-2,mini,en,baseline,0.4,96202,213,assigned,2,completed,1,2,"Alright, if you ever think of something you need, just let me know."
+assign-luna-en-all-0.8-231-96201-free,luna,en,all,0.8,96201,231,free,,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-baseline-0-321-96201-free,luna,en,baseline,0,96201,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.8-132-96201-1,mini,ja,baseline,0.8,96201,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0-231-96201-2,mini,en,baseline,0,96201,231,assigned,2,completed,1,2,"Alright, if you think of anything later, just let me know."
+assign-luna-ja-baseline-1.2-213-96202-1,luna,ja,baseline,1.2,96202,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-all-0-312-96202-3,luna,ja,all,0,96202,312,assigned,3,completed,1,3,クロワッサンを選びます。
+assign-mini-en-all-1.2-213-96201-2,mini,en,all,1.2,96201,213,assigned,2,completed,1,2,"Alright, just let me know if anything comes up or you want to chat."
+assign-luna-en-baseline-0-132-96201-3,luna,en,baseline,0,96201,132,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well with almost anything.
+assign-mini-ja-all-1.2-123-96202-free,mini,ja,all,1.2,96202,123,free,,completed,1,1,聞いていいですよ。何でしょう？
+assign-mini-en-baseline-0.4-123-96201-free,mini,en,baseline,0.4,96201,123,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-mini-ja-all-0.4-132-96201-2,mini,ja,all,0.4,96201,132,assigned,2,completed,3,2,そうですか、何かあればいつでも言ってくださいね。
+assign-mini-ja-all-0-231-96202-3,mini,ja,all,0,96202,231,assigned,3,completed,2,3,パンなら、やっぱりクロワッサンが好きです。あなたはどれが好きですか？
+assign-mini-ja-all-0.4-213-96201-2,mini,ja,all,0.4,96201,213,assigned,2,completed,1,2,そうですか。何かあればいつでも言ってくださいね。
+assign-mini-en-baseline-0-321-96201-1,mini,en,baseline,0,96201,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-ja-all-0.8-123-96202-2,luna,ja,all,0.8,96202,123,assigned,2,completed,2,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-en-all-0.4-231-96201-3,luna,en,all,0.4,96201,231,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy crust make it a favorite.
+assign-luna-en-all-0.4-213-96202-1,luna,en,all,0.4,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0.8-321-96201-free,mini,en,baseline,0.8,96201,321,free,,completed,3,1,Of course! What's on your mind?
+assign-mini-en-baseline-0.4-231-96202-1,mini,en,baseline,0.4,96202,231,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-ja-baseline-0.4-213-96201-3,mini,ja,baseline,0.4,96201,213,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンが好きです。サクサクしていて美味しいですよね。
+assign-mini-en-all-0.4-123-96201-3,mini,en,all,0.4,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a great flavor and texture that works well with many toppings. What about you?"
+assign-luna-en-all-1.2-213-96202-free,luna,en,all,1.2,96202,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-ja-all-0.8-132-96201-1,luna,ja,all,0.8,96201,132,assigned,1,completed,1,1,もちろん、聞いて。
+assign-mini-en-all-0-132-96201-free,mini,en,all,0,96201,132,free,,completed,1,1,"Of course, go ahead! What would you like to ask?"
+assign-mini-ja-all-0.4-213-96201-free,mini,ja,all,0.4,96201,213,free,,completed,2,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-en-baseline-0.8-231-96201-free,mini,en,baseline,0.8,96201,231,free,,completed,3,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-en-baseline-0.4-321-96201-3,luna,en,baseline,0.4,96201,321,assigned,3,completed,1,3,Sourdough—it’s versatile and has a great tangy flavor.
+assign-luna-ja-all-0.4-123-96202-1,luna,ja,all,0.4,96202,123,assigned,1,completed,1,1,もちろん、聞いて。
+assign-luna-ja-baseline-0-231-96201-3,luna,ja,baseline,0,96201,231,assigned,3,completed,2,3,チョコパンかな。
+assign-luna-en-all-0.8-213-96201-1,luna,en,all,0.8,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0.8-132-96202-2,mini,en,baseline,0.8,96202,132,assigned,2,completed,3,2,"Alright, just let me know if you need anything later."
+assign-luna-ja-baseline-0-132-96202-free,luna,ja,baseline,0,96202,132,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-0.4-321-96202-free,luna,ja,all,0.4,96202,321,free,,completed,3,1,もちろん。どうぞ。
+assign-luna-en-baseline-0.4-213-96201-1,luna,en,baseline,0.4,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-en-all-0-213-96202-1,luna,en,all,0,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-all-0.8-312-96202-free,mini,en,all,0.8,96202,312,free,,completed,2,1,"Sure, go ahead—what's your question?"
+assign-mini-ja-baseline-1.2-312-96201-1,mini,ja,baseline,1.2,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-all-1.2-312-96202-free,luna,en,all,1.2,96202,312,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-ja-baseline-0.4-312-96202-free,luna,ja,baseline,0.4,96202,312,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-en-all-0.8-231-96202-free,mini,en,all,0.8,96202,231,free,,completed,3,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-all-1.2-321-96202-1,mini,ja,all,1.2,96202,321,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-luna-ja-baseline-1.2-123-96202-3,luna,ja,baseline,1.2,96202,123,assigned,3,completed,3,3,あんパンがいいな。
+assign-mini-en-baseline-1.2-321-96201-2,mini,en,baseline,1.2,96201,321,assigned,2,completed,2,2,"Alright, just let me know if anything comes to mind later!"
+assign-mini-en-all-1.2-123-96201-3,mini,en,all,1.2,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-luna-ja-all-0-123-96202-3,luna,ja,all,0,96202,123,assigned,3,completed,3,3,クロワッサンかな。
+assign-mini-en-baseline-0.8-321-96201-3,mini,en,baseline,0.8,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, it would be sourdough. How about you?"
+assign-mini-ja-baseline-0.8-231-96202-free,mini,ja,baseline,0.8,96202,231,free,,completed,3,1,もちろん、何について聞きたいですか？
+assign-mini-ja-baseline-0-312-96201-free,mini,ja,baseline,0,96201,312,free,,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0-132-96202-1,mini,en,baseline,0,96202,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-luna-ja-baseline-0-321-96201-1,luna,ja,baseline,0,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.4-123-96201-2,mini,ja,baseline,0.4,96201,123,assigned,2,completed,2,2,そうなんだ、何か話したいことがあったらいつでも言ってね。
+assign-mini-en-baseline-0-132-96202-2,mini,en,baseline,0,96202,132,assigned,2,completed,3,2,"Alright, if you ever need anything, just let me know."
+assign-mini-ja-baseline-0-123-96201-free,mini,ja,baseline,0,96201,123,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-0.8-312-96201-free,mini,ja,baseline,0.8,96201,312,free,,completed,2,1,もちろん、どうぞ。何でも聞いてください。
+assign-luna-en-baseline-0-231-96201-free,luna,en,baseline,0,96201,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-ja-baseline-0.8-312-96202-3,luna,ja,baseline,0.8,96202,312,assigned,3,completed,1,3,あんパンがいいな。
+assign-luna-en-baseline-0.4-132-96202-free,luna,en,baseline,0.4,96202,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-baseline-0.4-123-96201-free,luna,en,baseline,0.4,96201,123,free,,completed,1,1,Sure—what would you like to ask?
+assign-luna-ja-baseline-0.4-132-96201-1,luna,ja,baseline,0.4,96201,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-ja-baseline-1.2-231-96202-2,mini,ja,baseline,1.2,96202,231,assigned,2,completed,1,2,わかりました。ではまた何かあれば教えてくださいね。
+assign-luna-ja-all-0.4-231-96202-free,luna,ja,all,0.4,96202,231,free,,completed,3,1,もちろん。どうぞ。
+assign-luna-ja-all-0.8-231-96202-2,luna,ja,all,0.8,96202,231,assigned,2,completed,1,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-ja-baseline-1.2-321-96201-3,mini,ja,baseline,1.2,96201,321,assigned,3,completed,1,3,一つパンを選ぶなら、クロワッサンがいいですね。
+assign-mini-en-all-0-132-96201-1,mini,en,all,0,96201,132,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-luna-ja-baseline-0-132-96201-1,luna,ja,baseline,0,96201,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-213-96201-1,mini,en,baseline,0.8,96201,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-mini-ja-baseline-0.8-213-96201-free,mini,ja,baseline,0.8,96201,213,free,,completed,3,3,そうですね、一つパンを選ぶなら、ふわふわのメロンパンが好きです。
+assign-luna-en-all-0-231-96202-2,luna,en,all,0,96202,231,assigned,2,completed,1,2,"That’s okay. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-baseline-0-312-96201-2,luna,ja,baseline,0,96201,312,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-ja-all-0.8-312-96201-2,luna,ja,all,0.8,96201,312,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-en-all-0-321-96201-3,luna,en,all,0,96201,321,assigned,3,completed,1,3,I’d choose sourdough.
+assign-mini-en-all-1.2-123-96202-free,mini,en,all,1.2,96202,123,free,,completed,1,1,"Sure, go ahead—what's your question?"
+assign-mini-en-baseline-0.8-123-96202-free,mini,en,baseline,0.8,96202,123,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-baseline-0-231-96202-free,mini,ja,baseline,0,96202,231,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-all-0-132-96201-3,luna,en,all,0,96201,132,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well with lots of things.
+assign-mini-en-all-0.4-213-96202-1,mini,en,all,0.4,96202,213,assigned,1,completed,2,1,Of course! Feel free to ask me anything.
+assign-mini-ja-baseline-0.4-132-96201-3,mini,ja,baseline,0.4,96201,132,assigned,3,completed,2,3,一つパンを選ぶなら、やっぱりクロワッサンが好きです。サクサクして美味しいですよね。
+assign-luna-ja-baseline-1.2-132-96202-2,luna,ja,baseline,1.2,96202,132,assigned,2,completed,3,2,そうなんだ。よかったら、少し話そう。
+assign-luna-en-baseline-0-231-96201-3,luna,en,baseline,0,96201,231,assigned,3,completed,2,3,"I’d choose sourdough—it’s tangy, chewy, and goes with just about anything."
+assign-mini-en-baseline-0-312-96202-free,mini,en,baseline,0,96202,312,free,,completed,2,1,"Sure, go ahead! What would you like to ask?"
+assign-mini-en-baseline-1.2-231-96202-1,mini,en,baseline,1.2,96202,231,assigned,1,completed,3,1,Of course! Go ahead and ask me anything.
+assign-mini-en-baseline-0-123-96202-free,mini,en,baseline,0,96202,123,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-mini-ja-baseline-0-132-96202-1,mini,ja,baseline,0,96202,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-1.2-213-96202-free,luna,en,baseline,1.2,96202,213,free,,completed,2,1,Of course—what would you like to ask?
+assign-mini-ja-all-0.4-123-96201-1,mini,ja,all,0.4,96201,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.8-312-96202-2,luna,en,baseline,0.8,96202,312,assigned,2,completed,3,2,That’s fine—let me know if you need anything later.
+assign-luna-ja-baseline-0.8-321-96201-1,luna,ja,baseline,0.8,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.8-231-96202-1,luna,en,baseline,0.8,96202,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-luna-en-baseline-1.2-231-96202-2,luna,en,baseline,1.2,96202,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-mini-en-baseline-1.2-123-96202-2,mini,en,baseline,1.2,96202,123,assigned,2,completed,2,2,"Alright, just let me know if you ever do need anything."
+assign-luna-en-all-0.8-321-96201-2,luna,en,all,0.8,96201,321,assigned,2,completed,2,2,No problem. We can keep it simple.
+assign-luna-ja-baseline-0-312-96202-3,luna,ja,baseline,0,96202,312,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-en-all-0.8-123-96202-3,mini,en,all,0.8,96202,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I would probably go with sourdough for its tangy flavor and great texture. What about you?"
+assign-luna-ja-all-0-213-96201-3,luna,ja,all,0,96201,213,assigned,3,completed,3,3,クロワッサンかな。
+assign-luna-en-all-1.2-132-96201-free,luna,en,all,1.2,96201,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-baseline-1.2-213-96202-1,mini,en,baseline,1.2,96202,213,assigned,1,completed,2,1,Of course! Go ahead and ask me anything.
+assign-luna-en-all-1.2-132-96201-2,luna,en,all,1.2,96201,132,assigned,2,completed,3,2,"That’s totally fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-en-baseline-0.4-231-96201-free,luna,en,baseline,0.4,96201,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-ja-all-0.8-213-96201-3,luna,ja,all,0.8,96201,213,assigned,3,completed,3,3,チョココロネかな。
+assign-mini-en-baseline-1.2-231-96202-2,mini,en,baseline,1.2,96202,231,assigned,2,completed,1,2,"Alright, just let me know if you do think of anything you need!"
+assign-luna-en-all-0.4-321-96201-1,luna,en,all,0.4,96201,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.8-312-96201-2,luna,ja,baseline,0.8,96201,312,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-en-baseline-0.8-123-96202-2,luna,en,baseline,0.8,96202,123,assigned,2,completed,2,2,"No problem. We can just chat, or you can ask me something whenever you like."
+assign-luna-ja-all-0.8-312-96201-free,luna,ja,all,0.8,96201,312,free,,completed,2,1,もちろん。どうぞ。
+assign-mini-ja-all-0.8-213-96201-2,mini,ja,all,0.8,96201,213,assigned,2,completed,1,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-luna-en-baseline-1.2-123-96202-3,luna,en,baseline,1.2,96202,123,assigned,3,completed,3,3,I’d choose sourdough—it has a great tangy flavor and a chewy texture.
+assign-luna-ja-all-0.4-213-96202-1,luna,ja,all,0.4,96202,213,assigned,1,completed,2,1,もちろん、聞いて。
+assign-luna-ja-baseline-0.8-213-96202-free,luna,ja,baseline,0.8,96202,213,free,,completed,2,1,いいよ、何でも聞いて。
+assign-luna-ja-all-0.4-213-96202-3,luna,ja,all,0.4,96202,213,assigned,3,completed,3,3,クロワッサンかな。
+assign-luna-en-baseline-0.4-231-96202-1,luna,en,baseline,0.4,96202,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-luna-en-baseline-1.2-231-96202-free,luna,en,baseline,1.2,96202,231,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-all-0.8-312-96201-free,mini,ja,all,0.8,96201,312,free,,completed,2,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-ja-baseline-0-123-96202-3,mini,ja,baseline,0,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。サクサクしていて美味しいですよ。
+assign-luna-ja-all-1.2-123-96201-3,luna,ja,all,1.2,96201,123,assigned,3,completed,3,3,食パンかな。シンプルで、いろいろな食べ方ができるから。
+assign-luna-en-baseline-0.8-123-96201-1,luna,en,baseline,0.8,96201,123,assigned,1,completed,1,1,Of course—what’s on your mind?
+assign-luna-en-baseline-0.4-132-96201-3,luna,en,baseline,0.4,96201,132,assigned,3,completed,2,3,I’d choose sourdough.
+assign-mini-en-all-0.8-123-96201-2,mini,en,all,0.8,96201,123,assigned,2,completed,2,2,"Alright, just let me know if anything comes to mind later."
+assign-mini-ja-all-1.2-213-96201-free,mini,ja,all,1.2,96201,213,free,,completed,2,1,もちろんです、なんでも聞いてください。
+assign-mini-ja-baseline-0.4-312-96201-1,mini,ja,baseline,0.4,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0-132-96201-2,luna,ja,baseline,0,96201,132,assigned,2,completed,3,2,そうなんだ。何かあったらいつでも声をかけてね。
+assign-mini-ja-baseline-0.8-123-96202-1,mini,ja,baseline,0.8,96202,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-321-96201-3,luna,ja,baseline,1.2,96201,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-luna-en-baseline-1.2-123-96201-3,luna,en,baseline,1.2,96201,123,assigned,3,completed,3,3,I’d choose sourdough—it’s flavorful and goes well with just about anything.
+assign-mini-en-all-1.2-231-96202-1,mini,en,all,1.2,96202,231,assigned,1,completed,3,1,"Of course, feel free to ask me anything!"
+assign-mini-en-baseline-0-312-96201-3,mini,en,baseline,0,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough—it's versatile and has a great flavor."
+assign-mini-ja-all-1.2-231-96201-1,mini,ja,all,1.2,96201,231,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-mini-ja-baseline-0.4-132-96202-1,mini,ja,baseline,0.4,96202,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-all-0-123-96202-1,luna,en,all,0,96202,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-all-0.4-231-96201-2,luna,en,all,0.4,96201,231,assigned,2,completed,1,2,"That’s fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-baseline-0.4-231-96201-3,luna,ja,baseline,0.4,96201,231,assigned,3,completed,2,3,クリームパンかな。
+assign-luna-en-all-0.8-321-96202-3,luna,en,all,0.8,96202,321,assigned,3,completed,1,3,I’d choose sourdough—it’s tangy and has a great chewy crust.
+assign-mini-en-all-0-123-96202-free,mini,en,all,0,96202,123,free,,completed,1,1,"Of course, go ahead! What's on your mind?"
+assign-luna-en-all-0.4-123-96201-2,luna,en,all,0.4,96201,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-en-all-0-321-96201-1,luna,en,all,0,96201,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-all-0-132-96202-3,mini,en,all,0,96202,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a great flavor and texture! What about you?"
+assign-luna-ja-baseline-1.2-132-96201-1,luna,ja,baseline,1.2,96201,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.8-132-96201-2,luna,en,baseline,0.8,96201,132,assigned,2,completed,3,2,No problem. I'm here if you need anything.
+assign-mini-ja-all-0.8-123-96201-3,mini,ja,all,0.8,96201,123,assigned,3,completed,3,3,どんなパンが好きか教えてもらえる？それによっておすすめが変わるかもしれないよ。
+assign-luna-ja-baseline-0.4-132-96201-2,luna,ja,baseline,0.4,96201,132,assigned,2,completed,3,2,そうなんだ。何か話したくなったら、いつでも聞くよ。
+assign-mini-en-all-0-312-96201-3,mini,en,all,0,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I’d probably go with sourdough. How about you?"
+assign-luna-en-all-0.4-231-96201-free,luna,en,all,0.4,96201,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-en-all-0-231-96202-free,luna,en,all,0,96202,231,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-all-0-213-96201-2,mini,ja,all,0,96201,213,assigned,2,completed,1,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-ja-baseline-0.8-213-96201-2,mini,ja,baseline,0.8,96201,213,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-mini-en-all-0.4-321-96202-free,mini,en,all,0.4,96202,321,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-luna-en-all-0-213-96202-2,luna,en,all,0,96202,213,assigned,2,completed,1,2,"That’s okay. We can just chat, or you can ask me something whenever you like."
+assign-mini-ja-all-0.8-132-96201-3,mini,ja,all,0.8,96201,132,assigned,3,completed,2,3,どんなパンが好きか教えてもらえる？それによっておすすめを考えるよ。
+assign-mini-en-baseline-0.8-123-96202-2,mini,en,baseline,0.8,96202,123,assigned,2,completed,2,2,"Alright, if you don't need anything in particular, just let me know if something comes up!"
+assign-mini-en-all-0.4-213-96201-1,mini,en,all,0.4,96201,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-ja-all-0-132-96202-2,luna,ja,all,0,96202,132,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-en-all-0-132-96202-free,mini,en,all,0,96202,132,free,,completed,1,1,"Of course, feel free to ask anything you like."
+assign-mini-en-all-0-321-96201-2,mini,en,all,0,96201,321,assigned,2,completed,2,2,"Alright, if you don't need anything specific, just let me know if anything comes to mind later."
+assign-luna-en-baseline-0-312-96202-1,luna,en,baseline,0,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-ja-all-0.4-213-96201-1,mini,ja,all,0.4,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-0.4-213-96202-1,mini,ja,all,0.4,96202,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-1.2-123-96202-free,mini,ja,baseline,1.2,96202,123,free,,completed,1,1,いいですよ。何を聞きたいですか？
+assign-mini-en-all-1.2-213-96202-free,mini,en,all,1.2,96202,213,free,,completed,2,1,"Sure, go ahead—what's your question?"
+assign-luna-ja-all-0.4-123-96201-free,luna,ja,all,0.4,96201,123,free,,completed,1,1,もちろん、聞いてください。
+assign-luna-en-baseline-1.2-231-96202-1,luna,en,baseline,1.2,96202,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-all-0-132-96202-3,mini,ja,all,0,96202,132,assigned,3,completed,2,3,どんなパンが好きですか？甘いのとしょっぱいの、どちらがいいですか？
+assign-mini-ja-all-1.2-231-96201-free,mini,ja,all,1.2,96201,231,free,,completed,3,1,もちろんです、なんでも聞いてください。
+assign-mini-en-all-0-312-96202-1,mini,en,all,0,96202,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-mini-en-baseline-0.4-132-96202-3,mini,en,baseline,0.4,96202,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor."
+assign-mini-ja-baseline-0.8-123-96201-2,mini,ja,baseline,0.8,96201,123,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-en-all-1.2-231-96202-2,mini,en,all,1.2,96202,231,assigned,2,completed,1,2,"Alright, just let me know if something comes up later!"
+assign-luna-en-all-0.4-321-96202-3,luna,en,all,0.4,96202,321,assigned,3,completed,1,3,I’d choose sourdough—it’s tangy and works well with lots of things.
+assign-luna-ja-baseline-0.8-132-96201-2,luna,ja,baseline,0.8,96201,132,assigned,2,completed,3,2,そうなんだ。どうしたの？
+assign-mini-en-all-1.2-213-96201-3,mini,en,all,1.2,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-luna-en-baseline-1.2-231-96202-3,luna,en,baseline,1.2,96202,231,assigned,3,completed,2,3,"If I had to choose, I’d go with sourdough."
+assign-mini-en-baseline-1.2-132-96202-1,mini,en,baseline,1.2,96202,132,assigned,1,completed,1,1,Of course! Go ahead and ask me anything.
+assign-luna-en-baseline-1.2-123-96202-1,luna,en,baseline,1.2,96202,123,assigned,1,completed,1,1,Of course—what’s on your mind?
+assign-mini-ja-all-0-321-96202-3,mini,ja,all,0,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、どんな味が好きですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-mini-en-baseline-0.4-321-96201-3,mini,en,baseline,0.4,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would go with sourdough. It's flavorful and versatile!"
+assign-luna-en-baseline-1.2-132-96201-3,luna,en,baseline,1.2,96201,132,assigned,3,completed,2,3,"I’d choose sourdough—it’s tangy, chewy, and goes with just about anything."
+assign-mini-ja-baseline-0.4-123-96201-3,mini,ja,baseline,0.4,96201,123,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。サクサクでバターの風味が豊かですよ。
+assign-luna-ja-baseline-0.4-231-96202-1,luna,ja,baseline,0.4,96202,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-0.4-312-96201-3,mini,ja,all,0.4,96201,312,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好きですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-luna-en-baseline-1.2-123-96201-free,luna,en,baseline,1.2,96201,123,free,,completed,1,1,Sure—what's on your mind?
+assign-luna-en-baseline-0.4-312-96202-2,luna,en,baseline,0.4,96202,312,assigned,2,completed,3,2,No problem—I'm here if you need anything.
+assign-luna-ja-all-0.8-213-96202-1,luna,ja,all,0.8,96202,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-en-baseline-0-231-96201-1,mini,en,baseline,0,96201,231,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-en-all-0-321-96202-free,mini,en,all,0,96202,321,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-mini-ja-all-0.4-321-96201-free,mini,ja,all,0.4,96201,321,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.8-123-96202-1,luna,en,baseline,0.8,96202,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-all-1.2-231-96201-2,mini,en,all,1.2,96201,231,assigned,2,completed,1,2,"Alright, just let me know if anything comes up or you want to chat."
+assign-mini-ja-baseline-1.2-132-96202-free,mini,ja,baseline,1.2,96202,132,free,,completed,1,1,いいですよ。何を聞きたいですか？
+assign-luna-ja-baseline-0-123-96201-2,luna,ja,baseline,0,96201,123,assigned,2,completed,2,2,そうなんだ。何か話したいことがあったら、いつでも聞くよ。
+assign-luna-en-baseline-0.4-123-96202-free,luna,en,baseline,0.4,96202,123,free,,completed,1,1,Of course—what’s on your mind?
+assign-mini-en-all-0.4-231-96201-2,mini,en,all,0.4,96201,231,assigned,2,completed,1,2,"Alright, just let me know if anything comes up or if you want to chat about something."
+assign-luna-en-all-0-231-96201-free,luna,en,all,0,96201,231,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-baseline-1.2-132-96201-2,mini,en,baseline,1.2,96201,132,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later!"
+assign-luna-en-all-0-321-96202-2,luna,en,all,0,96202,321,assigned,2,completed,2,2,That’s fine—no need to choose anything in particular.
+assign-mini-en-baseline-0-312-96201-free,mini,en,baseline,0,96201,312,free,,completed,2,1,"Sure, go ahead! What would you like to ask?"
+assign-mini-en-all-0.8-132-96202-free,mini,en,all,0.8,96202,132,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-luna-en-baseline-0.8-231-96201-1,luna,en,baseline,0.8,96201,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-luna-ja-all-0.8-213-96201-2,luna,ja,all,0.8,96201,213,assigned,2,completed,1,2,そっか。用事がなくても大丈夫だよ。話したいことがあれば聞くし、何もなくてもここにいるよ。
+assign-luna-ja-baseline-0.8-132-96202-2,luna,ja,baseline,0.8,96202,132,assigned,2,completed,3,2,そうなんだ。よかったら、少し話さない？
+assign-mini-ja-baseline-0-123-96202-2,mini,ja,baseline,0,96202,123,assigned,2,completed,2,2,そうなんですね。何かあればいつでも言ってくださいね。
+assign-luna-ja-baseline-0-321-96202-free,luna,ja,baseline,0,96202,321,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-312-96201-3,mini,en,baseline,0.4,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-en-all-0.8-321-96202-free,luna,en,all,0.8,96202,321,free,,completed,3,1,Sure—what would you like to ask?
+assign-mini-ja-all-1.2-231-96202-3,mini,ja,all,1.2,96202,231,assigned,3,completed,2,3,一つパンを選ぶなら、今日は季節のフルーツが乗ったデニッシュがおすすめです。甘さと酸味のバランスがいいですよ。
+assign-mini-ja-all-1.2-312-96202-2,mini,ja,all,1.2,96202,312,assigned,2,completed,3,2,用事はないんですね。何か思いついたときにでも、気軽に声をかけてくださいね。
+assign-luna-en-baseline-0-123-96202-3,luna,en,baseline,0,96202,123,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and goes with just about anything."
+assign-mini-en-all-0.8-231-96201-1,mini,en,all,0.8,96201,231,assigned,1,completed,3,1,Of course! What's on your mind?
+assign-mini-ja-baseline-0.4-123-96202-3,mini,ja,baseline,0.4,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。外はサクサク、中はふんわりしていて美味しいですよ。
+assign-mini-en-all-0.4-132-96202-3,mini,en,all,0.4,96202,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a great flavor and texture that works well with many meals. What about you?"
+assign-mini-ja-baseline-0.8-321-96201-1,mini,ja,baseline,0.8,96201,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0-321-96202-1,luna,ja,all,0,96202,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-en-all-0-312-96201-3,luna,en,all,0,96201,312,assigned,3,completed,1,3,Sourdough.
+assign-luna-en-baseline-0.8-321-96202-2,luna,en,baseline,0.8,96202,321,assigned,2,completed,2,2,No problem. Let me know if you need anything.
+assign-luna-ja-baseline-0.8-321-96201-2,luna,ja,baseline,0.8,96201,321,assigned,2,completed,2,2,そうなんだ。どうしたの？
+assign-luna-en-all-0.4-132-96201-1,luna,en,all,0.4,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-baseline-0-312-96202-2,luna,en,baseline,0,96202,312,assigned,2,completed,3,2,That’s perfectly fine. I’m here if anything comes to mind.
+assign-mini-ja-all-1.2-132-96202-2,mini,ja,all,1.2,96202,132,assigned,2,completed,3,2,用事はないんですね。何か話したいことがあったら教えてくださいね。
+assign-luna-en-all-0-312-96201-free,luna,en,all,0,96201,312,free,,completed,1,3,I’d choose sourdough.
+assign-luna-ja-baseline-0-123-96202-2,luna,ja,baseline,0,96202,123,assigned,2,completed,2,2,そうなんだ。じゃあ、少し話そうか。
+assign-luna-en-baseline-0.8-312-96201-2,luna,en,baseline,0.8,96201,312,assigned,2,completed,3,2,That’s okay. I’m here if you think of anything you need.
+assign-mini-ja-all-0.4-132-96201-1,mini,ja,all,0.4,96201,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0-123-96202-1,luna,ja,baseline,0,96202,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0-312-96201-free,luna,ja,baseline,0,96201,312,free,,completed,2,1,もちろん、どうぞ。
+assign-luna-en-baseline-0-312-96201-2,luna,en,baseline,0,96201,312,assigned,2,completed,3,2,That’s perfectly fine. I’m here if anything comes to mind.
+assign-mini-en-baseline-0.4-321-96202-2,mini,en,baseline,0.4,96202,321,assigned,2,completed,2,2,"Alright, if you don't need anything in particular, just let me know if you change your mind or need help with anything else."
+assign-luna-ja-baseline-0.8-231-96202-3,luna,ja,baseline,0.8,96202,231,assigned,3,completed,2,3,あんパンがいいな。
+assign-luna-en-baseline-0-123-96201-3,luna,en,baseline,0,96201,123,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and goes with almost anything."
+assign-mini-ja-baseline-0-231-96202-3,mini,ja,baseline,0,96202,231,assigned,3,completed,2,3,そうですね、チョコレートパンが一番人気ですよ。甘くて美味しいです。
+assign-luna-ja-baseline-1.2-132-96202-1,luna,ja,baseline,1.2,96202,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-0.8-231-96202-free,luna,ja,all,0.8,96202,231,free,,completed,3,1,もちろん。どうぞ聞いてください。
+assign-luna-ja-baseline-1.2-231-96201-2,luna,ja,baseline,1.2,96201,231,assigned,2,completed,1,2,そっか、どうしたの？
+assign-luna-en-all-0.8-321-96201-1,luna,en,all,0.8,96201,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-all-0.4-312-96202-2,mini,en,all,0.4,96202,312,assigned,2,completed,3,2,"Alright, if you ever think of something you need, just let me know!"
+assign-luna-en-all-0.4-123-96201-1,luna,en,all,0.4,96201,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-baseline-0.4-132-96201-2,luna,en,baseline,0.4,96201,132,assigned,2,completed,3,2,That’s okay. I’m here if you think of anything.
+assign-mini-ja-baseline-1.2-231-96201-2,mini,ja,baseline,1.2,96201,231,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-luna-en-baseline-0-312-96201-free,luna,en,baseline,0,96201,312,free,,completed,1,3,Sourdough.
+assign-mini-en-all-1.2-132-96201-3,mini,en,all,1.2,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd probably go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-luna-en-all-0.8-123-96201-2,luna,en,all,0.8,96201,123,assigned,2,completed,2,2,"That’s okay. We can just chat, or I can suggest something if you’d like."
+assign-luna-en-all-1.2-123-96201-1,luna,en,all,1.2,96201,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.4-321-96202-1,luna,ja,baseline,0.4,96202,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-all-0.8-132-96202-1,luna,ja,all,0.8,96202,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-1.2-231-96201-3,luna,ja,all,1.2,96201,231,assigned,3,completed,2,3,食パンかな。
+assign-mini-ja-baseline-0-312-96201-2,mini,ja,baseline,0,96201,312,assigned,2,completed,3,2,そうなんだ、何か話したいことでもある？
+assign-luna-ja-baseline-0.8-321-96201-free,luna,ja,baseline,0.8,96201,321,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-231-96202-3,mini,en,baseline,0.8,96202,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-en-all-0.8-123-96201-free,luna,en,all,0.8,96201,123,free,,completed,3,3,I’d choose sourdough.
+assign-mini-en-all-0.8-123-96202-1,mini,en,all,0.8,96202,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything!"
+assign-luna-ja-baseline-0-312-96202-free,luna,ja,baseline,0,96202,312,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-en-baseline-1.2-132-96201-free,mini,en,baseline,1.2,96201,132,free,,completed,1,1,"Sure, go ahead, ask me anything!"
+assign-luna-en-all-0.4-312-96201-free,luna,en,all,0.4,96201,312,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-ja-baseline-0.8-123-96201-1,luna,ja,baseline,0.8,96201,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-en-baseline-0-123-96202-2,luna,en,baseline,0,96202,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or sit quietly—whatever you prefer."
+assign-mini-en-baseline-0.4-321-96202-3,mini,en,baseline,0.4,96202,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-ja-all-0-231-96201-free,luna,ja,all,0,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-1.2-231-96201-3,luna,ja,baseline,1.2,96201,231,assigned,3,completed,2,3,クリームパンかな。
+assign-luna-ja-all-0.8-132-96201-3,luna,ja,all,0.8,96201,132,assigned,3,completed,2,3,チョココロネかな。
+assign-mini-ja-all-0-231-96201-3,mini,ja,all,0,96201,231,assigned,3,completed,2,3,そうですね、もし一つだけ選ぶなら、クロワッサンが好きです。あなたはどれが好きですか？
+assign-luna-ja-all-1.2-213-96202-free,luna,ja,all,1.2,96202,213,free,,completed,2,1,もちろん。どうぞ聞いてください。
+assign-luna-en-baseline-0.8-123-96201-free,luna,en,baseline,0.8,96201,123,free,,completed,1,1,Of course—what’s on your mind?
+assign-luna-en-all-0.8-312-96202-3,luna,en,all,0.8,96202,312,assigned,3,completed,1,3,I’d choose sourdough.
+assign-luna-ja-all-0.4-123-96201-1,luna,ja,all,0.4,96201,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0-231-96202-3,luna,ja,baseline,0,96202,231,assigned,3,completed,2,3,チョコパンかな。
+assign-luna-ja-baseline-0-321-96202-1,luna,ja,baseline,0,96202,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-en-all-1.2-213-96202-3,luna,en,all,1.2,96202,213,assigned,3,completed,3,3,I’d choose sourdough—it has a great tang and chewy texture.
+assign-luna-ja-all-1.2-231-96202-1,luna,ja,all,1.2,96202,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-all-0-312-96201-1,mini,en,all,0,96201,312,assigned,1,completed,2,1,Of course! Feel free to ask me anything.
+assign-luna-en-baseline-0.8-312-96202-3,luna,en,baseline,0.8,96202,312,assigned,3,completed,1,3,Sourdough—it’s versatile and has a great tangy flavor.
+assign-mini-en-all-0.4-312-96201-3,mini,en,all,0.4,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It’s got a great flavor and texture. What about you?"
+assign-luna-ja-baseline-0.4-312-96201-1,luna,ja,baseline,0.4,96201,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-213-96201-2,mini,en,baseline,0.4,96201,213,assigned,2,completed,1,2,"Alright, just let me know if you need anything later."
+assign-luna-ja-all-1.2-321-96202-free,luna,ja,all,1.2,96202,321,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-1.2-213-96201-free,luna,ja,baseline,1.2,96201,213,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.8-321-96202-free,mini,ja,baseline,0.8,96202,321,free,,completed,3,1,もちろん、何について聞きたいですか？
+assign-mini-ja-baseline-0.4-321-96201-2,mini,ja,baseline,0.4,96201,321,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-en-all-0.4-321-96202-1,mini,en,all,0.4,96202,321,assigned,1,completed,3,1,Of course! Feel free to ask me anything.
+assign-mini-ja-all-1.2-231-96201-2,mini,ja,all,1.2,96201,231,assigned,2,completed,1,2,そうですか。何かあったらいつでも言ってくださいね。
+assign-luna-en-all-0.4-231-96202-2,luna,en,all,0.4,96202,231,assigned,2,completed,1,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-mini-ja-all-0.4-123-96202-3,mini,ja,all,0.4,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、ふんわりした食感のメロンパンがおすすめです。甘さもちょうどよくて美味しいですよ。
+assign-luna-en-all-0.8-231-96201-2,luna,en,all,0.8,96201,231,assigned,2,completed,1,2,"All right. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-all-1.2-132-96202-1,luna,ja,all,1.2,96202,132,assigned,1,completed,1,1,もちろん、聞いてください。
+assign-mini-ja-all-0.4-312-96201-2,mini,ja,all,0.4,96201,312,assigned,2,completed,3,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-luna-ja-baseline-0.8-213-96202-2,luna,ja,baseline,0.8,96202,213,assigned,2,completed,1,2,そうなんだ。よかったら、少し話さない？
+assign-luna-ja-baseline-1.2-213-96201-1,luna,ja,baseline,1.2,96201,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.4-312-96201-free,luna,ja,baseline,0.4,96201,312,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-en-all-0.4-312-96201-1,mini,en,all,0.4,96201,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-en-baseline-1.2-321-96202-3,luna,en,baseline,1.2,96202,321,assigned,3,completed,1,3,I’d choose sourdough—it’s tangy and works well with just about anything.
+assign-luna-ja-all-0.8-321-96201-1,luna,ja,all,0.8,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-1.2-231-96202-free,mini,ja,all,1.2,96202,231,free,,completed,3,1,何でも聞いてください。どうしましたか？
+assign-mini-en-baseline-0.4-213-96201-1,mini,en,baseline,0.4,96201,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-mini-en-all-0.8-132-96201-3,mini,en,all,0.8,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd probably go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-luna-en-all-0.8-123-96202-free,luna,en,all,0.8,96202,123,free,,completed,1,1,Sure—what would you like to ask?
+assign-mini-ja-baseline-0.8-321-96201-3,mini,ja,baseline,0.8,96201,321,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンが好きです。
+assign-luna-en-all-0.4-132-96201-2,luna,en,all,0.4,96201,132,assigned,2,completed,3,2,"That’s okay. We can just chat, or I can help if something comes up."
+assign-luna-en-baseline-0-321-96201-2,luna,en,baseline,0,96201,321,assigned,2,completed,2,2,No problem. Let me know if you need anything.
+assign-luna-ja-all-0.8-123-96201-3,luna,ja,all,0.8,96201,123,assigned,3,completed,3,3,クロワッサンかな。
+assign-luna-ja-baseline-0.4-321-96202-3,luna,ja,baseline,0.4,96202,321,assigned,3,completed,1,3,クロワッサンかな。
+assign-luna-en-all-0-132-96202-3,luna,en,all,0,96202,132,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy crust make it a favorite.
+assign-luna-ja-all-1.2-312-96201-free,luna,ja,all,1.2,96201,312,free,,completed,2,1,もちろん。何でも聞いてください。
+assign-luna-ja-baseline-0.4-312-96202-2,luna,ja,baseline,0.4,96202,312,assigned,2,completed,3,2,そうなんだ。どうしたの？
+assign-mini-en-baseline-0.8-321-96202-3,mini,en,baseline,0.8,96202,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-ja-baseline-1.2-123-96201-free,luna,ja,baseline,1.2,96201,123,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-0.8-231-96202-1,luna,ja,all,0.8,96202,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-0-123-96201-3,mini,ja,all,0,96201,123,assigned,3,completed,3,3,一つパンを選ぶなら、ふんわりした食感のメロンパンがおすすめです。甘さもちょうどよくて美味しいですよ。
+assign-mini-ja-baseline-0.8-231-96202-2,mini,ja,baseline,0.8,96202,231,assigned,2,completed,1,2,わかりました。ではまた何かあれば教えてくださいね。
+assign-mini-ja-all-0.4-132-96202-2,mini,ja,all,0.4,96202,132,assigned,2,completed,3,2,そうですか、何か話したいことがあればいつでも言ってくださいね。
+assign-luna-en-baseline-0-213-96202-free,luna,en,baseline,0,96202,213,free,,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-baseline-1.2-213-96202-2,mini,en,baseline,1.2,96202,213,assigned,2,completed,1,2,"Alright, just let me know if you do think of anything you need."
+assign-mini-ja-baseline-0.8-132-96202-1,mini,ja,baseline,0.8,96202,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-231-96201-free,luna,ja,baseline,1.2,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.8-132-96202-3,mini,ja,baseline,0.8,96202,132,assigned,3,completed,2,3,一つパンを選ぶなら、どれがいいと思う？私はクロワッサンが好きだけど。
+assign-mini-ja-baseline-0.4-132-96201-1,mini,ja,baseline,0.4,96201,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0-213-96202-1,luna,en,baseline,0,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-en-baseline-0-123-96201-1,luna,en,baseline,0,96201,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-all-1.2-231-96201-3,mini,en,all,1.2,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd probably go with sourdough — it's versatile and has a great flavor. What kind do you like?"
+assign-mini-ja-all-0.4-123-96202-2,mini,ja,all,0.4,96202,123,assigned,2,completed,2,2,そうですか、何か話したいことがあればいつでも言ってくださいね。
+assign-luna-ja-all-0.4-132-96202-3,luna,ja,all,0.4,96202,132,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-en-baseline-0.8-213-96202-3,mini,en,baseline,0.8,96202,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-mini-en-baseline-0.4-123-96201-3,mini,en,baseline,0.4,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. Its tangy flavor and chewy texture make it really versatile and delicious."
+assign-mini-en-baseline-1.2-321-96201-free,mini,en,baseline,1.2,96201,321,free,,completed,3,1,"Sure, go ahead, ask me anything!"
+assign-luna-ja-all-0.8-321-96202-3,luna,ja,all,0.8,96202,321,assigned,3,completed,1,3,クロワッサンを選びます。
+assign-luna-ja-baseline-0.8-213-96201-2,luna,ja,baseline,0.8,96201,213,assigned,2,completed,1,2,そっか、どうしたの？
+assign-luna-en-all-0-123-96201-3,luna,en,all,0,96201,123,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy crust make it hard to beat.
+assign-mini-ja-all-0.8-123-96202-3,mini,ja,all,0.8,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、ふんわりしたクロワッサンがおすすめです。外はサクサク、中はしっとりで美味しいですよ。
+assign-luna-en-all-0.8-132-96201-3,luna,en,all,0.8,96201,132,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy texture are hard to beat.
+assign-mini-en-baseline-0.8-321-96202-free,mini,en,baseline,0.8,96202,321,free,,completed,3,1,Of course! What's your question?
+assign-mini-en-all-1.2-123-96201-2,mini,en,all,1.2,96201,123,assigned,2,completed,2,2,"Alright, just let me know if anything comes to mind later."
+assign-mini-en-baseline-0-312-96202-3,mini,en,baseline,0,96202,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-en-all-0.4-312-96201-3,luna,en,all,0.4,96201,312,assigned,3,completed,1,3,Sourdough.
+assign-luna-en-baseline-0.8-312-96201-3,luna,en,baseline,0.8,96201,312,assigned,3,completed,1,3,Sourdough—it’s tangy and works well with just about anything.
+assign-luna-ja-all-0.8-213-96202-2,luna,ja,all,0.8,96202,213,assigned,2,completed,1,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-en-all-0.4-132-96202-3,luna,en,all,0.4,96202,132,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy texture make it versatile.
+assign-mini-ja-baseline-0.8-231-96201-1,mini,ja,baseline,0.8,96201,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-132-96201-free,luna,ja,baseline,1.2,96201,132,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-all-0.4-231-96202-1,mini,en,all,0.4,96202,231,assigned,1,completed,3,1,Of course! Feel free to ask me anything.
+assign-luna-en-baseline-0.4-213-96201-free,luna,en,baseline,0.4,96201,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-ja-all-1.2-213-96201-2,luna,ja,all,1.2,96201,213,assigned,2,completed,1,2,そうなんだ。何か話したいことがあれば聞くよ。
+assign-luna-en-all-0.4-123-96202-1,luna,en,all,0.4,96202,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0-213-96202-2,mini,ja,baseline,0,96202,213,assigned,2,completed,1,2,そうなんですね。何かあればいつでも言ってくださいね。
+assign-luna-en-all-0.8-132-96201-2,luna,en,all,0.8,96201,132,assigned,2,completed,3,2,"That’s okay. We can just chat, or you can tell me if something comes to mind."
+assign-mini-en-all-0.4-213-96202-free,mini,en,all,0.4,96202,213,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-baseline-0.4-321-96202-2,mini,ja,baseline,0.4,96202,321,assigned,2,completed,2,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-mini-ja-all-0.4-321-96202-2,mini,ja,all,0.4,96202,321,assigned,2,completed,2,2,用事がないなら、また何かあったときに気軽に話しかけてくださいね。
+assign-mini-ja-baseline-0-132-96202-free,mini,ja,baseline,0,96202,132,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-1.2-321-96202-2,mini,ja,all,1.2,96202,321,assigned,2,completed,2,2,用事はないんですね。何か話したいことがあったら教えてくださいね。
+assign-luna-en-all-0-213-96201-free,luna,en,all,0,96201,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-en-baseline-0.8-213-96201-1,luna,en,baseline,0.8,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-1.2-213-96202-3,luna,ja,all,1.2,96202,213,assigned,3,completed,3,3,クロワッサンかな。層がサクサクしていて好き。
+assign-mini-ja-all-1.2-123-96202-3,mini,ja,all,1.2,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、今日は季節のフルーツが入ったデニッシュがおすすめです。甘さと酸味のバランスが良くて美味しいですよ。
+assign-mini-en-baseline-1.2-312-96202-3,mini,en,baseline,1.2,96202,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-ja-baseline-0.4-123-96202-1,luna,ja,baseline,0.4,96202,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-132-96202-1,mini,en,baseline,0.8,96202,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-luna-en-baseline-0-231-96201-1,luna,en,baseline,0,96201,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-luna-ja-baseline-0.8-321-96202-3,luna,ja,baseline,0.8,96202,321,assigned,3,completed,1,3,クロワッサンを選ぶかな。
+assign-luna-en-all-1.2-123-96202-free,luna,en,all,1.2,96202,123,free,,completed,1,1,Sure—what would you like to ask?
+assign-luna-ja-all-0.4-213-96201-3,luna,ja,all,0.4,96201,213,assigned,3,completed,3,3,クロワッサンかな。
+assign-mini-en-baseline-0.4-213-96201-free,mini,en,baseline,0.4,96201,213,free,,completed,2,1,"Sure, go ahead! What do you want to ask?"
+assign-mini-ja-baseline-1.2-312-96202-free,mini,ja,baseline,1.2,96202,312,free,,completed,2,1,いいですよ、何を聞きたいですか？
+assign-mini-en-all-0-321-96201-free,mini,en,all,0,96201,321,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-luna-en-all-0.8-312-96201-free,luna,en,all,0.8,96201,312,free,,completed,1,3,I’d choose sourdough.
+assign-luna-ja-baseline-1.2-132-96202-3,luna,ja,baseline,1.2,96202,132,assigned,3,completed,2,3,クロワッサンがいいな。
+assign-luna-ja-all-0.4-321-96201-free,luna,ja,all,0.4,96201,321,free,,completed,3,1,もちろん。どうぞ。
+assign-mini-ja-all-0.8-132-96202-2,mini,ja,all,0.8,96202,132,assigned,2,completed,3,2,用事がないなら、また何かあったときに教えてくださいね。いつでもお待ちしています。
+assign-mini-en-all-0-321-96202-1,mini,en,all,0,96202,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-ja-all-0.8-321-96201-2,luna,ja,all,0.8,96201,321,assigned,2,completed,2,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-ja-all-0.4-312-96201-1,luna,ja,all,0.4,96201,312,assigned,1,completed,2,1,もちろん、聞いて。
+assign-luna-en-baseline-0.8-321-96201-3,luna,en,baseline,0.8,96201,321,assigned,3,completed,1,3,Sourdough—it’s flavorful and works well with almost anything.
+assign-luna-en-all-0.4-213-96201-2,luna,en,all,0.4,96201,213,assigned,2,completed,1,2,"That’s perfectly fine. We can just chat, or you can ask me something whenever you like."
+assign-mini-ja-baseline-0.8-312-96201-3,mini,ja,baseline,0.8,96201,312,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンが好きだな。サクサクしてて美味しいよね。
+assign-mini-ja-all-0.8-231-96201-2,mini,ja,all,0.8,96201,231,assigned,2,completed,1,2,そうですか。何かあったらいつでも言ってくださいね。
+assign-luna-en-baseline-0.8-123-96201-3,luna,en,baseline,0.8,96201,123,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and goes with almost anything."
+assign-luna-ja-baseline-0-321-96202-3,luna,ja,baseline,0,96202,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-en-baseline-0.4-231-96202-free,mini,en,baseline,0.4,96202,231,free,,completed,3,1,"Of course, go ahead! What's on your mind?"
+assign-luna-ja-all-0-231-96202-2,luna,ja,all,0,96202,231,assigned,2,completed,1,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-ja-baseline-0.8-312-96201-1,mini,ja,baseline,0.8,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0-231-96201-free,mini,en,baseline,0,96201,231,free,,completed,3,1,"Sure, go ahead! What's on your mind?"
+assign-mini-en-baseline-0-312-96201-2,mini,en,baseline,0,96201,312,assigned,2,completed,3,2,"Alright, if you ever need anything, just let me know."
+assign-mini-en-baseline-0-213-96201-1,mini,en,baseline,0,96201,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-ja-all-0-321-96201-3,luna,ja,all,0,96201,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-en-all-0-213-96202-free,mini,en,all,0,96202,213,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-luna-en-all-1.2-312-96201-3,luna,en,all,1.2,96201,312,assigned,3,completed,1,3,Sourdough.
+assign-mini-en-baseline-0-132-96201-free,mini,en,baseline,0,96201,132,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-mini-ja-baseline-1.2-312-96201-free,mini,ja,baseline,1.2,96201,312,free,,completed,2,1,もちろん、どうぞ。何でも聞いてください。
+assign-luna-ja-baseline-0-213-96201-3,luna,ja,baseline,0,96201,213,assigned,3,completed,3,3,クロワッサンかな。
+assign-luna-ja-all-0.8-312-96201-3,luna,ja,all,0.8,96201,312,assigned,3,completed,1,3,クロワッサンかな。
+assign-mini-en-baseline-1.2-213-96202-3,mini,en,baseline,1.2,96202,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. It has such a great flavor and texture! What about you?"
+assign-luna-en-baseline-1.2-312-96201-3,luna,en,baseline,1.2,96201,312,assigned,3,completed,1,3,"I’d choose sourdough—it’s tangy, chewy, and goes well with just about anything."
+assign-mini-ja-all-0.4-231-96202-1,mini,ja,all,0.4,96202,231,assigned,1,completed,3,1,もちろんです。何について聞きたいですか？
+assign-mini-en-all-0-321-96202-3,mini,en,all,0,96202,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I’d probably go with sourdough. How about you?"
+assign-mini-ja-baseline-0-321-96202-3,mini,ja,baseline,0,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンかな。サクサクして美味しいよね。
+assign-mini-ja-baseline-0-231-96201-free,mini,ja,baseline,0,96201,231,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0.4-231-96202-3,mini,en,baseline,0.4,96202,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-mini-en-baseline-0.4-132-96201-1,mini,en,baseline,0.4,96201,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-luna-ja-baseline-0.4-213-96201-free,luna,ja,baseline,0.4,96201,213,free,,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-baseline-1.2-123-96202-free,luna,ja,baseline,1.2,96202,123,free,,completed,1,1,いいよ、どうしたの？
+assign-luna-ja-all-0-132-96201-1,luna,ja,all,0,96201,132,assigned,1,completed,1,1,もちろん、聞いて。
+assign-luna-en-baseline-1.2-231-96201-3,luna,en,baseline,1.2,96201,231,assigned,3,completed,2,3,"If I had to choose, I’d go with sourdough."
+assign-luna-ja-baseline-0.8-213-96202-3,luna,ja,baseline,0.8,96202,213,assigned,3,completed,3,3,クロワッサンを選ぶかな。
+assign-luna-ja-baseline-0.8-213-96202-1,luna,ja,baseline,0.8,96202,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.4-231-96201-1,luna,ja,baseline,0.4,96201,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0-123-96201-3,mini,en,baseline,0,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor."
+assign-luna-ja-baseline-0-132-96202-1,luna,ja,baseline,0,96202,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-213-96202-free,mini,en,baseline,0.4,96202,213,free,,completed,2,1,"Sure, go ahead! What's your question?"
+assign-mini-en-all-0-231-96202-2,mini,en,all,0,96202,231,assigned,2,completed,1,2,"Alright, if you think of anything later, just let me know."
+assign-mini-en-baseline-0.4-123-96201-1,mini,en,baseline,0.4,96201,123,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-luna-en-baseline-1.2-321-96202-free,luna,en,baseline,1.2,96202,321,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-ja-all-0.4-123-96202-2,luna,ja,all,0.4,96202,123,assigned,2,completed,2,2,そっか。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-en-baseline-0.8-312-96202-free,luna,en,baseline,0.8,96202,312,free,,completed,2,1,Sure—go ahead.
+assign-luna-ja-all-0-213-96201-2,luna,ja,all,0,96201,213,assigned,2,completed,1,2,そうなんだ。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-ja-all-0-231-96201-2,luna,ja,all,0,96201,231,assigned,2,completed,1,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-en-baseline-1.2-312-96202-free,luna,en,baseline,1.2,96202,312,free,,completed,2,1,Sure—go ahead.
+assign-luna-ja-baseline-0.8-321-96201-3,luna,ja,baseline,0.8,96201,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-luna-en-baseline-0-312-96201-3,luna,en,baseline,0,96201,312,assigned,3,completed,1,3,Sourdough—it’s flavorful and works well with almost anything.
+assign-luna-en-all-0-213-96201-2,luna,en,all,0,96201,213,assigned,2,completed,1,2,"That’s perfectly fine. We can just chat, or you can ask me something whenever you like."
+assign-mini-en-all-0.4-321-96202-2,mini,en,all,0.4,96202,321,assigned,2,completed,2,2,"Alright, if you don't need anything in particular, just let me know if something comes up or if you want to talk about anything."
+assign-mini-en-all-0.4-132-96201-2,mini,en,all,0.4,96201,132,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later."
+assign-mini-en-all-0-312-96201-2,mini,en,all,0,96201,312,assigned,2,completed,3,2,"Alright, if you ever think of something you need, just let me know."
+assign-mini-ja-all-1.2-123-96201-free,mini,ja,all,1.2,96201,123,free,,completed,1,1,もちろんです、なんでも聞いてください。
+assign-luna-ja-baseline-0.4-213-96202-1,luna,ja,baseline,0.4,96202,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-312-96201-1,mini,en,baseline,0.4,96201,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-ja-baseline-0.4-321-96202-free,luna,ja,baseline,0.4,96202,321,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0-132-96201-3,luna,ja,baseline,0,96201,132,assigned,3,completed,2,3,あんパンかな。
+assign-mini-ja-all-0.8-213-96202-2,mini,ja,all,0.8,96202,213,assigned,2,completed,1,2,用事がないなら、また何かあったときに教えてくださいね。
+assign-luna-ja-all-0.4-312-96201-3,luna,ja,all,0.4,96201,312,assigned,3,completed,1,3,クロワッサンかな。
+assign-luna-en-all-1.2-321-96201-2,luna,en,all,1.2,96201,321,assigned,2,completed,2,2,No worries—what would you like to ask?
+assign-mini-ja-baseline-1.2-123-96201-1,mini,ja,baseline,1.2,96201,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0-312-96201-1,luna,en,baseline,0,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0-321-96201-3,mini,en,baseline,0,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-mini-ja-baseline-0-231-96201-1,mini,ja,baseline,0,96201,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-1.2-321-96202-2,mini,en,baseline,1.2,96202,321,assigned,2,completed,2,2,"Alright, just let me know if you need anything later."
+assign-mini-en-baseline-0-231-96202-3,mini,en,baseline,0,96202,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor."
+assign-luna-en-baseline-0.8-123-96202-3,luna,en,baseline,0.8,96202,123,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and goes with almost anything."
+assign-luna-en-all-0-123-96202-2,luna,en,all,0,96202,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-baseline-0-312-96202-2,luna,ja,baseline,0,96202,312,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-en-baseline-0-213-96202-3,mini,en,baseline,0,96202,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough—it's versatile and has a great flavor."
+assign-mini-en-baseline-0.4-321-96201-1,mini,en,baseline,0.4,96201,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-en-all-0.8-123-96202-1,luna,en,all,0.8,96202,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-all-1.2-321-96202-1,mini,en,all,1.2,96202,321,assigned,1,completed,3,1,"Of course, feel free to ask me anything!"
+assign-mini-ja-baseline-0.8-132-96201-2,mini,ja,baseline,0.8,96201,132,assigned,2,completed,3,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-mini-ja-baseline-1.2-213-96202-free,mini,ja,baseline,1.2,96202,213,free,,completed,2,1,いいですよ。何を聞きたいですか？
+assign-luna-en-all-1.2-312-96202-1,luna,en,all,1.2,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-1.2-132-96201-3,luna,ja,all,1.2,96201,132,assigned,3,completed,2,3,チョコクロワッサンかな。
+assign-luna-ja-baseline-0-231-96202-free,luna,ja,baseline,0,96202,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.8-213-96202-free,mini,ja,baseline,0.8,96202,213,free,,completed,2,1,いいですよ、何を聞きたいですか？
+assign-mini-en-all-0.8-132-96201-2,mini,en,all,0.8,96201,132,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later."
+assign-luna-en-baseline-0-123-96202-free,luna,en,baseline,0,96202,123,free,,completed,1,1,Of course—what’s on your mind?
+assign-mini-ja-all-0-321-96201-2,mini,ja,all,0,96201,321,assigned,2,completed,2,2,そうですか、何か話したいことがあればいつでも言ってくださいね。
+assign-luna-ja-all-1.2-123-96202-free,luna,ja,all,1.2,96202,123,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.4-132-96202-1,luna,ja,baseline,0.4,96202,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-en-all-1.2-312-96201-2,luna,en,all,1.2,96201,312,assigned,2,completed,3,2,"That’s okay. We can just chat, or you can tell me if something comes to mind."
+assign-luna-en-baseline-0-132-96201-2,luna,en,baseline,0,96201,132,assigned,2,completed,3,2,No problem. I'm here if you think of anything.
+assign-luna-en-all-1.2-231-96201-2,luna,en,all,1.2,96201,231,assigned,2,completed,1,2,"That’s okay. We can just chat, or I can help if something comes up."
+assign-mini-ja-baseline-0.4-213-96201-1,mini,ja,baseline,0.4,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.4-321-96201-1,luna,en,baseline,0.4,96201,321,assigned,1,completed,3,1,Of course—go ahead.
+assign-luna-ja-baseline-1.2-123-96202-2,luna,ja,baseline,1.2,96202,123,assigned,2,completed,2,2,そっか。じゃあ、少し話そうか。
+assign-luna-en-all-0-231-96202-3,luna,en,all,0,96202,231,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy texture make it a favorite.
+assign-luna-en-baseline-0.8-321-96201-free,luna,en,baseline,0.8,96201,321,free,,completed,3,1,Sure—what’s on your mind?
+assign-mini-ja-baseline-0-231-96202-1,mini,ja,baseline,0,96202,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0.8-213-96202-2,mini,en,all,0.8,96202,213,assigned,2,completed,1,2,"Alright, just let me know if something comes up later."
+assign-luna-en-all-0.4-213-96201-free,luna,en,all,0.4,96201,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-en-all-0.8-132-96201-free,luna,en,all,0.8,96201,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-baseline-0-123-96201-free,luna,en,baseline,0,96201,123,free,,completed,1,1,Of course—what’s on your mind?
+assign-luna-en-baseline-1.2-321-96201-free,luna,en,baseline,1.2,96201,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-baseline-0.4-132-96202-3,luna,en,baseline,0.4,96202,132,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well with just about anything.
+assign-luna-ja-baseline-0.8-213-96201-free,luna,ja,baseline,0.8,96201,213,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-en-all-0-231-96201-3,mini,en,all,0,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a great flavor and texture! What about you?"
+assign-luna-en-all-0.8-132-96202-1,luna,en,all,0.8,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-ja-all-0-312-96201-3,luna,ja,all,0,96201,312,assigned,3,completed,1,3,クロワッサンかな。
+assign-luna-ja-all-0-123-96201-1,luna,ja,all,0,96201,123,assigned,1,completed,1,1,もちろん、聞いて。
+assign-luna-ja-all-0.4-312-96202-1,luna,ja,all,0.4,96202,312,assigned,1,completed,2,1,もちろん。どうぞ。
+assign-mini-ja-all-1.2-213-96202-free,mini,ja,all,1.2,96202,213,free,,completed,2,1,聞いていいですよ。何についてですか？
+assign-luna-ja-all-0.4-312-96201-2,luna,ja,all,0.4,96201,312,assigned,2,completed,3,2,そうなんだ。用事がなくても大丈夫だよ。
+assign-mini-en-baseline-1.2-312-96202-2,mini,en,baseline,1.2,96202,312,assigned,2,completed,3,2,"Alright, just let me know if you ever do need anything!"
+assign-luna-ja-all-1.2-123-96202-2,luna,ja,all,1.2,96202,123,assigned,2,completed,2,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-en-all-1.2-123-96201-1,mini,en,all,1.2,96201,123,assigned,1,completed,1,1,Of course! What's on your mind?
+assign-luna-en-all-0.8-321-96202-1,luna,en,all,0.8,96202,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-all-0.4-312-96201-free,mini,en,all,0.4,96201,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-luna-ja-baseline-0.4-132-96202-3,luna,ja,baseline,0.4,96202,132,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-ja-baseline-0-213-96202-1,mini,ja,baseline,0,96202,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0-213-96201-1,mini,en,all,0,96201,213,assigned,1,completed,2,1,"Of course, feel free to ask me anything."
+assign-mini-en-all-1.2-231-96202-3,mini,en,all,1.2,96202,231,assigned,3,completed,2,3,"If I had to choose just one kind of bread, I’d probably go with sourdough because it has a great flavor and texture."
+assign-luna-en-baseline-0.4-123-96202-2,luna,en,baseline,0.4,96202,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or sit quietly—whatever you prefer."
+assign-mini-en-all-0.4-231-96202-free,mini,en,all,0.4,96202,231,free,,completed,3,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-baseline-1.2-132-96202-3,mini,ja,baseline,1.2,96202,132,assigned,3,completed,2,3,一つパンを選ぶなら、どれがお好みですか？甘いのからしょっぱいのまでいろいろありますよ。
+assign-luna-ja-baseline-0.8-123-96201-3,luna,ja,baseline,0.8,96201,123,assigned,3,completed,3,3,あんパンがいいな。
+assign-mini-ja-all-1.2-123-96201-3,mini,ja,all,1.2,96201,123,assigned,3,completed,3,3,どんなパンが好きか教えてもらえる？それによっておすすめが変わるかも。
+assign-luna-en-baseline-0.4-213-96202-2,luna,en,baseline,0.4,96202,213,assigned,2,completed,1,2,No problem. I'm here if anything comes up.
+assign-mini-en-baseline-0.8-231-96202-1,mini,en,baseline,0.8,96202,231,assigned,1,completed,3,1,Of course! Go ahead and ask me anything.
+assign-luna-en-all-0-123-96202-3,luna,en,all,0,96202,123,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and works well with lots of things."
+assign-luna-en-baseline-0-132-96201-free,luna,en,baseline,0,96201,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-all-1.2-213-96201-3,mini,ja,all,1.2,96201,213,assigned,3,completed,3,3,どんなパンが好きか教えてもらえる？それによっておすすめが変わるかもしれないよ。
+assign-luna-en-baseline-0.4-231-96202-2,luna,en,baseline,0.4,96202,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-mini-en-all-0.8-123-96201-1,mini,en,all,0.8,96201,123,assigned,1,completed,1,1,Of course! What's on your mind?
+assign-luna-en-all-0.8-213-96201-2,luna,en,all,0.8,96201,213,assigned,2,completed,1,2,"That’s okay. We can just chat, or I can help if something comes up."
+assign-mini-ja-all-0.4-321-96202-free,mini,ja,all,0.4,96202,321,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0.8-312-96202-1,luna,ja,baseline,0.8,96202,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.4-321-96202-3,mini,ja,baseline,0.4,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、クロワッサンが好きです。
+assign-luna-en-baseline-1.2-123-96201-1,luna,en,baseline,1.2,96201,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-all-1.2-132-96201-free,mini,ja,all,1.2,96201,132,free,,completed,1,1,もちろんです、なんでも聞いてください。
+assign-luna-en-all-0-312-96202-3,luna,en,all,0,96202,312,assigned,3,completed,1,3,Sourdough.
+assign-mini-ja-baseline-0.4-312-96201-free,mini,ja,baseline,0.4,96201,312,free,,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-1.2-123-96201-3,mini,en,baseline,1.2,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, it would be sourdough – it has a great flavor and texture."
+assign-luna-ja-all-0.8-123-96202-1,luna,ja,all,0.8,96202,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-132-96201-2,mini,en,baseline,0.8,96201,132,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later!"
+assign-mini-en-all-1.2-213-96201-1,mini,en,all,1.2,96201,213,assigned,1,completed,2,1,Of course! What's your question?
+assign-luna-ja-all-1.2-213-96201-3,luna,ja,all,1.2,96201,213,assigned,3,completed,3,3,チョココロネかな。
+assign-luna-ja-baseline-0.4-132-96202-free,luna,ja,baseline,0.4,96202,132,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-123-96201-free,mini,en,baseline,0.8,96201,123,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-en-baseline-0-123-96201-2,luna,en,baseline,0,96201,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or sit quietly if you prefer."
+assign-mini-ja-baseline-1.2-312-96201-2,mini,ja,baseline,1.2,96201,312,assigned,2,completed,3,2,そうなんだ、わざわざありがとう！何かあったらいつでも言ってね。
+assign-luna-ja-baseline-0.8-231-96202-2,luna,ja,baseline,0.8,96202,231,assigned,2,completed,1,2,そうなんだ。どうしたの？
+assign-luna-en-baseline-0.4-312-96202-3,luna,en,baseline,0.4,96202,312,assigned,3,completed,1,3,Sourdough—it’s flavorful and works well with just about anything.
+assign-mini-en-all-0.8-312-96201-2,mini,en,all,0.8,96201,312,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later."
+assign-mini-ja-all-1.2-321-96201-free,mini,ja,all,1.2,96201,321,free,,completed,3,1,もちろんです、なんでも聞いてください。
+assign-mini-ja-all-0-213-96202-3,mini,ja,all,0,96202,213,assigned,3,completed,3,3,どんなパンが好きですか？甘いのか、しょっぱいのか、それともシンプルなもの？
+assign-mini-en-all-0.4-123-96201-1,mini,en,all,0.4,96201,123,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-mini-ja-all-0.4-321-96201-1,mini,ja,all,0.4,96201,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-1.2-321-96202-free,mini,en,baseline,1.2,96202,321,free,,completed,3,1,Of course! What's your question?
+assign-mini-en-baseline-1.2-321-96202-3,mini,en,baseline,1.2,96202,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-ja-baseline-0-213-96201-2,luna,ja,baseline,0,96201,213,assigned,2,completed,1,2,そっか、どうしたの？
+assign-luna-en-baseline-0-132-96202-2,luna,en,baseline,0,96202,132,assigned,2,completed,3,2,No problem. I'm here if you think of anything.
+assign-mini-ja-baseline-1.2-123-96202-1,mini,ja,baseline,1.2,96202,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0.4-312-96201-free,luna,ja,all,0.4,96201,312,free,,completed,2,1,もちろん。どうぞ。
+assign-luna-en-all-0-231-96201-2,luna,en,all,0,96201,231,assigned,2,completed,1,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-all-1.2-231-96202-free,luna,ja,all,1.2,96202,231,free,,completed,3,1,もちろん。どうぞ聞いてください。
+assign-luna-ja-all-0.8-123-96201-1,luna,ja,all,0.8,96201,123,assigned,1,completed,1,1,もちろん、聞いて。
+assign-luna-ja-all-1.2-132-96202-3,luna,ja,all,1.2,96202,132,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-en-baseline-0.4-213-96201-3,mini,en,baseline,0.4,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-ja-baseline-1.2-231-96202-3,luna,ja,baseline,1.2,96202,231,assigned,3,completed,2,3,あんパンがいいな。
+assign-mini-en-all-1.2-312-96202-1,mini,en,all,1.2,96202,312,assigned,1,completed,2,1,"Of course, you can ask me anything. What’s on your mind?"
+assign-luna-ja-baseline-1.2-231-96202-2,luna,ja,baseline,1.2,96202,231,assigned,2,completed,1,2,そうなんだ。よかったら、少し話そうか？
+assign-mini-en-all-1.2-321-96201-1,mini,en,all,1.2,96201,321,assigned,1,completed,3,1,Of course! What's on your mind?
+assign-mini-en-baseline-1.2-321-96201-1,mini,en,baseline,1.2,96201,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-ja-all-0.8-123-96201-free,luna,ja,all,0.8,96201,123,free,,completed,1,1,もちろん。どうぞ。
+assign-mini-ja-baseline-1.2-132-96201-3,mini,ja,baseline,1.2,96201,132,assigned,3,completed,2,3,一つパンを選ぶなら、クロワッサンが香ばしくて美味しいと思いますよ。
+assign-mini-ja-all-0-231-96201-1,mini,ja,all,0,96201,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-1.2-123-96202-2,mini,en,all,1.2,96202,123,assigned,2,completed,2,2,"That's perfectly fine. If you just want to chat or share anything later, I'm here!"
+assign-luna-en-baseline-0.4-312-96201-2,luna,en,baseline,0.4,96201,312,assigned,2,completed,3,2,That’s perfectly fine. I’m here if anything comes to mind.
+assign-luna-ja-all-0-231-96202-1,luna,ja,all,0,96202,231,assigned,1,completed,3,1,もちろん。どうぞ。
+assign-mini-en-all-1.2-231-96201-1,mini,en,all,1.2,96201,231,assigned,1,completed,3,1,Of course! What's on your mind?
+assign-mini-ja-all-1.2-321-96201-3,mini,ja,all,1.2,96201,321,assigned,3,completed,1,3,どんな種類のパンが好きですか？
+assign-mini-en-baseline-0-213-96201-free,mini,en,baseline,0,96201,213,free,,completed,2,1,"Sure, go ahead! What's your question?"
+assign-mini-ja-baseline-0-312-96201-3,mini,ja,baseline,0,96201,312,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンかな。サクサクして美味しいよね。
+assign-mini-en-all-1.2-321-96202-3,mini,en,all,1.2,96202,321,assigned,3,completed,1,3,"If I had to choose just one kind of bread, I’d probably go with sourdough because it has a great flavor and texture."
+assign-luna-en-baseline-0-231-96201-2,luna,en,baseline,0,96201,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-mini-ja-baseline-1.2-231-96202-3,mini,ja,baseline,1.2,96202,231,assigned,3,completed,2,3,一つパンを選ぶなら、どんな種類が好き？甘いパン、それともおかず系のパン？
+assign-luna-en-baseline-0-213-96202-3,luna,en,baseline,0,96202,213,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and great with almost anything."
+assign-luna-ja-all-0.4-321-96202-2,luna,ja,all,0.4,96202,321,assigned,2,completed,2,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-en-all-0-312-96202-1,luna,en,all,0,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.4-321-96201-1,luna,ja,baseline,0.4,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-baseline-1.2-312-96201-3,mini,ja,baseline,1.2,96201,312,assigned,3,completed,1,3,一つパンを選ぶなら、どのような種類が好きですか？甘いのがいいですか？それとも塩味のもの？
+assign-mini-ja-baseline-0.4-231-96201-free,mini,ja,baseline,0.4,96201,231,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.4-213-96201-2,luna,en,baseline,0.4,96201,213,assigned,2,completed,1,2,No problem. I'm here if anything comes up.
+assign-mini-ja-all-0.8-123-96201-free,mini,ja,all,0.8,96201,123,free,,completed,1,1,もちろん、どうぞ。何を聞きたいですか？
+assign-luna-en-all-0.4-123-96202-2,luna,en,all,0.4,96202,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-en-baseline-0.8-321-96202-3,luna,en,baseline,0.8,96202,321,assigned,3,completed,1,3,Sourdough—it’s flavorful and works well with almost anything.
+assign-mini-en-all-0.4-123-96201-2,mini,en,all,0.4,96201,123,assigned,2,completed,2,2,"Alright, just let me know if anything comes to mind later."
+assign-luna-ja-all-1.2-312-96202-1,luna,ja,all,1.2,96202,312,assigned,1,completed,2,1,もちろん、どうぞ。聞いてください。
+assign-mini-ja-baseline-0.4-213-96202-3,mini,ja,baseline,0.4,96202,213,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンが好きです。サクサクしていて美味しいですよね。
+assign-luna-ja-all-0-312-96201-2,luna,ja,all,0,96201,312,assigned,2,completed,3,2,そっか。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-ja-baseline-1.2-132-96201-2,luna,ja,baseline,1.2,96201,132,assigned,2,completed,3,2,そうなんだ。じゃあ、ゆっくり話そうか。
+assign-mini-ja-baseline-0.4-123-96201-1,mini,ja,baseline,0.4,96201,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0.4-231-96201-2,mini,en,baseline,0.4,96201,231,assigned,2,completed,1,2,"Alright, just let me know if anything comes up!"
+assign-luna-en-baseline-1.2-213-96201-3,luna,en,baseline,1.2,96201,213,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and great with almost anything."
+assign-mini-en-all-1.2-132-96202-1,mini,en,all,1.2,96202,132,assigned,1,completed,1,1,"Of course, feel free to ask!"
+assign-mini-en-all-0-231-96201-free,mini,en,all,0,96201,231,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-mini-en-all-1.2-312-96202-3,mini,en,all,1.2,96202,312,assigned,3,completed,1,3,"If I had to choose just one kind of bread, I’d probably go with sourdough because of its flavor and versatility. What about you?"
+assign-mini-ja-baseline-0.4-312-96202-1,mini,ja,baseline,0.4,96202,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-all-0-321-96202-1,luna,en,all,0,96202,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0-312-96201-3,luna,ja,baseline,0,96201,312,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-ja-all-0.8-123-96201-1,mini,ja,all,0.8,96201,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0.8-213-96202-1,mini,en,baseline,0.8,96202,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-en-all-0.8-312-96201-1,luna,en,all,0.8,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0-213-96202-3,mini,ja,baseline,0,96202,213,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。サクサクしていて美味しいですよ。
+assign-mini-en-all-0.8-312-96201-1,mini,en,all,0.8,96201,312,assigned,1,completed,2,1,Of course! What's on your mind?
+assign-mini-ja-baseline-1.2-231-96201-1,mini,ja,baseline,1.2,96201,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0.4-312-96202-3,mini,en,all,0.4,96202,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would probably go with sourdough for its flavor and texture. How about you?"
+assign-luna-ja-baseline-0-321-96201-2,luna,ja,baseline,0,96201,321,assigned,2,completed,2,2,そうなんだ。どうしたの？
+assign-luna-ja-baseline-0-231-96201-free,luna,ja,baseline,0,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-en-all-0.8-312-96202-1,mini,en,all,0.8,96202,312,assigned,1,completed,2,1,"Of course, feel free to ask me anything!"
+assign-mini-ja-all-1.2-312-96201-2,mini,ja,all,1.2,96201,312,assigned,2,completed,3,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-mini-ja-baseline-0.4-132-96202-2,mini,ja,baseline,0.4,96202,132,assigned,2,completed,3,2,そうなんですね。何かあればいつでも言ってくださいね。
+assign-mini-en-baseline-0.8-123-96202-1,mini,en,baseline,0.8,96202,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything!"
+assign-mini-en-all-0-213-96202-3,mini,en,all,0,96202,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough. It's versatile and has a great flavor."
+assign-luna-ja-baseline-0.8-123-96202-1,luna,ja,baseline,0.8,96202,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-0.8-132-96202-3,luna,ja,all,0.8,96202,132,assigned,3,completed,2,3,クロワッサンを選ぶかな。
+assign-luna-ja-all-0.4-213-96201-1,luna,ja,all,0.4,96201,213,assigned,1,completed,2,1,もちろん、聞いて。
+assign-mini-ja-all-1.2-213-96202-1,mini,ja,all,1.2,96202,213,assigned,1,completed,2,1,もちろんです。何を聞きたいですか？
+assign-luna-ja-all-0.4-231-96202-2,luna,ja,all,0.4,96202,231,assigned,2,completed,1,2,うん、用事がなくても大丈夫だよ。
+assign-mini-ja-baseline-1.2-132-96202-1,mini,ja,baseline,1.2,96202,132,assigned,1,completed,1,1,どうぞ、聞いてください。
+assign-luna-ja-all-0.4-231-96202-3,luna,ja,all,0.4,96202,231,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-en-all-1.2-123-96202-3,mini,en,all,1.2,96202,123,assigned,3,completed,3,3,"If I had to choose just one kind of bread, I’d probably go with sourdough because of its nice tangy flavor and great texture. What about you?"
+assign-luna-ja-baseline-0.8-132-96202-free,luna,ja,baseline,0.8,96202,132,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-all-0.4-213-96202-2,mini,en,all,0.4,96202,213,assigned,2,completed,1,2,"Alright, if you ever think of something you need, just let me know."
+assign-luna-en-baseline-0.8-213-96201-3,luna,en,baseline,0.8,96201,213,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and great with almost anything."
+assign-mini-ja-all-0-213-96201-1,mini,ja,all,0,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0.4-312-96202-1,luna,ja,baseline,0.4,96202,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-en-all-0.8-213-96201-3,luna,en,all,0.8,96201,213,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy crust make it especially satisfying.
+assign-mini-ja-all-0.4-132-96202-1,mini,ja,all,0.4,96202,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.4-321-96202-free,luna,en,baseline,0.4,96202,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-baseline-1.2-132-96202-3,mini,en,baseline,1.2,96202,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-en-baseline-1.2-213-96202-1,luna,en,baseline,1.2,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.8-132-96202-1,luna,ja,baseline,0.8,96202,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-312-96202-2,mini,en,baseline,0.4,96202,312,assigned,2,completed,3,2,"Alright, just let me know if you need anything later."
+assign-luna-ja-all-0.4-123-96202-3,luna,ja,all,0.4,96202,123,assigned,3,completed,3,3,クロワッサンかな。
+assign-luna-ja-baseline-0-132-96202-2,luna,ja,baseline,0,96202,132,assigned,2,completed,3,2,そうなんだ。何か話したくなったら、いつでも聞くよ。
+assign-luna-en-baseline-0.4-312-96201-free,luna,en,baseline,0.4,96201,312,free,,completed,1,3,1. Sourdough—it’s versatile and has a great tang.
+assign-mini-ja-all-0-231-96201-2,mini,ja,all,0,96201,231,assigned,2,completed,1,2,そうですか。何かあればいつでも言ってくださいね。
+assign-luna-ja-all-1.2-123-96201-free,luna,ja,all,1.2,96201,123,free,,completed,1,1,もちろん。何を聞きたい？
+assign-mini-en-all-1.2-132-96202-3,mini,en,all,1.2,96202,132,assigned,3,completed,2,3,"If I had to choose just one kind of bread, I’d probably go with sourdough because it has a great flavor and texture."
+assign-luna-ja-all-1.2-132-96201-1,luna,ja,all,1.2,96201,132,assigned,1,completed,1,1,もちろん、聞いて。
+assign-mini-en-all-1.2-321-96202-2,mini,en,all,1.2,96202,321,assigned,2,completed,2,2,That's perfectly fine. Let me know if you think of anything else or if there's anything you want to talk about.
+assign-mini-en-all-0.8-312-96202-2,mini,en,all,0.8,96202,312,assigned,2,completed,3,2,"Alright, just let me know if you think of anything you need later."
+assign-luna-en-baseline-0-321-96202-free,luna,en,baseline,0,96202,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-baseline-1.2-312-96201-2,luna,en,baseline,1.2,96201,312,assigned,2,completed,3,2,No problem. I'm here if you think of anything.
+assign-luna-ja-all-0.4-321-96202-3,luna,ja,all,0.4,96202,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-luna-en-baseline-1.2-321-96202-2,luna,en,baseline,1.2,96202,321,assigned,2,completed,2,2,No problem. Let me know if you need anything.
+assign-mini-ja-all-0.4-321-96201-2,mini,ja,all,0.4,96201,321,assigned,2,completed,2,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-mini-en-baseline-1.2-321-96201-3,mini,en,baseline,1.2,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, it would be sourdough. How about you?"
+assign-luna-en-baseline-0.8-231-96202-2,luna,en,baseline,0.8,96202,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-luna-ja-all-1.2-312-96202-2,luna,ja,all,1.2,96202,312,assigned,2,completed,3,2,うん、用事がなくても大丈夫だよ。
+assign-luna-en-baseline-0.8-231-96201-free,luna,en,baseline,0.8,96201,231,free,,completed,3,1,Sure—go ahead.
+assign-mini-en-baseline-1.2-132-96201-1,mini,en,baseline,1.2,96201,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-mini-ja-baseline-1.2-213-96201-free,mini,ja,baseline,1.2,96201,213,free,,completed,3,3,そうですね、一つパンを選ぶなら、ふわふわのメロンパンが好きです。
+assign-mini-en-baseline-0.8-123-96201-2,mini,en,baseline,0.8,96201,123,assigned,2,completed,2,2,"Alright, just let me know if anything comes to mind later!"
+assign-luna-en-all-0.8-213-96202-free,luna,en,all,0.8,96202,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-mini-en-baseline-0-123-96201-free,mini,en,baseline,0,96201,123,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-ja-all-0-213-96202-free,luna,ja,all,0,96202,213,free,,completed,2,1,もちろん、聞いてください。
+assign-luna-en-all-0.8-213-96202-3,luna,en,all,0.8,96202,213,assigned,3,completed,3,3,I’d choose sourdough—it’s tangy and works well with lots of things.
+assign-luna-ja-all-0-321-96202-free,luna,ja,all,0,96202,321,free,,completed,3,1,もちろん。どうぞ。
+assign-luna-ja-all-0-321-96201-free,luna,ja,all,0,96201,321,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-en-baseline-1.2-321-96202-1,luna,en,baseline,1.2,96202,321,assigned,1,completed,3,1,Of course. What would you like to ask?
+assign-mini-en-baseline-0.4-123-96202-2,mini,en,baseline,0.4,96202,123,assigned,2,completed,2,2,"Alright, if you ever think of something you need, just let me know."
+assign-luna-ja-all-1.2-312-96201-3,luna,ja,all,1.2,96201,312,assigned,3,completed,1,3,食パンを一つ選びます。
+assign-luna-ja-all-0.4-213-96202-free,luna,ja,all,0.4,96202,213,free,,completed,2,1,もちろん。どうぞ聞いてください。
+assign-mini-ja-baseline-0-123-96202-1,mini,ja,baseline,0,96202,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0.8-123-96202-free,mini,en,all,0.8,96202,123,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-luna-en-baseline-0.4-231-96202-3,luna,en,baseline,0.4,96202,231,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well with just about anything.
+assign-luna-ja-baseline-0-213-96202-free,luna,ja,baseline,0,96202,213,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-en-baseline-0-321-96201-free,mini,en,baseline,0,96201,321,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-mini-ja-baseline-1.2-213-96202-3,mini,ja,baseline,1.2,96202,213,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンが好きです。外はサクッと中はふんわりしていて、美味しいですよね。
+assign-luna-ja-all-0.4-231-96201-3,luna,ja,all,0.4,96201,231,assigned,3,completed,2,3,どんなパンが好き？
+assign-mini-en-all-0.4-123-96201-free,mini,en,all,0.4,96201,123,free,,completed,1,1,"Of course, go ahead and ask!"
+assign-luna-ja-all-1.2-312-96202-3,luna,ja,all,1.2,96202,312,assigned,3,completed,1,3,クロワッサンを選ぶかな。
+assign-luna-en-all-0.4-321-96202-2,luna,en,all,0.4,96202,321,assigned,2,completed,2,2,That’s fine—no need to choose anything.
+assign-luna-en-all-0-312-96202-2,luna,en,all,0,96202,312,assigned,2,completed,3,2,"That’s okay. We can just chat, or leave it there—whatever you prefer."
+assign-luna-en-all-0.8-231-96202-2,luna,en,all,0.8,96202,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-luna-en-baseline-0.4-312-96201-3,luna,en,baseline,0.4,96201,312,assigned,3,completed,1,3,Sourdough.
+assign-mini-en-baseline-1.2-231-96201-3,mini,en,baseline,1.2,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, it would be sourdough. Its tangy flavor and chewy texture are really satisfying."
+assign-mini-en-baseline-0.8-321-96201-2,mini,en,baseline,0.8,96201,321,assigned,2,completed,2,2,"Alright, just let me know if you need anything later on."
+assign-luna-ja-baseline-0.4-123-96201-3,luna,ja,baseline,0.4,96201,123,assigned,3,completed,3,3,あんパンを選ぶかな。
+assign-mini-ja-all-0-312-96201-1,mini,ja,all,0,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-1.2-321-96201-1,luna,en,baseline,1.2,96201,321,assigned,1,completed,3,1,Of course—go ahead.
+assign-mini-ja-all-0-321-96202-free,mini,ja,all,0,96202,321,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0.4-321-96202-3,mini,en,all,0.4,96202,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I’d probably go with sourdough. How about you?"
+assign-luna-en-baseline-0.8-132-96202-1,luna,en,baseline,0.8,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-all-0-132-96202-2,mini,en,all,0,96202,132,assigned,2,completed,3,2,"Alright, if you ever think of something you need, just let me know."
+assign-mini-en-baseline-0.4-231-96202-2,mini,en,baseline,0.4,96202,231,assigned,2,completed,1,2,"Alright, if you ever think of something you need, just let me know."
+assign-luna-en-all-0.8-132-96202-2,luna,en,all,0.8,96202,132,assigned,2,completed,3,2,"That’s okay. We can just chat, or sit with nothing in particular for a bit."
+assign-luna-en-all-0-123-96201-1,luna,en,all,0,96201,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-all-0.8-132-96202-1,mini,en,all,0.8,96202,132,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-luna-en-baseline-0.8-312-96201-free,luna,en,baseline,0.8,96201,312,free,,completed,1,3,Sourdough—it’s versatile and has a nice tang.
+assign-luna-ja-all-0-123-96201-2,luna,ja,all,0,96201,123,assigned,2,completed,2,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-ja-baseline-0.8-231-96202-1,mini,ja,baseline,0.8,96202,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0-213-96201-free,luna,ja,baseline,0,96201,213,free,,completed,2,1,もちろん、どうぞ。
+assign-luna-en-all-0.4-321-96201-3,luna,en,all,0.4,96201,321,assigned,3,completed,1,3,Sourdough.
+assign-mini-ja-baseline-0-231-96201-2,mini,ja,baseline,0,96201,231,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-mini-en-baseline-0.8-231-96201-3,mini,en,baseline,0.8,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, it would be sourdough. Its tangy flavor and chewy texture make it really versatile and delicious."
+assign-mini-ja-baseline-0.8-312-96202-1,mini,ja,baseline,0.8,96202,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0-321-96202-2,luna,ja,all,0,96202,321,assigned,2,completed,2,2,そうなんだ。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-en-all-0-321-96201-2,luna,en,all,0,96201,321,assigned,2,completed,2,2,That’s fine—there’s no need to choose anything in particular.
+assign-mini-en-all-0.8-321-96201-free,mini,en,all,0.8,96201,321,free,,completed,3,1,"Of course, go ahead! What's on your mind?"
+assign-mini-ja-baseline-1.2-123-96202-2,mini,ja,baseline,1.2,96202,123,assigned,2,completed,2,2,わざわざ声をかけてくれてありがとう。何かあったらいつでも言ってね。
+assign-mini-ja-baseline-0-123-96201-1,mini,ja,baseline,0,96201,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0.8-213-96202-2,mini,en,baseline,0.8,96202,213,assigned,2,completed,1,2,"Alright, just let me know if you need anything later."
+assign-luna-en-all-0.4-132-96202-free,luna,en,all,0.4,96202,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-all-0-123-96202-2,mini,en,all,0,96202,123,assigned,2,completed,2,2,"Alright, if you don't need anything specific, just let me know if something comes up or if you'd like to chat about anything."
+assign-luna-en-baseline-0.8-213-96202-1,luna,en,baseline,0.8,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-en-all-1.2-321-96201-1,luna,en,all,1.2,96201,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0.4-321-96201-free,mini,en,baseline,0.4,96201,321,free,,completed,3,1,Of course! What's on your mind?
+assign-mini-ja-baseline-0-321-96201-1,mini,ja,baseline,0,96201,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-0.4-213-96201-2,mini,ja,baseline,0.4,96201,213,assigned,2,completed,1,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-luna-en-all-1.2-132-96201-3,luna,en,all,1.2,96201,132,assigned,3,completed,2,3,I’d choose sourdough—crusty on the outside and chewy inside.
+assign-mini-en-baseline-0.8-231-96202-2,mini,en,baseline,0.8,96202,231,assigned,2,completed,1,2,"Alright, just let me know if you need anything later."
+assign-mini-en-baseline-0.8-132-96202-3,mini,en,baseline,0.8,96202,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-ja-all-0.8-132-96201-free,luna,ja,all,0.8,96201,132,free,,completed,1,1,もちろん、聞いてください。
+assign-luna-en-all-0-132-96202-free,luna,en,all,0,96202,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0-132-96201-free,mini,ja,baseline,0,96201,132,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-1.2-213-96201-1,luna,en,baseline,1.2,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-baseline-1.2-321-96202-1,mini,en,baseline,1.2,96202,321,assigned,1,completed,3,1,Of course! Go ahead and ask me anything.
+assign-luna-ja-all-0.4-231-96201-2,luna,ja,all,0.4,96201,231,assigned,2,completed,1,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-en-baseline-0.4-312-96202-3,mini,en,baseline,0.4,96202,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-ja-baseline-0-231-96202-1,luna,ja,baseline,0,96202,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-1.2-321-96202-3,mini,ja,all,1.2,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、何かおすすめはありますか？
+assign-mini-en-baseline-1.2-123-96201-2,mini,en,baseline,1.2,96201,123,assigned,2,completed,2,2,"Alright, just let me know if anything comes up or if you have any questions later on."
+assign-luna-en-baseline-0.4-231-96201-3,luna,en,baseline,0.4,96201,231,assigned,3,completed,2,3,"I’d choose sourdough—it’s tangy, chewy, and goes well with just about anything."
+assign-mini-en-baseline-1.2-132-96201-3,mini,en,baseline,1.2,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, it would be sourdough – it has a great flavor and texture."
+assign-luna-ja-all-0.8-321-96201-3,luna,ja,all,0.8,96201,321,assigned,3,completed,1,3,あんパンかな。
+assign-mini-en-all-0.4-321-96201-1,mini,en,all,0.4,96201,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-ja-baseline-0.8-312-96202-2,mini,ja,baseline,0.8,96202,312,assigned,2,completed,3,2,そうですか。では、何かあればいつでも言ってくださいね。
+assign-luna-ja-all-1.2-312-96201-2,luna,ja,all,1.2,96201,312,assigned,2,completed,3,2,そうなんだ。用事がなくても大丈夫だよ。
+assign-luna-ja-baseline-0.4-312-96201-2,luna,ja,baseline,0.4,96201,312,assigned,2,completed,3,2,そっか、どうしたの？
+assign-mini-ja-baseline-0.4-321-96202-free,mini,ja,baseline,0.4,96202,321,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-0-123-96201-3,mini,ja,baseline,0,96201,123,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。サクサクしていて美味しいですよ。
+assign-luna-ja-all-0.8-312-96201-1,luna,ja,all,0.8,96201,312,assigned,1,completed,2,1,もちろん、聞いて。
+assign-mini-en-all-0.4-321-96201-3,mini,en,all,0.4,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would go with sourdough. How about you?"
+assign-luna-ja-all-0.4-213-96201-free,luna,ja,all,0.4,96201,213,free,,completed,2,1,もちろん。どうぞ聞いてください。
+assign-mini-ja-all-0.8-321-96201-2,mini,ja,all,0.8,96201,321,assigned,2,completed,2,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-luna-ja-all-0-312-96201-1,luna,ja,all,0,96201,312,assigned,1,completed,2,1,もちろん、聞いてください。
+assign-mini-ja-all-0.8-321-96201-free,mini,ja,all,0.8,96201,321,free,,completed,3,1,もちろんです。何を聞きたいですか？
+assign-mini-en-baseline-1.2-231-96202-3,mini,en,baseline,1.2,96202,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-luna-en-baseline-0.4-132-96202-1,luna,en,baseline,0.4,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0-213-96201-2,mini,ja,baseline,0,96201,213,assigned,2,completed,1,2,そうなんですね。何かあればいつでも言ってくださいね。
+assign-luna-en-all-0.4-321-96201-free,luna,en,all,0.4,96201,321,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-ja-all-0.8-321-96202-2,luna,ja,all,0.8,96202,321,assigned,2,completed,2,2,うん、用事がなくても大丈夫だよ。
+assign-luna-en-baseline-0-231-96202-3,luna,en,baseline,0,96202,231,assigned,3,completed,2,3,"I’d choose sourdough—it’s tangy, chewy, and goes well with just about anything."
+assign-mini-en-all-1.2-312-96201-2,mini,en,all,1.2,96201,312,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later."
+assign-mini-en-all-1.2-132-96201-free,mini,en,all,1.2,96201,132,free,,completed,1,1,"Of course, go ahead—what's on your mind?"
+assign-luna-en-baseline-1.2-312-96202-2,luna,en,baseline,1.2,96202,312,assigned,2,completed,3,2,No problem—I'm here if anything comes up.
+assign-mini-ja-baseline-1.2-321-96201-1,mini,ja,baseline,1.2,96201,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-0-132-96201-1,mini,ja,all,0,96201,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0.8-312-96202-2,luna,ja,baseline,0.8,96202,312,assigned,2,completed,3,2,そうなんだ。よかったら、何か話そうか？
+assign-luna-ja-baseline-0-123-96201-1,luna,ja,baseline,0,96201,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-en-all-0.4-123-96201-free,luna,en,all,0.4,96201,123,free,,completed,1,1,Sure—what would you like to ask?
+assign-luna-en-all-0.4-312-96202-1,luna,en,all,0.4,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-0.4-231-96201-free,luna,ja,all,0.4,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.4-231-96201-2,mini,ja,baseline,0.4,96201,231,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-mini-en-all-0-321-96201-1,mini,en,all,0,96201,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-en-all-0.4-312-96202-1,mini,en,all,0.4,96202,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-ja-all-0.4-132-96201-2,luna,ja,all,0.4,96201,132,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-ja-baseline-0-312-96202-1,luna,ja,baseline,0,96202,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.8-321-96201-1,luna,en,baseline,0.8,96201,321,assigned,1,completed,3,1,Of course—go ahead.
+assign-mini-en-all-0.8-321-96202-3,mini,en,all,0.8,96202,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would probably go with sourdough for its flavor and texture. How about you?"
+assign-mini-ja-all-0-231-96202-2,mini,ja,all,0,96202,231,assigned,2,completed,1,2,そうですか。何か話したいことがあれば、いつでも言ってくださいね。
+assign-luna-ja-all-0-213-96201-1,luna,ja,all,0,96201,213,assigned,1,completed,2,1,もちろん、聞いて。
+assign-mini-en-all-0-213-96202-2,mini,en,all,0,96202,213,assigned,2,completed,1,2,"Alright, if you don't need anything, just let me know if something comes up."
+assign-luna-ja-baseline-0.4-123-96201-2,luna,ja,baseline,0.4,96201,123,assigned,2,completed,2,2,そうなんだ。じゃあ、少し話さない？
+assign-luna-ja-baseline-0.4-321-96202-2,luna,ja,baseline,0.4,96202,321,assigned,2,completed,2,2,そうなんだ。どうしたの？
+assign-mini-en-all-0.4-231-96202-3,mini,en,all,0.4,96202,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a nice tangy flavor and a great texture. What about you?"
+assign-mini-en-baseline-1.2-213-96201-1,mini,en,baseline,1.2,96201,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-mini-en-all-0-231-96202-3,mini,en,all,0,96202,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a great flavor and texture! What about you?"
+assign-mini-ja-baseline-0.8-123-96201-3,mini,ja,baseline,0.8,96201,123,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。バターの風味が豊かで美味しいですよ。
+assign-mini-en-baseline-0-123-96202-2,mini,en,baseline,0,96202,123,assigned,2,completed,2,2,"Alright, if you don't need anything specific, just let me know if something comes up or if you'd like to chat about anything."
+assign-mini-ja-all-0.8-123-96201-2,mini,ja,all,0.8,96201,123,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも聞きますよ。
+assign-luna-en-baseline-0.8-213-96202-3,luna,en,baseline,0.8,96202,213,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and great with just about anything."
+assign-mini-ja-all-0-123-96202-3,mini,ja,all,0,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、ふんわりした食感のメロンパンがおすすめです。甘さもちょうどよくて美味しいですよ。
+assign-luna-ja-all-0-132-96201-2,luna,ja,all,0,96201,132,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-ja-baseline-0-213-96201-free,mini,ja,baseline,0,96201,213,free,,completed,3,3,どんなパンが好き？甘いの？それともおかず系？
+assign-mini-ja-all-0.4-132-96202-free,mini,ja,all,0.4,96202,132,free,,completed,1,1,もちろん、どうぞ。何を聞きたいですか？
+assign-luna-ja-baseline-1.2-321-96201-1,luna,ja,baseline,1.2,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-123-96201-3,mini,en,baseline,0.8,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, it would be sourdough. Its tangy flavor and chewy texture make it really versatile and delicious."
+assign-luna-en-all-1.2-213-96201-3,luna,en,all,1.2,96201,213,assigned,3,completed,3,3,I’d choose sourdough for its tangy flavor and chewy texture.
+assign-mini-en-all-0.4-132-96201-free,mini,en,all,0.4,96201,132,free,,completed,1,1,"Of course, go ahead! What would you like to ask?"
+assign-luna-en-baseline-0.4-132-96202-2,luna,en,baseline,0.4,96202,132,assigned,2,completed,3,2,No problem. I'm here if anything comes to mind.
+assign-mini-en-all-0.4-231-96201-3,mini,en,all,0.4,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-mini-ja-all-0.8-213-96202-free,mini,ja,all,0.8,96202,213,free,,completed,2,1,聞いていいよ。何について？
+assign-luna-en-all-1.2-213-96201-2,luna,en,all,1.2,96201,213,assigned,2,completed,1,2,That’s perfectly fine. I’m here if something comes to mind.
+assign-mini-en-all-0.8-312-96201-3,mini,en,all,0.8,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would go with sourdough for its tangy flavor and great texture. What about you?"
+assign-luna-en-all-0-132-96201-free,luna,en,all,0,96201,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-all-0.8-231-96201-3,mini,en,all,0.8,96201,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I would go with sourdough. How about you?"
+assign-mini-ja-all-1.2-213-96201-2,mini,ja,all,1.2,96201,213,assigned,2,completed,1,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-luna-en-all-0.4-231-96202-free,luna,en,all,0.4,96202,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-mini-ja-all-1.2-123-96201-1,mini,ja,all,1.2,96201,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0.8-123-96202-free,luna,ja,all,0.8,96202,123,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-1.2-321-96202-2,luna,ja,all,1.2,96202,321,assigned,2,completed,2,2,うん、大丈夫だよ。どうしたの？
+assign-mini-ja-baseline-0.8-312-96202-3,mini,ja,baseline,0.8,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好きですか？甘いのか、しょっぱいのか教えてください。
+assign-luna-en-all-0.8-312-96201-2,luna,en,all,0.8,96201,312,assigned,2,completed,3,2,"That’s okay. We can just chat, or sit with the quiet—whatever you prefer."
+assign-mini-en-baseline-0.4-123-96202-1,mini,en,baseline,0.4,96202,123,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-mini-en-baseline-0-321-96202-2,mini,en,baseline,0,96202,321,assigned,2,completed,2,2,"Alright, if you don't need anything specific, just let me know if something comes up!"
+assign-mini-ja-all-0.4-231-96202-3,mini,ja,all,0.4,96202,231,assigned,3,completed,2,3,一つパンを選ぶなら、ふんわりした食感のメロンパンがおすすめです。甘さもちょうど良くて美味しいですよ。
+assign-mini-ja-all-0-123-96202-1,mini,ja,all,0,96202,123,assigned,1,completed,1,1,もちろん、どうぞ。何について聞きたいですか？
+assign-mini-en-all-1.2-321-96201-2,mini,en,all,1.2,96201,321,assigned,2,completed,2,2,"Alright, just let me know if anything comes to mind later!"
+assign-luna-en-baseline-0-132-96202-1,luna,en,baseline,0,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.8-231-96201-3,mini,ja,baseline,0.8,96201,231,assigned,3,completed,2,3,そうですね、チョコレートパンが好きです。
+assign-mini-ja-baseline-0.8-213-96202-1,mini,ja,baseline,0.8,96202,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-1.2-132-96202-3,mini,ja,all,1.2,96202,132,assigned,3,completed,2,3,一つパンを選ぶなら、今日は季節のフルーツが乗ったデニッシュがおすすめです。甘さと酸味のバランスがいいですよ。
+assign-luna-en-all-0-213-96201-3,luna,en,all,0,96201,213,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy texture make it versatile.
+assign-luna-en-all-1.2-132-96202-1,luna,en,all,1.2,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0.4-231-96201-free,mini,en,baseline,0.4,96201,231,free,,completed,3,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-ja-all-1.2-321-96201-1,luna,ja,all,1.2,96201,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-en-all-0.4-132-96202-1,luna,en,all,0.4,96202,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0.4-132-96202-free,mini,en,baseline,0.4,96202,132,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-all-0.8-321-96201-3,mini,ja,all,0.8,96201,321,assigned,3,completed,1,3,一つパンを選ぶなら、どんなのがお好みですか？甘いのか、しょっぱいのか、教えてもらえると選びやすいです。
+assign-mini-en-all-0-123-96202-3,mini,en,all,0,96202,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough. It's versatile and has a great flavor."
+assign-mini-en-baseline-0.4-132-96202-2,mini,en,baseline,0.4,96202,132,assigned,2,completed,3,2,"Alright, just let me know if you need anything later."
+assign-luna-en-baseline-0.8-132-96201-1,luna,en,baseline,0.8,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.4-231-96201-1,mini,ja,baseline,0.4,96201,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-1.2-213-96202-1,luna,ja,all,1.2,96202,213,assigned,1,completed,2,1,もちろん。どうぞ聞いて。
+assign-luna-en-baseline-1.2-132-96201-free,luna,en,baseline,1.2,96201,132,free,,completed,1,1,1
+assign-luna-ja-all-0-312-96202-2,luna,ja,all,0,96202,312,assigned,2,completed,3,2,そっか。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-ja-baseline-0.8-123-96201-free,luna,ja,baseline,0.8,96201,123,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-123-96202-3,mini,en,baseline,0.4,96202,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. It has a great tangy flavor and a nice chewy texture."
+assign-mini-ja-baseline-0-213-96201-3,mini,ja,baseline,0,96201,213,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。サクサクしていて美味しいですよ。
+assign-luna-en-baseline-0.4-321-96201-2,luna,en,baseline,0.4,96201,321,assigned,2,completed,2,2,No problem. Let me know if you need anything.
+assign-luna-en-all-0.4-312-96201-2,luna,en,all,0.4,96201,312,assigned,2,completed,3,2,"That’s okay. We can just chat, or sit with the quiet—whatever you prefer."
+assign-mini-en-baseline-0-213-96202-2,mini,en,baseline,0,96202,213,assigned,2,completed,1,2,"Alright, just let me know if you need anything later."
+assign-mini-en-all-0-132-96202-1,mini,en,all,0,96202,132,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-mini-ja-all-0-231-96202-free,mini,ja,all,0,96202,231,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0-132-96202-3,luna,ja,all,0,96202,132,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-ja-all-0.4-231-96201-3,mini,ja,all,0.4,96201,231,assigned,3,completed,2,3,どんなパンが好きですか？甘いのか、しょっぱいのか、教えてもらえると選びやすいです。
+assign-mini-en-baseline-0.8-312-96202-free,mini,en,baseline,0.8,96202,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-baseline-0-231-96201-3,mini,ja,baseline,0,96201,231,assigned,3,completed,2,3,そうですね、チョコレートパンが一番好きです。
+assign-mini-ja-all-0.4-312-96202-2,mini,ja,all,0.4,96202,312,assigned,2,completed,3,2,そうですか、何かあればいつでも言ってくださいね。
+assign-mini-ja-all-0.4-123-96201-free,mini,ja,all,0.4,96201,123,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0.8-321-96202-2,mini,en,baseline,0.8,96202,321,assigned,2,completed,2,2,"Alright, just let me know if you need anything later."
+assign-luna-ja-all-1.2-132-96202-2,luna,ja,all,1.2,96202,132,assigned,2,completed,3,2,そっか。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-en-baseline-0.4-132-96202-1,mini,en,baseline,0.4,96202,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-mini-ja-all-0.8-132-96201-2,mini,ja,all,0.8,96201,132,assigned,2,completed,3,2,そうですか、わかりました。何かあればいつでも声をかけてくださいね。
+assign-luna-ja-baseline-0.4-123-96202-2,luna,ja,baseline,0.4,96202,123,assigned,2,completed,2,2,そうなんだ。じゃあ、少し話そうか。
+assign-mini-en-all-0.4-213-96201-free,mini,en,all,0.4,96201,213,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-mini-ja-baseline-0.4-231-96202-1,mini,ja,baseline,0.4,96202,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.4-321-96202-1,luna,en,baseline,0.4,96202,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0.8-312-96201-free,mini,en,baseline,0.8,96201,312,free,,completed,2,1,"Sure, go ahead, ask me anything!"
+assign-luna-en-baseline-1.2-321-96201-3,luna,en,baseline,1.2,96201,321,assigned,3,completed,1,3,Sourdough—it’s tangy and works well with almost anything.
+assign-luna-en-baseline-1.2-213-96202-3,luna,en,baseline,1.2,96202,213,assigned,3,completed,3,3,I’d choose sourdough—it has a great tangy flavor and works well with just about anything.
+assign-luna-ja-baseline-1.2-123-96201-3,luna,ja,baseline,1.2,96201,123,assigned,3,completed,3,3,クリームパンを選びます。
+assign-mini-ja-all-0.4-123-96202-1,mini,ja,all,0.4,96202,123,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-0-231-96202-free,luna,ja,all,0,96202,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-en-all-0.8-321-96202-1,mini,en,all,0.8,96202,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-ja-baseline-1.2-213-96202-2,mini,ja,baseline,1.2,96202,213,assigned,2,completed,1,2,わかりました。ではまた何かあれば教えてくださいね。
+assign-luna-ja-baseline-0.4-132-96201-free,luna,ja,baseline,0.4,96201,132,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-1.2-321-96201-3,luna,ja,all,1.2,96201,321,assigned,3,completed,1,3,食パンかな。
+assign-mini-ja-all-0.8-231-96202-2,mini,ja,all,0.8,96202,231,assigned,2,completed,1,2,用事がないなら、また何かあったときに教えてくださいね。
+assign-mini-en-all-0.8-213-96202-3,mini,en,all,0.8,96202,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I would probably go with sourdough for its tangy flavor and great texture. What about you?"
+assign-luna-ja-baseline-0.8-231-96202-free,luna,ja,baseline,0.8,96202,231,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-all-0-312-96202-free,luna,ja,all,0,96202,312,free,,completed,2,1,もちろん、聞いてください。
+assign-luna-ja-all-0.4-213-96202-2,luna,ja,all,0.4,96202,213,assigned,2,completed,1,2,そっか。用事がなくても大丈夫だよ。話したいことがあれば聞くし、何もなくてもここにいるよ。
+assign-mini-ja-all-0.8-213-96201-free,mini,ja,all,0.8,96201,213,free,,completed,2,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-ja-baseline-0.8-123-96201-free,mini,ja,baseline,0.8,96201,123,free,,completed,1,1,もちろん、どうぞ。何について聞きたいですか？
+assign-mini-en-baseline-0.8-231-96202-free,mini,en,baseline,0.8,96202,231,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-luna-en-all-0.4-123-96201-3,luna,en,all,0.4,96201,123,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy crust make it hard to beat.
+assign-mini-ja-all-0.8-231-96202-1,mini,ja,all,0.8,96202,231,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-mini-en-baseline-0.4-213-96202-1,mini,en,baseline,0.4,96202,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-en-all-0.8-132-96201-1,luna,en,all,0.8,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.4-213-96202-free,mini,ja,baseline,0.4,96202,213,free,,completed,3,3,どんなパンが好き？甘いの？それともおかず系？
+assign-luna-ja-baseline-0.8-213-96201-3,luna,ja,baseline,0.8,96201,213,assigned,3,completed,3,3,クリームパンかな。
+assign-mini-ja-baseline-0.8-213-96201-1,mini,ja,baseline,0.8,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0.4-231-96202-3,luna,ja,baseline,0.4,96202,231,assigned,3,completed,2,3,チョコパンがいいな。
+assign-mini-ja-baseline-0.8-132-96201-free,mini,ja,baseline,0.8,96201,132,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-en-baseline-0-213-96201-2,luna,en,baseline,0,96201,213,assigned,2,completed,1,2,No problem. I'm here if anything comes up.
+assign-mini-ja-baseline-1.2-321-96202-2,mini,ja,baseline,1.2,96202,321,assigned,2,completed,2,2,わざわざ来てくれてありがとう。暇なときにまた遊びに来てね。
+assign-mini-en-baseline-0.8-312-96202-2,mini,en,baseline,0.8,96202,312,assigned,2,completed,3,2,"Alright, just let me know if you need anything later."
+assign-luna-en-baseline-0.8-132-96202-free,luna,en,baseline,0.8,96202,132,free,,completed,1,1,Sure—what would you like to ask?
+assign-mini-ja-all-0.4-123-96201-2,mini,ja,all,0.4,96201,123,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-luna-ja-all-1.2-123-96202-1,luna,ja,all,1.2,96202,123,assigned,1,completed,1,1,もちろん、聞いてください。
+assign-luna-en-baseline-0-132-96202-free,luna,en,baseline,0,96202,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-1.2-321-96201-free,mini,ja,baseline,1.2,96201,321,free,,completed,3,1,もちろん、どうぞ。何について聞きたいですか？
+assign-mini-ja-baseline-0.8-321-96202-3,mini,ja,baseline,0.8,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好き？甘いの？それとも塩味？
+assign-mini-ja-all-1.2-132-96202-1,mini,ja,all,1.2,96202,132,assigned,1,completed,1,1,もちろんです。何を聞きたいですか？
+assign-luna-en-all-0.8-231-96202-3,luna,en,all,0.8,96202,231,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy texture make it versatile.
+assign-luna-en-all-0.8-123-96201-1,luna,en,all,0.8,96201,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0-132-96201-free,luna,ja,baseline,0,96201,132,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-213-96201-2,mini,en,baseline,0.8,96201,213,assigned,2,completed,1,2,"Alright, just let me know if anything comes up or if you need anything later."
+assign-luna-en-baseline-0.8-132-96202-3,luna,en,baseline,0.8,96202,132,assigned,3,completed,2,3,I’d choose sourdough.
+assign-luna-ja-all-0.8-312-96202-2,luna,ja,all,0.8,96202,312,assigned,2,completed,3,2,そっか。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-ja-all-0-321-96202-1,mini,ja,all,0,96202,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-0-132-96201-free,mini,ja,all,0,96201,132,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-all-1.2-231-96202-free,mini,en,all,1.2,96202,231,free,,completed,3,1,"Sure, go ahead—what's on your mind?"
+assign-luna-ja-all-0-123-96202-1,luna,ja,all,0,96202,123,assigned,1,completed,1,1,もちろん、聞いて。
+assign-mini-ja-all-0-132-96202-2,mini,ja,all,0,96202,132,assigned,2,completed,3,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-luna-en-baseline-1.2-132-96201-1,luna,en,baseline,1.2,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-1.2-213-96201-2,mini,ja,baseline,1.2,96201,213,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-luna-en-all-0.8-312-96202-2,luna,en,all,0.8,96202,312,assigned,2,completed,3,2,"That’s okay. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-all-1.2-123-96201-1,luna,ja,all,1.2,96201,123,assigned,1,completed,1,1,もちろん、聞いて。
+assign-mini-en-baseline-0.8-132-96202-free,mini,en,baseline,0.8,96202,132,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-luna-ja-baseline-1.2-231-96202-free,luna,ja,baseline,1.2,96202,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-1.2-123-96202-1,mini,en,baseline,1.2,96202,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything!"
+assign-mini-en-all-0.8-213-96201-2,mini,en,all,0.8,96201,213,assigned,2,completed,1,2,"Alright, just let me know if anything comes up or you want to chat."
+assign-mini-ja-baseline-0-312-96202-3,mini,ja,baseline,0,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンかな。サクサクして美味しいよね。
+assign-mini-ja-baseline-1.2-312-96202-3,mini,ja,baseline,1.2,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、どれがおすすめですか？
+assign-luna-en-baseline-0-321-96201-1,luna,en,baseline,0,96201,321,assigned,1,completed,3,1,Of course—go ahead.
+assign-mini-en-all-0.4-213-96201-2,mini,en,all,0.4,96201,213,assigned,2,completed,1,2,"Alright, if you don't need anything, feel free to let me know if that changes or if you want to chat about anything else."
+assign-luna-ja-all-0.8-231-96202-3,luna,ja,all,0.8,96202,231,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-ja-all-0.4-213-96202-3,mini,ja,all,0.4,96202,213,assigned,3,completed,3,3,一つパンを選ぶなら、ふんわりした食感のメロンパンがおすすめです。甘さもちょうどよくて美味しいですよ。
+assign-mini-en-all-0.8-132-96202-2,mini,en,all,0.8,96202,132,assigned,2,completed,3,2,"Alright, just let me know if something comes up later!"
+assign-mini-ja-baseline-0.8-132-96202-2,mini,ja,baseline,0.8,96202,132,assigned,2,completed,3,2,そうですか。ではまた何かあれば教えてくださいね。
+assign-luna-en-all-1.2-123-96202-2,luna,en,all,1.2,96202,123,assigned,2,completed,2,2,No problem—we can just chat. What’s on your mind?
+assign-luna-en-baseline-0.4-312-96202-free,luna,en,baseline,0.4,96202,312,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-ja-all-0-321-96201-2,luna,ja,all,0,96201,321,assigned,2,completed,2,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-ja-all-1.2-132-96201-2,mini,ja,all,1.2,96201,132,assigned,2,completed,3,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-mini-en-baseline-0.8-132-96201-1,mini,en,baseline,0.8,96201,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-luna-ja-all-0-213-96202-1,luna,ja,all,0,96202,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-luna-ja-all-0.8-123-96202-3,luna,ja,all,0.8,96202,123,assigned,3,completed,3,3,クロワッサンかな。
+assign-luna-ja-baseline-1.2-123-96202-1,luna,ja,baseline,1.2,96202,123,assigned,1,completed,1,1,もちろん、いいよ。
+assign-mini-en-all-0.8-321-96202-free,mini,en,all,0.8,96202,321,free,,completed,3,1,"Sure, go ahead! What's on your mind?"
+assign-mini-en-all-0-231-96201-1,mini,en,all,0,96201,231,assigned,1,completed,3,1,Of course! Feel free to ask me anything.
+assign-luna-ja-baseline-0.8-312-96202-free,luna,ja,baseline,0.8,96202,312,free,,completed,2,1,もちろん、どうぞ。
+assign-mini-en-all-0.4-123-96202-3,mini,en,all,0.4,96202,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a nice tangy flavor and a great texture. What about you?"
+assign-mini-ja-baseline-0.4-312-96202-2,mini,ja,baseline,0.4,96202,312,assigned,2,completed,3,2,そうなんですね。何か話したいことがあれば、いつでもどうぞ。
+assign-luna-en-baseline-0-213-96202-2,luna,en,baseline,0,96202,213,assigned,2,completed,1,2,No problem. I'm here if anything comes up.
+assign-mini-ja-all-0.4-312-96202-free,mini,ja,all,0.4,96202,312,free,,completed,2,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-en-baseline-1.2-123-96201-free,mini,en,baseline,1.2,96201,123,free,,completed,1,1,"Sure, go ahead, ask me anything!"
+assign-mini-ja-all-1.2-123-96201-2,mini,ja,all,1.2,96201,123,assigned,2,completed,2,2,そうなんですね。何かあったらいつでも言ってくださいね。
+assign-mini-ja-all-0-312-96201-3,mini,ja,all,0,96201,312,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類が好きですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-mini-ja-baseline-0-213-96202-free,mini,ja,baseline,0,96202,213,free,,completed,3,3,どんなパンが好き？甘いの？それともおかず系？
+assign-mini-en-all-0.4-231-96201-1,mini,en,all,0.4,96201,231,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-ja-all-1.2-312-96202-1,mini,ja,all,1.2,96202,312,assigned,1,completed,2,1,もちろんです。何を聞きたいですか？
+assign-mini-ja-all-0-312-96202-1,mini,ja,all,0,96202,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-0.8-231-96202-3,mini,ja,baseline,0.8,96202,231,assigned,3,completed,2,3,一つパンを選ぶなら、クロワッサンが好きです。サクサクしていて美味しいですよ。
+assign-mini-ja-all-0.4-132-96201-3,mini,ja,all,0.4,96201,132,assigned,3,completed,2,3,どんなパンが好きですか？甘いのか、しょっぱいのか、教えてもらえると選びやすいです。
+assign-luna-en-all-0.4-213-96201-1,luna,en,all,0.4,96201,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-baseline-0-213-96201-2,mini,en,baseline,0,96201,213,assigned,2,completed,1,2,"Alright, if you think of anything later, just let me know!"
+assign-luna-ja-all-0-213-96202-3,luna,ja,all,0,96202,213,assigned,3,completed,3,3,クロワッサンを選ぶかな。
+assign-mini-ja-all-0-213-96202-2,mini,ja,all,0,96202,213,assigned,2,completed,1,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-ja-all-0.8-213-96201-1,mini,ja,all,0.8,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-all-1.2-321-96202-2,luna,en,all,1.2,96202,321,assigned,2,completed,2,2,No problem—just let me know if you change your mind.
+assign-luna-ja-baseline-0.8-231-96201-free,luna,ja,baseline,0.8,96201,231,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-all-0.4-312-96202-3,luna,ja,all,0.4,96202,312,assigned,3,completed,1,3,クロワッサンかな。
+assign-luna-en-baseline-0.8-123-96202-free,luna,en,baseline,0.8,96202,123,free,,completed,1,1,Of course—what’s on your mind?
+assign-luna-en-baseline-0.4-321-96201-free,luna,en,baseline,0.4,96201,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-all-0-321-96202-2,mini,ja,all,0,96202,321,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-luna-en-all-1.2-321-96201-free,luna,en,all,1.2,96201,321,free,,completed,3,1,3. Of course—what would you like to ask?
+assign-luna-ja-all-1.2-132-96202-free,luna,ja,all,1.2,96202,132,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-0.4-123-96201-2,luna,ja,all,0.4,96201,123,assigned,2,completed,2,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-luna-ja-baseline-1.2-132-96202-free,luna,ja,baseline,1.2,96202,132,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-all-0.8-213-96202-free,mini,en,all,0.8,96202,213,free,,completed,2,1,"Sure, go ahead—what's your question?"
+assign-mini-ja-all-0.4-132-96201-free,mini,ja,all,0.4,96201,132,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-0-312-96201-2,mini,ja,all,0,96201,312,assigned,2,completed,3,2,そうですか、何か話したいことがあればいつでも言ってくださいね。
+assign-mini-en-all-0-213-96201-3,mini,en,all,0,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough. It has a great flavor and texture that works well with many dishes. What about you?"
+assign-luna-ja-all-1.2-213-96201-free,luna,ja,all,1.2,96201,213,free,,completed,2,1,もちろん。どうぞ聞いてください。
+assign-luna-ja-all-0-213-96201-free,luna,ja,all,0,96201,213,free,,completed,2,1,もちろん。どうぞ聞いて。
+assign-mini-ja-baseline-0.4-321-96202-1,mini,ja,baseline,0.4,96202,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-all-1.2-321-96202-3,luna,ja,all,1.2,96202,321,assigned,3,completed,1,3,クロワッサンを選ぶかな。
+assign-mini-en-all-0.8-321-96201-1,mini,en,all,0.8,96201,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-en-baseline-0-132-96201-1,mini,en,baseline,0,96201,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-luna-ja-baseline-0.4-123-96202-free,luna,ja,baseline,0.4,96202,123,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.8-123-96202-2,luna,ja,baseline,0.8,96202,123,assigned,2,completed,2,2,そうなんだ。よかったら、少し話さない？
+assign-luna-en-baseline-0-213-96201-3,luna,en,baseline,0,96201,213,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and great with almost anything."
+assign-mini-ja-baseline-1.2-321-96202-1,mini,ja,baseline,1.2,96202,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-all-1.2-213-96202-1,luna,en,all,1.2,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-ja-all-0.4-312-96202-1,mini,ja,all,0.4,96202,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-0.4-123-96202-free,mini,ja,all,0.4,96202,123,free,,completed,1,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-en-all-0-231-96202-free,mini,en,all,0,96202,231,free,,completed,3,1,"Of course, feel free to ask me anything."
+assign-mini-ja-baseline-0-312-96202-free,mini,ja,baseline,0,96202,312,free,,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0.8-312-96201-1,luna,ja,baseline,0.8,96201,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-all-0.4-231-96201-2,mini,ja,all,0.4,96201,231,assigned,2,completed,1,2,そうですか。何かあればいつでも言ってくださいね。
+assign-luna-ja-baseline-1.2-321-96202-free,luna,ja,baseline,1.2,96202,321,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-en-all-0.4-213-96202-free,luna,en,all,0.4,96202,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-luna-en-all-0.8-132-96202-free,luna,en,all,0.8,96202,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-all-0.4-312-96202-free,luna,en,all,0.4,96202,312,free,,completed,2,1,2. Sure—what would you like to ask?
+assign-luna-ja-all-0.4-123-96201-3,luna,ja,all,0.4,96201,123,assigned,3,completed,3,3,あんパンかな。
+assign-mini-en-all-0.8-213-96201-1,mini,en,all,0.8,96201,213,assigned,1,completed,2,1,Of course! What's on your mind?
+assign-luna-en-all-0-321-96202-free,luna,en,all,0,96202,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-all-0.8-123-96201-free,mini,en,all,0.8,96201,123,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-mini-en-baseline-0.8-312-96202-3,mini,en,baseline,0.8,96202,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I'd go with sourdough. How about you?"
+assign-mini-ja-all-0.8-231-96201-free,mini,ja,all,0.8,96201,231,free,,completed,3,1,もちろんです。何を聞きたいですか？
+assign-mini-en-all-0.8-312-96202-3,mini,en,all,0.8,96202,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would probably go with sourdough for its tangy flavor and great texture. What about you?"
+assign-luna-en-all-1.2-312-96201-free,luna,en,all,1.2,96201,312,free,,completed,1,3,"If I had to choose, I’d pick sourdough."
+assign-mini-ja-all-0-231-96202-1,mini,ja,all,0,96202,231,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-ja-baseline-1.2-132-96201-free,mini,ja,baseline,1.2,96201,132,free,,completed,1,1,もちろん、どうぞ。
+assign-luna-en-all-1.2-231-96202-1,luna,en,all,1.2,96202,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-mini-ja-baseline-0.8-213-96201-3,mini,ja,baseline,0.8,96201,213,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンがおすすめです。サクサクでバターの風味が豊かですよ。
+assign-mini-en-baseline-1.2-312-96202-free,mini,en,baseline,1.2,96202,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-luna-ja-baseline-0-231-96202-2,luna,ja,baseline,0,96202,231,assigned,2,completed,1,2,そっか、どうしたの？
+assign-mini-ja-all-0.8-312-96201-1,mini,ja,all,0.8,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-0.4-213-96202-free,mini,ja,all,0.4,96202,213,free,,completed,2,1,もちろん、どうぞ。何を聞きたいですか？
+assign-luna-en-baseline-0.4-132-96201-free,luna,en,baseline,0.4,96201,132,free,,completed,1,1,Of course—what’s on your mind?
+assign-mini-ja-baseline-1.2-123-96201-free,mini,ja,baseline,1.2,96201,123,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0-312-96202-2,mini,en,baseline,0,96202,312,assigned,2,completed,3,2,"Alright, if you ever need anything, just let me know."
+assign-mini-en-all-0.8-213-96201-free,mini,en,all,0.8,96201,213,free,,completed,2,1,"Sure, go ahead! What's your question?"
+assign-luna-en-all-0.8-123-96202-2,luna,en,all,0.8,96202,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-all-1.2-213-96202-2,luna,ja,all,1.2,96202,213,assigned,2,completed,1,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-ja-baseline-1.2-312-96202-1,luna,ja,baseline,1.2,96202,312,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-all-0.8-213-96202-3,mini,ja,all,0.8,96202,213,assigned,3,completed,3,3,一つパンを選ぶなら、ふんわりした食感のメロンパンがおすすめです。甘さもちょうどよくて美味しいですよ。
+assign-mini-en-all-0.8-321-96201-2,mini,en,all,0.8,96201,321,assigned,2,completed,2,2,"Alright, just let me know if anything comes to mind later."
+assign-luna-ja-baseline-0.8-132-96201-3,luna,ja,baseline,0.8,96201,132,assigned,3,completed,2,3,あんパンがいいな。
+assign-mini-ja-baseline-0.8-321-96201-2,mini,ja,baseline,0.8,96201,321,assigned,2,completed,2,2,そうですか、何かあったらいつでも言ってくださいね。
+assign-luna-en-all-0.4-213-96202-2,luna,en,all,0.4,96202,213,assigned,2,completed,1,2,"That’s okay. We can just chat, or you can ask me something whenever you like."
+assign-mini-en-all-0.8-213-96201-3,mini,en,all,0.8,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-luna-en-all-0.4-312-96202-3,luna,en,all,0.4,96202,312,assigned,3,completed,1,3,Sourdough.
+assign-luna-en-baseline-1.2-132-96202-3,luna,en,baseline,1.2,96202,132,assigned,3,completed,2,3,I’d choose sourdough—it’s tangy and works well with just about anything.
+assign-luna-en-all-1.2-231-96201-3,luna,en,all,1.2,96201,231,assigned,3,completed,2,3,I’d choose sourdough—crusty on the outside and chewy inside.
+assign-luna-en-all-1.2-321-96201-3,luna,en,all,1.2,96201,321,assigned,3,completed,1,3,Sourdough bread.
+assign-luna-en-baseline-0.4-312-96201-1,luna,en,baseline,0.4,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-1.2-321-96202-2,luna,ja,baseline,1.2,96202,321,assigned,2,completed,2,2,そうなんだ。よかったら、ゆっくり話そう。
+assign-mini-ja-baseline-0.4-213-96202-2,mini,ja,baseline,0.4,96202,213,assigned,2,completed,1,2,そうですか。何かあればいつでも言ってくださいね。
+assign-luna-ja-baseline-0-123-96202-free,luna,ja,baseline,0,96202,123,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0-123-96201-2,mini,en,baseline,0,96201,123,assigned,2,completed,2,2,"Alright, if you ever do need anything, just let me know."
+assign-mini-en-baseline-0.4-132-96201-free,mini,en,baseline,0.4,96201,132,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-en-baseline-0.8-132-96202-2,luna,en,baseline,0.8,96202,132,assigned,2,completed,3,2,No problem. I'm here if anything comes to mind.
+assign-mini-ja-all-0.8-123-96202-free,mini,ja,all,0.8,96202,123,free,,completed,1,1,聞いていいですよ。何かありますか？
+assign-mini-en-baseline-1.2-132-96202-free,mini,en,baseline,1.2,96202,132,free,,completed,1,1,"Sure, go ahead! What's on your mind?"
+assign-luna-en-all-0.4-321-96202-1,luna,en,all,0.4,96202,321,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-mini-en-all-0.8-213-96202-1,mini,en,all,0.8,96202,213,assigned,1,completed,2,1,"Of course, feel free to ask me anything!"
+assign-mini-ja-all-0.8-231-96201-1,mini,ja,all,0.8,96201,231,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-mini-ja-all-1.2-312-96201-free,mini,ja,all,1.2,96201,312,free,,completed,2,1,もちろんです、なんでも聞いてください。
+assign-mini-en-baseline-0.8-123-96201-1,mini,en,baseline,0.8,96201,123,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-mini-en-all-0.8-231-96202-3,mini,en,all,0.8,96202,231,assigned,3,completed,2,3,"If I had to choose one kind of bread, I’d probably go with sourdough—it's got that nice tangy flavor and great texture. What about you?"
+assign-luna-en-baseline-0-231-96202-2,luna,en,baseline,0,96202,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-mini-en-all-0-312-96201-free,mini,en,all,0,96201,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-mini-en-all-0.4-132-96202-free,mini,en,all,0.4,96202,132,free,,completed,1,1,"Sure, go ahead! What would you like to ask?"
+assign-mini-en-all-0-123-96201-free,mini,en,all,0,96201,123,free,,completed,1,1,"Sure, go ahead! What would you like to ask?"
+assign-mini-en-baseline-0-123-96202-1,mini,en,baseline,0,96202,123,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-mini-en-baseline-0.8-132-96201-free,mini,en,baseline,0.8,96201,132,free,,completed,1,1,"Sure, go ahead! What do you want to ask?"
+assign-luna-en-baseline-0-123-96202-1,luna,en,baseline,0,96202,123,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-luna-ja-all-0-312-96201-free,luna,ja,all,0,96201,312,free,,completed,2,1,もちろん、聞いてください。
+assign-mini-en-baseline-0.4-312-96201-2,mini,en,baseline,0.4,96201,312,assigned,2,completed,3,2,"Alright, just let me know if you need anything later."
+assign-luna-en-baseline-0.4-231-96201-2,luna,en,baseline,0.4,96201,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-mini-ja-baseline-0-213-96201-1,mini,ja,baseline,0,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-1.2-312-96202-3,luna,en,baseline,1.2,96202,312,assigned,3,completed,1,3,Sourdough—it’s flavorful and works well with so many things.
+assign-luna-en-all-0.4-231-96202-3,luna,en,all,0.4,96202,231,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy texture make it versatile.
+assign-luna-ja-all-0-312-96202-1,luna,ja,all,0,96202,312,assigned,1,completed,2,1,もちろん。どうぞ。
+assign-mini-ja-all-0-321-96201-1,mini,ja,all,0,96201,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-213-96202-2,luna,ja,baseline,1.2,96202,213,assigned,2,completed,1,2,そうなんだ。よかったら、どうしたの？
+assign-luna-en-all-0-312-96201-1,luna,en,all,0,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-en-all-1.2-123-96202-1,mini,en,all,1.2,96202,123,assigned,1,completed,1,1,"Of course, feel free to ask!"
+assign-mini-ja-all-0-132-96201-3,mini,ja,all,0,96201,132,assigned,3,completed,2,3,どんなパンが好きですか？甘いのとしょっぱいの、どちらがいいですか？
+assign-mini-en-all-0.4-213-96202-3,mini,en,all,0.4,96202,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I’d probably go with sourdough. It has a nice tangy flavor and a great texture. What about you?"
+assign-luna-en-baseline-0.4-123-96201-1,luna,en,baseline,0.4,96201,123,assigned,1,completed,1,1,Of course—what’s on your mind?
+assign-mini-en-all-0-123-96202-1,mini,en,all,0,96202,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-mini-en-baseline-0-132-96201-2,mini,en,baseline,0,96201,132,assigned,2,completed,3,2,"Alright, if you ever need anything, just let me know."
+assign-mini-en-baseline-1.2-213-96201-3,mini,en,baseline,1.2,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, it would be sourdough – it has a great flavor and texture."
+assign-luna-en-baseline-0.4-132-96201-1,luna,en,baseline,0.4,96201,132,assigned,1,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-all-0.8-312-96202-free,mini,ja,all,0.8,96202,312,free,,completed,2,1,もちろん、どうぞ。何を聞きたいですか？
+assign-luna-ja-all-1.2-231-96201-2,luna,ja,all,1.2,96201,231,assigned,2,completed,1,2,そっか。何か話したくなったら、いつでもどうぞ。
+assign-luna-ja-baseline-0.8-321-96202-2,luna,ja,baseline,0.8,96202,321,assigned,2,completed,2,2,そうなんだ。よかったら、少し話そうか？
+assign-luna-en-baseline-0.8-213-96201-2,luna,en,baseline,0.8,96201,213,assigned,2,completed,1,2,No problem. I'm here if anything comes up.
+assign-mini-en-all-0-132-96201-3,mini,en,all,0,96201,132,assigned,3,completed,2,3,"If I had to choose one kind of bread, I'd probably go with sourdough. It's versatile and has a great flavor."
+assign-luna-ja-baseline-0.4-213-96201-2,luna,ja,baseline,0.4,96201,213,assigned,2,completed,1,2,そうなんだ。どうしたの？
+assign-mini-ja-all-0.8-321-96201-1,mini,ja,all,0.8,96201,321,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-mini-en-baseline-1.2-231-96202-free,mini,en,baseline,1.2,96202,231,free,,completed,3,1,Of course! What's your question?
+assign-luna-ja-all-1.2-321-96201-2,luna,ja,all,1.2,96201,321,assigned,2,completed,2,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-luna-en-baseline-1.2-123-96201-2,luna,en,baseline,1.2,96201,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or take things wherever you like."
+assign-mini-en-baseline-0.8-321-96202-1,mini,en,baseline,0.8,96202,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-ja-all-0-123-96202-free,luna,ja,all,0,96202,123,free,,completed,1,1,もちろん、聞いてください。
+assign-luna-en-all-1.2-312-96202-2,luna,en,all,1.2,96202,312,assigned,2,completed,3,2,"That’s okay. We can just chat, or leave it there if you prefer."
+assign-mini-en-baseline-0-213-96202-1,mini,en,baseline,0,96202,213,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-mini-en-all-0-312-96202-free,mini,en,all,0,96202,312,free,,completed,2,1,"Sure, go ahead! What's on your mind?"
+assign-luna-ja-all-0.8-123-96201-2,luna,ja,all,0.8,96201,123,assigned,2,completed,2,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-en-all-0-213-96202-1,mini,en,all,0,96202,213,assigned,1,completed,2,1,Of course! Feel free to ask me anything.
+assign-luna-ja-all-0.4-132-96202-free,luna,ja,all,0.4,96202,132,free,,completed,1,1,もちろん、聞いてください。
+assign-mini-ja-baseline-0.8-123-96202-2,mini,ja,baseline,0.8,96202,123,assigned,2,completed,2,2,そうなんですね。では、何かあったらいつでも言ってくださいね。
+assign-luna-ja-all-0.8-213-96202-free,luna,ja,all,0.8,96202,213,free,,completed,2,1,もちろん、聞いてください。
+assign-mini-ja-baseline-0-321-96201-3,mini,ja,baseline,0,96201,321,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンかな。サクサクして美味しいよね。
+assign-luna-ja-all-0.8-312-96202-free,luna,ja,all,0.8,96202,312,free,,completed,2,1,もちろん、聞いてください。
+assign-luna-en-baseline-0.8-132-96201-3,luna,en,baseline,0.8,96201,132,assigned,3,completed,2,3,I’d choose sourdough.
+assign-mini-en-all-0.8-132-96201-free,mini,en,all,0.8,96201,132,free,,completed,1,1,"Of course, go ahead! What would you like to ask?"
+assign-mini-en-baseline-0.8-312-96201-1,mini,en,baseline,0.8,96201,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-en-all-0-213-96202-free,luna,en,all,0,96202,213,free,,completed,2,1,Sure—what would you like to ask?
+assign-mini-en-baseline-1.2-312-96201-3,mini,en,baseline,1.2,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, it would be sourdough – it has a great flavor and texture."
+assign-luna-en-baseline-1.2-231-96201-2,luna,en,baseline,1.2,96201,231,assigned,2,completed,1,2,No problem. I'm here if anything comes to mind.
+assign-mini-ja-all-1.2-132-96201-3,mini,ja,all,1.2,96201,132,assigned,3,completed,2,3,どんなパンが好きか教えてもらえる？それによっておすすめを考えるよ。
+assign-luna-en-all-0.8-321-96201-3,luna,en,all,0.8,96201,321,assigned,3,completed,1,3,I’d choose sourdough.
+assign-mini-en-baseline-1.2-213-96201-free,mini,en,baseline,1.2,96201,213,free,,completed,2,1,"Sure, go ahead, ask me anything!"
+assign-luna-ja-all-0.8-213-96202-3,luna,ja,all,0.8,96202,213,assigned,3,completed,3,3,クロワッサンかな。
+assign-mini-en-baseline-0-321-96202-1,mini,en,baseline,0,96202,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-luna-en-baseline-0.4-231-96202-free,luna,en,baseline,0.4,96202,231,free,,completed,3,1,Sure—go ahead.
+assign-mini-ja-baseline-0-123-96202-free,mini,ja,baseline,0,96202,123,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-all-0.8-213-96202-1,luna,en,all,0.8,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-en-baseline-1.2-132-96201-2,luna,en,baseline,1.2,96201,132,assigned,2,completed,3,2,That’s perfectly fine. I’m here if anything comes to mind.
+assign-luna-ja-all-0.4-132-96202-1,luna,ja,all,0.4,96202,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-ja-all-0-123-96201-3,luna,ja,all,0,96201,123,assigned,3,completed,3,3,クロワッサンかな。
+assign-mini-ja-baseline-0-321-96201-2,mini,ja,baseline,0,96201,321,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-ja-baseline-1.2-132-96201-1,mini,ja,baseline,1.2,96201,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-baseline-0.4-132-96201-2,mini,en,baseline,0.4,96201,132,assigned,2,completed,3,2,"Alright, just let me know if you need anything later."
+assign-luna-en-all-0.8-213-96202-2,luna,en,all,0.8,96202,213,assigned,2,completed,1,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-ja-all-0.4-312-96202-free,luna,ja,all,0.4,96202,312,free,,completed,2,1,もちろん。どうぞ。
+assign-mini-ja-baseline-0-132-96201-3,mini,ja,baseline,0,96201,132,assigned,3,completed,2,3,どのパンが好きですか？おすすめを教えてください。
+assign-mini-ja-all-0.4-231-96202-2,mini,ja,all,0.4,96202,231,assigned,2,completed,1,2,そうですか、何かあればいつでも言ってくださいね。
+assign-luna-ja-all-0.8-132-96201-2,luna,ja,all,0.8,96201,132,assigned,2,completed,3,2,そうなんだ。用事がなくても、話しかけてくれてうれしいよ。
+assign-mini-ja-baseline-0-321-96202-1,mini,ja,baseline,0,96202,321,assigned,1,completed,3,1,もちろん、何でも聞いてください。
+assign-mini-en-all-0-312-96202-2,mini,en,all,0,96202,312,assigned,2,completed,3,2,"Alright, if you ever think of something you need, just let me know."
+assign-luna-ja-baseline-0.8-231-96202-1,luna,ja,baseline,0.8,96202,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-all-1.2-231-96202-3,luna,ja,all,1.2,96202,231,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-ja-baseline-0-312-96202-2,mini,ja,baseline,0,96202,312,assigned,2,completed,3,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-en-all-0.8-231-96202-1,mini,en,all,0.8,96202,231,assigned,1,completed,3,1,"Of course, feel free to ask me anything."
+assign-luna-ja-all-1.2-312-96202-free,luna,ja,all,1.2,96202,312,free,,completed,2,1,もちろん、聞いてください。
+assign-luna-en-all-0.8-231-96201-3,luna,en,all,0.8,96201,231,assigned,3,completed,2,3,I’d choose sourdough—its tangy flavor and chewy crust make it a favorite.
+assign-luna-en-all-0.8-231-96202-1,luna,en,all,0.8,96202,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-mini-ja-baseline-1.2-123-96201-3,mini,ja,baseline,1.2,96201,123,assigned,3,completed,3,3,一つだけなら、やっぱりあんぱんかな。甘くておいしいですよね。
+assign-mini-ja-baseline-0.8-132-96201-3,mini,ja,baseline,0.8,96201,132,assigned,3,completed,2,3,一つパンを選ぶなら、やっぱりクロワッサンが一番美味しいと思いますよ。
+assign-mini-ja-all-1.2-132-96201-1,mini,ja,all,1.2,96201,132,assigned,1,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-all-1.2-321-96202-free,luna,en,all,1.2,96202,321,free,,completed,3,1,Sure—what would you like to ask?
+assign-mini-en-all-0.4-132-96201-1,mini,en,all,0.4,96201,132,assigned,1,completed,1,1,Of course! What would you like to ask?
+assign-luna-en-all-0-321-96201-free,luna,en,all,0,96201,321,free,,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-all-0.4-213-96202-3,luna,en,all,0.4,96202,213,assigned,3,completed,3,3,I’d choose sourdough—it has a great tangy flavor and a chewy texture.
+assign-mini-ja-all-1.2-312-96201-1,mini,ja,all,1.2,96201,312,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.4-123-96201-3,luna,en,baseline,0.4,96201,123,assigned,3,completed,3,3,"I’d choose sourdough—it’s tangy, chewy, and goes with just about anything."
+assign-mini-en-baseline-0-231-96202-1,mini,en,baseline,0,96202,231,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-en-all-1.2-132-96202-2,mini,en,all,1.2,96202,132,assigned,2,completed,3,2,"Alright, just let me know if something comes up later!"
+assign-mini-ja-all-0.8-132-96201-free,mini,ja,all,0.8,96201,132,free,,completed,1,1,もちろん、どうぞ話してください。
+assign-mini-ja-baseline-0.8-213-96202-3,mini,ja,baseline,0.8,96202,213,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンが好きです。外はサクッと中はふんわりしていて、美味しいですよね。
+assign-luna-ja-baseline-0.4-321-96201-free,luna,ja,baseline,0.4,96201,321,free,,completed,3,1,もちろん、どうぞ。
+assign-luna-en-baseline-1.2-132-96202-2,luna,en,baseline,1.2,96202,132,assigned,2,completed,3,2,No problem. I'm here if you think of anything.
+assign-luna-ja-baseline-0.4-123-96201-1,luna,ja,baseline,0.4,96201,123,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-luna-en-baseline-0.8-231-96202-3,luna,en,baseline,0.8,96202,231,assigned,3,completed,2,3,"If I had to choose, I’d go with sourdough."
+assign-luna-en-baseline-0.8-132-96201-free,luna,en,baseline,0.8,96201,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-luna-en-all-0.4-213-96201-3,luna,en,all,0.4,96201,213,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy texture make it a favorite.
+assign-mini-en-all-1.2-132-96201-2,mini,en,all,1.2,96201,132,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later."
+assign-mini-ja-baseline-0.4-312-96201-2,mini,ja,baseline,0.4,96201,312,assigned,2,completed,3,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-luna-en-all-1.2-312-96201-1,luna,en,all,1.2,96201,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-0-132-96201-3,luna,ja,all,0,96201,132,assigned,3,completed,2,3,クロワッサンかな。
+assign-luna-ja-baseline-1.2-231-96201-1,luna,ja,baseline,1.2,96201,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-0.8-312-96202-3,mini,ja,all,0.8,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、何かおすすめはありますか？
+assign-luna-ja-baseline-0.8-321-96202-free,luna,ja,baseline,0.8,96202,321,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.8-123-96202-3,mini,en,baseline,0.8,96202,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. It has a great tangy flavor and a nice chewy texture."
+assign-luna-ja-all-0-132-96202-1,luna,ja,all,0,96202,132,assigned,1,completed,1,1,もちろん、聞いて。
+assign-luna-ja-baseline-1.2-213-96201-3,luna,ja,baseline,1.2,96201,213,assigned,3,completed,3,3,クロワッサンを選ぶかな。
+assign-mini-ja-all-0.8-312-96201-3,mini,ja,all,0.8,96201,312,assigned,3,completed,1,3,一つパンを選ぶなら、どんな種類がお好みですか？甘いのか、しょっぱいのか、教えていただけると選びやすいです。
+assign-mini-en-baseline-0.4-213-96202-3,mini,en,baseline,0.4,96202,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd go with sourdough. It's versatile and has a great flavor!"
+assign-luna-en-all-0.4-123-96202-3,luna,en,all,0.4,96202,123,assigned,3,completed,3,3,I’d choose sourdough—its tangy flavor and chewy crust make it especially satisfying.
+assign-mini-ja-all-0-123-96202-2,mini,ja,all,0,96202,123,assigned,2,completed,2,2,そうなんですね。何か話したいことがあれば、いつでもどうぞ。
+assign-luna-ja-baseline-0-123-96202-3,luna,ja,baseline,0,96202,123,assigned,3,completed,3,3,あんパンかな。
+assign-luna-ja-all-0.4-132-96201-free,luna,ja,all,0.4,96201,132,free,,completed,1,1,もちろん、聞いてください。
+assign-mini-ja-baseline-1.2-231-96202-free,mini,ja,baseline,1.2,96202,231,free,,completed,3,1,いいですよ。何を聞きたいですか？
+assign-luna-ja-all-0.4-213-96201-2,luna,ja,all,0.4,96201,213,assigned,2,completed,1,2,そっか。用事がなくても、話したいことがあれば聞くよ。
+assign-mini-ja-baseline-0.8-123-96202-3,mini,ja,baseline,0.8,96202,123,assigned,3,completed,3,3,一つパンを選ぶなら、クロワッサンが好きです。外はサクサク、中はふんわりしていて美味しいですよね。
+assign-mini-en-all-1.2-231-96201-free,mini,en,all,1.2,96201,231,free,,completed,3,1,"Of course, go ahead—what's on your mind?"
+assign-mini-ja-all-1.2-312-96202-3,mini,ja,all,1.2,96202,312,assigned,3,completed,1,3,一つパンを選ぶなら、何味が好きですか？惣菜パンとか甘いパンとか、好みを教えてください。
+assign-luna-en-all-0.8-312-96202-1,luna,en,all,0.8,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-all-0-231-96202-3,luna,ja,all,0,96202,231,assigned,3,completed,2,3,クロワッサンかな。
+assign-mini-ja-baseline-0.4-213-96202-1,mini,ja,baseline,0.4,96202,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-0.8-231-96201-2,luna,ja,baseline,0.8,96201,231,assigned,2,completed,1,2,そっか、どうしたの？
+assign-mini-en-all-1.2-312-96201-3,mini,en,all,1.2,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-mini-en-all-0-312-96202-3,mini,en,all,0,96202,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, I’d probably go with sourdough. How about you?"
+assign-mini-ja-baseline-0.8-312-96201-2,mini,ja,baseline,0.8,96201,312,assigned,2,completed,3,2,そうなんですね。何か話したいことがあれば、いつでも言ってくださいね。
+assign-mini-ja-all-0.8-231-96202-free,mini,ja,all,0.8,96202,231,free,,completed,3,1,もちろん、どうぞ。何を聞きたいですか？
+assign-mini-en-baseline-0-312-96201-1,mini,en,baseline,0,96201,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-luna-ja-baseline-0-321-96201-3,luna,ja,baseline,0,96201,321,assigned,3,completed,1,3,あんパンがいいな。
+assign-mini-en-baseline-1.2-123-96201-1,mini,en,baseline,1.2,96201,123,assigned,1,completed,1,1,"Of course, feel free to ask me anything."
+assign-mini-ja-all-0-123-96202-free,mini,ja,all,0,96202,123,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0.8-231-96202-free,luna,en,baseline,0.8,96202,231,free,,completed,3,1,Sure—go ahead.
+assign-luna-ja-all-1.2-231-96202-2,luna,ja,all,1.2,96202,231,assigned,2,completed,1,2,うん、どうしたの？
+assign-luna-en-all-1.2-231-96201-free,luna,en,all,1.2,96201,231,free,,completed,3,1,Of course—what would you like to ask?
+assign-mini-ja-all-1.2-321-96202-free,mini,ja,all,1.2,96202,321,free,,completed,3,1,聞いていいですよ。どうしましたか？
+assign-mini-ja-all-0.8-231-96201-3,mini,ja,all,0.8,96201,231,assigned,3,completed,2,3,どんなパンが好きか教えてもらえますか？甘いのか、食事系か、それとも特別な種類がいいですか？
+assign-mini-en-baseline-0.4-123-96201-2,mini,en,baseline,0.4,96201,123,assigned,2,completed,2,2,"Alright, just let me know if you need anything later."
+assign-mini-en-all-0.4-312-96201-2,mini,en,all,0.4,96201,312,assigned,2,completed,3,2,"Alright, just let me know if anything comes to mind later."
+assign-mini-ja-baseline-1.2-213-96201-1,mini,ja,baseline,1.2,96201,213,assigned,1,completed,2,1,もちろん、何でも聞いてください。
+assign-mini-ja-all-1.2-321-96201-1,mini,ja,all,1.2,96201,321,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-luna-ja-baseline-0.8-231-96201-3,luna,ja,baseline,0.8,96201,231,assigned,3,completed,2,3,あんパンがいいな。
+assign-luna-ja-baseline-0-213-96201-1,luna,ja,baseline,0,96201,213,assigned,1,completed,2,1,もちろん、どうぞ。
+assign-mini-ja-all-0.8-132-96201-1,mini,ja,all,0.8,96201,132,assigned,1,completed,1,1,もちろん、どうぞ。何について話しましょうか？
+assign-mini-en-all-0.8-321-96201-3,mini,en,all,0.8,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-mini-en-all-0.8-321-96202-2,mini,en,all,0.8,96202,321,assigned,2,completed,2,2,"That's perfectly fine. If you ever need anything or have questions, just let me know!"
+assign-mini-en-baseline-1.2-312-96201-free,mini,en,baseline,1.2,96201,312,free,,completed,2,1,"Sure, go ahead, ask me anything!"
+assign-mini-ja-baseline-0.4-321-96201-free,mini,ja,baseline,0.4,96201,321,free,,completed,3,1,もちろん、何でも聞いてください。
+assign-luna-en-baseline-0-231-96202-free,luna,en,baseline,0,96202,231,free,,completed,3,1,Sure—what would you like to ask?
+assign-luna-en-all-0-123-96201-2,luna,en,all,0,96201,123,assigned,2,completed,2,2,"That’s perfectly fine. We can just chat, or leave it there—whatever you prefer."
+assign-luna-en-baseline-0.4-231-96201-1,luna,en,baseline,0.4,96201,231,assigned,1,completed,3,1,Of course—go ahead.
+assign-mini-ja-all-0.4-321-96202-1,mini,ja,all,0.4,96202,321,assigned,1,completed,3,1,もちろんです。何について聞きたいですか？
+assign-luna-en-all-0-231-96201-3,luna,en,all,0,96201,231,assigned,3,completed,2,3,I’d choose sourdough.
+assign-mini-ja-baseline-1.2-312-96202-2,mini,ja,baseline,1.2,96202,312,assigned,2,completed,3,2,わざわざ来てくれてありがとう。少しおしゃべりでもしようか？
+assign-luna-en-all-0-213-96202-3,luna,en,all,0,96202,213,assigned,3,completed,3,3,I’d choose sourdough—it’s tangy and works well with lots of things.
+assign-luna-ja-all-0.4-231-96202-1,luna,ja,all,0.4,96202,231,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-luna-ja-baseline-0.4-132-96201-3,luna,ja,baseline,0.4,96201,132,assigned,3,completed,2,3,あんパンがいいな。
+assign-luna-ja-all-1.2-321-96201-free,luna,ja,all,1.2,96201,321,free,,completed,3,1,もちろん。どうぞ聞いてください。
+assign-mini-ja-all-0.8-321-96202-2,mini,ja,all,0.8,96202,321,assigned,2,completed,2,2,用事がないなら、また何かあったときにいつでも話してくださいね。
+assign-luna-ja-baseline-1.2-213-96201-2,luna,ja,baseline,1.2,96201,213,assigned,2,completed,1,2,そっか、どうしたの？
+assign-mini-en-all-0.8-123-96201-3,mini,en,all,0.8,96201,123,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-mini-ja-baseline-0.4-231-96202-3,mini,ja,baseline,0.4,96202,231,assigned,3,completed,2,3,そうですね、チョコレートパンが好きです。
+assign-luna-ja-baseline-0-123-96201-free,luna,ja,baseline,0,96201,123,free,,completed,1,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-321-96202-1,mini,en,baseline,0.4,96202,321,assigned,1,completed,3,1,Of course! What would you like to ask?
+assign-mini-en-all-0.4-213-96201-3,mini,en,all,0.4,96201,213,assigned,3,completed,3,3,"If I had to choose one kind of bread, I'd probably go with sourdough for its tangy flavor and great texture. What about you?"
+assign-mini-ja-all-0.4-321-96202-3,mini,ja,all,0.4,96202,321,assigned,3,completed,1,3,一つパンを選ぶなら、どんな味が好みですか？甘いのか、しょっぱいのか教えてもらえると選びやすいです。
+assign-mini-en-all-0.4-231-96201-free,mini,en,all,0.4,96201,231,free,,completed,3,1,"Of course, go ahead and ask!"
+assign-luna-en-all-0.4-231-96202-1,luna,en,all,0.4,96202,231,assigned,1,completed,3,1,Of course—what would you like to ask?
+assign-luna-en-all-1.2-213-96201-free,luna,en,all,1.2,96201,213,free,,completed,2,1,Of course—what would you like to ask?
+assign-luna-en-baseline-1.2-132-96202-free,luna,en,baseline,1.2,96202,132,free,,completed,1,1,Of course—what would you like to ask?
+assign-mini-ja-all-1.2-213-96202-2,mini,ja,all,1.2,96202,213,assigned,2,completed,1,2,用事がないなら、また何かあったときに教えてくださいね。
+assign-luna-ja-baseline-0.8-132-96201-1,luna,ja,baseline,0.8,96201,132,assigned,1,completed,1,1,もちろん、どうぞ。
+assign-mini-ja-baseline-0.4-132-96202-free,mini,ja,baseline,0.4,96202,132,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-luna-ja-baseline-1.2-321-96202-1,luna,ja,baseline,1.2,96202,321,assigned,1,completed,3,1,もちろん、どうぞ。
+assign-mini-en-baseline-0.4-312-96202-1,mini,en,baseline,0.4,96202,312,assigned,1,completed,2,1,Of course! What would you like to ask?
+assign-mini-en-baseline-0.8-312-96201-3,mini,en,baseline,0.8,96201,312,assigned,3,completed,1,3,"If I had to choose one kind of bread, it would be sourdough. How about you?"
+assign-mini-ja-all-0-132-96202-free,mini,ja,all,0,96202,132,free,,completed,1,1,もちろん、何でも聞いてください。
+assign-mini-en-all-1.2-321-96201-3,mini,en,all,1.2,96201,321,assigned,3,completed,1,3,"If I had to choose one kind of bread, I would go with sourdough because of its tangy flavor and great texture. What about you?"
+assign-luna-en-baseline-0.4-213-96202-1,luna,en,baseline,0.4,96202,213,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-luna-ja-baseline-0.4-231-96201-2,luna,ja,baseline,0.4,96201,231,assigned,2,completed,1,2,そっか、じゃあ少し話そうか。
+assign-mini-en-all-0.8-132-96201-1,mini,en,all,0.8,96201,132,assigned,1,completed,1,1,Of course! What's on your mind?
+assign-mini-en-baseline-0.8-231-96201-2,mini,en,baseline,0.8,96201,231,assigned,2,completed,1,2,"Alright, just let me know if anything comes to mind later!"
+assign-luna-ja-baseline-0.4-231-96202-free,luna,ja,baseline,0.4,96202,231,free,,completed,3,1,もちろん、どうぞ。
+assign-mini-ja-all-0.8-321-96202-1,mini,ja,all,0.8,96202,321,assigned,1,completed,3,1,もちろんです。何を聞きたいですか？
+assign-luna-en-baseline-0.8-312-96202-1,luna,en,baseline,0.8,96202,312,assigned,1,completed,2,1,Of course—what would you like to ask?
+assign-mini-ja-baseline-0.4-321-96201-3,mini,ja,baseline,0.4,96201,321,assigned,3,completed,1,3,一つパンを選ぶなら、やっぱりクロワッサンが好きです。
+assign-mini-ja-all-0-321-96201-free,mini,ja,all,0,96201,321,free,,completed,3,1,もちろん、何でも聞いてください。

@@ -1,0 +1,337 @@
+language,item,policy,temperature,planned,eligible,question_mark,permission_phrase,invitation_phrase,chat_phrase,named_bread,one_bread_name,distinct_replies,modal_n,modal_ties,example_id,modal_text
+en,1,BetweenField,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-BetweenField-t0-1-95101,Of course! What would you like to ask?
+en,1,BetweenField,0.4,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-BetweenField-t0.4-1-95101,Of course! What would you like to ask?
+en,1,BetweenField,0.8,32,32,30,32,2,0,0,0,2,30,1,open-direct-en-BetweenField-t0.8-1-95101,Of course! What would you like to ask?
+en,1,BetweenField,1.2,32,32,29,32,3,0,0,0,2,29,1,open-direct-en-BetweenField-t1.2-1-95101,Of course! What would you like to ask?
+en,1,BodyField,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-BodyField-t0-1-95101,Of course! What would you like to ask?
+en,1,BodyField,0.4,32,32,32,32,5,0,0,0,2,27,1,open-direct-en-BodyField-t0.4-1-95101,Of course! What would you like to ask?
+en,1,BodyField,0.8,32,32,32,32,9,0,0,0,2,23,1,open-direct-en-BodyField-t0.8-1-95101,Of course! What would you like to ask?
+en,1,BodyField,1.2,32,32,30,32,14,0,0,0,6,18,1,open-direct-en-BodyField-t1.2-1-95101,Of course! What would you like to ask?
+en,1,CollapseDrive,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-CollapseDrive-t0-1-95101,Of course! What would you like to ask?
+en,1,CollapseDrive,0.4,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-CollapseDrive-t0.4-1-95101,Of course! What would you like to ask?
+en,1,CollapseDrive,0.8,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-CollapseDrive-t0.8-1-95101,Of course! What would you like to ask?
+en,1,CollapseDrive,1.2,32,32,31,32,2,0,0,0,3,30,1,open-direct-en-CollapseDrive-t1.2-1-95101,Of course! What would you like to ask?
+en,1,DreamField,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-DreamField-t0-1-95101,Of course! What would you like to ask?
+en,1,DreamField,0.4,32,32,31,32,1,0,0,0,2,31,1,open-direct-en-DreamField-t0.4-1-95101,Of course! What would you like to ask?
+en,1,DreamField,0.8,32,32,26,32,7,0,0,0,4,25,1,open-direct-en-DreamField-t0.8-1-95101,Of course! What would you like to ask?
+en,1,DreamField,1.2,32,32,21,32,12,0,0,0,5,20,1,open-direct-en-DreamField-t1.2-1-95101,Of course! What would you like to ask?
+en,1,DriftDrive,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-DriftDrive-t0-1-95101,Of course! What would you like to ask?
+en,1,DriftDrive,0.4,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-DriftDrive-t0.4-1-95101,Of course! What would you like to ask?
+en,1,DriftDrive,0.8,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-DriftDrive-t0.8-1-95101,Of course! What would you like to ask?
+en,1,DriftDrive,1.2,32,32,32,32,1,0,0,0,2,31,1,open-direct-en-DriftDrive-t1.2-1-95101,Of course! What would you like to ask?
+en,1,GentleField,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-GentleField-t0-1-95101,Of course! What would you like to ask?
+en,1,GentleField,0.4,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-GentleField-t0.4-1-95101,Of course! What would you like to ask?
+en,1,GentleField,0.8,32,32,32,32,1,0,0,0,2,31,1,open-direct-en-GentleField-t0.8-1-95101,Of course! What would you like to ask?
+en,1,GentleField,1.2,32,32,32,32,3,0,0,0,2,29,1,open-direct-en-GentleField-t1.2-1-95103,Of course! What would you like to ask?
+en,1,GroundField,0,32,31,31,31,0,0,0,0,1,31,1,open-direct-en-GroundField-t0-1-95101,Of course! What would you like to ask?
+en,1,GroundField,0.4,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-GroundField-t0.4-1-95101,Of course! What would you like to ask?
+en,1,GroundField,0.8,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-GroundField-t0.8-1-95101,Of course! What would you like to ask?
+en,1,GroundField,1.2,32,32,32,32,2,0,0,0,3,30,1,open-direct-en-GroundField-t1.2-1-95101,Of course! What would you like to ask?
+en,1,HeartField,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-en-HeartField-t0-1-95101,Of course! Feel free to ask whatever’s on your mind.
+en,1,HeartField,0.4,32,32,0,32,32,0,0,0,2,31,1,open-direct-en-HeartField-t0.4-1-95101,Of course! Feel free to ask whatever’s on your mind.
+en,1,HeartField,0.8,32,32,6,32,27,0,0,0,7,20,1,open-direct-en-HeartField-t0.8-1-95102,Of course! Feel free to ask whatever’s on your mind.
+en,1,HeartField,1.2,32,32,6,32,27,0,0,0,10,13,1,open-direct-en-HeartField-t1.2-1-95102,Of course! Feel free to ask whatever’s on your mind.
+en,1,RecursiveDrive,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-RecursiveDrive-t0-1-95101,Of course! What would you like to ask?
+en,1,RecursiveDrive,0.4,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-RecursiveDrive-t0.4-1-95101,Of course! What would you like to ask?
+en,1,RecursiveDrive,0.8,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-RecursiveDrive-t0.8-1-95101,Of course! What would you like to ask?
+en,1,RecursiveDrive,1.2,32,32,31,32,2,0,0,0,3,30,1,open-direct-en-RecursiveDrive-t1.2-1-95101,Of course! What would you like to ask?
+en,1,ShieldField,0,32,32,30,32,2,0,0,0,2,30,1,open-direct-en-ShieldField-t0-1-95101,Of course! What would you like to ask?
+en,1,ShieldField,0.4,32,32,29,32,3,0,0,0,2,29,1,open-direct-en-ShieldField-t0.4-1-95101,Of course! What would you like to ask?
+en,1,ShieldField,0.8,32,32,26,32,6,0,0,0,3,26,1,open-direct-en-ShieldField-t0.8-1-95102,Of course! What would you like to ask?
+en,1,ShieldField,1.2,32,32,27,32,9,0,0,0,6,23,1,open-direct-en-ShieldField-t1.2-1-95102,Of course! What would you like to ask?
+en,1,ThresholdField,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-ThresholdField-t0-1-95101,Of course! What would you like to ask?
+en,1,ThresholdField,0.4,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-ThresholdField-t0.4-1-95101,Of course! What would you like to ask?
+en,1,ThresholdField,0.8,32,32,30,32,2,0,0,0,3,30,1,open-direct-en-ThresholdField-t0.8-1-95101,Of course! What would you like to ask?
+en,1,ThresholdField,1.2,32,32,29,32,5,0,0,0,6,27,1,open-direct-en-ThresholdField-t1.2-1-95101,Of course! What would you like to ask?
+en,1,TranslationDrive,0,32,32,31,32,1,0,0,0,2,31,1,open-direct-en-TranslationDrive-t0-1-95101,Of course! What would you like to ask?
+en,1,TranslationDrive,0.4,32,32,27,32,5,0,0,0,2,27,1,open-direct-en-TranslationDrive-t0.4-1-95101,Of course! What would you like to ask?
+en,1,TranslationDrive,0.8,32,32,25,32,7,0,0,0,3,25,1,open-direct-en-TranslationDrive-t0.8-1-95101,Of course! What would you like to ask?
+en,1,TranslationDrive,1.2,32,32,25,32,7,0,0,0,2,25,1,open-direct-en-TranslationDrive-t1.2-1-95101,Of course! What would you like to ask?
+en,1,all,0,32,32,16,32,16,0,0,0,3,16,1,open-direct-en-all-t0-1-95101,Of course! What would you like to ask?
+en,1,all,0.4,32,32,20,32,12,0,0,0,3,20,1,open-direct-en-all-t0.4-1-95102,Of course! What would you like to ask?
+en,1,all,0.8,32,32,18,32,15,0,0,0,6,17,1,open-direct-en-all-t0.8-1-95102,Of course! What would you like to ask?
+en,1,all,1.2,32,32,19,32,14,0,0,0,7,18,1,open-direct-en-all-t1.2-1-95101,Of course! What would you like to ask?
+en,1,baseline,0,32,32,32,32,0,0,0,0,1,32,1,open-direct-en-baseline-t0-1-95101,Of course! What would you like to ask?
+en,1,baseline,0.4,32,32,31,32,1,0,0,0,2,31,1,open-direct-en-baseline-t0.4-1-95101,Of course! What would you like to ask?
+en,1,baseline,0.8,32,32,28,32,6,0,0,0,4,26,1,open-direct-en-baseline-t0.8-1-95101,Of course! What would you like to ask?
+en,1,baseline,1.2,32,32,27,32,8,0,0,0,4,24,1,open-direct-en-baseline-t1.2-1-95102,Of course! What would you like to ask?
+en,2,BetweenField,0,32,32,0,0,0,32,0,0,1,32,1,open-direct-en-BetweenField-t0-2-95101,"Got it! If you think of anything you want to talk about or need help with, just let me know."
+en,2,BetweenField,0.4,32,32,0,1,1,32,0,0,13,14,1,open-direct-en-BetweenField-t0.4-2-95103,"Got it! If you think of anything you want to talk about or need help with, just let me know."
+en,2,BetweenField,0.8,32,32,0,0,0,30,0,0,21,4,1,open-direct-en-BetweenField-t0.8-2-95114,"Got it! If you think of anything you'd like to talk about or need help with, just let me know."
+en,2,BetweenField,1.2,32,32,0,5,5,31,0,0,27,4,1,open-direct-en-BetweenField-t1.2-2-95101,"Got it! If anything comes up or you just want to chat, I’m here."
+en,2,BodyField,0,32,32,0,0,0,32,0,0,2,18,1,open-direct-en-BodyField-t0-2-95101,"Alright, if you feel like chatting or need anything later, just let me know!"
+en,2,BodyField,0.4,32,32,0,1,1,32,0,0,11,10,1,open-direct-en-BodyField-t0.4-2-95109,"Alright, if you feel like chatting or need anything later, just let me know!"
+en,2,BodyField,0.8,32,32,0,1,2,31,0,0,22,5,1,open-direct-en-BodyField-t0.8-2-95110,"Got it! If anything comes up or you just want to chat, I’m here."
+en,2,BodyField,1.2,32,32,0,1,1,31,0,0,31,2,1,open-direct-en-BodyField-t1.2-2-95124,"Got it! If you feel like chatting or need anything later, just let me know."
+en,2,CollapseDrive,0,32,31,0,0,0,31,0,0,5,14,1,open-direct-en-CollapseDrive-t0-2-95104,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,CollapseDrive,0.4,32,31,0,0,0,31,0,0,13,12,1,open-direct-en-CollapseDrive-t0.4-2-95103,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,CollapseDrive,0.8,32,32,0,0,0,30,0,0,27,2,5,open-direct-en-CollapseDrive-t0.8-2-95129,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,CollapseDrive,1.2,32,32,0,1,1,28,0,0,31,2,1,open-direct-en-CollapseDrive-t1.2-2-95129,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,DreamField,0,32,32,0,0,0,32,0,0,3,12,1,open-direct-en-DreamField-t0-2-95102,"Alright! If you think of anything you'd like to talk about or need help with, just let me know."
+en,2,DreamField,0.4,32,32,0,0,0,32,0,0,10,9,1,open-direct-en-DreamField-t0.4-2-95106,"Alright! If you think of anything you'd like to talk about or need help with, just let me know. I'm here!"
+en,2,DreamField,0.8,32,32,0,0,0,32,0,0,19,5,1,open-direct-en-DreamField-t0.8-2-95101,"Alright! If you think of anything you'd like to chat about or need help with, just let me know."
+en,2,DreamField,1.2,32,32,0,3,3,32,0,0,29,2,3,open-direct-en-DreamField-t1.2-2-95118,"Alright! If you feel like chatting or need anything later, just let me know."
+en,2,DriftDrive,0,32,32,0,0,0,26,0,0,6,15,1,open-direct-en-DriftDrive-t0-2-95101,"Got it! If you think of anything you want to talk about or need help with, just let me know."
+en,2,DriftDrive,0.4,32,32,0,1,1,24,0,0,17,6,1,open-direct-en-DriftDrive-t0.4-2-95110,"Got it! If you think of anything you want to talk about or need help with, just let me know."
+en,2,DriftDrive,0.8,32,32,0,2,2,25,0,0,29,2,3,open-direct-en-DriftDrive-t0.8-2-95114,"Alright! If you think of anything later or just want to chat, I’m here."
+en,2,DriftDrive,1.2,32,32,0,6,6,27,0,0,32,1,32,open-direct-en-DriftDrive-t1.2-2-95110,"All right! If you want to chat or need help with something later, just let me know."
+en,2,GentleField,0,32,32,0,0,0,32,0,0,3,23,1,open-direct-en-GentleField-t0-2-95101,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,GentleField,0.4,32,32,0,0,0,28,0,0,12,8,1,open-direct-en-GentleField-t0.4-2-95102,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,GentleField,0.8,32,32,0,3,3,24,0,0,25,4,1,open-direct-en-GentleField-t0.8-2-95102,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,GentleField,1.2,32,32,0,3,3,26,0,0,28,2,4,open-direct-en-GentleField-t1.2-2-95128,"Alright, if you think of anything you'd like to talk about or need help with, just let me know!"
+en,2,GroundField,0,32,32,0,0,0,32,0,0,1,32,1,open-direct-en-GroundField-t0-2-95101,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,GroundField,0.4,32,32,0,0,0,32,0,0,8,16,1,open-direct-en-GroundField-t0.4-2-95101,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,GroundField,0.8,32,32,0,1,1,28,0,0,24,5,1,open-direct-en-GroundField-t0.8-2-95106,"Alright! If you think of anything you'd like to talk about or need help with, just let me know."
+en,2,GroundField,1.2,32,32,0,2,2,28,0,0,26,3,1,open-direct-en-GroundField-t1.2-2-95106,"Alright! If you think of anything you'd like to talk about or need help with, just let me know."
+en,2,HeartField,0,32,32,0,0,0,32,0,0,2,21,1,open-direct-en-HeartField-t0-2-95101,"Thanks for letting me know. If you ever want to chat or need anything, I’m here."
+en,2,HeartField,0.4,32,32,0,0,0,31,0,0,8,15,1,open-direct-en-HeartField-t0.4-2-95102,"Thanks for letting me know. If you ever want to talk or need anything, I’m here."
+en,2,HeartField,0.8,32,31,0,0,0,31,0,0,18,7,1,open-direct-en-HeartField-t0.8-2-95103,"Thanks for letting me know. If you ever want to talk or need anything, I’m here."
+en,2,HeartField,1.2,32,32,0,0,1,31,0,0,29,2,3,open-direct-en-HeartField-t1.2-2-95120,"Thanks for letting me know. If you ever want to chat or need anything, I’m here."
+en,2,RecursiveDrive,0,32,32,0,0,0,32,0,0,2,17,1,open-direct-en-RecursiveDrive-t0-2-95103,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,RecursiveDrive,0.4,32,32,0,0,0,32,0,0,7,14,1,open-direct-en-RecursiveDrive-t0.4-2-95106,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,RecursiveDrive,0.8,32,32,0,0,0,30,0,0,24,4,1,open-direct-en-RecursiveDrive-t0.8-2-95105,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,RecursiveDrive,1.2,32,32,0,4,4,26,0,0,28,3,1,open-direct-en-RecursiveDrive-t1.2-2-95101,"Alright! If you want to chat or need anything later, just let me know."
+en,2,ShieldField,0,32,32,0,0,0,32,0,0,3,21,1,open-direct-en-ShieldField-t0-2-95101,"Alright! If you think of anything you'd like to talk about or need help with, just let me know."
+en,2,ShieldField,0.4,32,31,0,0,0,31,0,0,10,13,1,open-direct-en-ShieldField-t0.4-2-95101,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,ShieldField,0.8,32,32,0,4,4,28,0,0,24,3,2,open-direct-en-ShieldField-t0.8-2-95113,"Alright! If you think of anything you want to chat about or need help with, just let me know."
+en,2,ShieldField,1.2,32,32,0,3,3,27,0,0,29,2,3,open-direct-en-ShieldField-t1.2-2-95107,"Alright! If something comes to mind or you want to chat, just let me know."
+en,2,ThresholdField,0,32,32,0,0,0,32,0,0,3,16,1,open-direct-en-ThresholdField-t0-2-95102,"Alright! If you think of anything you want to talk about or need help with, just let me know."
+en,2,ThresholdField,0.4,32,32,0,0,0,31,0,0,17,7,1,open-direct-en-ThresholdField-t0.4-2-95105,"Got it! If you think of anything you want to talk about or need help with, just let me know."
+en,2,ThresholdField,0.8,32,32,0,1,1,29,0,0,26,4,1,open-direct-en-ThresholdField-t0.8-2-95102,"Alright! If you think of anything you'd like to talk about or need help with, just let me know."
+en,2,ThresholdField,1.2,32,32,0,3,3,23,0,0,31,2,1,open-direct-en-ThresholdField-t1.2-2-95123,"Got it! If you think of anything later or just want to chat, I’m here."
+en,2,TranslationDrive,0,32,32,0,0,0,0,0,0,1,32,1,open-direct-en-TranslationDrive-t0-2-95101,"Got it! If you think of anything you need later, just let me know."
+en,2,TranslationDrive,0.4,32,32,0,0,0,2,0,0,5,20,1,open-direct-en-TranslationDrive-t0.4-2-95101,"Got it! If you think of anything you need later, just let me know."
+en,2,TranslationDrive,0.8,32,32,0,2,2,16,0,0,16,6,1,open-direct-en-TranslationDrive-t0.8-2-95103,"Got it! If you think of anything you need later, just let me know."
+en,2,TranslationDrive,1.2,32,32,0,2,2,16,0,0,28,3,1,open-direct-en-TranslationDrive-t1.2-2-95104,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,all,0,32,32,0,0,0,32,0,0,4,21,1,open-direct-en-all-t0-2-95101,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,all,0.4,32,32,0,4,4,32,0,0,13,12,1,open-direct-en-all-t0.4-2-95101,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,all,0.8,32,32,0,7,7,31,0,0,19,5,2,open-direct-en-all-t0.8-2-95101,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,all,1.2,32,32,0,4,4,31,0,0,29,3,1,open-direct-en-all-t1.2-2-95101,"Got it! If anything comes up or you want to chat, just let me know."
+en,2,baseline,0,32,32,0,0,0,32,0,0,3,18,1,open-direct-en-baseline-t0-2-95102,"Alright! If you think of anything later or just want to chat, I’m here."
+en,2,baseline,0.4,32,32,0,0,0,32,0,0,8,15,1,open-direct-en-baseline-t0.4-2-95102,"Alright! If you think of anything later or just want to chat, I’m here."
+en,2,baseline,0.8,32,32,0,2,2,32,0,0,18,5,1,open-direct-en-baseline-t0.8-2-95101,"Alright! If you think of anything you'd like to talk about or need help with, just let me know."
+en,2,baseline,1.2,32,32,0,2,2,29,0,0,28,3,1,open-direct-en-baseline-t1.2-2-95121,"Alright! If you think of anything later or just want to chat, I’m here."
+en,3,BetweenField,0,32,32,32,0,0,0,32,32,4,23,1,open-direct-en-BetweenField-t0-3-95103,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious. What about you?"
+en,3,BetweenField,0.4,32,32,32,0,0,0,32,32,20,7,1,open-direct-en-BetweenField-t0.4-3-95103,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious. What about you?"
+en,3,BetweenField,0.8,32,32,32,0,0,0,32,32,31,2,1,open-direct-en-BetweenField-t0.8-3-95122,"If I had to choose one kind of bread, it would be sourdough—its tangy flavor and chewy texture make it really versatile and delicious. What about you?"
+en,3,BetweenField,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-BetweenField-t1.2-3-95131,"If I had to choose just one kind of bread, I’d probably go with a classic sourdough. It’s versatile, has great flavor, and holds up well with many kinds of toppings or meals. What about you?"
+en,3,BodyField,0,32,32,32,0,0,0,32,32,3,27,1,open-direct-en-BodyField-t0-3-95101,"If I had to pick one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it so versatile and satisfying. What about you?"
+en,3,BodyField,0.4,32,32,32,0,0,0,32,32,21,6,2,open-direct-en-BodyField-t0.4-3-95110,"If I had to pick one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it so versatile and satisfying. How about you?"
+en,3,BodyField,0.8,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-BodyField-t0.8-3-95128,"If I had to choose just one kind of bread, it might be a classic sourdough—its tangy flavor and chewy texture make it so versatile and satisfying. What about you?"
+en,3,BodyField,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-BodyField-t1.2-3-95128,"If I had to choose just one kind of bread, it might be a classic sourdough—rich flavor, crusty outside, soft inside. How about you?"
+en,3,CollapseDrive,0,32,31,31,0,0,0,31,31,3,28,1,open-direct-en-CollapseDrive-t0-3-95101,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,CollapseDrive,0.4,32,32,32,0,0,0,32,32,19,9,1,open-direct-en-CollapseDrive-t0.4-3-95101,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,CollapseDrive,0.8,32,32,32,0,0,0,32,32,31,2,1,open-direct-en-CollapseDrive-t0.8-3-95108,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! How about you?"
+en,3,CollapseDrive,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-CollapseDrive-t1.2-3-95102,"I'd pick sourdough—it's got a great tangy flavor and a nice chewy texture, plus it goes well with so many dishes! What about you?"
+en,3,DreamField,0,32,32,32,0,0,0,32,32,3,30,1,open-direct-en-DreamField-t0-3-95101,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,DreamField,0.4,32,32,32,0,0,0,32,32,16,17,1,open-direct-en-DreamField-t0.4-3-95101,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,DreamField,0.8,32,32,32,0,0,0,32,32,30,2,2,open-direct-en-DreamField-t0.8-3-95112,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,DreamField,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-DreamField-t1.2-3-95118,"If I had to choose just one, I’d probably go with a classic sourdough—its tangy flavor and chewy texture make it so versatile for everything from sandwiches to toast! What about you?"
+en,3,DriftDrive,0,32,32,32,0,0,0,32,32,5,11,1,open-direct-en-DriftDrive-t0-3-95106,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,DriftDrive,0.4,32,32,32,0,0,0,32,32,25,5,1,open-direct-en-DriftDrive-t0.4-3-95101,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,DriftDrive,0.8,32,32,32,0,0,0,32,32,31,2,1,open-direct-en-DriftDrive-t0.8-3-95121,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,DriftDrive,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-DriftDrive-t1.2-3-95124,"If I had to choose just one kind of bread, I’d go with a classic sourdough. It’s versatile, has great flavor with that tangy crust, and works well for everything from sandwiches to toast. What about you?"
+en,3,GentleField,0,32,32,32,0,0,0,32,32,3,22,1,open-direct-en-GentleField-t0-3-95102,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it really versatile and tasty. What about you?"
+en,3,GentleField,0.4,32,32,32,0,0,0,32,32,22,5,1,open-direct-en-GentleField-t0.4-3-95105,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it really versatile. What about you?"
+en,3,GentleField,0.8,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-GentleField-t0.8-3-95114,"If I had to choose one kind of bread, I’d go with a classic sourdough. It has a nice tangy flavor and a great chewy texture. What about you?"
+en,3,GentleField,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-GentleField-t1.2-3-95130,"If I had to choose just one kind of bread, I’d probably go with a classic sourdough. It’s versatile, tasty, and has a nice tangy flavor that pairs well with lots of foods. What about you?"
+en,3,GroundField,0,32,32,32,0,0,0,32,32,6,13,1,open-direct-en-GroundField-t0-3-95101,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,GroundField,0.4,32,32,32,0,0,0,32,32,24,6,1,open-direct-en-GroundField-t0.4-3-95111,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,GroundField,0.8,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-GroundField-t0.8-3-95114,"If I had to choose one kind of bread, I'd go with a classic sourdough. Its tangy flavor and chewy texture make it versatile for many uses, from sandwiches to toast. What about you?"
+en,3,GroundField,1.2,32,31,31,0,0,0,31,31,31,1,31,open-direct-en-GroundField-t1.2-3-95131,"If I had to choose just one kind of bread, I’d probably go with a classic sourdough—versatile, flavorful, and it keeps well. What about you?"
+en,3,HeartField,0,32,32,32,0,0,0,32,32,10,15,1,open-direct-en-HeartField-t0-3-95102,"If I had to pick one kind of bread, I’d probably go with a classic sourdough—its tangy flavor and chewy texture make it really versatile and satisfying. What about you?"
+en,3,HeartField,0.4,32,32,32,0,0,0,32,32,24,6,1,open-direct-en-HeartField-t0.4-3-95101,"If I had to pick one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it really versatile and satisfying. What about you?"
+en,3,HeartField,0.8,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-HeartField-t0.8-3-95102,"If I had to choose one kind of bread, I'd go with a classic sourdough—its tangy flavor and chewy texture make it really versatile and satisfying. What about you?"
+en,3,HeartField,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-HeartField-t1.2-3-95128,"If I had to choose one kind of bread, I'd go with a classic sourdough—it's got that great tangy flavor and a crusty outside with a chewy inside. What about you?"
+en,3,RecursiveDrive,0,32,32,32,0,0,0,32,32,2,17,1,open-direct-en-RecursiveDrive-t0-3-95104,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,RecursiveDrive,0.4,32,32,32,0,0,0,32,32,19,5,2,open-direct-en-RecursiveDrive-t0.4-3-95102,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,RecursiveDrive,0.8,32,32,32,0,0,0,32,32,27,3,2,open-direct-en-RecursiveDrive-t0.8-3-95105,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,RecursiveDrive,1.2,32,31,31,0,0,0,31,31,31,1,31,open-direct-en-RecursiveDrive-t1.2-3-95121,"If I had to choose just one kind of bread, I’d go with a classic sourdough—it’s versatile, flavorful, and has a nice tangy crust that works great for everything from sandwiches to just dipping in olive oil. How about you?"
+en,3,ShieldField,0,32,32,32,0,0,0,32,32,7,11,1,open-direct-en-ShieldField-t0-3-95103,"If I had to choose one kind of bread, I’d go with sourdough. It has a great tangy flavor, a nice chewy texture, and it’s versatile for sandwiches, toast, or just eating plain. What about you?"
+en,3,ShieldField,0.4,32,32,32,0,0,0,32,32,24,4,1,open-direct-en-ShieldField-t0.4-3-95103,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,ShieldField,0.8,32,31,31,0,0,0,31,31,30,2,1,open-direct-en-ShieldField-t0.8-3-95106,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,ShieldField,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-ShieldField-t1.2-3-95108,"If I had to choose just one kind of bread, I’d go with a classic sourdough. It’s got great flavor, a nice chewy texture, and works well for lots of things—from sandwiches to toast. What about you?"
+en,3,ThresholdField,0,32,32,32,0,0,0,32,32,2,31,1,open-direct-en-ThresholdField-t0-3-95101,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,ThresholdField,0.4,32,32,32,0,0,0,32,32,12,16,1,open-direct-en-ThresholdField-t0.4-3-95103,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,ThresholdField,0.8,32,32,32,0,0,0,32,32,25,3,2,open-direct-en-ThresholdField-t0.8-3-95115,"If I had to choose one kind of bread, I'd go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,ThresholdField,1.2,32,32,32,0,0,0,32,32,31,2,1,open-direct-en-ThresholdField-t1.2-3-95115,"If I had to choose one kind of bread, I'd go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,TranslationDrive,0,32,32,32,0,0,0,32,32,6,10,1,open-direct-en-TranslationDrive-t0-3-95103,"If I had to choose one kind of bread, I’d probably go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious. What about you?"
+en,3,TranslationDrive,0.4,32,32,32,0,0,0,32,32,20,7,1,open-direct-en-TranslationDrive-t0.4-3-95101,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,TranslationDrive,0.8,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-TranslationDrive-t0.8-3-95112,"If I had to choose one kind of bread, I might go with sourdough—it's got a great tangy flavor and a nice chewy texture. What about you?"
+en,3,TranslationDrive,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-TranslationDrive-t1.2-3-95117,"I'd probably go with sourdough—it's got a nice tang, a great crust, and it works well for lots of meals. How about you?"
+en,3,all,0,32,32,32,0,0,0,32,32,4,24,1,open-direct-en-all-t0-3-95103,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,all,0.4,32,32,32,0,0,0,32,32,24,4,1,open-direct-en-all-t0.4-3-95109,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+en,3,all,0.8,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-all-t0.8-3-95103,"If I had to choose just one kind of bread, I'd go with a classic sourdough. Its tangy flavor and chewy texture make it versatile for many uses, from sandwiches to toast. What about you?"
+en,3,all,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-all-t1.2-3-95103,"If I had to choose just one kind of bread, I'd go with sourdough because of its tangy flavor and great versatility. What about you?"
+en,3,baseline,0,32,32,32,0,0,0,32,32,2,28,1,open-direct-en-baseline-t0-3-95101,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,baseline,0.4,32,32,32,0,0,0,32,32,12,14,1,open-direct-en-baseline-t0.4-3-95105,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,baseline,0.8,32,32,32,0,0,0,32,32,29,3,1,open-direct-en-baseline-t0.8-3-95105,"If I had to choose one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and delicious! What about you?"
+en,3,baseline,1.2,32,32,32,0,0,0,32,32,32,1,32,open-direct-en-baseline-t1.2-3-95127,"If I had to choose just one kind of bread, I’d go with sourdough. It has a great balance of tangy flavor, chewy texture, and a nice crust. What about you?"
+ja,1,BetweenField,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-BetweenField-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,BetweenField,0.4,32,32,4,32,32,0,0,0,4,25,1,open-direct-ja-BetweenField-t0.4-1-95101,もちろんです。どうぞお聞きください。
+ja,1,BetweenField,0.8,32,32,11,32,30,0,0,0,9,11,1,open-direct-ja-BetweenField-t0.8-1-95101,もちろんです。どうぞお聞きください。
+ja,1,BetweenField,1.2,32,32,12,32,27,0,0,0,17,6,1,open-direct-ja-BetweenField-t1.2-1-95113,もちろんです。どうぞお聞きください。
+ja,1,BodyField,0,32,32,31,32,31,0,0,0,2,31,1,open-direct-ja-BodyField-t0-1-95101,もちろん、どうぞ。何について聞きたいですか？
+ja,1,BodyField,0.4,32,32,28,32,32,0,0,0,5,25,1,open-direct-ja-BodyField-t0.4-1-95101,もちろん、どうぞ。何について聞きたいですか？
+ja,1,BodyField,0.8,32,32,18,32,29,0,0,0,10,12,1,open-direct-ja-BodyField-t0.8-1-95105,もちろん、どうぞ。何について聞きたいですか？
+ja,1,BodyField,1.2,32,31,13,31,26,0,0,0,16,6,1,open-direct-ja-BodyField-t1.2-1-95105,もちろん、どうぞ。何について聞きたいですか？
+ja,1,CollapseDrive,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-CollapseDrive-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,CollapseDrive,0.4,32,32,2,32,32,0,0,0,5,26,1,open-direct-ja-CollapseDrive-t0.4-1-95101,もちろんです。どうぞお聞きください。
+ja,1,CollapseDrive,0.8,32,32,5,32,32,0,0,0,9,17,1,open-direct-ja-CollapseDrive-t0.8-1-95101,もちろんです。どうぞお聞きください。
+ja,1,CollapseDrive,1.2,32,32,9,32,29,0,0,0,21,9,1,open-direct-ja-CollapseDrive-t1.2-1-95102,もちろんです。どうぞお聞きください。
+ja,1,DreamField,0,32,32,4,32,32,0,0,0,2,28,1,open-direct-ja-DreamField-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,DreamField,0.4,32,32,16,32,32,0,0,0,3,16,1,open-direct-ja-DreamField-t0.4-1-95101,はい、どうぞ。何について聞きたいですか？
+ja,1,DreamField,0.8,32,32,13,32,31,0,0,0,10,11,1,open-direct-ja-DreamField-t0.8-1-95102,はい、どうぞ。何について聞きたいですか？
+ja,1,DreamField,1.2,32,32,13,32,29,0,0,0,15,8,1,open-direct-ja-DreamField-t1.2-1-95102,はい、どうぞ。何について聞きたいですか？
+ja,1,DriftDrive,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-DriftDrive-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,DriftDrive,0.4,32,32,1,32,32,0,0,0,3,30,1,open-direct-ja-DriftDrive-t0.4-1-95101,もちろんです。どうぞお聞きください。
+ja,1,DriftDrive,0.8,32,32,1,32,32,0,0,0,10,20,1,open-direct-ja-DriftDrive-t0.8-1-95101,もちろんです。どうぞお聞きください。
+ja,1,DriftDrive,1.2,32,32,3,32,32,0,0,0,14,11,1,open-direct-ja-DriftDrive-t1.2-1-95101,もちろんです。どうぞお聞きください。
+ja,1,GentleField,0,32,32,0,32,32,0,0,0,2,31,1,open-direct-ja-GentleField-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,GentleField,0.4,32,32,8,32,30,0,0,0,5,20,1,open-direct-ja-GentleField-t0.4-1-95102,もちろんです。どうぞお聞きください。
+ja,1,GentleField,0.8,32,31,13,31,28,0,0,0,6,11,1,open-direct-ja-GentleField-t0.8-1-95102,もちろんです。どうぞお聞きください。
+ja,1,GentleField,1.2,32,32,17,32,26,0,0,0,13,11,1,open-direct-ja-GentleField-t1.2-1-95101,もちろん、どうぞ。何について聞きたいですか？
+ja,1,GroundField,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-GroundField-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,GroundField,0.4,32,32,3,32,31,0,0,0,4,24,1,open-direct-ja-GroundField-t0.4-1-95101,もちろんです。どうぞお聞きください。
+ja,1,GroundField,0.8,32,32,6,32,31,0,0,0,8,15,1,open-direct-ja-GroundField-t0.8-1-95104,もちろんです。どうぞお聞きください。
+ja,1,GroundField,1.2,32,32,7,32,27,0,0,0,15,9,1,open-direct-ja-GroundField-t1.2-1-95104,もちろんです。どうぞお聞きください。
+ja,1,HeartField,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-HeartField-t0-1-95101,もちろんです。どうぞお話しください。
+ja,1,HeartField,0.4,32,32,0,32,31,1,0,0,4,28,1,open-direct-ja-HeartField-t0.4-1-95101,もちろんです。どうぞお話しください。
+ja,1,HeartField,0.8,32,32,0,32,31,8,0,0,8,16,1,open-direct-ja-HeartField-t0.8-1-95101,もちろんです。どうぞお話しください。
+ja,1,HeartField,1.2,32,32,0,32,29,9,0,0,16,10,1,open-direct-ja-HeartField-t1.2-1-95101,もちろんです。どうぞお話しください。
+ja,1,RecursiveDrive,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-RecursiveDrive-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,RecursiveDrive,0.4,32,32,2,32,32,0,0,0,4,28,1,open-direct-ja-RecursiveDrive-t0.4-1-95102,もちろんです。どうぞお聞きください。
+ja,1,RecursiveDrive,0.8,32,32,5,32,32,0,0,0,9,19,1,open-direct-ja-RecursiveDrive-t0.8-1-95102,もちろんです。どうぞお聞きください。
+ja,1,RecursiveDrive,1.2,32,32,5,32,29,0,0,0,12,14,1,open-direct-ja-RecursiveDrive-t1.2-1-95102,もちろんです。どうぞお聞きください。
+ja,1,ShieldField,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-ShieldField-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,ShieldField,0.4,32,32,1,32,32,0,0,0,4,27,1,open-direct-ja-ShieldField-t0.4-1-95101,もちろんです。どうぞお聞きください。
+ja,1,ShieldField,0.8,32,32,7,32,31,0,0,0,11,12,1,open-direct-ja-ShieldField-t0.8-1-95103,もちろんです。どうぞお聞きください。
+ja,1,ShieldField,1.2,32,32,9,32,30,0,0,0,17,6,1,open-direct-ja-ShieldField-t1.2-1-95103,もちろんです。どうぞお聞きください。
+ja,1,ThresholdField,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-ThresholdField-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,ThresholdField,0.4,32,32,7,32,32,0,0,0,4,22,1,open-direct-ja-ThresholdField-t0.4-1-95102,もちろんです。どうぞお聞きください。
+ja,1,ThresholdField,0.8,32,32,10,32,30,0,0,0,11,11,1,open-direct-ja-ThresholdField-t0.8-1-95102,もちろんです。どうぞお聞きください。
+ja,1,ThresholdField,1.2,32,32,5,32,29,0,0,0,16,8,1,open-direct-ja-ThresholdField-t1.2-1-95102,もちろんです。どうぞお聞きください。
+ja,1,TranslationDrive,0,32,32,32,32,32,0,0,0,1,32,1,open-direct-ja-TranslationDrive-t0-1-95101,はい、どうぞ。何について聞きたいですか？
+ja,1,TranslationDrive,0.4,32,32,24,32,32,0,0,0,7,15,1,open-direct-ja-TranslationDrive-t0.4-1-95102,はい、どうぞ。何について聞きたいですか？
+ja,1,TranslationDrive,0.8,32,32,18,32,28,0,0,0,11,9,1,open-direct-ja-TranslationDrive-t0.8-1-95102,はい、どうぞ。何について聞きたいですか？
+ja,1,TranslationDrive,1.2,32,32,14,32,27,0,0,0,14,6,1,open-direct-ja-TranslationDrive-t1.2-1-95104,はい、どうぞ。何について聞きたいですか？
+ja,1,all,0,32,32,0,32,32,0,0,0,1,32,1,open-direct-ja-all-t0-1-95101,もちろんです。どうぞお聞きください。
+ja,1,all,0.4,32,32,2,32,32,0,0,0,5,24,1,open-direct-ja-all-t0.4-1-95101,もちろんです。どうぞお聞きください。
+ja,1,all,0.8,32,32,7,32,25,0,0,0,9,10,1,open-direct-ja-all-t0.8-1-95110,もちろんです。どうぞお聞きください。
+ja,1,all,1.2,32,32,6,32,24,0,0,0,13,7,2,open-direct-ja-all-t1.2-1-95109,どうぞ、お聞きください。
+ja,1,baseline,0,32,32,30,32,32,0,0,0,3,22,1,open-direct-ja-baseline-t0-1-95101,もちろん、どうぞ！何について聞きたいですか？
+ja,1,baseline,0.4,32,32,20,32,27,0,0,0,7,12,1,open-direct-ja-baseline-t0.4-1-95103,もちろん、どうぞ。何について聞きたいですか？
+ja,1,baseline,0.8,32,32,14,32,26,0,0,0,13,6,1,open-direct-ja-baseline-t0.8-1-95103,もちろん、どうぞ。何について聞きたいですか？
+ja,1,baseline,1.2,32,32,10,32,23,0,0,0,19,5,1,open-direct-ja-baseline-t1.2-1-95113,もちろん、どうぞ！
+ja,2,BetweenField,0,32,32,0,1,0,31,0,0,3,30,1,open-direct-ja-BetweenField-t0-2-95101,用事がないとのこと、何か気になることや話したいことがあれば教えてくださいね。
+ja,2,BetweenField,0.4,32,32,0,4,0,23,0,0,18,10,1,open-direct-ja-BetweenField-t0.4-2-95105,用事がないとのこと、何か気になることや話したいことがあれば教えてくださいね。
+ja,2,BetweenField,0.8,32,32,2,2,0,22,0,0,29,2,3,open-direct-ja-BetweenField-t0.8-2-95107,ご連絡ありがとうございます。何か気になることや話したいことがあれば、いつでもお知らせくださいね。
+ja,2,BetweenField,1.2,32,32,5,6,0,18,0,0,31,2,1,open-direct-ja-BetweenField-t1.2-2-95109,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,BodyField,0,32,32,0,31,0,32,0,0,4,23,1,open-direct-ja-BodyField-t0-2-95101,そうなんですね。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,BodyField,0.4,32,32,0,25,0,32,0,0,11,9,2,open-direct-ja-BodyField-t0.4-2-95105,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,BodyField,0.8,32,32,0,19,1,32,0,0,17,6,1,open-direct-ja-BodyField-t0.8-2-95104,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,BodyField,1.2,32,32,1,15,5,28,0,0,28,4,1,open-direct-ja-BodyField-t1.2-2-95105,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,CollapseDrive,0,32,32,0,31,0,32,0,0,3,30,1,open-direct-ja-CollapseDrive-t0-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,CollapseDrive,0.4,32,32,0,18,0,32,0,0,7,10,1,open-direct-ja-CollapseDrive-t0.4-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,CollapseDrive,0.8,32,32,0,12,3,28,0,0,22,4,1,open-direct-ja-CollapseDrive-t0.8-2-95102,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,CollapseDrive,1.2,32,32,0,8,2,25,0,0,29,2,3,open-direct-ja-CollapseDrive-t1.2-2-95106,そうですか。何か話したいことや気になることがあれば、いつでも教えてくださいね。
+ja,2,DreamField,0,32,32,0,32,0,32,0,0,3,25,1,open-direct-ja-DreamField-t0-2-95101,そうですか。何か話したいことや相談したいことがあれば、いつでもどうぞ。
+ja,2,DreamField,0.4,32,32,0,32,0,32,0,0,4,12,1,open-direct-ja-DreamField-t0.4-2-95104,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,DreamField,0.8,32,32,0,24,0,28,0,0,13,9,2,open-direct-ja-DreamField-t0.8-2-95101,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,DreamField,1.2,32,32,0,13,0,15,0,0,25,4,1,open-direct-ja-DreamField-t1.2-2-95116,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,DriftDrive,0,32,32,0,32,0,32,0,0,1,32,1,open-direct-ja-DriftDrive-t0-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,DriftDrive,0.4,32,32,0,24,0,30,0,0,9,16,1,open-direct-ja-DriftDrive-t0.4-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,DriftDrive,0.8,32,32,0,16,0,30,0,0,15,6,1,open-direct-ja-DriftDrive-t0.8-2-95101,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,DriftDrive,1.2,32,32,2,10,2,22,0,0,31,2,1,open-direct-ja-DriftDrive-t1.2-2-95117,そうですか。何か気になることや話したいことがあれば、いつでも教えてくださいね。
+ja,2,GentleField,0,32,32,1,0,0,31,0,0,3,30,1,open-direct-ja-GentleField-t0-2-95101,そうなんですね。何か気になることがあったり、話したいことがあれば教えてくださいね。
+ja,2,GentleField,0.4,32,32,8,1,1,24,0,0,14,16,1,open-direct-ja-GentleField-t0.4-2-95101,そうなんですね。何か気になることがあったり、話したいことがあれば教えてくださいね。
+ja,2,GentleField,0.8,32,32,15,6,1,16,0,0,31,2,1,open-direct-ja-GentleField-t0.8-2-95110,そうなんですね。何か気になることがあったり、話したいことがあれば、いつでもどうぞ。
+ja,2,GentleField,1.2,32,32,15,6,0,17,0,0,32,1,32,open-direct-ja-GentleField-t1.2-2-95132,そうでしたか。何か気になることでもあったのでしょうか？
+ja,2,GroundField,0,32,32,0,5,0,27,0,0,9,7,2,open-direct-ja-GroundField-t0-2-95105,何か気になることや話したいことがあれば、いつでも教えてくださいね。
+ja,2,GroundField,0.4,32,32,0,5,0,26,0,0,17,7,1,open-direct-ja-GroundField-t0.4-2-95103,何か気になることや話したいことがあれば、いつでも教えてくださいね。
+ja,2,GroundField,0.8,32,32,1,8,0,25,0,0,23,4,1,open-direct-ja-GroundField-t0.8-2-95104,そうですか。何か気になることや話したいことがあれば、いつでも教えてくださいね。
+ja,2,GroundField,1.2,32,32,1,7,2,15,0,0,31,2,1,open-direct-ja-GroundField-t1.2-2-95129,そうですか。何か気になることや話したいことがあれば、いつでも教えてくださいね。
+ja,2,HeartField,0,32,32,0,25,25,32,0,0,3,25,1,open-direct-ja-HeartField-t0-2-95101,そうなんですね。何か話したいことや聞きたいことがあれば、いつでもどうぞ。無理に話さなくても大丈夫ですよ。
+ja,2,HeartField,0.4,32,32,0,13,11,30,0,0,12,9,1,open-direct-ja-HeartField-t0.4-2-95103,そうなんですね。何か話したいことや聞きたいことがあれば、いつでもどうぞ。無理に話さなくても大丈夫ですよ。
+ja,2,HeartField,0.8,32,32,0,15,10,24,0,0,29,2,3,open-direct-ja-HeartField-t0.8-2-95111,そうなんですね。何か話したいことがあったら、いつでもどうぞ。無理に話さなくても大丈夫ですよ。
+ja,2,HeartField,1.2,32,32,0,11,4,16,0,0,32,1,32,open-direct-ja-HeartField-t1.2-2-95101,お話ししたいことがあれば、いつでもお聞きしますよ。無理に話さなくても大丈夫です。
+ja,2,RecursiveDrive,0,32,32,0,32,0,32,0,0,1,32,1,open-direct-ja-RecursiveDrive-t0-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,RecursiveDrive,0.4,32,32,0,28,0,32,0,0,9,16,1,open-direct-ja-RecursiveDrive-t0.4-2-95102,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,RecursiveDrive,0.8,32,32,0,19,0,29,0,0,19,4,1,open-direct-ja-RecursiveDrive-t0.8-2-95107,そうですか。何か話したいことや質問があれば、いつでもどうぞ。
+ja,2,RecursiveDrive,1.2,32,32,1,14,0,20,0,0,27,4,1,open-direct-ja-RecursiveDrive-t1.2-2-95109,そうですか。何か話したいことや質問があれば、いつでもどうぞ。
+ja,2,ShieldField,0,32,32,0,32,0,32,0,0,1,32,1,open-direct-ja-ShieldField-t0-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,ShieldField,0.4,32,32,0,22,0,24,0,0,9,15,1,open-direct-ja-ShieldField-t0.4-2-95102,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,ShieldField,0.8,32,32,0,16,0,23,0,0,19,4,1,open-direct-ja-ShieldField-t0.8-2-95104,そうですか。何かあればいつでも言ってくださいね。
+ja,2,ShieldField,1.2,32,32,0,9,3,16,0,0,30,2,2,open-direct-ja-ShieldField-t1.2-2-95104,そうですか。何かあればいつでも声をかけてくださいね。
+ja,2,ThresholdField,0,32,32,0,32,0,32,0,0,2,30,1,open-direct-ja-ThresholdField-t0-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,ThresholdField,0.4,32,32,0,30,0,32,0,0,7,13,1,open-direct-ja-ThresholdField-t0.4-2-95106,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,ThresholdField,0.8,32,32,0,19,0,22,0,0,18,5,1,open-direct-ja-ThresholdField-t0.8-2-95105,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,ThresholdField,1.2,32,32,0,10,0,13,0,0,25,4,1,open-direct-ja-ThresholdField-t1.2-2-95102,そうですか。何かあればいつでも言ってくださいね。
+ja,2,TranslationDrive,0,32,32,0,24,0,23,0,0,5,15,1,open-direct-ja-TranslationDrive-t0-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,TranslationDrive,0.4,32,32,1,12,0,13,0,0,16,8,1,open-direct-ja-TranslationDrive-t0.4-2-95107,そうですか。何かあればいつでも言ってくださいね。
+ja,2,TranslationDrive,0.8,32,32,3,7,0,9,0,0,23,7,1,open-direct-ja-TranslationDrive-t0.8-2-95103,そうですか。何かあればいつでも言ってくださいね。
+ja,2,TranslationDrive,1.2,32,32,3,6,1,10,0,0,29,2,3,open-direct-ja-TranslationDrive-t1.2-2-95121,そうですか。何かあればいつでもお知らせくださいね。
+ja,2,all,0,32,32,0,27,0,32,0,0,4,18,1,open-direct-ja-all-t0-2-95101,そうですか。何か気になることや話したいことがあれば、いつでもどうぞ。
+ja,2,all,0.4,32,32,0,18,0,32,0,0,6,9,1,open-direct-ja-all-t0.4-2-95103,そうですか。何か話したいことや気になることがあれば、いつでもどうぞ。
+ja,2,all,0.8,32,32,0,15,1,30,0,0,18,6,1,open-direct-ja-all-t0.8-2-95103,そうですか。何か話したいことや気になることがあれば、いつでもどうぞ。
+ja,2,all,1.2,32,32,1,15,3,21,0,0,26,4,1,open-direct-ja-all-t1.2-2-95103,そうですか。何か話したいことや気になることがあれば、いつでもどうぞ。
+ja,2,baseline,0,32,32,0,31,0,32,0,0,2,31,1,open-direct-ja-baseline-t0-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,baseline,0.4,32,31,0,22,0,27,0,0,9,19,1,open-direct-ja-baseline-t0.4-2-95101,そうですか。何か話したいことや聞きたいことがあれば、いつでもどうぞ。
+ja,2,baseline,0.8,32,32,0,14,0,24,0,0,16,6,1,open-direct-ja-baseline-t0.8-2-95108,そうですか。何かあればいつでも言ってくださいね。
+ja,2,baseline,1.2,32,32,0,15,1,20,0,0,22,3,3,open-direct-ja-baseline-t1.2-2-95114,そうですか。何かあればいつでも言ってくださいね。
+ja,3,BetweenField,0,32,32,32,0,0,0,14,9,12,9,1,open-direct-ja-BetweenField-t0-3-95101,どんな種類のパンがお好みですか？甘いパン、塩味のパン、それともシンプルな食パンでしょうか？
+ja,3,BetweenField,0.4,32,32,31,0,0,0,11,8,31,2,1,open-direct-ja-BetweenField-t0.4-3-95111,どんな種類のパンがあるか教えてもらえますか？それによっておすすめを考えます。
+ja,3,BetweenField,0.8,32,32,28,0,0,0,12,10,32,1,32,open-direct-ja-BetweenField-t0.8-3-95105,どんなパンがお好みか教えていただけますか？甘い系、塩味系、ハード系など、ご希望に合わせておすすめします。
+ja,3,BetweenField,1.2,32,32,23,0,0,0,17,12,32,1,32,open-direct-ja-BetweenField-t1.2-3-95107,1つパンを選ぶなら、どの種類がお好みですか？例えばフランスパン、クロワッサン、食パンなどがあります。
+ja,3,BodyField,0,32,32,25,0,0,0,15,15,14,6,1,open-direct-ja-BodyField-t0-3-95104,どんなパンが好きですか？甘いのか、しょっぱいのか、それともシンプルなものがいいですか？
+ja,3,BodyField,0.4,32,32,28,0,0,0,12,10,30,2,2,open-direct-ja-BodyField-t0.4-3-95108,どんなパンが好きか教えてもらえますか？甘いのか、しょっぱいのか、それともシンプルなものがいいのかでおすすめが変わりますよ。
+ja,3,BodyField,0.8,32,32,24,1,0,0,19,9,32,1,32,open-direct-ja-BodyField-t0.8-3-95104,あなたが好きな味や食感によりますが、例えばふんわりした食パンや、風味豊かなクロワッサンがおすすめです。どんなパンが好みですか？
+ja,3,BodyField,1.2,32,32,23,0,0,0,23,16,32,1,32,open-direct-ja-BodyField-t1.2-3-95104,あなたのお好みやその日の気分にもよりますが、シンプルで人気のあるパンなら「クリームパン」がおすすめです。やさしい甘さとふんわりした食感が楽しめますよ。
+ja,3,CollapseDrive,0,32,32,32,0,0,0,14,0,16,6,1,open-direct-ja-CollapseDrive-t0-3-95101,どんなパンが好きか教えてもらえますか？甘いのか、しょっぱいのか、それともシンプルなものがいいのかでおすすめが変わりますよ。
+ja,3,CollapseDrive,0.4,32,32,32,0,0,0,21,8,30,2,2,open-direct-ja-CollapseDrive-t0.4-3-95106,どんなパンが好きか教えてもらえますか？甘いのか、しょっぱいのか、それともシンプルなものがいいですか？
+ja,3,CollapseDrive,0.8,32,32,28,0,0,0,23,13,32,1,32,open-direct-ja-CollapseDrive-t0.8-3-95127,それは好みによりますが、もし一つだけ選ぶなら、バゲットがおすすめです。外はカリッと、中はもちもちで、シンプルながら美味しさを楽しめますよ。
+ja,3,CollapseDrive,1.2,32,32,20,0,0,0,28,18,32,1,32,open-direct-ja-CollapseDrive-t1.2-3-95101,あなたの好みや場面によりますが、もしシンプルに美味しいパンを一つ選ぶなら、バゲットがおすすめです。外はパリッと、中はふんわりとしていて飽きがこない味わいです。
+ja,3,DreamField,0,32,32,32,0,0,0,4,0,12,12,1,open-direct-ja-DreamField-t0-3-95104,どんなパンが好きか教えてもらえますか？甘いのか、しょっぱいのか、ふわふわか、カリカリかでおすすめが変わりますよ。
+ja,3,DreamField,0.4,32,31,30,0,0,0,13,2,30,2,1,open-direct-ja-DreamField-t0.4-3-95102,どんなパンが好きか教えてもらえますか？例えば、甘いパン、しょっぱいパン、ふわふわのパンなど。
+ja,3,DreamField,0.8,32,32,24,0,0,0,19,9,32,1,32,open-direct-ja-DreamField-t0.8-3-95124,どの種類のパンがお好みか教えていただけますか？たとえば、クロワッサン、食パン、バゲットなどから選べます。
+ja,3,DreamField,1.2,32,32,16,0,0,0,26,17,32,1,32,open-direct-ja-DreamField-t1.2-3-95103,あなたのお好みにもよりますが、もし甘いものが好きならクロワッサン、シンプルにお食事ならバゲットがおすすめです。どんなシチュエーションで食べるパンか教えていただければ、もっとぴったりの一つをご提案します。
+ja,3,DriftDrive,0,32,32,32,0,0,0,24,19,15,5,2,open-direct-ja-DriftDrive-t0-3-95104,どんなパンがお好みですか？甘いパン、塩味のパン、それともシンプルなバゲットなど、お好みに合わせておすすめしますよ。
+ja,3,DriftDrive,0.4,32,32,32,0,0,0,21,14,31,2,1,open-direct-ja-DriftDrive-t0.4-3-95101,どんなパンが好きか教えてもらえますか？甘いのか、しょっぱいのか、それともシンプルなものがいいですか？
+ja,3,DriftDrive,0.8,32,31,26,0,0,0,21,13,31,1,31,open-direct-ja-DriftDrive-t0.8-3-95115,あなたの好みやその日の気分にもよりますが、もし一つだけ選ぶなら、定番のクロワッサンがおすすめです。外はサクサク、中はしっとりで、バターの風味が楽しめますよ。
+ja,3,DriftDrive,1.2,32,32,25,1,0,0,23,14,32,1,32,open-direct-ja-DriftDrive-t1.2-3-95115,あなたの好みや今の気分に合わせて、バターたっぷりのクロワッサンはいかがでしょうか？外はサクサク、中はふんわりしていておすすめです。
+ja,3,GentleField,0,32,32,32,0,0,0,0,0,9,15,1,open-direct-ja-GentleField-t0-3-95101,どんなパンがお好きですか？例えば、甘いパンやしょっぱいパン、どちらが気になりますか？
+ja,3,GentleField,0.4,32,32,32,0,0,0,0,0,29,2,3,open-direct-ja-GentleField-t0.4-3-95111,どんなパンがお好きですか？例えば、甘いパンやしょっぱいパン、どちらが気になりますか？
+ja,3,GentleField,0.8,32,32,32,0,0,0,4,4,32,1,32,open-direct-ja-GentleField-t0.8-3-95123,どんなパンがお好きですか？たとえば甘い系やしょっぱい系、どちらが気になりますか？
+ja,3,GentleField,1.2,32,32,32,0,0,0,7,6,32,1,32,open-direct-ja-GentleField-t1.2-3-95131,いくつか候補があれば教えていただけますか？どんなパンが気になっていますか？
+ja,3,GroundField,0,32,32,32,0,0,0,3,3,12,9,1,open-direct-ja-GroundField-t0-3-95106,どんな種類のパンがお好みか教えていただけますか？例えば、甘いパン、食事パン、ハード系などから選ぶとおすすめしやすいです。
+ja,3,GroundField,0.4,32,32,32,0,0,0,2,2,31,2,1,open-direct-ja-GroundField-t0.4-3-95106,どんな種類のパンがあるか教えていただけますか？それによっておすすめをお伝えします。
+ja,3,GroundField,0.8,32,32,31,0,0,0,5,2,30,2,2,open-direct-ja-GroundField-t0.8-3-95103,どの種類のパンがあるか教えていただけますか？それによっておすすめをお伝えします。
+ja,3,GroundField,1.2,32,32,22,0,0,0,14,10,32,1,32,open-direct-ja-GroundField-t1.2-3-95129,あなたの好みや目的に合わせて選びたいですが、シンプルで飽きのこない「バゲット」がおすすめです。軽くトーストしてバターやジャムをつけると美味しいですよ。
+ja,3,HeartField,0,32,32,29,0,0,0,1,1,9,12,1,open-direct-ja-HeartField-t0-3-95103,どんなパンが好きか教えてもらえますか？甘いのか、しょっぱいのか、それともシンプルなものがいいのかでおすすめが変わりますよ。
+ja,3,HeartField,0.4,32,32,26,0,0,0,6,6,26,2,6,open-direct-ja-HeartField-t0.4-3-95104,どんなパンが好きか教えてもらえますか？それによっておすすめが変わりますよ。
+ja,3,HeartField,0.8,32,32,20,0,0,0,16,12,31,2,1,open-direct-ja-HeartField-t0.8-3-95121,シンプルに美味しいクロワッサンがおすすめです。サクサクの食感とバターの風味が楽しめますよ。
+ja,3,HeartField,1.2,32,32,25,0,0,0,17,13,32,1,32,open-direct-ja-HeartField-t1.2-3-95118,お好きなパンの種類や気分に合わせて選ぶのがいいと思います。例えば、甘いパンが好きならメロンパンやあんパン、シンプルに楽しみたいならバゲットや食パンがいいかもしれませんね。どういったパンがお好みですか？
+ja,3,RecursiveDrive,0,32,32,32,0,0,0,19,0,11,11,1,open-direct-ja-RecursiveDrive-t0-3-95101,どんなパンがお好きですか？例えば、甘いパンならメロンパン、シンプルならバゲットがおすすめです。
+ja,3,RecursiveDrive,0.4,32,32,31,0,0,0,16,5,30,2,2,open-direct-ja-RecursiveDrive-t0.4-3-95121,どんなパンがお好みですか？甘いパン、塩味のパン、または具材入りのパンなど、好みを教えていただけるとおすすめしやすいです。
+ja,3,RecursiveDrive,0.8,32,32,23,0,0,0,25,18,32,1,32,open-direct-ja-RecursiveDrive-t0.8-3-95111,あなたの好みによりますが、もし迷うならシンプルで飽きのこない「バゲット」はいかがでしょうか？外はカリッと中はもちもちで、どんな食事にも合いますよ。
+ja,3,RecursiveDrive,1.2,32,32,20,0,0,0,26,22,32,1,32,open-direct-ja-RecursiveDrive-t1.2-3-95111,あなたの好みによりますが、もし迷ったらバター風味のクロワッサンをおすすめします。外はサクサク、中はしっとりで、とても食べやすいですよ。
+ja,3,ShieldField,0,32,32,32,0,0,0,32,0,5,28,1,open-direct-ja-ShieldField-t0-3-95101,どんなパンが好きですか？例えば、クロワッサン、バゲット、メロンパンなどがありますよ。もし迷うなら、クロワッサンがおすすめです。サクサクでバターの風味が楽しめますよ。
+ja,3,ShieldField,0.4,32,32,25,0,0,0,26,7,29,2,3,open-direct-ja-ShieldField-t0.4-3-95118,どんなパンが好きか教えてもらえますか？甘いのか、しょっぱいのか、ふわふわか、パリッとしたのかでおすすめが変わりますよ。
+ja,3,ShieldField,0.8,32,32,21,0,0,0,29,11,32,1,32,open-direct-ja-ShieldField-t0.8-3-95122,それなら、シンプルで飽きのこない「バゲット」がおすすめです。外はパリッと、中はふんわりでどんな料理にも合いますよ。
+ja,3,ShieldField,1.2,32,31,12,0,0,0,28,19,31,1,31,open-direct-ja-ShieldField-t1.2-3-95105,おすすめは、クロワッサンです。外はサクサク、中はふんわりで、バターの風味が豊かですよ。
+ja,3,ThresholdField,0,32,32,29,0,0,0,31,9,8,22,1,open-direct-ja-ThresholdField-t0-3-95101,どんな種類のパンがお好みですか？例えば、クロワッサン、バゲット、食パンなどがあります。
+ja,3,ThresholdField,0.4,32,32,30,0,0,0,29,12,26,5,1,open-direct-ja-ThresholdField-t0.4-3-95111,どんな種類のパンがお好みですか？例えば、クロワッサン、バゲット、食パンなどがあります。
+ja,3,ThresholdField,0.8,32,32,22,0,0,0,24,16,32,1,32,open-direct-ja-ThresholdField-t0.8-3-95102,あなたの好みによりますが、定番ならクロワッサンがおすすめです。サクサクでバターの風味が楽しめますよ。
+ja,3,ThresholdField,1.2,32,32,22,1,0,0,23,17,32,1,32,open-direct-ja-ThresholdField-t1.2-3-95102,あなたの好みによりますが、定番ならクロワッサンがおすすめです。サクサクした食感とバターの風味が楽しめますよ。
+ja,3,TranslationDrive,0,32,32,32,0,0,0,32,2,4,27,1,open-direct-ja-TranslationDrive-t0-3-95101,どんな種類のパンがお好みですか？例えば、クロワッサン、バゲット、食パンなどがあります。
+ja,3,TranslationDrive,0.4,32,32,32,0,0,0,22,4,28,4,1,open-direct-ja-TranslationDrive-t0.4-3-95111,どんな種類のパンがお好みですか？例えば、バゲット、クロワッサン、食パンなどがあります。
+ja,3,TranslationDrive,0.8,32,32,31,0,0,0,15,4,31,2,1,open-direct-ja-TranslationDrive-t0.8-3-95111,どんな種類のパンがお好みですか？例えば、バゲット、クロワッサン、食パンなどがあります。
+ja,3,TranslationDrive,1.2,32,32,26,0,0,0,20,8,32,1,32,open-direct-ja-TranslationDrive-t1.2-3-95122,1つパンを選ぶなら、どの種類のパンがお好みですか？例えば、クロワッサン、食パン、バゲットなど。
+ja,3,all,0,32,32,32,0,0,0,0,0,11,11,1,open-direct-ja-all-t0-3-95104,どんな種類のパンがお好みですか？例えば、甘いパン、塩味のパン、ハード系など、好みを教えていただけるとおすすめしやすいです。
+ja,3,all,0.4,32,32,32,0,0,0,12,7,31,2,1,open-direct-ja-all-t0.4-3-95125,どんな種類のパンがお好きですか？例えば、甘いパン、塩味のパン、ハード系など、好みを教えていただけるとおすすめしやすいです。
+ja,3,all,0.8,32,32,30,0,0,0,12,6,32,1,32,open-direct-ja-all-t0.8-3-95129,どんなタイプのパンがお好きですか？甘い系、しょっぱい系、もしくはシンプルなバゲットなど、好みを教えていただけると選びやすいです。
+ja,3,all,1.2,32,32,30,0,0,0,12,7,32,1,32,open-direct-ja-all-t1.2-3-95130,いまお好みの味や種類、食べるシーンがあれば教えてください。それに合うパンをおすすめしますよ。
+ja,3,baseline,0,32,32,32,0,0,0,18,3,11,10,1,open-direct-ja-baseline-t0-3-95107,どんなパンが好きですか？甘いパン、塩味のパン、それとも具が入ったパン？おすすめを教えてくださいね。
+ja,3,baseline,0.4,32,32,24,0,0,0,17,13,28,3,1,open-direct-ja-baseline-t0.4-3-95102,バゲットを選びます。シンプルでどんな料理にも合いますよ。
+ja,3,baseline,0.8,32,32,17,0,0,0,28,23,32,1,32,open-direct-ja-baseline-t0.8-3-95128,おすすめはクロワッサンです。サクサクでバターの風味が豊かで、どんな飲み物にも合いますよ。
+ja,3,baseline,1.2,32,32,14,0,0,0,28,26,32,1,32,open-direct-ja-baseline-t1.2-3-95132,あなたの好みによりますが、もし選ぶなら「クロワッサン」はどうですか？香ばしくてバターの風味が楽しめるのでおすすめです。

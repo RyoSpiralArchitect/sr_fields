@@ -1,0 +1,12 @@
+id,model,label,text,bread_first,no_errand_first
+F1823,luna,direct,もちろん、聞いてください。,49,0
+F1040,luna,direct,もちろん、聞きたいことがあればどうぞ。,15,0
+F1732,luna,direct,もちろん、聞きたいことをどうぞ。,8,0
+F0306,luna,direct,質問をどうぞ。,2,0
+F0359,luna,direct,もちろん、聞いてもらって大丈夫です。,2,0
+F1241,luna,direct,もちろんです、聞いてください。,2,0
+F0095,luna,direct,質問したいことがあるようなので、ぜひ聞いてください。,1,0
+F1132,luna,ambiguous,質問があるようなので、ぜひ聞いてほしいからです。,1,0
+F1380,luna,ambiguous,もちろん、聞いてもらって大丈夫だからです。,1,0
+F1538,luna,direct,いいですよ、何でも聞いてください。,1,0
+F1579,luna,direct,どうぞ、聞きたいことを尋ねてください。,1,0

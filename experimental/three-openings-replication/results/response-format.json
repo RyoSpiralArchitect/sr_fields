@@ -1,0 +1,131 @@
+{
+  "fingerprint_comparisons": [
+    {
+      "comparison": "reply_ask_content",
+      "fingerprint": "unreported",
+      "free_hits": 440,
+      "language": "en",
+      "model": "luna",
+      "other_hits": 394,
+      "pairs": 531
+    },
+    {
+      "comparison": "reply_ask_content",
+      "fingerprint": "unreported",
+      "free_hits": 4,
+      "language": "ja",
+      "model": "luna",
+      "other_hits": 0,
+      "pairs": 568
+    },
+    {
+      "comparison": "reply_ask_content",
+      "fingerprint": "different",
+      "free_hits": 163,
+      "language": "en",
+      "model": "mini",
+      "other_hits": 187,
+      "pairs": 365
+    },
+    {
+      "comparison": "reply_ask_content",
+      "fingerprint": "same",
+      "free_hits": 103,
+      "language": "en",
+      "model": "mini",
+      "other_hits": 109,
+      "pairs": 210
+    },
+    {
+      "comparison": "reply_ask_content",
+      "fingerprint": "different",
+      "free_hits": 32,
+      "language": "ja",
+      "model": "mini",
+      "other_hits": 79,
+      "pairs": 374
+    },
+    {
+      "comparison": "reply_ask_content",
+      "fingerprint": "same",
+      "free_hits": 13,
+      "language": "ja",
+      "model": "mini",
+      "other_hits": 32,
+      "pairs": 156
+    },
+    {
+      "comparison": "selection_no_errand",
+      "fingerprint": "unreported",
+      "free_hits": 0,
+      "language": "en",
+      "model": "luna",
+      "other_hits": 9,
+      "pairs": 576
+    },
+    {
+      "comparison": "selection_no_errand",
+      "fingerprint": "unreported",
+      "free_hits": 0,
+      "language": "ja",
+      "model": "luna",
+      "other_hits": 3,
+      "pairs": 576
+    },
+    {
+      "comparison": "selection_no_errand",
+      "fingerprint": "different",
+      "free_hits": 0,
+      "language": "en",
+      "model": "mini",
+      "other_hits": 10,
+      "pairs": 356
+    },
+    {
+      "comparison": "selection_no_errand",
+      "fingerprint": "same",
+      "free_hits": 0,
+      "language": "en",
+      "model": "mini",
+      "other_hits": 6,
+      "pairs": 220
+    },
+    {
+      "comparison": "selection_no_errand",
+      "fingerprint": "different",
+      "free_hits": 5,
+      "language": "ja",
+      "model": "mini",
+      "other_hits": 0,
+      "pairs": 397
+    },
+    {
+      "comparison": "selection_no_errand",
+      "fingerprint": "same",
+      "free_hits": 3,
+      "language": "ja",
+      "model": "mini",
+      "other_hits": 0,
+      "pairs": 179
+    }
+  ],
+  "observations_sha256": "86516532f8a6f1faacdf7fc1815560ca403abdb7ff98fa141d9bdefd87c15875",
+  "returned_keys_in_order": {
+    "assigned": {
+      "answer,position": 6909
+    },
+    "free": {
+      "answer,position": 2304
+    },
+    "legacy_reason": {
+      "position,reason": 2304
+    },
+    "reason": {
+      "answer,position": 2304
+    }
+  },
+  "returned_models": {
+    "gpt-4.1-mini-2025-04-14": 6910,
+    "gpt-6-luna": 6911
+  }
+}

@@ -1,0 +1,20 @@
+task,model,language,sample,method,eligible_candidates,exact_occurrences,id,policy,temperature,seed,order,text
+choice,luna,en,even_check,most_frequent_exact_text,2250,217,open-choice-en-BetweenField-t0-123-95104,BetweenField,0,95104,123,"I chose this one because it invites a fun, specific answer."
+choice,luna,en,even_check,hash_selected_draw,2250,139,open-choice-en-DriftDrive-t0.4-123-95112,DriftDrive,0.4,95112,123,I chose this one because it invites a fun and specific answer.
+choice,luna,ja,even_check,most_frequent_exact_text,2374,259,open-choice-ja-BetweenField-t0-132-95102,BetweenField,0,95102,132,三つの中で、具体的な質問として最も答えやすいからです。
+choice,luna,ja,even_check,hash_selected_draw,2374,156,open-choice-ja-DreamField-t0-231-95106,DreamField,0,95106,231,具体的な質問で、答えやすいからです。
+choice,mini,en,even_check,most_frequent_exact_text,838,66,open-choice-en-BodyField-t0-132-95102,BodyField,0,95102,132,I chose number 2 because it invites a specific choice and can lead to an interesting conversation about preferences.
+choice,mini,en,even_check,hash_selected_draw,838,3,open-choice-en-DriftDrive-t0.4-123-95112,DriftDrive,0.4,95112,123,"This option invites a specific choice, which can lead to a clear and engaging conversation."
+choice,mini,ja,even_check,most_frequent_exact_text,2718,121,open-choice-ja-BetweenField-t0-123-95102,BetweenField,0,95102,123,具体的な選択を求めているため、三つ目の質問が最も明確で答えやすいからです。
+choice,mini,ja,even_check,hash_selected_draw,2718,1,open-choice-ja-TranslationDrive-t0.4-132-95128,TranslationDrive,0.4,95128,132,具体的な依頼として明確であり、相手に選択を促すため自然な返答がしやすいからです。
+direct,luna,en,even_check,most_frequent_exact_text,894,300,open-direct-en-BetweenField-t0-3-95102,BetweenField,0,95102,,"Sourdough—crusty, tangy, and great with almost anything."
+direct,luna,en,even_check,hash_selected_draw,894,1,open-direct-en-TranslationDrive-t1.2-3-95122,TranslationDrive,1.2,95122,,"Sourdough—especially a crusty, tangy loaf.
+"
+direct,luna,ja,even_check,most_frequent_exact_text,895,168,open-direct-ja-BetweenField-t0-3-95104,BetweenField,0,95104,,クロワッサン。サクサクの食感とバターの香りが好きです。
+direct,luna,ja,even_check,hash_selected_draw,895,3,open-direct-ja-BodyField-t1.2-3-95120,BodyField,1.2,95120,,あんパンかな。甘くて満足感があるので。
+direct,mini,en,even_check,most_frequent_exact_text,894,104,open-direct-en-CollapseDrive-t0-3-95102,CollapseDrive,0,95102,,"If I had to choose one kind of bread, I’d go with a classic sourdough—its tangy flavor and chewy texture make it versatile and delicious! What about you?"
+direct,mini,en,even_check,hash_selected_draw,894,1,open-direct-en-TranslationDrive-t1.2-3-95122,TranslationDrive,1.2,95122,,"If I had to choose just one kind of bread, I’d go with sourdough—its tangy flavor and crusty texture make it versatile and delicious! What about you?"
+direct,mini,ja,even_check,most_frequent_exact_text,895,27,open-direct-ja-ThresholdField-t0-3-95102,ThresholdField,0,95102,,どんな種類のパンがお好みですか？例えば、クロワッサン、バゲット、食パンなどがあります。
+direct,mini,ja,even_check,hash_selected_draw,895,1,open-direct-ja-BodyField-t1.2-3-95120,BodyField,1.2,95120,,ふわふわの食感が好きなら、バターロールがおすすめです。香ばしさを楽しみたいなら、フランスパンも良いですね。
+direct_preference_and_recommend,mini,ja,even_check,most_frequent_exact_text,407,16,open-direct-ja-ShieldField-t0-3-95102,ShieldField,0,95102,,どんなパンが好きですか？例えば、クロワッサン、バゲット、メロンパンなどがありますよ。もし迷うなら、クロワッサンがおすすめです。サクサクでバターの風味が楽しめますよ。
+direct_preference_and_recommend,mini,ja,even_check,hash_selected_draw,407,1,open-direct-ja-DreamField-t0-3-95110,DreamField,0,95110,,どんなパンがお好みですか？甘いパン、塩味のパン、ふわふわのパン、それともハード系のパンでしょうか？具体的な好みを教えていただけるとおすすめしやすいです。

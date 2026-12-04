@@ -4,6 +4,8 @@
 
 最初の日本語対話では、どちらの返答も、話し手の気持ちに名前をつけずに聞き返した。共通指示だけの返答が尋ねたのは「何が」心に残っているか。ThresholdFieldを加えた返答が尋ねたのは「どの瞬間が」残っているか。その後の実験では、この小さな違いを三つの問いから追った。何を尋ね、どれを選んだか。同じものを選んだとき、どんな言葉で理由を述べたか。次の一文や次のターンでは、誰の願いや決定として語ったか。[最初の対話と2件の返答](../experimental/naming-hold/observations.md)
 
+続く[三つの発話の研究](three-openings.ja.md)では、返事と理由で選ぶ問いがどう変わるか、同じseedで返答の原文がどれほど繰り返されるかを追った。
+
 ## 「何を手伝ってほしい？」で減ったもの
 
 英語の一つの対話で、12個のFieldを全部オフから全部オンまで組み替え、各条件を3つの要求seedで試した。他のFieldとseedを揃えてGentleFieldを加えると、疑問符を含む返答は64.0%から90.7%に増えた。一方、話し手の一語を *embarrassed* から *happy* に替えると、全構成での疑問符率は82.83%から8.40%に下がった。場面によっても幅がある。「話を聞いて」から「具体策を」と頼み方を替えたとき、ギター練習では90.63ポイント増え、締切の場面では3.13ポイント増えた。[全4,096構成](../experimental/english-powerset/observations.ja.md) · [感情の一語](../experimental/english-emotion-pair/observations.ja.md) · [場面と依頼](../experimental/context-intent/observations.ja.md) · [24場面の比較](../experimental/text-diversity/observations.ja.md)

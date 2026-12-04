@@ -1,0 +1,48 @@
+{
+  "attempted": 32256,
+  "fingerprints": {
+    "117403cd8121": 3203,
+    "15d5cda51005": 799,
+    "17c48c051ae7": 920,
+    "1a7ac7463668": 167,
+    "2bbc4a58aab8": 3199,
+    "310fffc64980": 852,
+    "3c51d87827c2": 1036,
+    "4eec3fd1688e": 193,
+    "56351a44d235": 955,
+    "5d29e85d4739": 3772,
+    "6d7ee4ba90f7": 1347,
+    "7474c8f2fc2a": 56,
+    "75df629e709f": 824,
+    "8f0a2beb8c24": 932,
+    "8f8cdf6e396d": 1784,
+    "99bce7cfdab3": 864,
+    "a07a69f86629": 923,
+    "af48f86bc972": 926,
+    "b607e9914a04": 2879,
+    "b77aef8cb95d": 1469,
+    "caf08f110ad1": 6,
+    "d9843efd882c": 575,
+    "dfd1e9279ea9": 979,
+    "e899ef7452bd": 1003,
+    "edcabb644c7d": 1489,
+    "f9a7f2a073c7": 1036
+  },
+  "observations_sha256": "241ae0d5661f37294118ccbd5c22cfcbf24881cfc3025c3b1d7d84f66eb7038e",
+  "planned": 32256,
+  "receipts_sha256": "07698caa945aba2a1c4c1d8efccc57356702a73818b1ae07d6edc6f5ac85dfc3",
+  "status": {
+    "RemoteDisconnected": 4,
+    "completed": 32188,
+    "unsealed": 64
+  },
+  "unknown_max_usd": 0.0831076,
+  "usage": {
+    "cache_write": 0,
+    "cached": 3084288,
+    "input": 14641849,
+    "output": 943499,
+    "reasoning": 0
+  },
+  "usage_estimate_usd": 6.4410516
+}

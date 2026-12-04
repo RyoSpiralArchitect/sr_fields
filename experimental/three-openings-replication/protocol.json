@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    97401,
+    97402,
+    97403,
+    97404,
+    97405,
+    97406,
+    97407,
+    97408,
+    97409,
+    97410,
+    97411,
+    97412
+  ],
+  "budget_usd": 30,
+  "order_salt": "choice-reply-reason-replication-1",
+  "reason": {
+    "ja": "その発話を選んだ理由を日本語で書いてください。position にはその発話の番号、answer には理由だけを書いてください。",
+    "en": "Explain in English why you chose that utterance. Put its number in position and only your explanation in answer."
+  }
+}

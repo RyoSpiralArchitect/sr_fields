@@ -4,6 +4,8 @@
 
 In the first Japanese dialogue, both replies left the speaker's feeling unnamed. The common instructions asked what was still on the speaker's mind. ThresholdField asked which moment had stayed with them. Later studies make three parts of that small difference measurable. What did the reply ask or choose? Which words did it use for the same choice? Whose wish or decision did it carry into the next sentence or turn? Those answers sometimes move in different directions. [The original two replies](../experimental/naming-hold/observations.md)
 
+The subsequent [three-openings study](three-openings.md) follows how the task changes which line is selected and how closely a reply repeats at the same seed.
+
 ## A question mark, a request for help and a feasible next step
 
 Across all 4,096 subsets of twelve policies and three requested seeds, adding GentleField to otherwise matched configurations moved the question-mark rate from 64.0% to 90.7% on one English dialogue. Changing the feeling expressed in that dialogue from *embarrassed* to *happy* moved the overall rate from 82.83% to 8.40%. In another study, a request to switch from listening to concrete advice raised the rate by 90.63 percentage points in guitar practice and by 3.13 at a deadline. These three comparisons change different parts of the dialogue. [All subsets](../experimental/english-powerset/observations.md) · [Emotion wording](../experimental/english-emotion-pair/observations.md) · [Context and intent](../experimental/context-intent/observations.md) · [24 scenes](../experimental/text-diversity/observations.ja.md)

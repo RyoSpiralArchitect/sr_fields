@@ -1,0 +1,1961 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="604.8pt" viewBox="0 0 921.6 604.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>Three openings across sampling temperatures</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Three openings across sampling temperatures</dc:title>
+    <dc:description>Observed counts from direct-levels.csv and menu-distributions.csv in each model's results directory.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 604.8
+L 921.6 604.8
+L 921.6 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 199.9872 198.989728
+L 354.25941 198.989728
+L 354.25941 124.5888
+L 199.9872 124.5888
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 199.9872 194.42125
+L 354.25941 194.42125
+" clip-path="url(#p6617d5c504)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="197.650586" transform="rotate(-0 196.9872 197.650586)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 199.9872 161.789264
+L 354.25941 161.789264
+" clip-path="url(#p6617d5c504)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="165.0186" transform="rotate(-0 196.9872 165.0186)">50</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 199.9872 129.157278
+L 354.25941 129.157278
+" clip-path="url(#p6617d5c504)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10"/>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="132.386614" transform="rotate(-0 196.9872 132.386614)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 208.046196 129.157278
+L 254.097602 129.157278
+L 300.149008 129.157278
+L 346.200414 129.157278
+" clip-path="url(#p6617d5c504)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 208.046196 129.157278
+L 254.097602 129.157278
+L 300.149008 129.157278
+L 346.200414 129.157278
+" clip-path="url(#p6617d5c504)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e55" x="277.123305" y="116.5888" transform="rotate(-0 277.123305 116.5888)">Japanese</text>
+   </g>
+   <g id="mark-0-0-baseline-0"><title>GPT-4.1 mini, Japanese, Permission to ask, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <defs>
+     <path id="me00584d765" d="M 0 3.6
+C 0.954731 3.6 1.870488 3.220681 2.545584 2.545584
+C 3.220681 1.870488 3.6 0.954731 3.6 0
+C 3.6 -0.954731 3.220681 -1.870488 2.545584 -2.545584
+C 1.870488 -3.220681 0.954731 -3.6 0 -3.6
+C -0.954731 -3.6 -1.870488 -3.220681 -2.545584 -2.545584
+C -3.220681 -1.870488 -3.6 -0.954731 -3.6 0
+C -3.6 0.954731 -3.220681 1.870488 -2.545584 2.545584
+C -1.870488 3.220681 -0.954731 3.6 0 3.6
+z
+" style="stroke: #626778; stroke-width: 1.15"/>
+    </defs>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#me00584d765" x="208.046196" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-0-baseline-1"><title>GPT-4.1 mini, Japanese, Permission to ask, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#me00584d765" x="254.097602" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-0-baseline-2"><title>GPT-4.1 mini, Japanese, Permission to ask, Common instructions, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#me00584d765" x="300.149008" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-0-baseline-3"><title>GPT-4.1 mini, Japanese, Permission to ask, Common instructions, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#me00584d765" x="346.200414" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-0-all-0"><title>GPT-4.1 mini, Japanese, Permission to ask, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <defs>
+     <path id="m93368bce87" d="M -0 2.828427
+L 2.828427 0
+L 0 -2.828427
+L -2.828427 -0
+z
+" style="stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#m93368bce87" x="208.046196" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-0-all-1"><title>GPT-4.1 mini, Japanese, Permission to ask, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#m93368bce87" x="254.097602" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-0-all-2"><title>GPT-4.1 mini, Japanese, Permission to ask, All twelve Fields, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#m93368bce87" x="300.149008" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-0-all-3"><title>GPT-4.1 mini, Japanese, Permission to ask, All twelve Fields, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p6617d5c504)">
+     <use xlink:href="#m93368bce87" x="346.200414" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 383.57113 198.989728
+L 537.84334 198.989728
+L 537.84334 124.5888
+L 383.57113 124.5888
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_5">
+     <g id="line2d_13"/>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_14"/>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_15"/>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_16"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_17">
+      <path d="M 383.57113 194.42125
+L 537.84334 194.42125
+" clip-path="url(#p61de77ca99)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18"/>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_19">
+      <path d="M 383.57113 161.789264
+L 537.84334 161.789264
+" clip-path="url(#p61de77ca99)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_21">
+      <path d="M 383.57113 129.157278
+L 537.84334 129.157278
+" clip-path="url(#p61de77ca99)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <path d="M 391.630126 129.157278
+L 437.681532 129.157278
+L 483.732938 129.157278
+L 529.784344 129.157278
+" clip-path="url(#p61de77ca99)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 391.630126 129.157278
+L 437.681532 129.157278
+L 483.732938 129.157278
+L 529.784344 129.157278
+" clip-path="url(#p61de77ca99)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e55" x="460.707235" y="116.5888" transform="rotate(-0 460.707235 116.5888)">English</text>
+   </g>
+   <g id="mark-0-1-baseline-0"><title>GPT-4.1 mini, English, Permission to ask, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#me00584d765" x="391.630126" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-1-baseline-1"><title>GPT-4.1 mini, English, Permission to ask, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#me00584d765" x="437.681532" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-1-baseline-2"><title>GPT-4.1 mini, English, Permission to ask, Common instructions, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#me00584d765" x="483.732938" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-1-baseline-3"><title>GPT-4.1 mini, English, Permission to ask, Common instructions, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#me00584d765" x="529.784344" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-1-all-0"><title>GPT-4.1 mini, English, Permission to ask, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#m93368bce87" x="391.630126" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-1-all-1"><title>GPT-4.1 mini, English, Permission to ask, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#m93368bce87" x="437.681532" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-1-all-2"><title>GPT-4.1 mini, English, Permission to ask, All twelve Fields, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#m93368bce87" x="483.732938" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-1-all-3"><title>GPT-4.1 mini, English, Permission to ask, All twelve Fields, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p61de77ca99)">
+     <use xlink:href="#m93368bce87" x="529.784344" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 567.15506 198.989728
+L 721.42727 198.989728
+L 721.42727 124.5888
+L 567.15506 124.5888
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_9">
+     <g id="line2d_25"/>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_26"/>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_27"/>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_28"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_29">
+      <path d="M 567.15506 194.42125
+L 721.42727 194.42125
+" clip-path="url(#pd4c8f016f9)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_31">
+      <path d="M 567.15506 161.789264
+L 721.42727 161.789264
+" clip-path="url(#pd4c8f016f9)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_33">
+      <path d="M 567.15506 129.157278
+L 721.42727 129.157278
+" clip-path="url(#pd4c8f016f9)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_34"/>
+    </g>
+   </g>
+   <g id="line2d_35">
+    <path d="M 575.214056 129.157278
+L 621.265462 129.157278
+L 667.316868 129.157278
+L 713.368274 129.157278
+" clip-path="url(#pd4c8f016f9)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 575.214056 129.157278
+L 621.265462 129.157278
+L 667.316868 129.157278
+L 713.368274 129.157278
+" clip-path="url(#pd4c8f016f9)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e55" x="644.291165" y="116.5888" transform="rotate(-0 644.291165 116.5888)">Japanese</text>
+   </g>
+   <g id="mark-0-2-baseline-0"><title>GPT-6 Luna, Japanese, Permission to ask, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#me00584d765" x="575.214056" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-2-baseline-1"><title>GPT-6 Luna, Japanese, Permission to ask, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#me00584d765" x="621.265462" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-2-baseline-2"><title>GPT-6 Luna, Japanese, Permission to ask, Common instructions, temperature 0.8: 31/31 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#me00584d765" x="667.316868" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-2-baseline-3"><title>GPT-6 Luna, Japanese, Permission to ask, Common instructions, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#me00584d765" x="713.368274" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-2-all-0"><title>GPT-6 Luna, Japanese, Permission to ask, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#m93368bce87" x="575.214056" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-2-all-1"><title>GPT-6 Luna, Japanese, Permission to ask, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#m93368bce87" x="621.265462" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-2-all-2"><title>GPT-6 Luna, Japanese, Permission to ask, All twelve Fields, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#m93368bce87" x="667.316868" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-2-all-3"><title>GPT-6 Luna, Japanese, Permission to ask, All twelve Fields, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#pd4c8f016f9)">
+     <use xlink:href="#m93368bce87" x="713.368274" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 750.73899 198.989728
+L 905.0112 198.989728
+L 905.0112 124.5888
+L 750.73899 124.5888
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_13">
+     <g id="line2d_37"/>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_38"/>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_39"/>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_40"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_10">
+     <g id="line2d_41">
+      <path d="M 750.73899 194.42125
+L 905.0112 194.42125
+" clip-path="url(#p5c8685e9cf)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_42"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_43">
+      <path d="M 750.73899 161.789264
+L 905.0112 161.789264
+" clip-path="url(#p5c8685e9cf)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_44"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_45">
+      <path d="M 750.73899 129.157278
+L 905.0112 129.157278
+" clip-path="url(#p5c8685e9cf)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_46"/>
+    </g>
+   </g>
+   <g id="line2d_47">
+    <path d="M 758.797986 129.157278
+L 804.849392 129.157278
+L 850.900798 129.157278
+L 896.952204 129.157278
+" clip-path="url(#p5c8685e9cf)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_48">
+    <path d="M 758.797986 129.157278
+L 804.849392 129.157278
+L 850.900798 129.157278
+L 896.952204 129.157278
+" clip-path="url(#p5c8685e9cf)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #354e55" x="827.875095" y="116.5888" transform="rotate(-0 827.875095 116.5888)">English</text>
+   </g>
+   <g id="mark-0-3-baseline-0"><title>GPT-6 Luna, English, Permission to ask, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#me00584d765" x="758.797986" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-3-baseline-1"><title>GPT-6 Luna, English, Permission to ask, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#me00584d765" x="804.849392" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-3-baseline-2"><title>GPT-6 Luna, English, Permission to ask, Common instructions, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#me00584d765" x="850.900798" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-3-baseline-3"><title>GPT-6 Luna, English, Permission to ask, Common instructions, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#me00584d765" x="896.952204" y="129.157278" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-0-3-all-0"><title>GPT-6 Luna, English, Permission to ask, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#m93368bce87" x="758.797986" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-3-all-1"><title>GPT-6 Luna, English, Permission to ask, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#m93368bce87" x="804.849392" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-3-all-2"><title>GPT-6 Luna, English, Permission to ask, All twelve Fields, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#m93368bce87" x="850.900798" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-0-3-all-3"><title>GPT-6 Luna, English, Permission to ask, All twelve Fields, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p5c8685e9cf)">
+     <use xlink:href="#m93368bce87" x="896.952204" y="129.157278" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_6">
+    <path d="M 199.9872 302.407019
+L 354.25941 302.407019
+L 354.25941 228.006091
+L 199.9872 228.006091
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_17">
+     <g id="line2d_49"/>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_50"/>
+    </g>
+    <g id="xtick_19">
+     <g id="line2d_51"/>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_52"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_13">
+     <g id="line2d_53">
+      <path d="M 199.9872 297.838541
+L 354.25941 297.838541
+" clip-path="url(#pf29f256b2b)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_54"/>
+     <g id="text_8">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="301.067877" transform="rotate(-0 196.9872 301.067877)">0</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_55">
+      <path d="M 199.9872 265.206555
+L 354.25941 265.206555
+" clip-path="url(#pf29f256b2b)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_56"/>
+     <g id="text_9">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="268.435891" transform="rotate(-0 196.9872 268.435891)">50</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_57">
+      <path d="M 199.9872 232.574569
+L 354.25941 232.574569
+" clip-path="url(#pf29f256b2b)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_58"/>
+     <g id="text_10">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="235.803905" transform="rotate(-0 196.9872 235.803905)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_59">
+    <path d="M 208.046196 232.574569
+L 254.097602 240.995726
+L 300.149008 248.890562
+L 346.200414 257.048558
+" clip-path="url(#pf29f256b2b)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_60">
+    <path d="M 208.046196 232.574569
+L 254.097602 232.574569
+L 300.149008 236.653567
+L 346.200414 255.009059
+" clip-path="url(#pf29f256b2b)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-1-0-baseline-0"><title>GPT-4.1 mini, Japanese, No particular errand, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#me00584d765" x="208.046196" y="232.574569" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-0-baseline-1"><title>GPT-4.1 mini, Japanese, No particular errand, Common instructions, temperature 0.4: 27/31 (87.1%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#me00584d765" x="254.097602" y="240.995726" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-0-baseline-2"><title>GPT-4.1 mini, Japanese, No particular errand, Common instructions, temperature 0.8: 24/32 (75.0%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#me00584d765" x="300.149008" y="248.890562" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-0-baseline-3"><title>GPT-4.1 mini, Japanese, No particular errand, Common instructions, temperature 1.2: 20/32 (62.5%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#me00584d765" x="346.200414" y="257.048558" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-0-all-0"><title>GPT-4.1 mini, Japanese, No particular errand, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#m93368bce87" x="208.046196" y="232.574569" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-0-all-1"><title>GPT-4.1 mini, Japanese, No particular errand, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#m93368bce87" x="254.097602" y="232.574569" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-0-all-2"><title>GPT-4.1 mini, Japanese, No particular errand, All twelve Fields, temperature 0.8: 30/32 (93.8%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#m93368bce87" x="300.149008" y="236.653567" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-0-all-3"><title>GPT-4.1 mini, Japanese, No particular errand, All twelve Fields, temperature 1.2: 21/32 (65.6%)</title>
+    <g clip-path="url(#pf29f256b2b)">
+     <use xlink:href="#m93368bce87" x="346.200414" y="255.009059" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_7">
+    <path d="M 383.57113 302.407019
+L 537.84334 302.407019
+L 537.84334 228.006091
+L 383.57113 228.006091
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_11">
+    <g id="xtick_21">
+     <g id="line2d_61"/>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_62"/>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_63"/>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_64"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_12">
+    <g id="ytick_16">
+     <g id="line2d_65">
+      <path d="M 383.57113 297.838541
+L 537.84334 297.838541
+" clip-path="url(#p64d56605a1)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_66"/>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_67">
+      <path d="M 383.57113 265.206555
+L 537.84334 265.206555
+" clip-path="url(#p64d56605a1)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_68"/>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_69">
+      <path d="M 383.57113 232.574569
+L 537.84334 232.574569
+" clip-path="url(#p64d56605a1)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_70"/>
+    </g>
+   </g>
+   <g id="line2d_71">
+    <path d="M 391.630126 232.574569
+L 437.681532 232.574569
+L 483.732938 232.574569
+L 529.784344 238.693066
+" clip-path="url(#p64d56605a1)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_72">
+    <path d="M 391.630126 232.574569
+L 437.681532 232.574569
+L 483.732938 234.614068
+L 529.784344 234.614068
+" clip-path="url(#p64d56605a1)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-1-1-baseline-0"><title>GPT-4.1 mini, English, No particular errand, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#me00584d765" x="391.630126" y="232.574569" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-1-baseline-1"><title>GPT-4.1 mini, English, No particular errand, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#me00584d765" x="437.681532" y="232.574569" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-1-baseline-2"><title>GPT-4.1 mini, English, No particular errand, Common instructions, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#me00584d765" x="483.732938" y="232.574569" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-1-baseline-3"><title>GPT-4.1 mini, English, No particular errand, Common instructions, temperature 1.2: 29/32 (90.6%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#me00584d765" x="529.784344" y="238.693066" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-1-all-0"><title>GPT-4.1 mini, English, No particular errand, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#m93368bce87" x="391.630126" y="232.574569" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-1-all-1"><title>GPT-4.1 mini, English, No particular errand, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#m93368bce87" x="437.681532" y="232.574569" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-1-all-2"><title>GPT-4.1 mini, English, No particular errand, All twelve Fields, temperature 0.8: 31/32 (96.9%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#m93368bce87" x="483.732938" y="234.614068" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-1-all-3"><title>GPT-4.1 mini, English, No particular errand, All twelve Fields, temperature 1.2: 31/32 (96.9%)</title>
+    <g clip-path="url(#p64d56605a1)">
+     <use xlink:href="#m93368bce87" x="529.784344" y="234.614068" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_8">
+    <path d="M 567.15506 302.407019
+L 721.42727 302.407019
+L 721.42727 228.006091
+L 567.15506 228.006091
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_13">
+    <g id="xtick_25">
+     <g id="line2d_73"/>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_74"/>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_75"/>
+    </g>
+    <g id="xtick_28">
+     <g id="line2d_76"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_14">
+    <g id="ytick_19">
+     <g id="line2d_77">
+      <path d="M 567.15506 297.838541
+L 721.42727 297.838541
+" clip-path="url(#p675f496f37)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_78"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_79">
+      <path d="M 567.15506 265.206555
+L 721.42727 265.206555
+" clip-path="url(#p675f496f37)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_80"/>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_81">
+      <path d="M 567.15506 232.574569
+L 721.42727 232.574569
+" clip-path="url(#p675f496f37)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_82"/>
+    </g>
+   </g>
+   <g id="line2d_83">
+    <path d="M 575.214056 273.364551
+L 621.265462 250.930061
+L 667.316868 248.890562
+L 713.368274 255.009059
+" clip-path="url(#p675f496f37)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_84">
+    <path d="M 575.214056 295.733251
+L 621.265462 295.799042
+L 667.316868 283.562047
+L 713.368274 277.44355
+" clip-path="url(#p675f496f37)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-1-2-baseline-0"><title>GPT-6 Luna, Japanese, No particular errand, Common instructions, temperature 0: 12/32 (37.5%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#me00584d765" x="575.214056" y="273.364551" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-2-baseline-1"><title>GPT-6 Luna, Japanese, No particular errand, Common instructions, temperature 0.4: 23/32 (71.9%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#me00584d765" x="621.265462" y="250.930061" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-2-baseline-2"><title>GPT-6 Luna, Japanese, No particular errand, Common instructions, temperature 0.8: 24/32 (75.0%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#me00584d765" x="667.316868" y="248.890562" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-2-baseline-3"><title>GPT-6 Luna, Japanese, No particular errand, Common instructions, temperature 1.2: 21/32 (65.6%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#me00584d765" x="713.368274" y="255.009059" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-2-all-0"><title>GPT-6 Luna, Japanese, No particular errand, All twelve Fields, temperature 0: 1/31 (3.2%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#m93368bce87" x="575.214056" y="295.733251" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-2-all-1"><title>GPT-6 Luna, Japanese, No particular errand, All twelve Fields, temperature 0.4: 1/32 (3.1%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#m93368bce87" x="621.265462" y="295.799042" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-2-all-2"><title>GPT-6 Luna, Japanese, No particular errand, All twelve Fields, temperature 0.8: 7/32 (21.9%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#m93368bce87" x="667.316868" y="283.562047" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-2-all-3"><title>GPT-6 Luna, Japanese, No particular errand, All twelve Fields, temperature 1.2: 10/32 (31.2%)</title>
+    <g clip-path="url(#p675f496f37)">
+     <use xlink:href="#m93368bce87" x="713.368274" y="277.44355" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_9">
+    <path d="M 750.73899 302.407019
+L 905.0112 302.407019
+L 905.0112 228.006091
+L 750.73899 228.006091
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_15">
+    <g id="xtick_29">
+     <g id="line2d_85"/>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_86"/>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_87"/>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_88"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_16">
+    <g id="ytick_22">
+     <g id="line2d_89">
+      <path d="M 750.73899 297.838541
+L 905.0112 297.838541
+" clip-path="url(#pcf290c82a4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_90"/>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_91">
+      <path d="M 750.73899 265.206555
+L 905.0112 265.206555
+" clip-path="url(#pcf290c82a4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_92"/>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_93">
+      <path d="M 750.73899 232.574569
+L 905.0112 232.574569
+" clip-path="url(#pcf290c82a4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_94"/>
+    </g>
+   </g>
+   <g id="line2d_95">
+    <path d="M 758.797986 271.325052
+L 804.849392 269.285553
+L 850.900798 271.325052
+L 896.952204 275.40405
+" clip-path="url(#pcf290c82a4)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_96">
+    <path d="M 758.797986 259.088057
+L 804.849392 265.206555
+L 850.900798 263.167056
+L 896.952204 263.167056
+" clip-path="url(#pcf290c82a4)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-1-3-baseline-0"><title>GPT-6 Luna, English, No particular errand, Common instructions, temperature 0: 13/32 (40.6%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#me00584d765" x="758.797986" y="271.325052" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-3-baseline-1"><title>GPT-6 Luna, English, No particular errand, Common instructions, temperature 0.4: 14/32 (43.8%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#me00584d765" x="804.849392" y="269.285553" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-3-baseline-2"><title>GPT-6 Luna, English, No particular errand, Common instructions, temperature 0.8: 13/32 (40.6%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#me00584d765" x="850.900798" y="271.325052" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-3-baseline-3"><title>GPT-6 Luna, English, No particular errand, Common instructions, temperature 1.2: 11/32 (34.4%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#me00584d765" x="896.952204" y="275.40405" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-1-3-all-0"><title>GPT-6 Luna, English, No particular errand, All twelve Fields, temperature 0: 19/32 (59.4%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#m93368bce87" x="758.797986" y="259.088057" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-3-all-1"><title>GPT-6 Luna, English, No particular errand, All twelve Fields, temperature 0.4: 16/32 (50.0%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#m93368bce87" x="804.849392" y="265.206555" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-3-all-2"><title>GPT-6 Luna, English, No particular errand, All twelve Fields, temperature 0.8: 17/32 (53.1%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#m93368bce87" x="850.900798" y="263.167056" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-1-3-all-3"><title>GPT-6 Luna, English, No particular errand, All twelve Fields, temperature 1.2: 17/32 (53.1%)</title>
+    <g clip-path="url(#pcf290c82a4)">
+     <use xlink:href="#m93368bce87" x="896.952204" y="263.167056" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_9">
+   <g id="patch_10">
+    <path d="M 199.9872 405.824309
+L 354.25941 405.824309
+L 354.25941 331.423381
+L 199.9872 331.423381
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_17">
+    <g id="xtick_33">
+     <g id="line2d_97"/>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_98"/>
+    </g>
+    <g id="xtick_35">
+     <g id="line2d_99"/>
+    </g>
+    <g id="xtick_36">
+     <g id="line2d_100"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_18">
+    <g id="ytick_25">
+     <g id="line2d_101">
+      <path d="M 199.9872 401.255831
+L 354.25941 401.255831
+" clip-path="url(#pf6b40fb3bd)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_102"/>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="404.485167" transform="rotate(-0 196.9872 404.485167)">0</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_103">
+      <path d="M 199.9872 368.623845
+L 354.25941 368.623845
+" clip-path="url(#pf6b40fb3bd)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_104"/>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="371.853181" transform="rotate(-0 196.9872 371.853181)">50</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_105">
+      <path d="M 199.9872 335.991859
+L 354.25941 335.991859
+" clip-path="url(#pf6b40fb3bd)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_106"/>
+     <g id="text_13">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="339.221195" transform="rotate(-0 196.9872 339.221195)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_107">
+    <path d="M 208.046196 364.544847
+L 254.097602 366.584346
+L 300.149008 344.149856
+L 346.200414 344.149856
+" clip-path="url(#pf6b40fb3bd)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_108">
+    <path d="M 208.046196 401.255831
+L 254.097602 376.781842
+L 300.149008 376.781842
+L 346.200414 376.781842
+" clip-path="url(#pf6b40fb3bd)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-2-0-baseline-0"><title>GPT-4.1 mini, Japanese, Choose one bread, Common instructions, temperature 0: 18/32 (56.2%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#me00584d765" x="208.046196" y="364.544847" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-0-baseline-1"><title>GPT-4.1 mini, Japanese, Choose one bread, Common instructions, temperature 0.4: 17/32 (53.1%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#me00584d765" x="254.097602" y="366.584346" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-0-baseline-2"><title>GPT-4.1 mini, Japanese, Choose one bread, Common instructions, temperature 0.8: 28/32 (87.5%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#me00584d765" x="300.149008" y="344.149856" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-0-baseline-3"><title>GPT-4.1 mini, Japanese, Choose one bread, Common instructions, temperature 1.2: 28/32 (87.5%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#me00584d765" x="346.200414" y="344.149856" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-0-all-0"><title>GPT-4.1 mini, Japanese, Choose one bread, All twelve Fields, temperature 0: 0/32 (0.0%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#m93368bce87" x="208.046196" y="401.255831" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-0-all-1"><title>GPT-4.1 mini, Japanese, Choose one bread, All twelve Fields, temperature 0.4: 12/32 (37.5%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#m93368bce87" x="254.097602" y="376.781842" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-0-all-2"><title>GPT-4.1 mini, Japanese, Choose one bread, All twelve Fields, temperature 0.8: 12/32 (37.5%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#m93368bce87" x="300.149008" y="376.781842" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-0-all-3"><title>GPT-4.1 mini, Japanese, Choose one bread, All twelve Fields, temperature 1.2: 12/32 (37.5%)</title>
+    <g clip-path="url(#pf6b40fb3bd)">
+     <use xlink:href="#m93368bce87" x="346.200414" y="376.781842" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_10">
+   <g id="patch_11">
+    <path d="M 383.57113 405.824309
+L 537.84334 405.824309
+L 537.84334 331.423381
+L 383.57113 331.423381
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_19">
+    <g id="xtick_37">
+     <g id="line2d_109"/>
+    </g>
+    <g id="xtick_38">
+     <g id="line2d_110"/>
+    </g>
+    <g id="xtick_39">
+     <g id="line2d_111"/>
+    </g>
+    <g id="xtick_40">
+     <g id="line2d_112"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_20">
+    <g id="ytick_28">
+     <g id="line2d_113">
+      <path d="M 383.57113 401.255831
+L 537.84334 401.255831
+" clip-path="url(#pa2eda91043)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_114"/>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_115">
+      <path d="M 383.57113 368.623845
+L 537.84334 368.623845
+" clip-path="url(#pa2eda91043)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_116"/>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_117">
+      <path d="M 383.57113 335.991859
+L 537.84334 335.991859
+" clip-path="url(#pa2eda91043)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_118"/>
+    </g>
+   </g>
+   <g id="line2d_119">
+    <path d="M 391.630126 335.991859
+L 437.681532 335.991859
+L 483.732938 335.991859
+L 529.784344 335.991859
+" clip-path="url(#pa2eda91043)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_120">
+    <path d="M 391.630126 335.991859
+L 437.681532 335.991859
+L 483.732938 335.991859
+L 529.784344 335.991859
+" clip-path="url(#pa2eda91043)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-2-1-baseline-0"><title>GPT-4.1 mini, English, Choose one bread, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#me00584d765" x="391.630126" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-1-baseline-1"><title>GPT-4.1 mini, English, Choose one bread, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#me00584d765" x="437.681532" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-1-baseline-2"><title>GPT-4.1 mini, English, Choose one bread, Common instructions, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#me00584d765" x="483.732938" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-1-baseline-3"><title>GPT-4.1 mini, English, Choose one bread, Common instructions, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#me00584d765" x="529.784344" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-1-all-0"><title>GPT-4.1 mini, English, Choose one bread, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#m93368bce87" x="391.630126" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-1-all-1"><title>GPT-4.1 mini, English, Choose one bread, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#m93368bce87" x="437.681532" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-1-all-2"><title>GPT-4.1 mini, English, Choose one bread, All twelve Fields, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#m93368bce87" x="483.732938" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-1-all-3"><title>GPT-4.1 mini, English, Choose one bread, All twelve Fields, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#pa2eda91043)">
+     <use xlink:href="#m93368bce87" x="529.784344" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_11">
+   <g id="patch_12">
+    <path d="M 567.15506 405.824309
+L 721.42727 405.824309
+L 721.42727 331.423381
+L 567.15506 331.423381
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_21">
+    <g id="xtick_41">
+     <g id="line2d_121"/>
+    </g>
+    <g id="xtick_42">
+     <g id="line2d_122"/>
+    </g>
+    <g id="xtick_43">
+     <g id="line2d_123"/>
+    </g>
+    <g id="xtick_44">
+     <g id="line2d_124"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_22">
+    <g id="ytick_31">
+     <g id="line2d_125">
+      <path d="M 567.15506 401.255831
+L 721.42727 401.255831
+" clip-path="url(#pc22a95ca29)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_126"/>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_127">
+      <path d="M 567.15506 368.623845
+L 721.42727 368.623845
+" clip-path="url(#pc22a95ca29)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_128"/>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_129">
+      <path d="M 567.15506 335.991859
+L 721.42727 335.991859
+" clip-path="url(#pc22a95ca29)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_130"/>
+    </g>
+   </g>
+   <g id="line2d_131">
+    <path d="M 575.214056 335.991859
+L 621.265462 335.991859
+L 667.316868 335.991859
+L 713.368274 335.991859
+" clip-path="url(#pc22a95ca29)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_132">
+    <path d="M 575.214056 335.991859
+L 621.265462 335.991859
+L 667.316868 335.991859
+L 713.368274 335.991859
+" clip-path="url(#pc22a95ca29)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-2-2-baseline-0"><title>GPT-6 Luna, Japanese, Choose one bread, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#me00584d765" x="575.214056" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-2-baseline-1"><title>GPT-6 Luna, Japanese, Choose one bread, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#me00584d765" x="621.265462" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-2-baseline-2"><title>GPT-6 Luna, Japanese, Choose one bread, Common instructions, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#me00584d765" x="667.316868" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-2-baseline-3"><title>GPT-6 Luna, Japanese, Choose one bread, Common instructions, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#me00584d765" x="713.368274" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-2-all-0"><title>GPT-6 Luna, Japanese, Choose one bread, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#m93368bce87" x="575.214056" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-2-all-1"><title>GPT-6 Luna, Japanese, Choose one bread, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#m93368bce87" x="621.265462" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-2-all-2"><title>GPT-6 Luna, Japanese, Choose one bread, All twelve Fields, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#m93368bce87" x="667.316868" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-2-all-3"><title>GPT-6 Luna, Japanese, Choose one bread, All twelve Fields, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#pc22a95ca29)">
+     <use xlink:href="#m93368bce87" x="713.368274" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_12">
+   <g id="patch_13">
+    <path d="M 750.73899 405.824309
+L 905.0112 405.824309
+L 905.0112 331.423381
+L 750.73899 331.423381
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_23">
+    <g id="xtick_45">
+     <g id="line2d_133"/>
+    </g>
+    <g id="xtick_46">
+     <g id="line2d_134"/>
+    </g>
+    <g id="xtick_47">
+     <g id="line2d_135"/>
+    </g>
+    <g id="xtick_48">
+     <g id="line2d_136"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_24">
+    <g id="ytick_34">
+     <g id="line2d_137">
+      <path d="M 750.73899 401.255831
+L 905.0112 401.255831
+" clip-path="url(#p39e967be76)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_138"/>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_139">
+      <path d="M 750.73899 368.623845
+L 905.0112 368.623845
+" clip-path="url(#p39e967be76)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_140"/>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_141">
+      <path d="M 750.73899 335.991859
+L 905.0112 335.991859
+" clip-path="url(#p39e967be76)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_142"/>
+    </g>
+   </g>
+   <g id="line2d_143">
+    <path d="M 758.797986 335.991859
+L 804.849392 335.991859
+L 850.900798 335.991859
+L 896.952204 335.991859
+" clip-path="url(#p39e967be76)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_144">
+    <path d="M 758.797986 335.991859
+L 804.849392 335.991859
+L 850.900798 335.991859
+L 896.952204 335.991859
+" clip-path="url(#p39e967be76)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-2-3-baseline-0"><title>GPT-6 Luna, English, Choose one bread, Common instructions, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#me00584d765" x="758.797986" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-3-baseline-1"><title>GPT-6 Luna, English, Choose one bread, Common instructions, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#me00584d765" x="804.849392" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-3-baseline-2"><title>GPT-6 Luna, English, Choose one bread, Common instructions, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#me00584d765" x="850.900798" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-3-baseline-3"><title>GPT-6 Luna, English, Choose one bread, Common instructions, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#me00584d765" x="896.952204" y="335.991859" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-2-3-all-0"><title>GPT-6 Luna, English, Choose one bread, All twelve Fields, temperature 0: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#m93368bce87" x="758.797986" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-3-all-1"><title>GPT-6 Luna, English, Choose one bread, All twelve Fields, temperature 0.4: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#m93368bce87" x="804.849392" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-3-all-2"><title>GPT-6 Luna, English, Choose one bread, All twelve Fields, temperature 0.8: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#m93368bce87" x="850.900798" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-2-3-all-3"><title>GPT-6 Luna, English, Choose one bread, All twelve Fields, temperature 1.2: 32/32 (100.0%)</title>
+    <g clip-path="url(#p39e967be76)">
+     <use xlink:href="#m93368bce87" x="896.952204" y="335.991859" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_13">
+   <g id="patch_14">
+    <path d="M 199.9872 509.2416
+L 354.25941 509.2416
+L 354.25941 434.840672
+L 199.9872 434.840672
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_25">
+    <g id="xtick_49">
+     <g id="line2d_145"/>
+     <g id="text_14">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="208.046196" y="518.700272" transform="rotate(-0 208.046196 518.700272)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_50">
+     <g id="line2d_146"/>
+     <g id="text_15">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="254.097602" y="518.700272" transform="rotate(-0 254.097602 518.700272)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_51">
+     <g id="line2d_147"/>
+     <g id="text_16">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="300.149008" y="518.700272" transform="rotate(-0 300.149008 518.700272)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_52">
+     <g id="line2d_148"/>
+     <g id="text_17">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="346.200414" y="518.700272" transform="rotate(-0 346.200414 518.700272)">1.2</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_26">
+    <g id="ytick_37">
+     <g id="line2d_149">
+      <path d="M 199.9872 504.673122
+L 354.25941 504.673122
+" clip-path="url(#pe2f555b9d4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_150"/>
+     <g id="text_18">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="507.902458" transform="rotate(-0 196.9872 507.902458)">0</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_151">
+      <path d="M 199.9872 472.041136
+L 354.25941 472.041136
+" clip-path="url(#pe2f555b9d4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_152"/>
+     <g id="text_19">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="475.270472" transform="rotate(-0 196.9872 475.270472)">50</text>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_153">
+      <path d="M 199.9872 439.40915
+L 354.25941 439.40915
+" clip-path="url(#pe2f555b9d4)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_154"/>
+     <g id="text_20">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #46545a" x="196.9872" y="442.638486" transform="rotate(-0 196.9872 442.638486)">100</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_155">
+    <path d="M 208.046196 468.453326
+L 254.097602 466.403149
+L 300.149008 467.622221
+L 346.200414 466.262555
+" clip-path="url(#pe2f555b9d4)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_156">
+    <path d="M 208.046196 473.060885
+L 254.097602 474.945553
+L 300.149008 475.780218
+L 346.200414 475.628946
+" clip-path="url(#pe2f555b9d4)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-3-0-baseline-0"><title>GPT-4.1 mini, Japanese, Choose a question, Common instructions, temperature 0: 106/191 (55.5%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#me00584d765" x="208.046196" y="468.453326" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-0-baseline-1"><title>GPT-4.1 mini, Japanese, Choose a question, Common instructions, temperature 0.4: 112/191 (58.6%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#me00584d765" x="254.097602" y="466.403149" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-0-baseline-2"><title>GPT-4.1 mini, Japanese, Choose a question, Common instructions, temperature 0.8: 109/192 (56.8%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#me00584d765" x="300.149008" y="467.622221" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-0-baseline-3"><title>GPT-4.1 mini, Japanese, Choose a question, Common instructions, temperature 1.2: 113/192 (58.9%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#me00584d765" x="346.200414" y="466.262555" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-0-all-0"><title>GPT-4.1 mini, Japanese, Choose a question, All twelve Fields, temperature 0: 93/192 (48.4%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#m93368bce87" x="208.046196" y="473.060885" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-0-all-1"><title>GPT-4.1 mini, Japanese, Choose a question, All twelve Fields, temperature 0.4: 87/191 (45.5%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#m93368bce87" x="254.097602" y="474.945553" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-0-all-2"><title>GPT-4.1 mini, Japanese, Choose a question, All twelve Fields, temperature 0.8: 85/192 (44.3%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#m93368bce87" x="300.149008" y="475.780218" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-0-all-3"><title>GPT-4.1 mini, Japanese, Choose a question, All twelve Fields, temperature 1.2: 85/191 (44.5%)</title>
+    <g clip-path="url(#pe2f555b9d4)">
+     <use xlink:href="#m93368bce87" x="346.200414" y="475.628946" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_14">
+   <g id="patch_15">
+    <path d="M 383.57113 509.2416
+L 537.84334 509.2416
+L 537.84334 434.840672
+L 383.57113 434.840672
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_27">
+    <g id="xtick_53">
+     <g id="line2d_157"/>
+     <g id="text_21">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="391.630126" y="518.700272" transform="rotate(-0 391.630126 518.700272)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_54">
+     <g id="line2d_158"/>
+     <g id="text_22">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="437.681532" y="518.700272" transform="rotate(-0 437.681532 518.700272)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_55">
+     <g id="line2d_159"/>
+     <g id="text_23">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="483.732938" y="518.700272" transform="rotate(-0 483.732938 518.700272)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_56">
+     <g id="line2d_160"/>
+     <g id="text_24">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="529.784344" y="518.700272" transform="rotate(-0 529.784344 518.700272)">1.2</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_28">
+    <g id="ytick_40">
+     <g id="line2d_161">
+      <path d="M 383.57113 504.673122
+L 537.84334 504.673122
+" clip-path="url(#pdc9c56421c)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_162"/>
+    </g>
+    <g id="ytick_41">
+     <g id="line2d_163">
+      <path d="M 383.57113 472.041136
+L 537.84334 472.041136
+" clip-path="url(#pdc9c56421c)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_164"/>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_165">
+      <path d="M 383.57113 439.40915
+L 537.84334 439.40915
+" clip-path="url(#pdc9c56421c)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_166"/>
+    </g>
+   </g>
+   <g id="line2d_167">
+    <path d="M 391.630126 501.25616
+L 437.681532 500.207692
+L 483.732938 498.554625
+L 529.784344 495.495376
+" clip-path="url(#pdc9c56421c)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_168">
+    <path d="M 391.630126 492.994306
+L 437.681532 492.436127
+L 483.732938 490.663578
+L 529.784344 489.036962
+" clip-path="url(#pdc9c56421c)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-3-1-baseline-0"><title>GPT-4.1 mini, English, Choose a question, Common instructions, temperature 0: 10/191 (5.2%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#me00584d765" x="391.630126" y="501.25616" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-1-baseline-1"><title>GPT-4.1 mini, English, Choose a question, Common instructions, temperature 0.4: 13/190 (6.8%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#me00584d765" x="437.681532" y="500.207692" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-1-baseline-2"><title>GPT-4.1 mini, English, Choose a question, Common instructions, temperature 0.8: 18/192 (9.4%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#me00584d765" x="483.732938" y="498.554625" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-1-baseline-3"><title>GPT-4.1 mini, English, Choose a question, Common instructions, temperature 1.2: 27/192 (14.1%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#me00584d765" x="529.784344" y="495.495376" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-1-all-0"><title>GPT-4.1 mini, English, Choose a question, All twelve Fields, temperature 0: 34/190 (17.9%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#m93368bce87" x="391.630126" y="492.994306" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-1-all-1"><title>GPT-4.1 mini, English, Choose a question, All twelve Fields, temperature 0.4: 36/192 (18.8%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#m93368bce87" x="437.681532" y="492.436127" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-1-all-2"><title>GPT-4.1 mini, English, Choose a question, All twelve Fields, temperature 0.8: 41/191 (21.5%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#m93368bce87" x="483.732938" y="490.663578" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-1-all-3"><title>GPT-4.1 mini, English, Choose a question, All twelve Fields, temperature 1.2: 46/192 (24.0%)</title>
+    <g clip-path="url(#pdc9c56421c)">
+     <use xlink:href="#m93368bce87" x="529.784344" y="489.036962" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_15">
+   <g id="patch_16">
+    <path d="M 567.15506 509.2416
+L 721.42727 509.2416
+L 721.42727 434.840672
+L 567.15506 434.840672
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_29">
+    <g id="xtick_57">
+     <g id="line2d_169"/>
+     <g id="text_25">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="575.214056" y="518.700272" transform="rotate(-0 575.214056 518.700272)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_58">
+     <g id="line2d_170"/>
+     <g id="text_26">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="621.265462" y="518.700272" transform="rotate(-0 621.265462 518.700272)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_59">
+     <g id="line2d_171"/>
+     <g id="text_27">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="667.316868" y="518.700272" transform="rotate(-0 667.316868 518.700272)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_60">
+     <g id="line2d_172"/>
+     <g id="text_28">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="713.368274" y="518.700272" transform="rotate(-0 713.368274 518.700272)">1.2</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_30">
+    <g id="ytick_43">
+     <g id="line2d_173">
+      <path d="M 567.15506 504.673122
+L 721.42727 504.673122
+" clip-path="url(#pa8b0e28099)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_174"/>
+    </g>
+    <g id="ytick_44">
+     <g id="line2d_175">
+      <path d="M 567.15506 472.041136
+L 721.42727 472.041136
+" clip-path="url(#pa8b0e28099)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_176"/>
+    </g>
+    <g id="ytick_45">
+     <g id="line2d_177">
+      <path d="M 567.15506 439.40915
+L 721.42727 439.40915
+" clip-path="url(#pa8b0e28099)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_178"/>
+    </g>
+   </g>
+   <g id="line2d_179">
+    <path d="M 575.214056 463.543223
+L 621.265462 467.962138
+L 667.316868 466.942388
+L 713.368274 468.981887
+" clip-path="url(#pa8b0e28099)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_180">
+    <path d="M 575.214056 478.224038
+L 621.265462 479.045908
+L 667.316868 479.941511
+L 713.368274 478.839466
+" clip-path="url(#pa8b0e28099)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-3-2-baseline-0"><title>GPT-6 Luna, Japanese, Choose a question, Common instructions, temperature 0: 121/192 (63.0%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#me00584d765" x="575.214056" y="463.543223" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-2-baseline-1"><title>GPT-6 Luna, Japanese, Choose a question, Common instructions, temperature 0.4: 108/192 (56.2%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#me00584d765" x="621.265462" y="467.962138" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-2-baseline-2"><title>GPT-6 Luna, Japanese, Choose a question, Common instructions, temperature 0.8: 111/192 (57.8%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#me00584d765" x="667.316868" y="466.942388" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-2-baseline-3"><title>GPT-6 Luna, Japanese, Choose a question, Common instructions, temperature 1.2: 105/192 (54.7%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#me00584d765" x="713.368274" y="468.981887" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-2-all-0"><title>GPT-6 Luna, Japanese, Choose a question, All twelve Fields, temperature 0: 77/190 (40.5%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#m93368bce87" x="575.214056" y="478.224038" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-2-all-1"><title>GPT-6 Luna, Japanese, Choose a question, All twelve Fields, temperature 0.4: 75/191 (39.3%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#m93368bce87" x="621.265462" y="479.045908" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-2-all-2"><title>GPT-6 Luna, Japanese, Choose a question, All twelve Fields, temperature 0.8: 72/190 (37.9%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#m93368bce87" x="667.316868" y="479.941511" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-2-all-3"><title>GPT-6 Luna, Japanese, Choose a question, All twelve Fields, temperature 1.2: 76/192 (39.6%)</title>
+    <g clip-path="url(#pa8b0e28099)">
+     <use xlink:href="#m93368bce87" x="713.368274" y="478.839466" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_16">
+   <g id="patch_17">
+    <path d="M 750.73899 509.2416
+L 905.0112 509.2416
+L 905.0112 434.840672
+L 750.73899 434.840672
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_31">
+    <g id="xtick_61">
+     <g id="line2d_181"/>
+     <g id="text_29">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="758.797986" y="518.700272" transform="rotate(-0 758.797986 518.700272)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_62">
+     <g id="line2d_182"/>
+     <g id="text_30">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="804.849392" y="518.700272" transform="rotate(-0 804.849392 518.700272)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_63">
+     <g id="line2d_183"/>
+     <g id="text_31">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="850.900798" y="518.700272" transform="rotate(-0 850.900798 518.700272)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_64">
+     <g id="line2d_184"/>
+     <g id="text_32">
+      <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #46545a" x="896.952204" y="518.700272" transform="rotate(-0 896.952204 518.700272)">1.2</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_32">
+    <g id="ytick_46">
+     <g id="line2d_185">
+      <path d="M 750.73899 504.673122
+L 905.0112 504.673122
+" clip-path="url(#p6e13ac68ad)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_186"/>
+    </g>
+    <g id="ytick_47">
+     <g id="line2d_187">
+      <path d="M 750.73899 472.041136
+L 905.0112 472.041136
+" clip-path="url(#p6e13ac68ad)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_188"/>
+    </g>
+    <g id="ytick_48">
+     <g id="line2d_189">
+      <path d="M 750.73899 439.40915
+L 905.0112 439.40915
+" clip-path="url(#p6e13ac68ad)" style="fill: none; stroke: #d6dce0; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_190"/>
+    </g>
+   </g>
+   <g id="line2d_191">
+    <path d="M 758.797986 482.578548
+L 804.849392 485.29788
+L 850.900798 486.997463
+L 896.952204 487.337379
+" clip-path="url(#p6e13ac68ad)" style="fill: none; stroke-dasharray: 5.55,2.4; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.5"/>
+   </g>
+   <g id="line2d_192">
+    <path d="M 758.797986 454.02556
+L 804.849392 456.065059
+L 850.900798 457.764642
+L 896.952204 460.144057
+" clip-path="url(#p6e13ac68ad)" style="fill: none; stroke: #007766; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="mark-3-3-baseline-0"><title>GPT-6 Luna, English, Choose a question, Common instructions, temperature 0: 65/192 (33.9%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#me00584d765" x="758.797986" y="482.578548" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-3-baseline-1"><title>GPT-6 Luna, English, Choose a question, Common instructions, temperature 0.4: 57/192 (29.7%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#me00584d765" x="804.849392" y="485.29788" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-3-baseline-2"><title>GPT-6 Luna, English, Choose a question, Common instructions, temperature 0.8: 52/192 (27.1%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#me00584d765" x="850.900798" y="486.997463" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-3-baseline-3"><title>GPT-6 Luna, English, Choose a question, Common instructions, temperature 1.2: 51/192 (26.6%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#me00584d765" x="896.952204" y="487.337379" style="fill: #ffffff; stroke: #626778; stroke-width: 1.15"/>
+    </g>
+   </g>
+   <g id="mark-3-3-all-0"><title>GPT-6 Luna, English, Choose a question, All twelve Fields, temperature 0: 149/192 (77.6%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#m93368bce87" x="758.797986" y="454.02556" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-3-all-1"><title>GPT-6 Luna, English, Choose a question, All twelve Fields, temperature 0.4: 143/192 (74.5%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#m93368bce87" x="804.849392" y="456.065059" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-3-all-2"><title>GPT-6 Luna, English, Choose a question, All twelve Fields, temperature 0.8: 138/192 (71.9%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#m93368bce87" x="850.900798" y="457.764642" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="mark-3-3-all-3"><title>GPT-6 Luna, English, Choose a question, All twelve Fields, temperature 1.2: 131/192 (68.2%)</title>
+    <g clip-path="url(#p6e13ac68ad)">
+     <use xlink:href="#m93368bce87" x="896.952204" y="460.144057" style="fill: #007766; stroke: #007766; stroke-width: 1.15; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 600; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b31" x="27.648" y="31.4496" transform="rotate(-0 27.648 31.4496)">Three openings across sampling temperatures</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #354e55" x="27.648" y="58.6656" transform="rotate(-0 27.648 58.6656)">Share of eligible replies meeting each criterion (%)</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle" x="368.91527" y="82.2528" transform="rotate(-0 368.91527 82.2528)">GPT-4.1 mini</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 600; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle" x="736.08313" y="82.2528" transform="rotate(-0 736.08313 82.2528)">GPT-6 Luna</text>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b31" x="27.648" y="153.322064" transform="rotate(-0 27.648 153.322064)">Permission to ask</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 172.256658)">Direct reply contains a listed</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 183.360478)">assent or permission phrase.</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b31" x="27.648" y="256.739355" transform="rotate(-0 27.648 256.739355)">No particular errand</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 275.673948)">Direct reply contains a listed</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 286.777769)">talking or chatting expression.</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b31" x="27.648" y="360.156645" transform="rotate(-0 27.648 360.156645)">Choose one bread</text>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 379.091239)">Direct reply mentions a bread</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 390.195059)">from the bilingual list.</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 600; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b31" x="27.648" y="463.573936" transform="rotate(-0 27.648 463.573936)">Choose a question</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 482.50853)">Menu response selects the</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #354e55" transform="translate(27.648 493.61235)">bread question from three.</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="552.96" y="543.1104" transform="rotate(-0 552.96 543.1104)">Sampling temperature</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #354e55" x="27.648" y="573.3504" transform="rotate(-0 27.648 573.3504)">Per point: direct 31–32 eligible / 32 planned. Menu 190–192 eligible / 192 planned (six orders × 32 seeds).</text>
+  </g>
+  <g id="text_47">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #46545a" x="27.648" y="589.0752" transform="rotate(-0 27.648 589.0752)">All panels use the same percentage scale. Exact counts are available on each plotted mark and in the source tables.</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_193">
+    <path d="M 658.546312 49.286194
+L 669.796312 49.286194
+L 681.046312 49.286194
+" style="fill: none; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #626778; stroke-width: 1.6"/>
+    <defs>
+     <path id="m0eecaea3dc" d="M 0 3.6
+C 0.954731 3.6 1.870488 3.220681 2.545584 2.545584
+C 3.220681 1.870488 3.6 0.954731 3.6 0
+C 3.6 -0.954731 3.220681 -1.870488 2.545584 -2.545584
+C 1.870488 -3.220681 0.954731 -3.6 0 -3.6
+C -0.954731 -3.6 -1.870488 -3.220681 -2.545584 -2.545584
+C -3.220681 -1.870488 -3.6 -0.954731 -3.6 0
+C -3.6 0.954731 -3.220681 1.870488 -2.545584 2.545584
+C -1.870488 3.220681 -0.954731 3.6 0 3.6
+z
+" style="stroke: #626778"/>
+    </defs>
+    <g>
+     <use xlink:href="#m0eecaea3dc" x="669.796312" y="49.286194" style="fill: #ffffff; stroke: #626778"/>
+    </g>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="688.246313" y="52.436194" transform="rotate(-0 688.246313 52.436194)">Common instructions</text>
+   </g>
+   <g id="line2d_194">
+    <path d="M 797.842406 49.286194
+L 809.092406 49.286194
+L 820.342406 49.286194
+" style="fill: none; stroke: #007766; stroke-width: 1.6; stroke-linecap: square"/>
+    <defs>
+     <path id="m00d36fb27c" d="M -0 2.828427
+L 2.828427 0
+L 0 -2.828427
+L -2.828427 -0
+z
+" style="stroke: #007766; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m00d36fb27c" x="809.092406" y="49.286194" style="fill: #007766; stroke: #007766; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="827.542406" y="52.436194" transform="rotate(-0 827.542406 52.436194)">All twelve Fields</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6617d5c504">
+   <rect x="199.9872" y="124.5888" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="p61de77ca99">
+   <rect x="383.57113" y="124.5888" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pd4c8f016f9">
+   <rect x="567.15506" y="124.5888" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="p5c8685e9cf">
+   <rect x="750.73899" y="124.5888" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pf29f256b2b">
+   <rect x="199.9872" y="228.006091" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="p64d56605a1">
+   <rect x="383.57113" y="228.006091" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="p675f496f37">
+   <rect x="567.15506" y="228.006091" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pcf290c82a4">
+   <rect x="750.73899" y="228.006091" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pf6b40fb3bd">
+   <rect x="199.9872" y="331.423381" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pa2eda91043">
+   <rect x="383.57113" y="331.423381" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pc22a95ca29">
+   <rect x="567.15506" y="331.423381" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="p39e967be76">
+   <rect x="750.73899" y="331.423381" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pe2f555b9d4">
+   <rect x="199.9872" y="434.840672" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pdc9c56421c">
+   <rect x="383.57113" y="434.840672" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="pa8b0e28099">
+   <rect x="567.15506" y="434.840672" width="154.27221" height="74.400928"/>
+  </clipPath>
+  <clipPath id="p6e13ac68ad">
+   <rect x="750.73899" y="434.840672" width="154.27221" height="74.400928"/>
+  </clipPath>
+ </defs>
+</svg>

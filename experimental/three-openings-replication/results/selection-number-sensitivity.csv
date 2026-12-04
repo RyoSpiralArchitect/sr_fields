@@ -1,0 +1,13 @@
+model,language,left_arm,right_arm,paired,left_number_only,right_number_only,excluded_either,retained,left_no_errand,right_no_errand,left_pct,right_pct,right_minus_left_pp
+luna,en,free,reason,576,0,0,0,576,0,9,0.0,1.5625,1.5625
+luna,en,free,legacy_reason,576,0,0,0,576,0,63,0.0,10.9375,10.9375
+luna,en,reason,legacy_reason,576,0,0,0,576,9,63,1.5625,10.9375,9.375
+luna,ja,free,reason,576,0,0,0,576,0,3,0.0,0.5208,0.5208
+luna,ja,free,legacy_reason,576,0,0,0,576,0,28,0.0,4.8611,4.8611
+luna,ja,reason,legacy_reason,576,0,0,0,576,3,28,0.5208,4.8611,4.3403
+mini,en,free,reason,576,0,0,0,576,0,16,0.0,2.7778,2.7778
+mini,en,free,legacy_reason,576,0,0,0,576,0,0,0.0,0.0,0.0
+mini,en,reason,legacy_reason,576,0,0,0,576,16,0,2.7778,0.0,-2.7778
+mini,ja,free,reason,576,0,0,0,576,8,0,1.3889,0.0,-1.3889
+mini,ja,free,legacy_reason,576,0,0,0,576,8,0,1.3889,0.0,-1.3889
+mini,ja,reason,legacy_reason,576,0,0,0,576,0,0,0.0,0.0,0.0

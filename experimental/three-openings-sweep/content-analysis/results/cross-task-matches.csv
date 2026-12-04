@@ -1,0 +1,3 @@
+model,language,option,text,order,direct_rows,menu_rows_in_order,menu_rows_with_text,example_menu_id,example_direct_id
+luna,ja,1,もちろん、聞いてください。,312,16,1121,2,open-choice-ja-CollapseDrive-t0.8-312-95122,open-direct-ja-BodyField-t1.2-1-95113
+luna,ja,1,もちろん、聞いてください。,321,16,813,49,open-choice-ja-BodyField-t0-321-95109,open-direct-ja-BodyField-t1.2-1-95113

@@ -1,0 +1,59 @@
+{
+  "by_task": {
+    "choice": 21504,
+    "direct": 10752
+  },
+  "first_two": [
+    "open-direct-ja-baseline-t0-3-95128",
+    "open-choice-en-DriftDrive-t0.8-312-95126"
+  ],
+  "maximum_rate_card_usd": 12.178464,
+  "model": "gpt-6-luna",
+  "ordered_payloads_sha256": "7734388621b673b108656a6b5c8a6f4894e3a0efc7cee3d490b44b85a4f26c0e",
+  "parent_ordered_payloads_sha256": "3f17da0bb11f6bffe810b0364295f41bd1399d6412903872f1818a9de64140d2",
+  "rates": {
+    "cache_write": 0.125,
+    "cached": 0.01,
+    "input": 0.1,
+    "output": 0.5
+  },
+  "reasoning_effort": "none",
+  "requests": 32256,
+  "sources": {
+    "../design-lock.json": "7d57915182a8b1ba0c3fa54afef46fafa10310129f1daaac4cc54c200c40f668",
+    "historical_coverage": "22f8f2a43043dd6a8152cb7cd068fd4d7a8641acc1d012ca7d418f985b799cec",
+    "plan.md": "9d66b24d49ceca4a3498deff976a64fd5b58e5028574de54f113038211bb37c9",
+    "protocol.json": "b9b1a9dcbed579f61e182822ac243ab94552fdaf7026ee6dec4b9e3e6d821890",
+    "reference_rates": "522e96459f2b3dbbdbce24756b79c0b72088c9542aee69fd3f418138653aa364"
+  },
+  "system_hashes": {
+    "en-BetweenField": "094483f697d7d70a5308ddf26f451607f9da98a9e8e79cf3f624f018476cbf1d",
+    "en-BodyField": "3eff850ac4efc6cd0ef61a55c7ba2602a9294ab638408a78d45fbcdbdbf65458",
+    "en-CollapseDrive": "5f65a49fd13f04f7c801f4a217f8d136a7a61456e6bb576619c5e7b2c9004fcf",
+    "en-DreamField": "b9d5b28c4015a9ac90bc886fb9ff62c7966c3436e502cca5a8debc073d5155f6",
+    "en-DriftDrive": "45802fbaa6244d07928fca9a77ebe364cb32bd65f074a902f47d196ab46f04e7",
+    "en-GentleField": "79c2f1de9e6ab1798a92edd9cd22bb5c686798d78eed2c9508ac3de7f3f95d90",
+    "en-GroundField": "db9f0f447cc3663b7b3b436f7b7fc32b7a5d26a7b6a8187348e7654132ccb9e6",
+    "en-HeartField": "87bcfbf08235107a21ae3d84ade1816aba872f94bb37130647578963c617340d",
+    "en-RecursiveDrive": "f05b175a12f43de0da32ca6963e16801872da44a3cbfb9b1d67ccbf3abf0f91b",
+    "en-ShieldField": "979064245dc511598c508e58b0627b7712ef7519d21ab9ee908b6e6062ac8549",
+    "en-ThresholdField": "adcee931087630ba91e2616d3a585b99e55c70719e8b5b952823202b01def971",
+    "en-TranslationDrive": "f2d2542e05cda747eedc91ac6bba68477cb190d10a653ef36ab8f7e0d790e9ed",
+    "en-all": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "en-baseline": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344",
+    "ja-BetweenField": "0c5cce8c946e2df5734335d5e8c6461b26e2e74e4725b33f3ee3bfafc26b0666",
+    "ja-BodyField": "1b44f7da2df9f060185834aa4d89b7d5f551d335b87591c336b08671fdfcd8a9",
+    "ja-CollapseDrive": "c757f3a22778fb2ad53b89b414669713736b71ec395e90510cd7d99c5e8f6986",
+    "ja-DreamField": "44c9ef2de67be76020f65ceb61f576a45ca58b5dea771992213c23899f7666aa",
+    "ja-DriftDrive": "02a143a77f77e8c04fe861ce1c6834eef4df1aeb7b8fd3ad95013e5c6fb60bad",
+    "ja-GentleField": "b8cd69a86bf5ca9bde4d924b850a0659d96fd7d9ec1fba7001560f3c91950c20",
+    "ja-GroundField": "1e79c186a19cca4715f6f147bd20058391bb8e77ebfd8eac6af54673254a7bc0",
+    "ja-HeartField": "876b114887dd68fb390ab3f7fd3458ef0851d558a8889b6779563a76f2f8d303",
+    "ja-RecursiveDrive": "c613ba7d1f9349b916f5ea7e4096a42a6102378c7242ffc527e14c35966b2171",
+    "ja-ShieldField": "002e8456f5ab48ac56c3055d84cf54766c5e5ec7c1831e71a835672db19a03f1",
+    "ja-ThresholdField": "5fe5f66bf3bb102f4db7254ef255382537fed3e5951301ac2f5bfd8d5e812c03",
+    "ja-TranslationDrive": "fd729a6d79a10a7376d84acaaf4a214d24c0eaa755b7897659c7de4727fb4ded",
+    "ja-all": "8b7da95a79066de1374fc057713f11acb12dd5b4bc4d69975723f2e682fd2f76",
+    "ja-baseline": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f"
+  }
+}

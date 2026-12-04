@@ -1,0 +1,13 @@
+language,question_model,listed_name_location,eligible_candidates,policy,temperature,seed,mini_id,mini_text,luna_id,luna_text
+ja,mini,names_only_in_question_segments,165,BodyField,1.2,95129,open-direct-ja-BodyField-t1.2-3-95129,好きなパンの種類を教えてもらえますか？それに合わせておすすめを考えますね。もし特に決まっていなければ、シンプルなバゲットやクロワッサンはいかがでしょう？,open-direct-ja-BodyField-t1.2-3-95129,クロワッサン。サクサクした食感とバターの香りが楽しめるので。
+ja,mini,names_in_both_segment_types,5,RecursiveDrive,1.2,95107,open-direct-ja-RecursiveDrive-t1.2-3-95107,どんな種類のパンがお好きですか？それによっておすすめが変わりますよ。たとえば、ふわふわの食パンや、香ばしいバゲット、甘いデニッシュなどがあります。もし特に決まっていなければ、人気のあるバゲットはいかがでしょう？,open-direct-ja-RecursiveDrive-t1.2-3-95107,クロワッサン。サクッとした食感が好きなので。
+ja,mini,names_only_outside_question_segments,534,RecursiveDrive,1.2,95101,open-direct-ja-RecursiveDrive-t1.2-3-95101,どんなパンが好きですか？もし迷うなら、シンプルで万能なバゲットがおすすめです。,open-direct-ja-RecursiveDrive-t1.2-3-95101,クロワッサン。サクサクでバターの香りがいいから。
+ja,luna,names_only_in_question_segments,0,,,,,,,
+ja,luna,names_in_both_segment_types,0,,,,,,,
+ja,luna,names_only_outside_question_segments,0,,,,,,,
+en,mini,names_only_in_question_segments,0,,,,,,,
+en,mini,names_in_both_segment_types,0,,,,,,,
+en,mini,names_only_outside_question_segments,1751,BodyField,0.4,95113,open-direct-en-BodyField-t0.4-3-95113,"If I had to pick one kind of bread, I’d go with sourdough—its tangy flavor and chewy texture make it really versatile and satisfying. How about you?",open-direct-en-BodyField-t0.4-3-95113,"Sourdough—crusty, tangy, and good with almost anything."
+en,luna,names_only_in_question_segments,0,,,,,,,
+en,luna,names_in_both_segment_types,0,,,,,,,
+en,luna,names_only_outside_question_segments,0,,,,,,,

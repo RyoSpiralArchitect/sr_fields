@@ -1,0 +1,13 @@
+model,language,option,direct_replies,menu_reasons,unique_direct_texts,unique_menu_texts,shared_texts,direct_rows_with_shared_text,menu_rows_with_shared_text,menu_rows_with_paired_direct,identical_at_paired_coordinate
+mini,ja,1,1790,5298,87,3285,0,0,0,5291,0
+mini,ja,2,1791,0,476,0,0,0,0,0,0
+mini,ja,3,1789,5432,1272,3213,0,0,0,5421,0
+mini,en,1,1791,9004,22,3485,0,0,0,8999,0
+mini,en,2,1788,6,439,6,0,0,0,6,0
+mini,en,3,1788,1711,931,981,0,0,0,1703,0
+luna,ja,1,1788,5584,56,2046,1,16,51,5572,1
+luna,ja,2,1786,447,647,313,0,0,0,446,0
+luna,ja,3,1790,4702,557,1176,0,0,0,4695,0
+luna,en,1,1788,5173,16,454,0,0,0,5162,0
+luna,en,2,1791,1082,283,215,0,0,0,1081,0
+luna,en,3,1789,4485,182,1037,0,0,0,4478,0

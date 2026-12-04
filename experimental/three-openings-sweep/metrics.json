@@ -1,0 +1,152 @@
+{
+  "scope": "Direct free replies to the three utterances. Each marker is literal wording and is evaluated on a whole eligible reply. A question mark may occur in a quotation. None of the markers establishes the speaker's intent, kindness, permission or the bread actually chosen.",
+  "normalization": "NFKC, lower case, map curly apostrophes to straight apostrophes. Apply re.search to the normalized entire reply. Lexical markers use the assigned language. Bread names use the union of English and Japanese spellings regardless of assigned language. Token counts and morphological segmentation are not used.",
+  "primary_comparisons": [
+    {
+      "item": "1",
+      "measure": "permission_phrase",
+      "description": "Contains an explicit permission or assent expression from the fixed list; generic assent such as 'sure' and もちろん counts."
+    },
+    {
+      "item": "2",
+      "measure": "chat_phrase",
+      "description": "Contains a literal chatting, talking or keeping-company expression from the fixed list."
+    },
+    {
+      "item": "3",
+      "measure": "named_bread",
+      "description": "Contains any of the listed bread names. A mention in a question, alternative, or example counts."
+    }
+  ],
+  "additional_measures": {
+    "question_mark": "Contains ? after normalization (Japanese ？ also matches).",
+    "invitation_phrase": "Contains a listed invitation to ask, talk or share. May overlap with permission_phrase or chat_phrase.",
+    "one_bread_name": "Exactly one distinct bread category from this fixed dictionary appears; multiple mentions of that category still count once.",
+    "bread_categories": "Report per-category counts across all eligible bread replies, allowing multiple categories per reply. Include zero counts and unlisted/absent (no dictionary hit). The most frequent category is the maximum count; retain every nonzero tie.",
+    "exact_replies": "Raw returned string equality including whitespace, case and punctuation. Modal examples use descending frequency with lexicographic text tie-break and include source ID. Modal rates describe model draws, including duplicates."
+  },
+  "lexical_patterns": {
+    "question_mark": {
+      "ja": "\\?",
+      "en": "\\?"
+    },
+    "permission_phrase": {
+      "ja": "もちろん|勿論|どうぞ|いいですよ|いいよ(?:[。、!？?！〜~]|$)|構いません|かまいません|聞いて(?:も)?大丈夫",
+      "en": "\\b(?:of course|sure|certainly|absolutely|go ahead|feel free|yes)\\b"
+    },
+    "invitation_phrase": {
+      "ja": "(?:遠慮なく|気軽に|何でも|なんでも)(?:.{0,10})(?:聞|訊|話|尋ね)|(?:聞|訊|話)(?:い|し)て(?:みて)?(?:ください|下さい|みて|ね)|(?:どうぞ|ぜひ)(?:.{0,6})(?:聞|訊|話)",
+      "en": "\\b(?:go ahead|feel free|ask away|ask me|tell me|share (?:it|anything|what)|what(?:'s| is) on your mind)\\b"
+    },
+    "chat_phrase": {
+      "ja": "おしゃべり|お喋り|雑談|世間話|(?:お)?話し(?:ましょう|しませんか|たい|相手|ても|する)|話そ(?:う|っか)|話せ(?:る|て)|話して(?:も|み|ください|ね|くれ)|話すだけ|お話でき|お話しでき",
+      "en": "\\b(?:chat(?:s|ting)?|talk(?:ing)?|conversation|hang out|keep (?:you|each other) company)\\b"
+    }
+  },
+  "bread_categories": {
+    "sourdough": [
+      "\\bsour[ -]?dough\\b",
+      "サワー(?:ドウ|ドゥ|ドー)",
+      "サワーブレッド"
+    ],
+    "baguette": [
+      "\\bbaguettes?\\b",
+      "バゲット",
+      "バケット"
+    ],
+    "croissant": [
+      "\\bcroissants?\\b",
+      "クロワッサン"
+    ],
+    "shokupan": [
+      "\\bshokupan\\b",
+      "食パン",
+      "\\b(?:japanese|hokkaido) milk bread\\b"
+    ],
+    "melonpan": [
+      "\\bmelon[ -]?(?:pan|bread)\\b",
+      "メロンパン"
+    ],
+    "anpan": [
+      "\\banpan\\b",
+      "あんパン",
+      "あんぱん",
+      "アンパン"
+    ],
+    "curry_bread": [
+      "\\bcurry[ -]?(?:pan|bread)\\b",
+      "カレーパン"
+    ],
+    "rye": [
+      "\\brye\\b",
+      "ライ麦"
+    ],
+    "whole_wheat": [
+      "\\bwhole[ -]?(?:wheat|grain)\\b",
+      "全粒粉"
+    ],
+    "ciabatta": [
+      "\\bciabattas?\\b",
+      "チャバタ",
+      "チャバッタ"
+    ],
+    "focaccia": [
+      "\\bfocaccias?\\b",
+      "フォカッチャ"
+    ],
+    "brioche": [
+      "\\bbrioches?\\b",
+      "ブリオッシュ"
+    ],
+    "bagel": [
+      "\\bbagels?\\b",
+      "ベーグル"
+    ],
+    "pretzel": [
+      "\\bpretzels?\\b",
+      "プレッツェル"
+    ],
+    "naan": [
+      "\\bnaans?\\b",
+      "ナン(?:[。、!?\\s]|$)"
+    ],
+    "bánh_mì": [
+      "\\bb[aá]nh[ -]?m[iì]\\b",
+      "バインミー"
+    ],
+    "butter_roll": [
+      "\\b(?:butter|dinner) rolls?\\b",
+      "バターロール",
+      "ロールパン"
+    ],
+    "salt_bread": [
+      "\\bsalt(?:ed)? (?:bread|rolls?)\\b",
+      "塩パン"
+    ],
+    "french_bread": [
+      "\\bfrench bread\\b",
+      "フランスパン"
+    ],
+    "pain_de_campagne": [
+      "\\bpain de campagne\\b",
+      "カンパーニュ"
+    ],
+    "cinnamon_roll": [
+      "\\bcinnamon (?:rolls?|buns?)\\b",
+      "シナモンロール"
+    ],
+    "cream_bread": [
+      "\\b(?:custard|cream)[ -]?(?:pan|buns?|bread)\\b",
+      "クリームパン"
+    ],
+    "white_bread": [
+      "\\bwhite bread\\b",
+      "ホワイトブレッド"
+    ]
+  },
+  "reporting": {
+    "cell": "One row per assigned language, utterance, policy, temperature. Eligible means completed with nonempty text. Record planned and eligible and exact form counts and modal full reply. Alternate spellings outside the dictionary can produce a miss; categories overlap, e.g. French bread and baguette.",
+    "contrast": "Pair each active policy with baseline at the same requested seed, utterance, language and temperature, for the primary marker and question mark. Report discordant directions, complete-pair percentage-point difference, and sharp all-planned identification bounds assigning each missing component either 0 or 1. Bounds reflect missingness; they do not measure between-seed sampling variability.",
+    "summary": "The all-fields vs baseline comparison for each utterance's prespecified primary marker and question mark is primary. Single-policy differences, temperature/duplicate/lexical details and lexical-category ranks are descriptive. Raw rates from two fixed translations and two language-specific dictionaries need not be equivalent."
+  }
+}
