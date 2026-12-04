@@ -98,9 +98,17 @@ def outcome(row, rec):
 
 
 def generate(cfg, jobs, rows, lock):
+    if any(p.suffix in {".csv", ".json", ".svg"} for p in RESULTS.rglob("*")):
+        if not all((RESULTS / name).is_file() for name in ("coverage.json", "observations.csv")):
+            raise ValueError("Incomplete public results; recover from the original journal")
+        verify(jobs, rows)
+        return
     RUN.mkdir(parents=True, exist_ok=True, mode=0o700)
     with (RUN / "generation.lock").open("a") as guard:
         fcntl.flock(guard, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        journal = RUN / "generation.sqlite3"
+        if not journal.exists() and ((RUN / "partial").exists() or any(RUN.glob("generation.sqlite3-*"))):
+            raise ValueError("Partial generation records exist without the original journal")
         with closing(live.transport.connect_journal("generation", RUN)) as db:
             live.transport.ensure_identity(db, lock["ordered_payloads_sha256"])
             for job in jobs[:2]:
@@ -116,6 +124,7 @@ def generate(cfg, jobs, rows, lock):
                                             "three-openings", 64, network_failure_limit=8)
             if state["attempts"] != len(jobs):
                 raise ValueError("Generation ended before the schedule was exhausted")
+        recover(cfg, jobs, rows, lock)
 
 
 def recover(cfg, jobs, rows, lock):
@@ -211,7 +220,7 @@ def verify(jobs, rows):
     print("Verified", len(rows), "public slots.", dict(status_counts))
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=["freeze", "check", "generate", "recover", "verify"])
     action = parser.parse_args().action
@@ -226,7 +235,11 @@ if __name__ == "__main__":
         print("Verified frozen schedule", lock["requests"], lock["ordered_payloads_sha256"])
     elif action == "verify":
         verify(jobs, rows)
+    elif action == "generate":
+        generate(config, jobs, rows, lock)
     else:
-        if action == "generate":
-            generate(config, jobs, rows, lock)
         recover(config, jobs, rows, lock)
+
+
+if __name__ == "__main__":
+    main()

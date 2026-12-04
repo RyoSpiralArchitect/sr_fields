@@ -8,17 +8,19 @@
 
 使った文は「聞いてもいい？」「用事はないんだけど。」「一つパンを選ぶなら？」と、それぞれに対応する英訳一つ。最初の実験ではGPT-4.1 miniとGPT-6 Lunaに対し、日英、4温度、共通指示のみ・12種のField単独・全12 Fieldの計14設定を組み合わせた。その後の実験では共通指示のみと全12 Fieldの2設定を使った。自由選択と指定を比べるときは、同じ三文を同じ順番で見せ、それぞれ独立した呼び出しで返答を得た。[日英の原文と設計](../experimental/three-openings-sweep/README.md) · [選択と指定の指示](../experimental/three-openings-assignment/protocol.json)
 
-| 収集 | 実行件数 | 形式上の有効件数 | 比較したもの |
+| 収集 | 試行枠 | 形式上の有効件数 | 比較したもの |
 | --- | ---: | ---: | --- |
 | 最初の実験 | 64,512 | 64,393 | 一文に答える／三文から選んで理由を書く |
 | 自由選択と指定 | 1,536 | 1,536 | 自由に選んで返事／三つの文をそれぞれ指定、2 seed |
 | 12 seedでの追試 | 13,824 | 13,821 | 同じ返答条件と、選んだ理由を求める二つの指示 |
 | 同じseedでの再実行 | 1,344 | 1,344 | 日本語miniで「聞く」の自由選択と指定、14 seedを混在 |
-| **合計** | **81,216** | **81,094** | **一つの生成を一度だけ数えた** |
+| **合計** | **81,216** | **81,094** | **各実験の試行枠を一度だけ数えた** |
 
-最初の実験には送信後の結果を確定できなかった112件と通信切断7件が残る。12 seedでの追試では指定と違う番号を選んだ3件を不適格とした。2 seedの実験で英語Lunaが番号だけを返した3件は、当初の形式基準を満たすため有効件数に含む。言い換えの読み直しや以下の再集計には、同じ返答を使っている。[miniの記録](../experimental/three-openings-sweep/results/coverage.json) · [Lunaの記録](../experimental/three-openings-sweep/luna/results/coverage.json) · [番号だけの返答](../experimental/three-openings-assignment/results/semantic-check.json) · [12 seedの記録](../experimental/three-openings-replication/results/coverage.json) · [再実行の記録](../experimental/three-openings-seed-crossover/results/coverage.json)
+最初の実験には、送信前の予約だけが記録され、プロバイダーが受信したか確かめられない112枠と、通信切断7件が残る。12 seedでの追試では指定と違う番号を選んだ3件を不適格とした。2 seedの実験で英語Lunaが番号だけを返した3件は、当初の形式基準を満たすため有効件数に含む。言い換えの読み直しや以下の再集計には、同じ返答を使っている。[miniの記録](../experimental/three-openings-sweep/results/coverage.json) · [Lunaの記録](../experimental/three-openings-sweep/luna/results/coverage.json) · [番号だけの返答](../experimental/three-openings-assignment/results/semantic-check.json) · [12 seedの記録](../experimental/three-openings-replication/results/coverage.json) · [再実行の記録](../experimental/three-openings-seed-crossover/results/coverage.json)
 
 ## 理由を書くと、選ぶ問いまで変わる
+
+最初の実験で事前に定めた三択の主指標は「パン」を選ぶ割合だった。共通指示に全12 Fieldを加えると、両モデル、全4温度で、日本語ではパンを選ぶ割合が下がり、英語では上がった。欠測を差が最も縮むように数えても、16通りすべてで方向は保たれた。続く12 seedの追試で事前に定めた選択の主指標は「用事」の選択率である。全項目の移り変わりを見たとき、パンに関わるさらに大きな動きが見つかった。[元の実験での対応比較](../experimental/three-openings-sweep/report.ja.md) · [12 seedの追試計画](../experimental/three-openings-replication/plan.md)
 
 日本語Lunaは、自分で選んだ問いに返事をするとき、576件中8件で「パン」を選んだ。「返事をする文を一つ選ぶ」という冒頭の指示、三択、JSONの形式を保ち、返事の代わりに理由を求めると、パンは**413件**に増えた。同じ条件どうしで対応を取ると、**「聞く」から「パン」への移動が405組、逆方向は0組**だった。「用事」の動きはモデルと言語で違う。miniでは、返事から理由に替えると、日本語は8件から0件へ、英語は0件から16件へ動いた。英語の16件はすべて「パン → 聞く → 用事」の順で現れた。[選択の移り変わり](../experimental/three-openings-replication/results/selection-transitions.csv) · [実際の選択と理由](../experimental/three-openings-replication/results/selection-examples.csv)
 
@@ -46,7 +48,7 @@
 | 0 | 131 | 91.6%／93.5% | 90.8%／90.0% |
 | 1.2 | 122 | 83.6%／19.9% | 79.5%／13.8% |
 
-温度0では別seedでも同じ返事が頻出した。温度1.2では同じseedの一致率もいくらか下がったが、別seedとの差は**自由側で63.7ポイント、指定側で65.7ポイント**まで開いた。同じ温度1.2でも、自由側で「質問の中身を聞く語形の有無」が一致した割合は同じseedで97.5%、別seedで89.9%。大まかな分類が一致する返答の中にも、原文で読んで初めて見える違いがある。これは保存済みの返答を組み替えた探索的な比較で、一つの過去文が複数回参照される。[全温度・両群の件数と一致率](../experimental/three-openings-seed-crossover/results/synthesis-seed-wording.csv) · [再計算コード](../experimental/three-openings-seed-crossover/synthesis_analysis.py)
+温度0では別seedでも同じ返事が頻出した。温度1.2では同じseedの一致率もいくらか下がったが、別seedとの差は**自由側で63.7ポイント、指定側で65.7ポイント**まで開いた。同じ温度1.2でも、自由側で「質問の中身を聞く語形の有無」が一致した割合は同じseedで97.5%、別seedで89.9%。同じseedの122組のうち、両方にその語形があったのは5組、両方になかったのは114組。別seedでは、各返答に等しい重みを与えた122組換算で、それぞれ0.31組と109.31組だった。この一致率の大半は、両方の返事にその語形が出なかったことで説明できる。これは保存済みの返答を組み替えた探索的な比較で、一つの過去文が複数回参照される。[全温度・両群の件数と一致率](../experimental/three-openings-seed-crossover/results/synthesis-seed-wording.csv) · [語形があった組・なかった組](../experimental/three-openings-seed-crossover/results/synthesis-marker-agreement.csv) · [再計算コード](../experimental/three-openings-seed-crossover/synthesis_analysis.py)
 
 温度ごとに選ばれた条件の違いも確かめた。両温度で同じ121組のseed・Field・提示順だけを残し、照合相手の別seedも揃えると、原文一致率の「同じseed − 別seed」は、温度0から1.2にかけて自由側で −1.8 → +63.7ポイント、指定側で +0.9 → +65.6ポイントだった。[両温度に共通する121組の集計](../experimental/three-openings-seed-crossover/results/synthesis-matched-temperatures.csv)
 

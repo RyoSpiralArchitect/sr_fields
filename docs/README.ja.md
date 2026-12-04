@@ -63,7 +63,7 @@ python3 -I -S experimental/naming-hold/run.py
 
 ## 研究ノート
 
-[「聞いてもいい？」を選ぶとき、指定されるとき、理由欄で答えるとき](three-openings.ja.md)では、日英の三つの発話を使った81,216件の生成と、同じseedでどこまで同じ文が戻るかを追いました。[English](three-openings.md)
+[「聞いてもいい？」を選ぶとき、指定されるとき、理由欄で答えるとき](three-openings.ja.md)では、日英の三つの発話を使った81,216件の生成試行と、同じseedでどこまで同じ文が戻るかを追いました。[English](three-openings.md)
 
 [「何を手伝ってほしい？」で、対話の何が変わるか](../experimental/dialogue-bilingual/research-note.ja.md)に、最初の観測から、GPT-4.1 miniとGPT-6 Lunaを各24,576件の同じ英日条件で比べるまでをまとめました。言い回し、発話の役割、文末の表記、3回の生成でのばらつきを比較しています。[English](../experimental/dialogue-bilingual/research-note.md)
 

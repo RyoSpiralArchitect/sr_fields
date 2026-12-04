@@ -10,6 +10,10 @@ sys.path.insert(0, str(HERE.parent))
 from corpus import observations
 
 
+# Final labels in frozen form-ID order. The IDs and texts are checked against both ledgers.
+LABELS_SHA256 = "d51d1c39fe93d6b1a3d9f6f5f79d087ffcc8b4eeccd01fc57382b68d6722d0ff"
+
+
 def forms():
     texts = {r["text"] for r in observations()
              if r["task"] == "choice" and r["status"] == "completed" and r["language"] == "ja"
@@ -38,8 +42,12 @@ def main():
     for row in readings:
         if any(row[col] not in labels for col in ("reader_a", "reader_b", "label")):
             raise ValueError(f"Unknown reading for {row['id']}")
-    agreements = sum(r["reader_a"] == r["reader_b"] for r in readings)
-    print(f"Verified {len(readings)} distinct texts. Readers agreed on {agreements}.")
+        if not row["reader_a"] == row["reader_b"] == row["label"]:
+            raise ValueError(f"Reader votes and final label disagree for {row['id']}")
+    ordered_labels = "\n".join(row["label"] for row in readings)
+    if sha256(ordered_labels.encode("ascii")).hexdigest() != LABELS_SHA256:
+        raise ValueError("Final labels differ from the deposited panel")
+    print(f"Verified {len(readings)} distinct texts. Both readers and the final label agree on every text.")
 
 
 if __name__ == "__main__":

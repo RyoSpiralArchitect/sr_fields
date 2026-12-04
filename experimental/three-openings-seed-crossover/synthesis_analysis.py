@@ -82,8 +82,52 @@ def summarize(cells):
     return table
 
 
+def marker_agreement(cells, summary):
+    """Cross historical and repeat marker states on the exact seed-comparable set."""
+    totals = defaultdict(Counter)
+    for (cohort, _, temp, _, arm, measure), seeds in cells.items():
+        if measure != "question_content_marker":
+            continue
+        for t in (temp, "all"):
+            counts = totals[cohort, arm, t]
+            if len(seeds) < 2:
+                continue
+            for seed, (old, repeat) in seeds.items():
+                counts["same", old, repeat] += 1
+                # Each repeat contributes one unit across its eligible historical peers.
+                weight = Fraction(1, len(seeds) - 1)
+                for peer, (peer_old, _) in seeds.items():
+                    if peer != seed:
+                        counts["other", peer_old, repeat] += weight
+    table = []
+    for r in summary:
+        if r["measure"] != "question_content_marker":
+            continue
+        cohort, arm, temp = r["cohort"], r["arm"], r["temperature"]
+        c = totals[cohort, arm, temp]
+        n = r["eligible_coordinates"]
+        historical_positive = c["same", "1", "0"] + c["same", "1", "1"]
+        repeat_positive = c["same", "0", "1"] + c["same", "1", "1"]
+        row = dict(cohort=cohort, arm=arm, temperature=temp, eligible_coordinates=n,
+                   historical_positive=historical_positive, repeat_positive=repeat_positive)
+        for k, expected in (("same", r["eligible_same_seed_matches"]),
+                            ("other", Fraction(r["other_matches_weighted"]))):
+            states = {(h, m): c[k, h, m] for h in ("0", "1") for m in ("0", "1")}
+            if (sum(states.values()) != n or states["1", "1"] + states["0", "0"] != expected or
+                    states["1", "0"] + states["1", "1"] != historical_positive or
+                    states["0", "1"] + states["1", "1"] != repeat_positive):
+                raise ValueError(f"Marker margins disagree with the paired table at {cohort}, {arm}, {temp}")
+            for (h, m), count in states.items():
+                field = "same_count" if k == "same" else "other_weighted"
+                row[f"{field}_historical{h}_repeat{m}"] = str(count)
+        table.append(row)
+    return table
+
+
 if __name__ == "__main__":
     cells = read_common()
-    analyze.write_csv(HERE / "results" / "synthesis-seed-wording.csv", summarize(cells))
+    summary = summarize(cells)
+    analyze.write_csv(HERE / "results" / "synthesis-seed-wording.csv", summary)
+    analyze.write_csv(HERE / "results" / "synthesis-marker-agreement.csv", marker_agreement(cells, summary))
     endpoints = [r for r in summarize(matched_extremes(cells)) if r["temperature"] != "all"]
     analyze.write_csv(HERE / "results" / "synthesis-matched-temperatures.csv", endpoints)

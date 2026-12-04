@@ -37,6 +37,8 @@ All **64,512 slots** were attempted. Mini produced 32,188 eligible replies and L
 
 ## Replay from the public ledgers
 
+On a published checkout, both runners treat `generate` as an offline verification when their observation ledger and coverage file are present. If a projection was interrupted, `recover` rebuilds it from the original private generation journal.
+
 Run the following commands in this directory. The table scripts use Python's standard library. The optional figure uses Matplotlib. The checks recalculate both inventories, verify the observation digests, and check the link from displayed menu positions to the original questions.
 
 ```sh

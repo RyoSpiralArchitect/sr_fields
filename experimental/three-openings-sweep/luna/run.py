@@ -79,7 +79,7 @@ def replay_runtime(rates):
     return runner
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("action", choices=("freeze", "check", "generate", "recover", "verify"))
     action = parser.parse_args().action
@@ -96,7 +96,11 @@ if __name__ == "__main__":
         runner = replay_runtime({cfg["model"]: lock["rates"]})
         if action == "verify":
             runner.verify(jobs, rows)
+        elif action == "generate":
+            runner.generate(cfg, jobs, rows, lock)
         else:
-            if action == "generate":
-                runner.generate(cfg, jobs, rows, lock)
             runner.recover(cfg, jobs, rows, lock)
+
+
+if __name__ == "__main__":
+    main()
