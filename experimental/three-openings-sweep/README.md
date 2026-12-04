@@ -37,7 +37,7 @@ All **64,512 slots** were attempted. Mini produced 32,188 eligible replies and L
 
 ## Replay from the public ledgers
 
-On a published checkout, both runners treat `generate` as an offline verification when their observation ledger and coverage file are present. Resuming an earlier run requires its original generation journal. If publication was interrupted, `recover` checks the surviving ledger or coverage against that journal before restoring the missing file.
+On a published checkout, both runners treat `generate` as an offline verification when their observation ledger and coverage file are present. Resuming an earlier run requires its original generation journal. If publication was interrupted, `recover` checks the surviving ledger or coverage against that journal before restoring the missing file. When only a fragment of old coverage survives, a complete archived digest or a recovered copy of the public ledger is needed to identify the matching run.
 
 Run the following commands in this directory. The table scripts use Python's standard library. The optional figure uses Matplotlib. The checks recalculate both inventories, verify the observation digests, and check the link from displayed menu positions to the original questions.
 

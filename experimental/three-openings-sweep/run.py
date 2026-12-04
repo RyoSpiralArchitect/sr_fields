@@ -164,13 +164,20 @@ def publish_projection(directory, table, coverage):
     fd = os.open(directory, os.O_RDONLY)
     try:
         fcntl.flock(fd, fcntl.LOCK_EX)
-        if ledger.exists() and live.sha(ledger.read_bytes()) != coverage["observations_sha256"]:
+        has_ledger = ledger.exists()
+        if has_ledger and live.sha(ledger.read_bytes()) != coverage["observations_sha256"]:
             raise ValueError("Recovered observations differ from the surviving public ledger")
         existing = seal.read_bytes() if seal.exists() else None
-        # An interrupted older writer could leave an exact prefix of the coverage JSON.
-        if existing is not None and not summary_bytes.startswith(existing):
-            raise ValueError("Recovered coverage differs from the surviving public record")
-        if not ledger.exists():
+        if existing is not None and existing != summary_bytes:
+            # Older writers could leave a JSON prefix before publishing the table.
+            if not summary_bytes.startswith(existing):
+                raise ValueError("Recovered coverage differs from the surviving public record")
+            if not has_ledger and not any(
+                f'"{key}": "{coverage[key]}"'.encode("ascii") in existing
+                for key in ("observations_sha256", "receipts_sha256")
+            ):
+                raise ValueError("Partial coverage needs the original public ledger or a complete archived digest")
+        if not has_ledger:
             os.link(table, ledger)
         if existing is None:
             os.link(summary, seal)

@@ -154,6 +154,36 @@ class SweepGeneration(unittest.TestCase):
                     self.assertEqual(seal.read_bytes(), full)
                 self.assertEqual(ledger.read_bytes(), saved)
 
+    def test_torn_seal_without_a_ledger_needs_a_complete_archived_digest(self):
+        design = tiny_design()
+        with tempfile.TemporaryDirectory() as d, redirect_stdout(io.StringIO()):
+            original, other, results = (Path(d) / name for name in ("original", "other", "results"))
+            seed_journal(original, design, ["archived", "second"])
+            seed_journal(other, design, ["different", "second"])
+            ledger, seal = results / "observations.csv", results / "coverage.json"
+            with patch.object(mini, "RESULTS", results):
+                with patch.object(mini, "RUN", original):
+                    mini.recover(*design)
+                saved, full = ledger.read_bytes(), seal.read_bytes()
+                ledger.unlink()
+                digest = json.loads(full)["observations_sha256"].encode("ascii")
+                end = full.index(digest) + len(digest) + 1
+                for fragment in (b"", full[:20], full[:end - 2]):
+                    seal.write_bytes(fragment)
+                    for run in (other, original):
+                        with patch.object(mini, "RUN", run), self.assertRaises(ValueError):
+                            mini.recover(*design)
+                        self.assertFalse(ledger.exists())
+                        self.assertEqual(seal.read_bytes(), fragment)
+                seal.write_bytes(full[:end])
+                with patch.object(mini, "RUN", other), self.assertRaisesRegex(ValueError, "surviving public"):
+                    mini.recover(*design)
+                self.assertFalse(ledger.exists())
+                self.assertEqual(seal.read_bytes(), full[:end])
+                with patch.object(mini, "RUN", original):
+                    mini.recover(*design)
+                self.assertEqual((ledger.read_bytes(), seal.read_bytes()), (saved, full))
+
 
 if __name__ == "__main__":
     unittest.main()
