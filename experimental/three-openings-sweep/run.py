@@ -9,6 +9,7 @@ from importlib import import_module
 import itertools
 import json
 import math
+import os
 from pathlib import Path
 import sqlite3
 import sys
@@ -104,13 +105,36 @@ def generate(cfg, jobs, rows, lock):
         verify(jobs, rows)
         return
     RUN.mkdir(parents=True, exist_ok=True, mode=0o700)
-    with (RUN / "generation.lock").open("a") as guard:
-        fcntl.flock(guard, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    guard_path = RUN / "generation.lock"
+    try:
+        stream = guard_path.open("x")
+        first_run = True
+    except FileExistsError:
+        stream = guard_path.open("r+")
+        first_run = False
+    with stream as guard:
+        # A concurrent follower may briefly lock a just-created file before its creator.
+        flags = fcntl.LOCK_EX if first_run else fcntl.LOCK_EX | fcntl.LOCK_NB
+        fcntl.flock(guard, flags)
         journal = RUN / "generation.sqlite3"
-        if not journal.exists() and ((RUN / "partial").exists() or any(RUN.glob("generation.sqlite3-*"))):
-            raise ValueError("Partial generation records exist without the original journal")
-        with closing(live.transport.connect_journal("generation", RUN)) as db:
-            live.transport.ensure_identity(db, lock["ordered_payloads_sha256"])
+        existing_journal = journal.exists()
+        if not existing_journal and (not first_run or (RUN / "partial").exists()
+                                     or any(RUN.glob("generation.sqlite3-*"))):
+            raise ValueError("Prior generation state exists without the original journal")
+        if existing_journal:
+            connection = sqlite3.connect(journal.resolve().as_uri() + "?mode=rw", uri=True, timeout=10)
+        else:
+            connection = live.transport.connect_journal("generation", RUN)
+        with closing(connection) as db:
+            if existing_journal:
+                try:
+                    identity = db.execute("SELECT value FROM meta WHERE name='request_inventory_sha256'").fetchone()
+                except sqlite3.DatabaseError as error:
+                    raise ValueError("Existing journal lacks the matching request inventory") from error
+                if identity != (lock["ordered_payloads_sha256"],):
+                    raise ValueError("Existing journal lacks the matching request inventory")
+            else:
+                live.transport.ensure_identity(db, lock["ordered_payloads_sha256"])
             for job in jobs[:2]:
                 key = job[0]
                 if db.execute("select 1 from attempt where id=?", (key,)).fetchone() is None:
@@ -125,6 +149,36 @@ def generate(cfg, jobs, rows, lock):
             if state["attempts"] != len(jobs):
                 raise ValueError("Generation ended before the schedule was exhausted")
         recover(cfg, jobs, rows, lock)
+
+
+def publish_projection(directory, table, coverage):
+    """Complete the public pair from staged files, preserving any surviving evidence."""
+    summary = table.with_name("coverage.json")
+    summary_bytes = live.formatted(coverage)
+    with summary.open("xb") as stream:
+        stream.write(summary_bytes)
+        stream.flush()
+        os.fsync(stream.fileno())
+    ledger = directory / table.name
+    seal = directory / summary.name
+    fd = os.open(directory, os.O_RDONLY)
+    try:
+        fcntl.flock(fd, fcntl.LOCK_EX)
+        if ledger.exists() and live.sha(ledger.read_bytes()) != coverage["observations_sha256"]:
+            raise ValueError("Recovered observations differ from the surviving public ledger")
+        existing = seal.read_bytes() if seal.exists() else None
+        # An interrupted older writer could leave an exact prefix of the coverage JSON.
+        if existing is not None and not summary_bytes.startswith(existing):
+            raise ValueError("Recovered coverage differs from the surviving public record")
+        if not ledger.exists():
+            os.link(table, ledger)
+        if existing is None:
+            os.link(summary, seal)
+        elif existing != summary_bytes:
+            summary.replace(seal)
+        os.fsync(fd)
+    finally:
+        os.close(fd)
 
 
 def recover(cfg, jobs, rows, lock):
@@ -171,16 +225,18 @@ def recover(cfg, jobs, rows, lock):
                 else:
                     unknown += cap
                 hashes.append([key, rec["http"], rec["error"], live.sha(raw) if raw else None])
+            if complete:
+                out.flush()
+                os.fsync(out.fileno())
         coverage = dict(planned=len(rows), attempted=len(records), status=dict(statuses),
                         usage=dict(usage), usage_estimate_usd=round(cost, 8), unknown_max_usd=round(unknown, 8),
                         fingerprints=dict(fingerprints), receipts_sha256=live.sha(live.packed(hashes)),
                         observations_sha256=live.sha(table.read_bytes()))
-        # Never replace the sealed public projection with a different journal.
         if complete:
-            live.lock_file(dest / "coverage.json", coverage)
+            publish_projection(dest, table, coverage)
         else:
             (dest / "coverage.json").write_bytes(live.formatted(coverage))
-        table.replace(dest / table.name)
+            table.replace(dest / table.name)
     print(json.dumps({k: coverage[k] for k in ("planned", "attempted", "status", "usage_estimate_usd",
                                                 "unknown_max_usd")}), flush=True)
 
