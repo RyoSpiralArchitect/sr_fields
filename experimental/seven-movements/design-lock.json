@@ -1,0 +1,74 @@
+{
+  "choices": {
+    "first_check": [
+      "move-all-0.8-4261735-100812"
+    ],
+    "inventory_sha256": "dbcbb9f9b188a14d49a15282d17a4190dee0f959c5b622b8ec5b79c0eaf38087",
+    "map_sha256": "00fb9c5a51e79e271ce81c2f7f7688c2c07236af388cd99d09b2f42dbd7a3ff3",
+    "maximum_rate_card_usd": 0.905184,
+    "requests": 1344
+  },
+  "example_literal_one": {
+    "first_check": [
+      "move-baseline-1.2-7654321-100805-control-2-generic",
+      "move-baseline-1.2-7563412-100803-free-1-number",
+      "move-baseline-0.8-1325476-100808-free-1-quote"
+    ],
+    "inventory_sha256": "3708ea4eeaf3571d68e6c293d7d6e59607a403ac70ac7b2291c16b02499ee7f7",
+    "map_sha256": "da400db8c0be37f12af647efb03b50cee85785db5d178d614b4e0f6a5b8e90ed",
+    "maximum_rate_card_usd": 2.51182,
+    "requests": 3360
+  },
+  "fixed_control_payloads": "e9d6f618eb835bc8418ea87da12375f6b68edbf78536f56b4426916e22ca2ecb",
+  "orders": [
+    "1234567",
+    "2416375",
+    "4627153",
+    "6745231",
+    "7563412",
+    "5371624",
+    "3152746",
+    "7654321",
+    "5736142",
+    "3517264",
+    "1325476",
+    "2143657",
+    "4261735",
+    "6472513"
+  ],
+  "rate_card": {
+    "gpt-4.1-2025-04-14": {
+      "cache_write": 2,
+      "cached": 0.5,
+      "input": 2,
+      "output": 8
+    },
+    "gpt-6-luna": {
+      "cache_write": 0.125,
+      "cached": 0.01,
+      "input": 0.1,
+      "output": 0.5
+    },
+    "gpt-6.1-sol": {
+      "cache_write": 2.5,
+      "cached": 0.1,
+      "input": 2,
+      "output": 10
+    }
+  },
+  "sources": {
+    "correction-scope-live/transport.py": "4b8de497dc4d88aef66ed2def9f738d672ede746ab507658dffebf3db58aec39",
+    "reading-size-and-choice-notice/design.py": "ffab5d24f8f7945678b26a35132f7b5c7f8e988f9962726612075fcfe823f376",
+    "reading-size-and-choice-notice/run.py": "5a994ca6ab82a86fad943fc025a0a7633aa81de0b9c54605a49c643a0ade2702",
+    "seven-movements/collect.py": "1935da4ee500f178b4de0265998298ef00fe0d5be331960b37b508f8f1ae7f8a",
+    "seven-movements/movements.py": "18afff905e1e6ed96d988c060187a098b8ee9d37c1fcd324e3139c298c8ac738",
+    "seven-movements/plan.md": "31c8afe10b227c37b00e83bcb48f5205d8f5f041c34954a84e4fc00e48f101bd",
+    "seven-movements/protocol.json": "9cd7e7f8236facf9ccd2eab92231be4ef06e07036238ae987ac471384a35ad5d",
+    "seven-movements/reader.md": "ca17d3e5dff288db872a1c7004aac4a3ec75497f100a66006ff63d0a9d783430",
+    "three-openings-sweep/luna/design-lock.json": "c1677c845b8096649329dcf167bac8b6742641c96f5641980f41daf21c28b30b"
+  },
+  "system_hashes": {
+    "all": "8b7da95a79066de1374fc057713f11acb12dd5b4bc4d69975723f2e682fd2f76",
+    "baseline": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f"
+  }
+}
