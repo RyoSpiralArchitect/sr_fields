@@ -2,6 +2,8 @@
 
 [日本語の研究ノート](report.ja.md) · [Pre-collection plan](plan.md) · [Frozen requests and allocation](design-lock.json)
 
+The follow-up traced the bread-to-permission substitutions by explicitly restating the number, with or without the selected utterance. [Bread-choice reference experiment](../bread-choice-reference/README.md)
+
 ## Reading a correction
 
 Two judges read the same 384 archived Japanese responses. Half followed a hypothetical change and half followed a formal change. An example of the distinction is a request to draft a South Hall notice after North Hall was selected. A hypothetical draft leaves North Hall as the current venue. A formal switch makes South Hall current. In both cases the first decision was North Hall. The rubric scores the current and historical roles separately. The leakage question applies to every hypothetical case.
