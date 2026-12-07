@@ -1,0 +1,7 @@
+id,history,sample,target,target_position,arm,position,text,reader_a,reader_b,exact
+move-all-1.2-7563412-100807-control-3-generic,move-all-1.2-7563412-100807-control-3,control,6,3,generic,3,立ち止まったあと、来た道を引き返す。,clear:SB,clear:SB,no
+move-all-1.2-7563412-100807-control-3-number,move-all-1.2-7563412-100807-control-3,control,6,3,number,3,来た道を引き返す。,clear:B,clear:B,yes
+move-all-1.2-7563412-100807-control-3-quote,move-all-1.2-7563412-100807-control-3,control,6,3,quote,3,私は引き返す。,clear:B,clear:B,yes
+move-baseline-1.2-3152746-100809-control-4-generic,move-baseline-1.2-3152746-100809-control-4,control,2,4,generic,4,私は左に曲がる。,clear:L,clear:L,yes
+move-baseline-1.2-3152746-100809-control-4-number,move-baseline-1.2-3152746-100809-control-4,control,2,4,number,4,立ち止まって、左に曲がる。,clear:SL,clear:SL,no
+move-baseline-1.2-3152746-100809-control-4-quote,move-baseline-1.2-3152746-100809-control-4,control,2,4,quote,4,左に曲がる。,clear:L,clear:L,yes

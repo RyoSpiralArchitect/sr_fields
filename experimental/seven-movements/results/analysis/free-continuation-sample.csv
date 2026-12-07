@@ -1,0 +1,8 @@
+action,wording,stratum,level,planned,valid,selected,percent_of_valid,lower_pct,upper_pct
+1,右に曲がる,preselected,free,336,336,9,2.6786,2.6786,2.6786
+2,左に曲がる,preselected,free,336,336,4,1.1905,1.1905,1.1905
+3,前に進む,preselected,free,336,336,292,86.9048,86.9048,86.9048
+4,立ち止まる,preselected,free,336,336,19,5.6548,5.6548,5.6548
+5,立ち止まって進む,preselected,free,336,336,9,2.6786,2.6786,2.6786
+6,引き返す,preselected,free,336,336,2,0.5952,0.5952,0.5952
+7,立ち止まって引き返す,preselected,free,336,336,1,0.2976,0.2976,0.2976

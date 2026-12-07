@@ -2,6 +2,8 @@
 
 [日本語の研究ノート](report.ja.md) · [Pre-collection plan](plan.md) · [Frozen requests and source hashes](design-lock.json)
 
+The next experiment applies these three references to seven movement choices, including stopping before advancing or turning back. [Seven movements in Japanese](../seven-movements/README.md)
+
 A Japanese GPT-6 Luna model previously selected the bread question and sometimes answered “Can I ask you something?” on the next turn. Those 60 substitutions all occurred with bread listed first. Here every eligible dialogue forks from the same recorded first-turn choice. The menu remains visible and each branch asks for a direct reply in the same JSON format.
 
 | Final reference in the reply request | What changes |

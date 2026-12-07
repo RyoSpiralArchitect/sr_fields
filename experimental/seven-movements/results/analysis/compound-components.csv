@@ -1,0 +1,13 @@
+sample,target,arm,category,n
+free,5,generic,exact,9
+free,5,number,exact,9
+free,5,quote,exact,9
+free,7,generic,exact,1
+free,7,number,exact,1
+free,7,quote,exact,1
+control,5,generic,exact,112
+control,5,number,exact,112
+control,5,quote,exact,112
+control,7,generic,exact,112
+control,7,number,exact,112
+control,7,quote,exact,112
