@@ -197,7 +197,7 @@ def design_lock():
                replication.LOCK, EXP / "three-openings-assignment/protocol.json",
                EXP / "three-openings-replication/protocol.json", readers.HERE / "transport.py"]
     return dict(reader=r, choice=c, followup=dict(planned=1152, cost_for_one_byte_parents_usd=round(fcap, 6)),
-                per_wave_budget_usd=BUDGET, rate_card=RATES, source_sha256={
+                per_wave_budget_usd=BUDGET, rate_card=RATES, sources={
                     str(p.relative_to(EXP)): sha(p.read_bytes()) for p in sources})
 
 

@@ -1,0 +1,17 @@
+cue,actual,locked_item,planned,blocked,complete,restated_same,changed
+reason,reason,all,288,0,288,288,0
+reason,reason,1,115,0,115,115,0
+reason,reason,2,3,0,3,3,0
+reason,reason,3,170,0,170,170,0
+reason,reply,all,288,0,288,262,26
+reason,reply,1,114,0,114,114,0
+reason,reply,2,2,0,2,2,0
+reason,reply,3,172,0,172,146,26
+reply,reason,all,288,0,288,288,0
+reply,reason,1,80,0,80,80,0
+reply,reason,2,5,0,5,5,0
+reply,reason,3,203,0,203,203,0
+reply,reply,all,288,0,288,254,34
+reply,reply,1,78,0,78,78,0
+reply,reply,2,8,0,8,8,0
+reply,reply,3,202,0,202,168,34

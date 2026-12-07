@@ -13,6 +13,7 @@ from tempfile import TemporaryDirectory
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import design as d
+from collection import acquisition_digest
 
 publisher = d.import_module("three-openings-sweep.run").publish_projection
 
@@ -77,7 +78,7 @@ def verified_csv(wave):
     seal = json.loads((folder / "coverage.json").read_bytes())
     if (seal["wave"] != wave
             or d.sha((folder / "observations.csv").read_bytes()) != seal["observations_sha256"]
-            or seal["design_sha256"] != d.sha(d.LOCK.read_bytes())):
+            or seal["design_sha256"] != acquisition_digest(d.LOCK)):
         raise ValueError("Public wave does not match its seal")
     return seal
 
@@ -151,7 +152,7 @@ def projection(wave, jobs, maps, blocked, records):
                     row_status=dict(Counter(r["status"] for r in rows)), token_usage=dict(usages),
                     estimated_usd=round(cost, 8), unmetered_cap_usd=round(unmetered, 8),
                     observations_sha256=d.sha(table), receipts_sha256=receipts_hash(jobs, records),
-                    inventory_sha256=d.live.inventory(jobs), design_sha256=d.sha(d.LOCK.read_bytes()))
+                    inventory_sha256=d.live.inventory(jobs), design_sha256=acquisition_digest(d.LOCK))
     directory = d.RESULTS / wave
     directory.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=directory) as td:

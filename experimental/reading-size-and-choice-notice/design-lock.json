@@ -56,13 +56,13 @@
     "maximum_rate_card_usd": 70.941591,
     "requests": 2016
   },
-  "source_sha256": {
+  "sources": {
     "correction-scope-echo/scoring.md": "55fdd261f75aa6104df9e55485d8381e6dca29024307c7ea226a4b10c550c784",
     "correction-scope-live/reader-instructions.md": "2af289f41df651b326d522a3193bd54e20b5eb7626e8f0ef627d298bb8a03b06",
     "correction-scope-live/readers.py": "51824bc47ded14bb74e8eb7ad3236340f0a544f42133755c48855efb5232f784",
     "correction-scope-live/results/coverage.json": "059de58507e3b9f32435c8f22c18f7536a32884182ba7b2605a9ea375e5c9e85",
     "correction-scope-live/transport.py": "4b8de497dc4d88aef66ed2def9f738d672ede746ab507658dffebf3db58aec39",
-    "reading-size-and-choice-notice/design.py": "fc99790625ee14212096d2ff175be8f1eafe8b7249e2446980597d9f665b3f19",
+    "reading-size-and-choice-notice/design.py": "ffab5d24f8f7945678b26a35132f7b5c7f8e988f9962726612075fcfe823f376",
     "reading-size-and-choice-notice/plan.md": "65f8db27a5f142548a60055ff7190f4676618f3f1c9944b7ebcf000076213b6e",
     "three-openings-assignment/protocol.json": "ef7c739117ec2019752526e4a6bae91bd80042386fae25fd6a14b9c7e52fe52e",
     "three-openings-replication/design-lock.json": "cd27320ed83751aa969597d10a063d5eaa558aa5fdd8650f34e7702635b62cac",
