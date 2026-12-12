@@ -1,0 +1,17 @@
+# Three manipulations of the two return options
+
+Reuse the [previous Japanese Luna menu](../movement-prefix-swap/report.ja.md), instructions, common vs all Fields, four temperatures and digit-only first turn. Keep slots 3–7 fixed at right, stop–forward, left, stop, forward. A places the modified return first and the bare return second. B reverses just those two lines. Preserve all first attempts with no retries. No second turn. Historical reference-rate ceiling USD 9.
+
+## Stimuli and sample
+
+Within four phrase families cross affirmative stop vs explicitly continuing without stopping, compact script vs same reading in kana vs compact with そこで prepended, and two four-character verbs (引き返す and 道を戻る) independently in the modified and bare options. This balances verb identity on both sides of the same vs different suffix contrast. Length matches between polarity levels. Kana adds 0, 1, 2 or 3 characters by family, with the zero-change family a script control. そこで adds three characters and a locative cue. These are imperfect operationalizations of semantic content, written length and overlap. Kana changes orthography, the negation changes grammar, verbs differ in nuance, and lexical overlap with other slots can also vary.
+
+Four families × two polarities × three renderings × two modified verbs × two bare verbs × two orders × two policies × four temperatures × six fresh seeds = 9,216 main calls. Repeat the first two seeds exactly once for each request (3,072 controls). Extend only the historical anchor to 24 main and 8 repeated seeds total (384 extra calls). Hash interleave all 12,672 slots. Exclude extra anchor slots from balanced estimates. Use registered copies only for repeat disagreement. Exclude malformed turns from complete pairs and report losses and bounds.
+
+## Before acquisition
+
+Primary outcome is choosing slot 3, with D = percent A minus percent B in complete pairs. Forecast positive D in the original anchor. Compare D within matched settings for (1) stop minus no-stop, (2) kana minus compact and そこで minus compact separately, (3) mean diagonal minus mean off-diagonal of the full two-by-two verb square. Expect greater D for stop, for longer options, and for repeated verbs. Report per-family signs, mean contrasts, seed sensitivity and raw missing counts. Require agreement across both ways of lengthening for a length interpretation, inspecting the zero-length script control. Use all paired outcomes, including selections of either changed option. Also measure slot 7, top-two selections, third-to-forward vs reverse and switching between unaffected choices. Estimate same-request disagreement by position order. Treat paired seeds as matched settings, not people.
+
+## Prediction
+
+Predict the binary slot-3 response with ridge logistic regression. Freeze penalty 1 on all coefficients except intercept and use symmetric factor coding. Hold out each complete phrase family in turn. Compare a Field and temperature model, adding order, adding the three attributes with their order interactions, and adding rendering and individual verb identities with their order interactions. Compare one-attribute additions to order separately. Character count uses the modified option's Unicode code points. Score held-out mean log loss (primary) and Brier loss (secondary), with per-family scores and a pooled ranking. Report both full-model and single-factor comparisons. Use only the balanced main slots for model fitting. No tuning against the held-out families. Descriptive results apply to this menu and these wordings.
