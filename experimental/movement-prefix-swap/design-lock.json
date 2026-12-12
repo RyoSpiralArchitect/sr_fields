@@ -1,0 +1,72 @@
+{
+  "budget_usd": 4,
+  "choices": {
+    "first_check": [
+      "swap-6712543-baseline-0.4-121302-main"
+    ],
+    "inventory_sha256": "dcb8c8d83eeb2f9a1d9ab71553e9d0a9711c7e909f82b1b2890413f5d2d5ed82",
+    "map_sha256": "efbaba3d78e59702dd563ba2cf1334c6d340f20e72ff38b4346caac464c4c862",
+    "maximum_rate_card_usd": 3.685392,
+    "requests": 5472
+  },
+  "prefix": {
+    "A": "76",
+    "B": "67"
+  },
+  "seeds": [
+    121301,
+    121302,
+    121303,
+    121304,
+    121305,
+    121306,
+    121307,
+    121308,
+    121309,
+    121310,
+    121311,
+    121312,
+    121313,
+    121314,
+    121315,
+    121316,
+    121317,
+    121318,
+    121319,
+    121320,
+    121321,
+    121322,
+    121323,
+    121324,
+    121325,
+    121326,
+    121327,
+    121328,
+    121329,
+    121330,
+    121331,
+    121332,
+    121333,
+    121334,
+    121335,
+    121336,
+    121337,
+    121338,
+    121339,
+    121340,
+    121341,
+    121342,
+    121343,
+    121344,
+    121345,
+    121346,
+    121347,
+    121348
+  ],
+  "sources": {
+    "movement-orders/design-lock.json": "ef48ae9d657f82b9dd6161c0d36592b7df5ecdd3b1649beb27ac6808687f0110",
+    "movement-orders/results/choices/coverage.json": "935c7c25c9c3b9c317f67a3f681be0190baad7cd994a7e33714c496c44a9c440",
+    "movement-prefix-swap/plan.md": "58c83a414b52aa0fa939b6f59b050e76d7bc909ac4f1b500117f768acac823aa",
+    "movement-prefix-swap/swap.py": "f4afc9462d9dd42a7ec5cec763af436d834f58eef96033ccafe122a73d81848e"
+  }
+}
