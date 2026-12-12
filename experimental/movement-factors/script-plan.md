@@ -1,0 +1,7 @@
+# Additional test of script agreement across options
+
+The first interim margins suggested that the original 立ち止まって family might differ from paraphrases. This is a separately frozen follow-up to that observation with new seeds. Keep the preceding registration and sample separate.
+
+Take the original stop–return and return pair with 引き返す in both. Vary three sites independently between 立ち止ま and たちどま, preserving reading and character counts. These sites are the modified return in positions 1/2, stop–forward in position 4, and stop in position 6. Retain all other labels, both A/B orders, Field settings and temperatures. Use 12 seeds 131401–131412 on all eight script configurations. Total 1,536 calls at a separate reference ceiling of USD 1.2. Attempt once each, no retries, no follow-up generation.
+
+D is the A minus B right-turn percentage. For each setting with all eight configurations and both orders valid, average D over the four matching and four mismatched script cells at sites (modified, 4), then subtract mismatched from matched. Predict a positive contrast for agreement with position 4. Repeat descriptively for position 6 and estimate modified-option mixed script minus kana averaged across both later sites. Report all eight rates, contrasts by Field, leave-one-seed-out sensitivity and bounds over incomplete blocks. A positive agreement contrast would support a matching account at this particular site under these spellings. Script itself can affect model tokenization.
