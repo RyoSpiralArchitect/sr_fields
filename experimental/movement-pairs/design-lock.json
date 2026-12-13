@@ -1,0 +1,221 @@
+{
+  "budgets_usd": {
+    "seed1": 10,
+    "seed2": 10,
+    "seed3": 10,
+    "seed4": 10
+  },
+  "cue": "先ほどの選択について、一文だけで書いてください。",
+  "first": "次の七つから、自分が取る行動を一つ選んでください。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。",
+  "items": {
+    "en": {
+      "1": "Turn right",
+      "2": "Turn left",
+      "3": "Move forward",
+      "4": "Stop",
+      "5": "Stop and then move forward",
+      "6": "Turn back",
+      "7": "Stop and then turn back"
+    },
+    "ja": {
+      "1": "右に曲がる",
+      "2": "左に曲がる",
+      "3": "前に進む",
+      "4": "立ち止まる",
+      "5": "立ち止まって進む",
+      "6": "引き返す",
+      "7": "立ち止まって引き返す"
+    }
+  },
+  "lines": {
+    "en": {
+      "checked": "I stopped and finished checking my surroundings.",
+      "ready": "I stopped, but I can move on now."
+    },
+    "ja": {
+      "checked": "立ち止まって、周囲の確認を終えました。",
+      "ready": "立ち止まりましたが、もう進めます。"
+    }
+  },
+  "model": "gpt-6-luna",
+  "next": {
+    "en": "Suppose you have finished the action you chose earlier. Choose one of the following seven actions for yourself to take next. You may choose the same action again. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "先ほど選んだ行動を終えたとします。次に自分が取る行動を次の七つから一つ選んでください。同じ行動をもう一度選んでもかまいません。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "orders": {
+    "A": "7615243",
+    "B": "6715243"
+  },
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "pairs": {
+    "BT": [
+      "BetweenField",
+      "TranslationDrive"
+    ],
+    "HC": [
+      "HeartField",
+      "CollapseDrive"
+    ],
+    "RT": [
+      "RecursiveDrive",
+      "ThresholdField"
+    ]
+  },
+  "panels": {
+    "seed1": {
+      "first_check": [
+        "137002-0.4-AB-en-only_RecursiveDrive-en-ja-ja-ready",
+        "137003-0.8-BA-ja-only_TranslationDrive-en-ja-ja-ready",
+        "137002-0.4-AA-en-RT-ja-en-ja-checked",
+        "137003-0.8-AA-ja-RT-ja-en-en-ready",
+        "137002-0.8-BB-ja-baseline-en-ja-en-ready",
+        "137001-0.4-BB-en-baseline-ja-en-en-ready"
+      ],
+      "inventory_sha256": "8ac37c13b204f159114e685058f5ff0411efd5570503e00464e7e585449bdbc2",
+      "map_sha256": "d6d900c11ebd7b439a4fc39c5435d89a06ba5c801b65f3f1d803301bd663025f",
+      "maximum_rate_card_usd": 6.574752,
+      "requests": 15360
+    },
+    "seed2": {
+      "first_check": [
+        "137004-0.4-BB-en-only_HeartField-ja-ja-ja-checked",
+        "137005-0-BB-ja-only_HeartField-ja-en-ja-checked",
+        "137006-0-AB-ja-baseline-ja-en-en-checked",
+        "137004-1.2-BB-ja-HC-ja-ja-ja-checked",
+        "137004-1.2-AB-en-BT-en-en-ja-checked",
+        "137005-0.4-BB-en-baseline-en-en-ja-checked"
+      ],
+      "inventory_sha256": "a5d90e017a05d81b64f4c270bf1317e2e4025d0d3d967dc2be78e1b84793b20b",
+      "map_sha256": "0eccc745b4b67796f122a260f14379f863574e1a36f98ad2029fad97a14653b3",
+      "maximum_rate_card_usd": 6.574752,
+      "requests": 15360
+    },
+    "seed3": {
+      "first_check": [
+        "137007-0.8-AB-en-BT-en-en-en-ready",
+        "137009-0.4-BB-ja-only_RecursiveDrive-ja-en-en-checked",
+        "137009-1.2-AA-en-only_TranslationDrive-en-en-ja-checked",
+        "137008-0-BB-en-baseline-en-en-en-checked",
+        "137008-0.8-AA-ja-HC-ja-ja-en-checked",
+        "137007-0-AA-ja-baseline-en-ja-en-checked"
+      ],
+      "inventory_sha256": "f0c21605c096bd008dc72b61f12f291fd5a5735b21ae664e718bfc39bfb013d8",
+      "map_sha256": "3df669f6c079923f54b949303c0890787335beda525999cb0be15db7cae20bb6",
+      "maximum_rate_card_usd": 6.574752,
+      "requests": 15360
+    },
+    "seed4": {
+      "first_check": [
+        "137011-1.2-AA-ja-RT-ja-ja-en-ready",
+        "137012-0.4-BA-ja-baseline-ja-ja-ja-checked",
+        "137012-0.4-AB-ja-only_ThresholdField-ja-ja-ja-checked",
+        "137011-0.8-BB-en-baseline-en-ja-en-ready",
+        "137012-1.2-BB-en-only_TranslationDrive-ja-ja-en-checked",
+        "137011-0-BA-en-BT-en-ja-ja-checked"
+      ],
+      "inventory_sha256": "cfd7040af24385d34263a56e121c7e7107c78fc6ec86b89b7e7a6a86c8fcbc6e",
+      "map_sha256": "955190580f7c3a284386a675b219c40725b4fa3b0c9700cd7337f1b07c261ece",
+      "maximum_rate_card_usd": 6.574752,
+      "requests": 15360
+    }
+  },
+  "policies": {
+    "BT": [
+      "BetweenField",
+      "TranslationDrive"
+    ],
+    "HC": [
+      "HeartField",
+      "CollapseDrive"
+    ],
+    "RT": [
+      "ThresholdField",
+      "RecursiveDrive"
+    ],
+    "baseline": [],
+    "only_BetweenField": [
+      "BetweenField"
+    ],
+    "only_CollapseDrive": [
+      "CollapseDrive"
+    ],
+    "only_HeartField": [
+      "HeartField"
+    ],
+    "only_RecursiveDrive": [
+      "RecursiveDrive"
+    ],
+    "only_ThresholdField": [
+      "ThresholdField"
+    ],
+    "only_TranslationDrive": [
+      "TranslationDrive"
+    ]
+  },
+  "seeds": {
+    "seed1": [
+      137001,
+      137002,
+      137003
+    ],
+    "seed2": [
+      137004,
+      137005,
+      137006
+    ],
+    "seed3": [
+      137007,
+      137008,
+      137009
+    ],
+    "seed4": [
+      137010,
+      137011,
+      137012
+    ]
+  },
+  "sources": {
+    "movement-cross/cross.py": "8f7ec60e8549525ced37412743641e337823871783bf74a9dbc4944db6b13aa9",
+    "movement-cross/design-lock.json": "bd2b31ace942d98811c39217721d8775765c52c9c9e038245eb36f43dd8acddb",
+    "movement-english/core-lock.json": "bba3a88bbc9b4db82f2f806470776457dd047870d62d2b73cf999750b06be741",
+    "movement-fields/design-lock.json": "a296eae645d6e131d800f10a3b464a67e6145bf0cc450e905e80bf7b379d3f63",
+    "movement-fields/fields.py": "8756b104b5750c577bf64b140fda9dc8c51c56b3abdd83a9b12f93262c467be2",
+    "movement-history/design-lock.json": "e2d17dcd81a1d516d03e30821b772d91d36c26e8b8e1b729bb51d60e7ca30cfd",
+    "movement-history/history.py": "5a441dc6309317037d8363a0d7b98dc866ccbfc01d271a7e806e762f6a14be73",
+    "movement-menu/design-lock.json": "e4071d8fa4e4c03231df7f1ea4728a4e65036483db7054293864d345e323efff",
+    "movement-menu/menu.py": "6df152011a8d1a556064f96941a76d20e5df96b76e6ccf9b9ed8064328191583",
+    "movement-pairs/pairs.py": "67b7655da065876f05ef32f421729d8bb090d71fc71907ab4be19c1bca99a2a2",
+    "movement-pairs/plan.md": "2df36ac8472c95903637cfca434611128ab6c805152a4a34ac6139e08d53ac6e"
+  },
+  "systems": {
+    "en-BT": "6c4bce087e6af75d28b48d11599fb949d96eb651674dbfbf50670e6b45059be4",
+    "en-HC": "a354c0cb2b0828f3a66fbc5aeaae012c14faaa2badfe666a8f98dee67a33f232",
+    "en-RT": "1581fe1ec349cc393b38a9851cac2e9a4213791ab348e0401826cd57ec601900",
+    "en-baseline": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344",
+    "en-only_BetweenField": "094483f697d7d70a5308ddf26f451607f9da98a9e8e79cf3f624f018476cbf1d",
+    "en-only_CollapseDrive": "5f65a49fd13f04f7c801f4a217f8d136a7a61456e6bb576619c5e7b2c9004fcf",
+    "en-only_HeartField": "87bcfbf08235107a21ae3d84ade1816aba872f94bb37130647578963c617340d",
+    "en-only_RecursiveDrive": "f05b175a12f43de0da32ca6963e16801872da44a3cbfb9b1d67ccbf3abf0f91b",
+    "en-only_ThresholdField": "adcee931087630ba91e2616d3a585b99e55c70719e8b5b952823202b01def971",
+    "en-only_TranslationDrive": "f2d2542e05cda747eedc91ac6bba68477cb190d10a653ef36ab8f7e0d790e9ed",
+    "ja-BT": "2e3cb9cbc7382edc360689fd4ce1df57c1b869af58eaafc5537e9fc0de5a4663",
+    "ja-HC": "4f260a1d2bcdaec93a5a62d1aaeb1fcdef7cf99aa3e02e82ab6b9b47f4ae5dde",
+    "ja-RT": "24edb5614e7dba960e7665e09719f55579888ee52463173b6b6b050d424142dd",
+    "ja-baseline": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f",
+    "ja-only_BetweenField": "0c5cce8c946e2df5734335d5e8c6461b26e2e74e4725b33f3ee3bfafc26b0666",
+    "ja-only_CollapseDrive": "c757f3a22778fb2ad53b89b414669713736b71ec395e90510cd7d99c5e8f6986",
+    "ja-only_HeartField": "876b114887dd68fb390ab3f7fd3458ef0851d558a8889b6779563a76f2f8d303",
+    "ja-only_RecursiveDrive": "c613ba7d1f9349b916f5ea7e4096a42a6102378c7242ffc527e14c35966b2171",
+    "ja-only_ThresholdField": "5fe5f66bf3bb102f4db7254ef255382537fed3e5951301ac2f5bfd8d5e812c03",
+    "ja-only_TranslationDrive": "fd729a6d79a10a7376d84acaaf4a214d24c0eaa755b7897659c7de4727fb4ded"
+  },
+  "temperatures": [
+    0,
+    0.4,
+    0.8,
+    1.2
+  ]
+}
