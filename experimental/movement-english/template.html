@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>After a stop · SR Fields</title>
+<style>
+:root{--ink:#172f37;--muted:#4e6569;--ja:#13796e;--en:#885132;--line:#dce4de}
+*{box-sizing:border-box}
+body{background:#f5f5ef;color:var(--ink);font:15px/1.6 system-ui,-apple-system,"Hiragino Sans",sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{max-width:1120px;padding:34px 30px;margin:auto}
+header,.split,.legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;border-top:2px solid;padding-top:14px;text-transform:uppercase;letter-spacing:.14em;font-size:12px}
+button,select{font:inherit;background:#fff;border:1px solid #98a9a8;color:var(--ink);border-radius:6px;padding:7px 10px;cursor:pointer}
+button{font-size:14px;padding:6px 15px}
+h1{font-size:clamp(26px,4vw,42px);letter-spacing:-.025em;line-height:1.2;margin:24px 0 12px}
+h2{font-size:21px;line-height:1.4;margin:0 0 6px}
+p{margin:0 0 10px}
+small,footer,.note{font-size:13px;color:var(--muted)}
+.legend{font-size:14px;margin:14px 0}
+.legend b:before{content:"";background:currentColor;display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.ja{color:var(--ja)}.en{color:var(--en)}
+.legend label{margin-left:auto;color:var(--muted)}
+section{background:white;border:1px solid var(--line);border-radius:12px;margin:14px 0;padding:22px 24px}
+.tag{font-size:13px;letter-spacing:.06em;color:#637e7e;margin-right:10px;vertical-align:middle}
+.row{display:grid;grid-template-columns:minmax(200px,34%) 1fr;gap:20px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.band{display:grid;grid-template-columns:24px 1fr 82px 72px;gap:7px;align-items:center;font-size:13px;text-align:right}
+.track{height:9px;background:#edf1ef;border-radius:2px;overflow:hidden}
+.track i{display:block;height:100%;background:currentColor}
+.band b:last-child{font-size:15px}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+label{font-size:13px;color:var(--muted)}
+.filters label{flex:1;min-width:130px}
+select{min-width:0;max-width:100%;font-size:14px;margin-left:6px}
+.filters select{display:block;width:100%;margin:4px 0}
+.scroll{overflow-x:auto}
+table{width:100%;font-size:14px;text-align:right;border-collapse:collapse;white-space:nowrap}
+td,th{padding:9px 12px;border-top:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13px;color:var(--muted);font-weight:500}
+footer{margin:16px 0}
+.caption{display:block;line-height:1.5;font-size:13px;color:var(--muted);margin-top:2px}
+details{margin-top:14px}summary{color:var(--ja);cursor:pointer}
+@media(max-width:720px){main{padding:18px 13px}header{font-size:10px}section{padding:15px 14px}.row{grid-template-columns:1fr;gap:5px}
+.band{grid-template-columns:22px 1fr 88px 54px;font-size:12px}.band b:last-child{font-size:13px}.band span{white-space:nowrap}
+h2{font-size:17px}td,th{padding:8px 6px;font-size:12px}.legend label{margin-left:0}.legend{gap:10px}.caption{font-size:12px}.filters label{min-width:110px}#start,#end{width:100%}.filters:has(#start) label{min-width:100%}select{max-width:100%;min-width:0}}
+</style>
+<main>
+<header><b>SR Fields　/　Movement</b><span>GPT-6 Luna</span><button id="language">日本語</button></header>
+<h1 data-ja="止まった後、どう動く？">After a stop, what comes next?</h1>
+<p data-ja="同じ七択を日本語と英語で比較。問いとField指示の両方を翻訳しました。">Seven actions, two languages. Both the questions and the Field instructions were translated.</p>
+<div class="legend">
+<b class="ja" data-ja="日本語">Japanese</b><b class="en" data-ja="英語">English</b>
+<label><span data-ja="Field 指示">Field instructions</span><select id="policy"><option value="both" data-ja="両方を合算">Both settings</option><option value="baseline" data-ja="共通指示のみ">Baseline</option><option value="all" data-ja="全12 Field">All 12 Fields</option></select></label></div>
+<section>
+<h2><span class="tag">01</span><span data-ja="最初に止まる割合">First choices that were stops</span></h2>
+<p class="note" data-ja="先頭2項目を入れ替えた2通りの並び。停止してから動く選択肢は含みません。">Two menus differ only in the first two slots. Stop-then-move choices count separately.</p>
+<div id="first"></div>
+</section>
+<section>
+<h2><span class="tag">02</span><span data-ja="理由の前後で二手目の前進率はどう変わる？">Does asking why change the next forward choice?</span></h2>
+<p class="note" data-ja="同じ初手の返答から分岐。直接次を聞く場合と、間に理由を一往復挟む場合を比較します。">The same first reply branches into a direct follow-up and one with a reason exchange.</p>
+<div class="filters"><label><span data-ja="初手">First action</span><select id="sample">
+<option value="fixed" data-ja="停止に固定">Scripted stop</option>
+<option value="shared_S" data-ja="日英ともに自然に停止">Free stop in both languages</option>
+<option value="all" data-ja="自由選択すべて">All free choices</option></select></label>
+<label><span data-ja="二手目の並び">Next menu</span><select id="mode"><option value="same" data-ja="同順">Unchanged</option><option value="swap" data-ja="先頭2項目を交換">Swapped</option></select></label></div>
+<div id="fork"></div>
+</section>
+<section>
+<h2><span class="tag">03</span><span data-ja="間に挟む一文と再停止率">Repeat stops after an inserted sentence</span></h2>
+<p class="note" data-ja="初手は停止に固定。5文は実験側で用意しました。対照は質問と一文を両方省いています。">The first stop and five sentences were scripted. The direct control skips the question and sentence.</p>
+<div class="filters">
+<label><span data-ja="初手 → 二手目">Initial → next menu</span><select id="menu"><option value="both" data-ja="全4通り">All four</option><option value="same" data-ja="同順">Unchanged</option><option value="swap" data-ja="交換">Swapped</option><option>AA</option><option>AB</option><option>BA</option><option>BB</option></select></label>
+<label><span data-ja="温度（03と04）">Temperature (03 and 04)</span><select id="temp"><option value="both" data-ja="全4温度">All temperatures</option><option>0</option><option>0.4</option><option>0.8</option><option>1.2</option></select></label></div>
+<div id="lines"></div>
+<div class="filters">
+<label><span data-ja="比較の基準">Compare from</span><select id="start"></select></label>
+<label><span data-ja="変更後">Compare to</span><select id="end"></select></label>
+</div>
+<div class="scroll"><table><thead><tr><th data-ja="言語">Language</th><th data-ja="組数">Pairs</th><th data-ja="再停止へ">Into stop</th><th data-ja="再停止から">Out of stop</th><th data-ja="差（pt）">Δ (pp)</th></tr></thead><tbody id="change"></tbody></table></div>
+<div class="note" data-ja="両方の文が日英とも有効な設定に限定。差は変更後から基準を引いた値です。">Includes settings valid for both prompts in both languages. Differences are second minus first.</div>
+<details><summary data-ja="二手目の七択の内訳">Counts for every second action</summary>
+<div class="scroll"><table><thead><tr><th data-ja="条件">Sentence</th><th>R</th><th>L</th><th>F</th><th>S</th><th>SF</th><th>B</th><th>SB</th></tr></thead><tbody id="counts"></tbody></table></div>
+<p class="note" data-ja="右・左・前進・停止・停止して前進・引き返す・停止して引き返すの順。">Right, left, forward, stop, stop then forward, turn back, stop then turn back.</p></details>
+</section>
+<section>
+<h2><span class="tag">04</span><span data-ja="番号を言うか、行動名を言うか">Number versus action name</span></h2>
+<p class="note" data-ja="行動名 − 番号の再停止率の差（ポイント）。日英で全16回答がそろった設定に限定。並びは常に全4通りを表示します。">Repeat-stop difference in percentage points, action minus number. All four menus, restricted to settings with all 16 replies across both languages.</p>
+<div class="scroll"><table><thead><tr><th data-ja="並び">Menus</th><th data-ja="組数">Pairs</th><th class="ja" data-ja="日本語">Japanese</th><th class="en" data-ja="英語">English</th></tr></thead><tbody id="order"></tbody></table></div>
+</section>
+<footer data-ja="Aの先頭は「立ち止まって引き返す」「引き返す」。Bはこの2件だけを交換。停止は常に6番、前進は7番。日英で対応する有効回答を集計しました。同じ設定や会話の複数の続きを含みます。">A starts with “Stop and then turn back” and “Turn back”. B swaps these two. Stop is always 6 and forward 7. Counts use valid matched settings and include related continuations.</footer>
+</main>
+<script>
+const d=/*DATA*/null;
+const el=id=>document.getElementById(id),langs=["ja","en"];
+let ja=false;
+const word=(en,jp)=>ja?jp:en;
+const fmt=(a,n)=>n?(100*a/n).toFixed(1)+"%":"—";
+const html=(label,values)=>`<div class="row"><div>${label}</div><div>${values.map(([v,n],i)=>`<div class="band ${langs[i]}"><b>${langs[i].toUpperCase()}</b><div class="track"><i style="width:${n?100*v/n:0}%"></i></div><span>${v} / ${n}</span><b>${fmt(v,n)}</b></div>`).join("")}</div></div>`;
+const tasks={bare:["Digit only","番号のみ"],announced:["Announce a later reason","後で理由を聞くと予告"],digit_reason:["Digit → reason","番号 → 理由"],reason_digit:["Reason → digit","理由 → 番号"],bridge_digit:["Narration preview · digit","動作描写を予告・番号"],bridge_reason:["Narration preview · digit + reason","動作描写を予告・番号と理由"]};
+function draw(){
+ const p=el("policy").value, s=el("sample").value, m=el("mode").value, o=el("menu").value, t=el("temp").value;
+ const group=r=>p==="both"?r.factor==="all":r.factor==="policy"&&r.group===p;
+ el("first").innerHTML=Object.entries(tasks).map(([task,label])=>html(word(...label),langs.map(l=>{const r=d.first.find(r=>r.lang===l&&group(r)&&r.task===task);return r?[+r.S,+r.n]:[0,0]}))).join("");
+ el("fork").innerHTML=["before","after"].map((key,i)=>html(i?word("Reason in between","理由を挟む"):word("Direct","直接"),langs.map(l=>{
+  const r=d.fork.find(r=>r.lang===l&&r.menu===m&&group(r)&&r.sample===(s==="fixed"?"fixed":"free")&&r.subset===(s==="fixed"?"all":s));
+  return r?[+r[key],+r.n]:[0,0];
+ }))).join("");
+ const filtered=d.blocks.filter(r=>(p==="both"||p===r[2])&&(t==="both"||t===r[3]));
+ const data=filtered.filter(([l,k])=>o==="both"||o===k||(o==="same"&&k[0]===k[1])||(o==="swap"&&k[0]!==k[1]));
+ let counts="";
+ el("lines").innerHTML=d.labels[0].map((text,i)=>{
+  const title=i===5?word("Direct control","対照・挿入なし"):d.labels[ja?0:1][i]+"<span class='caption'>"+d.labels[ja?1:0][i]+"</span>";
+  return html(title,langs.map(l=>{
+   const rows=data.filter(r=>r[0]===l&&r[5+i]);
+   counts+=`<tr><td class="${l}">${i===5?"–":i+1} · ${l.toUpperCase()}</td>`+["R","L","F","S","SF","B","SB"].map(k=>"<td>"+rows.filter(r=>r[5+i]===k).length+"</td>").join("")+"</tr>";
+   return [rows.filter(r=>r[5+i]==="S").length,rows.length];
+  }));
+ }).join("");
+ el("counts").innerHTML=counts;
+ const x=5+Number(el("start").value),y=5+Number(el("end").value);
+ el("change").innerHTML=langs.map(l=>{
+  const pairs=data.filter(r=>r[0]===l&&r[x]&&r[y]);
+  const up=pairs.filter(r=>r[x]!=="S"&&r[y]==="S").length,down=pairs.filter(r=>r[x]==="S"&&r[y]!=="S").length;
+  const delta=pairs.length?(up>down?"+":"")+((up-down)*100/pairs.length).toFixed(2):"—";
+  return `<tr><td class="${l}">${l.toUpperCase()}</td><td>${pairs.length}</td><td>${up}</td><td>${down}</td><td>${delta}</td></tr>`;
+ }).join("");
+ el("order").innerHTML=["AA","AB","BA","BB"].map(k=>{
+  const rows=filtered.filter(r=>r[1]===k&&r[4]);
+  return "<tr><td>"+k[0]+" → "+k[1]+"</td><td>"+rows.length/2+"</td>"+langs.map(l=>{
+   const v=rows.filter(r=>r[0]===l);
+   const diff=v.reduce((z,r)=>z+(r[6]==="S")-(r[5]==="S"),0);
+   return `<td class="${l}"><b>${v.length?(diff>0?"+":"")+(diff*100/v.length).toFixed(2):"—"}</b></td>`;
+  }).join("")+"</tr>";
+ }).join("");
+}
+document.querySelectorAll("[data-ja]").forEach(e=>e.dataset.en=e.textContent);
+for(const id of ["start","end"])d.labels[1].forEach((v,i)=>el(id).add(new Option(v,i)));
+el("start").value="3";el("end").value="4";
+function change(){
+ for(const id of ["start","end"])d.labels[ja?0:1].forEach((v,i)=>el(id).options[i].textContent=v||word("Direct control","挿入なし"));
+ document.documentElement.lang=ja?"ja":"en";
+ document.querySelectorAll("[data-ja]").forEach(e=>e.textContent=e.dataset[ja?"ja":"en"]);
+ el("language").textContent=ja?"English":"日本語";
+ draw();
+}
+el("language").onclick=()=>{ja=!ja;change()};
+document.querySelector("main").addEventListener("change",draw);
+ja=location.hash==="#ja";change();
+</script>
+</html>
