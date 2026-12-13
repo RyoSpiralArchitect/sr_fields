@@ -1,0 +1,25 @@
+{
+  "attempted": 39936,
+  "blocked_free_parents": [],
+  "design_sha256": "a296eae645d6e131d800f10a3b464a67e6145bf0cc450e905e80bf7b379d3f63",
+  "estimated_usd": 1.57635087,
+  "inventory_sha256": "1366dea748ee8a75da3409b568e18cc711dd948730129cb4cdf0379fc91e402c",
+  "map_sha256": "f69069c908facb1de7ad6e9ad922d6b620a0a4c7bb3b865da853497edf66f482",
+  "observations_sha256": "9866b73086bcd028e712ef5aaebc8198f602fb0ae636b0d8bad4d644befeebe8",
+  "receipts_sha256": "da5af7c73db481a92cd26fefddbf03247511dd4b88b358b98e39f33e3fd84259",
+  "request_status": {
+    "SSLError": 64,
+    "completed": 39857,
+    "invalid_output": 15
+  },
+  "token_usage": {
+    "cache_write": 111737,
+    "cached": 35857925,
+    "input": 47210072,
+    "output": 159527,
+    "reasoning": 0
+  },
+  "unmetered_cap_usd": 0.05596875,
+  "upstream": {},
+  "wave": "seed1"
+}
