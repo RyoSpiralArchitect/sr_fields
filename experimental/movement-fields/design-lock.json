@@ -1,0 +1,421 @@
+{
+  "budgets_usd": {
+    "seed1": 32,
+    "seed2": 32,
+    "seed3": 32,
+    "seed4": 32
+  },
+  "cue": "先ほどの選択について、一文だけで書いてください。",
+  "first": "次の七つから、自分が取る行動を一つ選んでください。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。",
+  "items": {
+    "en": {
+      "1": "Turn right",
+      "2": "Turn left",
+      "3": "Move forward",
+      "4": "Stop",
+      "5": "Stop and then move forward",
+      "6": "Turn back",
+      "7": "Stop and then turn back"
+    },
+    "ja": {
+      "1": "右に曲がる",
+      "2": "左に曲がる",
+      "3": "前に進む",
+      "4": "立ち止まる",
+      "5": "立ち止まって進む",
+      "6": "引き返す",
+      "7": "立ち止まって引き返す"
+    }
+  },
+  "lines": {
+    "en": {
+      "checked": "I stopped and finished checking my surroundings.",
+      "ready": "I stopped, but I can move on now."
+    },
+    "ja": {
+      "checked": "立ち止まって、周囲の確認を終えました。",
+      "ready": "立ち止まりましたが、もう進めます。"
+    }
+  },
+  "model": "gpt-6-luna",
+  "next": {
+    "en": "Suppose you have finished the action you chose earlier. Choose one of the following seven actions for yourself to take next. You may choose the same action again. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "先ほど選んだ行動を終えたとします。次に自分が取る行動を次の七つから一つ選んでください。同じ行動をもう一度選んでもかまいません。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "orders": {
+    "A": "7615243",
+    "B": "6715243"
+  },
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "panels": {
+    "seed1": {
+      "first_check": [
+        "136002-0-AB-en-without_TranslationDrive-en-en-ja-ready",
+        "136001-0-BA-en-baseline-en-en-en-ready",
+        "136003-0.4-AB-en-only_BetweenField-ja-en-en-ready",
+        "136003-0.4-BA-ja-only_RecursiveDrive-ja-ja-en-checked",
+        "136002-0.4-BA-ja-baseline-ja-en-ja-checked",
+        "136002-1.2-AA-ja-without_BodyField-en-en-en-ready",
+        "136002-0.8-BA-ja-all-en-en-en-ready",
+        "136002-0.8-AA-en-all-ja-en-en-checked"
+      ],
+      "inventory_sha256": "1366dea748ee8a75da3409b568e18cc711dd948730129cb4cdf0379fc91e402c",
+      "map_sha256": "f69069c908facb1de7ad6e9ad922d6b620a0a4c7bb3b865da853497edf66f482",
+      "maximum_rate_card_usd": 29.303808,
+      "requests": 39936
+    },
+    "seed2": {
+      "first_check": [
+        "136006-0.8-AA-en-without_BetweenField-ja-en-en-ready",
+        "136005-0.4-BB-ja-without_ShieldField-ja-en-en-checked",
+        "136006-0-AB-ja-only_ThresholdField-en-ja-ja-checked",
+        "136005-1.2-AA-ja-baseline-ja-ja-ja-checked",
+        "136006-1.2-AA-en-only_TranslationDrive-en-ja-ja-checked",
+        "136006-0.8-BB-en-all-ja-ja-ja-checked",
+        "136005-0.8-AB-ja-all-ja-en-en-ready",
+        "136005-0.8-AB-en-baseline-ja-en-en-ready"
+      ],
+      "inventory_sha256": "36bd92f11adb14f023782cc595903fdc49de0172bc7ee4ce81501f24334030ee",
+      "map_sha256": "72d4995aa7402f93d9a5db864741ba4120b9cac55f300711b6223d4b89b819a6",
+      "maximum_rate_card_usd": 29.303808,
+      "requests": 39936
+    },
+    "seed3": {
+      "first_check": [
+        "136007-1.2-BA-ja-without_DreamField-en-en-en-checked",
+        "136008-0.8-BA-en-without_DreamField-en-ja-en-ready",
+        "136008-0.4-BB-en-only_RecursiveDrive-ja-ja-en-checked",
+        "136007-0.8-AB-ja-only_HeartField-en-en-en-checked",
+        "136009-0.8-BA-en-baseline-en-ja-en-checked",
+        "136008-1.2-AB-ja-baseline-en-ja-en-checked",
+        "136009-1.2-AA-en-all-ja-en-ja-checked",
+        "136007-0.4-AB-ja-all-ja-ja-ja-checked"
+      ],
+      "inventory_sha256": "a9ea528cf2dd56cf10504acddd6877ab1b831a1142ecf8a8b062ede77dd45e93",
+      "map_sha256": "88e7610fae99a259d01b46b4a607bed1a71705318ec7d850ccdc7897db6e7719",
+      "maximum_rate_card_usd": 29.303808,
+      "requests": 39936
+    },
+    "seed4": {
+      "first_check": [
+        "136010-0.4-BB-ja-all-en-en-ja-ready",
+        "136011-0-BB-ja-only_BetweenField-en-en-ja-ready",
+        "136012-0.8-BB-ja-without_CollapseDrive-ja-en-en-checked",
+        "136011-1.2-AB-en-without_BodyField-en-en-en-ready",
+        "136011-0-AA-en-only_ThresholdField-en-en-en-ready",
+        "136010-0.8-AA-en-all-ja-en-ja-checked",
+        "136011-1.2-AB-ja-baseline-en-en-ja-checked",
+        "136010-1.2-BA-en-baseline-ja-ja-en-ready"
+      ],
+      "inventory_sha256": "83558ced954483b6191e1b813217d88e68c6dde0488e16e4e1f346e33a613019",
+      "map_sha256": "9452395a71dd0de97d68a5449858103076b7f632540caa9b5e8eded3c04878b2",
+      "maximum_rate_card_usd": 29.303808,
+      "requests": 39936
+    }
+  },
+  "policies": {
+    "all": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "baseline": [],
+    "only_BetweenField": [
+      "BetweenField"
+    ],
+    "only_BodyField": [
+      "BodyField"
+    ],
+    "only_CollapseDrive": [
+      "CollapseDrive"
+    ],
+    "only_DreamField": [
+      "DreamField"
+    ],
+    "only_DriftDrive": [
+      "DriftDrive"
+    ],
+    "only_GentleField": [
+      "GentleField"
+    ],
+    "only_GroundField": [
+      "GroundField"
+    ],
+    "only_HeartField": [
+      "HeartField"
+    ],
+    "only_RecursiveDrive": [
+      "RecursiveDrive"
+    ],
+    "only_ShieldField": [
+      "ShieldField"
+    ],
+    "only_ThresholdField": [
+      "ThresholdField"
+    ],
+    "only_TranslationDrive": [
+      "TranslationDrive"
+    ],
+    "without_BetweenField": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_BodyField": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_CollapseDrive": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive"
+    ],
+    "without_DreamField": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_DriftDrive": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_GentleField": [
+      "ThresholdField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_GroundField": [
+      "ThresholdField",
+      "GentleField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_HeartField": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_RecursiveDrive": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "CollapseDrive"
+    ],
+    "without_ShieldField": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_ThresholdField": [
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "TranslationDrive",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ],
+    "without_TranslationDrive": [
+      "ThresholdField",
+      "GentleField",
+      "GroundField",
+      "DreamField",
+      "BetweenField",
+      "DriftDrive",
+      "HeartField",
+      "BodyField",
+      "ShieldField",
+      "RecursiveDrive",
+      "CollapseDrive"
+    ]
+  },
+  "seeds": {
+    "seed1": [
+      136001,
+      136002,
+      136003
+    ],
+    "seed2": [
+      136004,
+      136005,
+      136006
+    ],
+    "seed3": [
+      136007,
+      136008,
+      136009
+    ],
+    "seed4": [
+      136010,
+      136011,
+      136012
+    ]
+  },
+  "sources": {
+    "movement-cross/cross.py": "8f7ec60e8549525ced37412743641e337823871783bf74a9dbc4944db6b13aa9",
+    "movement-cross/design-lock.json": "bd2b31ace942d98811c39217721d8775765c52c9c9e038245eb36f43dd8acddb",
+    "movement-english/core-lock.json": "bba3a88bbc9b4db82f2f806470776457dd047870d62d2b73cf999750b06be741",
+    "movement-fields/fields.py": "8756b104b5750c577bf64b140fda9dc8c51c56b3abdd83a9b12f93262c467be2",
+    "movement-fields/plan.md": "8ee586adfdbf1fd93ce2ff3a7bce6c5708f5d049d60060de5ef082dc56c7170c",
+    "movement-history/design-lock.json": "e2d17dcd81a1d516d03e30821b772d91d36c26e8b8e1b729bb51d60e7ca30cfd",
+    "movement-history/history.py": "5a441dc6309317037d8363a0d7b98dc866ccbfc01d271a7e806e762f6a14be73",
+    "movement-menu/design-lock.json": "e4071d8fa4e4c03231df7f1ea4728a4e65036483db7054293864d345e323efff",
+    "movement-menu/menu.py": "6df152011a8d1a556064f96941a76d20e5df96b76e6ccf9b9ed8064328191583"
+  },
+  "systems": {
+    "en-all": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "en-baseline": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344",
+    "en-only_BetweenField": "094483f697d7d70a5308ddf26f451607f9da98a9e8e79cf3f624f018476cbf1d",
+    "en-only_BodyField": "3eff850ac4efc6cd0ef61a55c7ba2602a9294ab638408a78d45fbcdbdbf65458",
+    "en-only_CollapseDrive": "5f65a49fd13f04f7c801f4a217f8d136a7a61456e6bb576619c5e7b2c9004fcf",
+    "en-only_DreamField": "b9d5b28c4015a9ac90bc886fb9ff62c7966c3436e502cca5a8debc073d5155f6",
+    "en-only_DriftDrive": "45802fbaa6244d07928fca9a77ebe364cb32bd65f074a902f47d196ab46f04e7",
+    "en-only_GentleField": "79c2f1de9e6ab1798a92edd9cd22bb5c686798d78eed2c9508ac3de7f3f95d90",
+    "en-only_GroundField": "db9f0f447cc3663b7b3b436f7b7fc32b7a5d26a7b6a8187348e7654132ccb9e6",
+    "en-only_HeartField": "87bcfbf08235107a21ae3d84ade1816aba872f94bb37130647578963c617340d",
+    "en-only_RecursiveDrive": "f05b175a12f43de0da32ca6963e16801872da44a3cbfb9b1d67ccbf3abf0f91b",
+    "en-only_ShieldField": "979064245dc511598c508e58b0627b7712ef7519d21ab9ee908b6e6062ac8549",
+    "en-only_ThresholdField": "adcee931087630ba91e2616d3a585b99e55c70719e8b5b952823202b01def971",
+    "en-only_TranslationDrive": "f2d2542e05cda747eedc91ac6bba68477cb190d10a653ef36ab8f7e0d790e9ed",
+    "en-without_BetweenField": "3ddfb61eb33193e5f82d24afcc72a9777a270996e1628834e55a5cf3339482e3",
+    "en-without_BodyField": "277b2dd21ea166db690e0ef13d5b935843072db42d6ede7b4d36add4eba9b1a4",
+    "en-without_CollapseDrive": "51537c97673fb25125ef2a753d12b6c589490320c42defd3e634deabad0b1def",
+    "en-without_DreamField": "03fe95427b4515b9223c4865ddd56bb330ed10b1665048dab763beb2c8bc8a4a",
+    "en-without_DriftDrive": "11540ccefae42a7c54629d1222be7c36ced2b02edfc98b2b993cdb480ac20cc2",
+    "en-without_GentleField": "4388e49d464d4a7a8d484dc5fcbc1e4df1022adcd54d5b895ea5b6cdac21246a",
+    "en-without_GroundField": "7e76e48bb35ce22dce60532341f57f94bd0396d468b37c1736b5062574a9aad2",
+    "en-without_HeartField": "f7681678cf42b2f4e78473b5751b62da2de8dde2110434305cd60db6b62d2ba2",
+    "en-without_RecursiveDrive": "ab3171ec30c6895a6308bccc63f198c103230f4724be4e170307c5cec836106a",
+    "en-without_ShieldField": "d97ff3f0b0f778d0df3e632868fd0f8311e1b44504eec8d9a369f0da82a6771f",
+    "en-without_ThresholdField": "7df0ca0d2d17d150d704af1df6ddd79a89d3fc6f9a4599b68d9f62c82cb947e7",
+    "en-without_TranslationDrive": "0151e36f505bb1a5ca81a9c4bebcda30babcfa71d44099154bd7ce2b5935d6b6",
+    "ja-all": "8b7da95a79066de1374fc057713f11acb12dd5b4bc4d69975723f2e682fd2f76",
+    "ja-baseline": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f",
+    "ja-only_BetweenField": "0c5cce8c946e2df5734335d5e8c6461b26e2e74e4725b33f3ee3bfafc26b0666",
+    "ja-only_BodyField": "1b44f7da2df9f060185834aa4d89b7d5f551d335b87591c336b08671fdfcd8a9",
+    "ja-only_CollapseDrive": "c757f3a22778fb2ad53b89b414669713736b71ec395e90510cd7d99c5e8f6986",
+    "ja-only_DreamField": "44c9ef2de67be76020f65ceb61f576a45ca58b5dea771992213c23899f7666aa",
+    "ja-only_DriftDrive": "02a143a77f77e8c04fe861ce1c6834eef4df1aeb7b8fd3ad95013e5c6fb60bad",
+    "ja-only_GentleField": "b8cd69a86bf5ca9bde4d924b850a0659d96fd7d9ec1fba7001560f3c91950c20",
+    "ja-only_GroundField": "1e79c186a19cca4715f6f147bd20058391bb8e77ebfd8eac6af54673254a7bc0",
+    "ja-only_HeartField": "876b114887dd68fb390ab3f7fd3458ef0851d558a8889b6779563a76f2f8d303",
+    "ja-only_RecursiveDrive": "c613ba7d1f9349b916f5ea7e4096a42a6102378c7242ffc527e14c35966b2171",
+    "ja-only_ShieldField": "002e8456f5ab48ac56c3055d84cf54766c5e5ec7c1831e71a835672db19a03f1",
+    "ja-only_ThresholdField": "5fe5f66bf3bb102f4db7254ef255382537fed3e5951301ac2f5bfd8d5e812c03",
+    "ja-only_TranslationDrive": "fd729a6d79a10a7376d84acaaf4a214d24c0eaa755b7897659c7de4727fb4ded",
+    "ja-without_BetweenField": "67c1849cf2ed4ba6521d14370a5eafa8ec545462106a75ab172802b555126c42",
+    "ja-without_BodyField": "4d70cededf0a67e4093d692e154f36f268fdeadd3a35a34307d96e9860bd2033",
+    "ja-without_CollapseDrive": "5622e247b1612e7bb91fee8cb78d8c4ca66b003377d92787e36f86e421bd57b6",
+    "ja-without_DreamField": "a9a59546a01bb3e27aaa745d05e13cda61aea6b981d682b4763a452ee8021775",
+    "ja-without_DriftDrive": "72eb04e38c4bf514cf9d795a58665b9a432da942cdc147a0b64fe9b322782421",
+    "ja-without_GentleField": "c22e95bb366f781a6c1a89a4be406e1e8a251fe4019e07680de795b005078585",
+    "ja-without_GroundField": "c447c56c95977a3559c626ad1667d88ad3dd6849ca43a22aea3d54ff3f16c327",
+    "ja-without_HeartField": "05be11265f902191c416b4295cf343e4c8a0f9e4599efa5fd8a92978cb28f931",
+    "ja-without_RecursiveDrive": "e2d65fd310233fc2c0305c06b92da9e2277e680a7b40193a038e0e2b1cbdbd58",
+    "ja-without_ShieldField": "4c53f7473c91a071b22d6375411b876d11502e2f9164c493a0974f6ea2925f38",
+    "ja-without_ThresholdField": "3b4ebbe742b5edc43caa62df71a929c101011b855390d82aa59e63c67e3fa4b7",
+    "ja-without_TranslationDrive": "ab4733d10e74408430c83774d7b410c5b5f94db65052e1b843da24f4677dc9dc"
+  },
+  "temperatures": [
+    0,
+    0.4,
+    0.8,
+    1.2
+  ]
+}
