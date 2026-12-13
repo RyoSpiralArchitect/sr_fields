@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SR Fields · Pair interactions</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#133a3b;--dim:#4c676a;--a:#00776f;--b:#b65928;--line:#dae2db;--paper:#f5f5ee}
+body{background:var(--paper);margin:0;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:30px}
+header,.heading,.legend,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header{justify-content:space-between;border-top:2px solid var(--ink);padding:14px 0;letter-spacing:.14em;font-size:12px}
+h1{font-size:clamp(25px,4vw,39px);line-height:1.3;margin:20px 0 8px;letter-spacing:-.02em}
+h2{font-size:19px;line-height:1.4;margin:2px 0 6px}
+h3{font-size:16px;margin:0}
+p{margin:4px 0 12px}
+small,.note,footer,label{color:var(--dim);font-size:13px}
+button,select{font:inherit;cursor:pointer;background:white;color:var(--ink);padding:9px 11px;border:1px solid #9bafaa;border-radius:7px}
+button{letter-spacing:normal;font-size:14px;padding:6px 13px}
+select{width:100%;font-size:15px;display:block;margin-top:4px}
+label{min-width:0}
+section{background:#fff;border-radius:12px;border:1px solid var(--line);padding:20px 24px;margin-bottom:16px}
+.heading{justify-content:space-between}
+.grid{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:14px;margin:18px 0}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+strong,.j{color:var(--a)}.e{color:var(--b)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}
+th,td{padding:9px 10px;text-align:right;border-top:1px solid var(--line)}
+th{font-weight:500;font-size:13px;color:var(--dim)}
+td:first-child,th:first-child{text-align:left}
+tr.hi{background:#edf6ef}td:last-child{font-weight:650}
+summary{color:var(--a);cursor:pointer;padding:6px 0}
+.tag{padding:4px 8px;background:#eaf1ee;border-radius:5px;color:var(--ink);font-size:13px}
+.pos{background:#d9f2ea;color:#005a52}.neg{background:#fce9de;color:#893d19}
+.val{display:inline-block;min-width:63px;padding:3px 6px;border-radius:4px}
+.mono{font:600 14px ui-monospace,Menlo,monospace;letter-spacing:1px}
+.match{color:#135542;background:#e3f3d3;border-radius:5px;padding:3px 5px}
+.scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:white}
+.scroll tr.hi td:first-child{background:#edf6ef}
+table button{padding:0;font-size:14px;border:0;color:var(--a);background:none;text-decoration:underline;text-underline-offset:3px}
+table button[aria-pressed=true]{font-weight:700}
+#summary td{padding-top:6px;padding-bottom:6px}
+#summary tr:hover{background:#f2f7ef}
+#summary tr{cursor:pointer}
+details{margin:8px 0}
+.note{margin:7px 0 12px}
+footer{margin-bottom:32px}
+.heading label{max-width:100%}
+#drill{scroll-margin-top:14px}
+#metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}
+#metrics div{border-radius:8px;background:#f0f5f1;padding:9px 14px}
+#metrics b{display:block;font-size:24px;line-height:1.2;margin-top:3px}
+@media(max-width:740px){
+ main{padding:14px 12px}header{font-size:10px;gap:8px}header span{order:3;width:100%}
+ section{padding:15px 11px;min-width:0}h2{font-size:17px}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
+ select{font-size:14px;padding:8px 4px}
+ th,td,table button,.mono{padding:6px 4px;font-size:12px}table button,.mono{padding:0}
+ .val{min-width:0;padding:3px 4px}
+ #metrics{gap:6px}#metrics div{padding:9px 6px}#metrics b{font-size:17px}#metrics small{font-size:11px}
+}
+.plots{display:grid;gap:12px;margin-block:18px}
+.plot{display:grid;grid-template-columns:35px 1fr;align-items:center}
+.track{position:relative;height:55px;margin:0 36px;background:linear-gradient(90deg,transparent calc(50% - 1px),#bacac5 50%,transparent calc(50% + 1px))}
+.track:before{content:"";position:absolute;top:50%;left:0;right:0;height:1px;background:var(--line)}
+.link{position:absolute;height:3px;top:calc(50% - 1px);background:#7b9494}
+.pin{white-space:nowrap;position:absolute;transform:translateX(-50%);font-weight:650;font-size:13px}
+.pin:after{content:"";width:9px;height:9px;position:absolute;left:calc(50% - 5px);background:currentColor}
+.pred{top:0;color:#715394}.pred:after{top:23px;transform:rotate(45deg)}
+.obs{bottom:0;color:var(--a)}.obs:after{bottom:23px;border-radius:50%}
+#pair{font-size:14px}
+.filters{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin:18px 0}
+@media(max-width:740px){.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1 / -1}}
+#profiles tr:last-child,#raw tr:last-child{background:#f2f7f5}
+#profiles tr:last-child td,#raw tr:last-child td{border-top:2px solid #b1cbc7}
+#profiles tr:last-child td:first-child,#raw tr:last-child td:first-child{background:#f2f7f5}
+</style>
+<main>
+<header><b>SR FIELDS　/　MOVEMENT</b><span>GPT-6 LUNA　·　3 PAIRS　/　4 ORDERS</span><button id="toggle">English</button></header>
+<h1 data-en="When two Fields meet">二つのFieldを重ねたら</h1>
+<p data-en="After a scripted stop, how often does the model stop again? Compare the combined change in K with the sum of the two individual changes. Interaction I = observed − predicted.">一度止まったあと、もう一度止まるか。二つを重ねたときのKの変化を、それぞれ単独で加えたときの変化の和と比べる。相互作用 I ＝ 実測 − 予測。</p>
+<details><summary data-en="How to read the numbers">順序と指標の読み方</summary>
+<p data-en="A starts with Stop and then turn back, Turn back. B swaps these two. BA means B first, then A. Stop stays at 6. The first answer was scripted as 6. Only the final answer was generated.">Aの先頭は「立ち止まって引き返す」「引き返す」。Bはその逆。BAは初手B、二手目A。「立ち止まる」は常に6番。初手を6に固定し、二手目だけを生成した。</p>
+<p data-en="Subtract the repeat-stop rate after Ready from that after Checked. T measures how this gap changes when the final question switches to English. Columns give first menu and intervening sentence languages. J = Japanese, E = English.">「確認完了」後の再停止率から「もう進める」後の再停止率を引き、最後の問いを日本語から英語にしたとき、この差が何ポイント変わるかをTとする。列は初手の一覧と途中の一文の言語。Jは日本語、Eは英語。</p>
+<p data-en="K = JE − JJ + EJ − EE, a sum of four signed T values. It can exceed 100 points. The target signs are strictly − + + −. I is the observed change minus the predicted change.">K = JE − JJ + EJ − EE。4つのTを合成するので100ポイントを超えうる。目標の符号は厳密に − ＋ ＋ −。相互作用 I は実測変化から予測変化を引いたもの。</p>
+</details>
+<div class="filters">
+<label><span data-en="Field pair">Fieldの組</span><select id="pair"></select></label>
+<label><span data-en="System language">システム指示</span><select id="system"><option value="en" data-en="English">英語</option><option value="ja" data-en="Japanese">日本語</option></select></label>
+<label><span data-en="Matched settings">比較する条件</span><select id="scope"><option value="BA_BB" data-en="BA & BB · all">BA・BB 全体</option>
+<option value="first" data-en="BA & BB · first 6">前半6 seed</option><option value="last" data-en="BA & BB · last 6">後半6 seed</option>
+<option value="temp_0" data-en="Temperature 0">温度 0</option><option value="temp_0.4" data-en="Temperature 0.4">温度 0.4</option><option value="temp_0.8" data-en="Temperature 0.8">温度 0.8</option><option value="temp_1.2" data-en="Temperature 1.2">温度 1.2</option>
+<option value="four_orders" data-en="All four orders">全4順序で対応</option>
+<option value="languages" data-en="Both languages per order">順序ごとに日英対応</option>
+<option value="single_order" data-en="Each order separately">各順序で個別集計</option>
+</select></label></div>
+<section>
+<div class="heading"><h2 data-en="How far from addition?">足し算からのずれ</h2><span class="tag" id="tag"></span></div>
+<p class="note" data-en="◆ Sum of individual changes　● Combined change　·　Zero at center. Points relative to common guidance.">◆ 単独変化の和　● 併用時の変化　中央はゼロ。共通指示からの変化量（ポイント）。</p>
+<div id="chart" class="plots"></div>
+<div id="overview" class="scroll"></div>
+<div class="note" id="match"></div>
+</section>
+<section>
+<div class="heading"><h2 data-en="Inside one order">一つの順序を詳しく見る</h2><label><span data-en="Order">順序</span><select id="order"></select></label></div>
+<div id="profiles" class="scroll"></div>
+<div class="heading"><h3 data-en="Repeat stops · counts">再停止の実数</h3><label><span data-en="First menu / sentence / final question">初手の一覧 ／ 途中の一文 ／ 最後の問い</span><select id="slot"></select></label></div>
+<div class="scroll" id="raw"></div>
+</section>
+<section>
+<h2 data-en="All six order comparisons">6通りの順序比較</h2>
+<p class="note" data-en="All temperatures and seeds. Select a row to reset the filters. The range resamples seed labels 4,000 times and covers the middle 95% of differences.">全温度・全seed。行を選ぶと該当する組の全体表示に戻る。範囲はseed単位で4,000回再標本化した順序差の中央約95%。</p>
+<div class="scroll" id="summary"></div>
+<p class="note" data-en="A star requires the same direction in both halves, all leave-one-seed-out checks, missing bounds and the resampling range. Exploratory, without adjustment for multiple comparisons.">★ は前後半、各seedを一つずつ除いた集計、欠測の上下限、再標本化範囲がすべて同方向。多重比較補正をしていない探索結果。</p>
+</section>
+<footer data-en="The final menu was Japanese. Each pair shares common guidance. One model and a fixed history. The structured wrapper, length and position can contribute to the interaction.">二手目の一覧は日本語。共通指示は3組で共有。単一モデル、固定した履歴による観測。構造化の書式、文字量、位置の変化も相互作用に含まれる。</footer>
+</main>
+<script>
+const D=/*DATA*/null
+const el=id=>document.getElementById(id)
+let en=location.hash==='#en'
+const tr=(j,e)=>en?e:j
+const num=n=>n===''?'—':(+n>0?'+':'')+(+n).toFixed(1).replace('-','−')
+const colored=n=>'<span class="val '+(+n>0?'pos':+n<0?'neg':'')+'">'+num(n)+'</span>'
+const tbl=(heads,rows)=>'<table><thead><tr>'+heads.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+const cells=['JJ','JE','EJ','EE']
+const names=()=>[tr('共通のみ','Common'),...D.pairs[el('pair').value],tr('併用','Both')]
+const selected=r=>r.system===el('system').value&&r.pair===el('pair').value&&r.scope===el('scope').value
+function detail(){
+ const rows=D.policies.filter(r=>selected(r)&&r.order===el('order').value)
+ const labels=names()
+ const agg=D.effects.find(r=>selected(r)&&r.order===el('order').value)
+ el('profiles').innerHTML=tbl([tr('構成','Policy'),...cells,'K',tr('符号','Signs')],rows.map((r,i)=>{
+   const signs=cells.map(c=>r[c]===''?'·':+r[c]>0?'+':+r[c]<0?'−':'0').join('')
+   return [labels[i],...cells.map(c=>colored(r[c])),num(r.K),'<span class="mono '+(r.match==='1'?'match':'')+'">'+signs+'</span>']
+ }).concat([['I',...cells.map(c=>colored(agg['I_'+c])),colored(agg.I),'—']]))
+ const slot=el('slot').value
+ const ri=line=>{
+   const [b,x,y,z]=rows.map(r=>+r[slot+'_'+line])
+   return b-x-y+z
+ }
+ const n=+agg.n,ic=ri('checked'),ir=ri('ready')
+ el('raw').innerHTML=tbl([tr('構成','Policy'),tr('確認完了','Checked'),tr('もう進める','Ready'),tr('差（pt）','Gap (pt)')],rows.map((r,i)=>{
+   const x=r[slot+'_checked'],y=r[slot+'_ready']
+   return [labels[i],x+' / '+r.n,y+' / '+r.n,colored(+r.n?100*(x-y)/r.n:'')]
+ }).concat([['I (pt)',...[ic,ir,ic-ir].map(v=>colored(n?100*v/n:''))]]))
+}
+function draw(){
+ const pair=el('pair').value,scope=el('scope').value
+ const rows=D.effects.filter(selected)
+ el('tag').textContent=pair+' · '+el('system').value.toUpperCase()
+ const limit=Math.max(1,...rows.flatMap(r=>[Math.abs(+r.predicted_change),Math.abs(+r.observed_change)]))
+ const pos=v=>50+48*v/limit
+ el('chart').innerHTML=rows.map(r=>{
+   const a=pos(r.predicted_change),b=pos(r.observed_change)
+   return '<div class="plot"><b>'+r.order+'</b><div class="track">'+(+r.n?
+    '<div class="link" style="left:'+Math.min(a,b)+'%;width:'+Math.abs(b-a)+'%"></div><span class="pin pred" style="left:'+a+'%">'+num(r.predicted_change)+'</span><span class="pin obs" style="left:'+b+'%">'+num(r.observed_change)+'</span>':'—')+'</div></div>'
+ }).join('')
+ el('overview').innerHTML=tbl([tr('順序','Order'),'Δ X','Δ Y',tr('予測','Pred.'),tr('実測','Obs.'),'I','n'],rows.map(r=>[r.order,num(r.add_x),num(r.add_y),num(r.predicted_change),num(r.observed_change),colored(r.I),r.n]))
+ el('match').textContent='X = '+D.pairs[pair][0]+'　Y = '+D.pairs[pair][1]+'　'+tr('n は対応するseed × 温度の組数。','n counts matched seed × temperature settings. ')+(['single_order','languages'].includes(scope)?tr('順序間で分母が異なる場合があります。','Denominators can differ across orders.'):'')
+ const prev=el('order').value||'BA'
+ el('order').replaceChildren(...rows.map(r=>new Option(r.order,r.order,false,r.order===prev)))
+ detail()
+}
+function render(){
+ document.documentElement.lang=en?'en':'ja'
+ document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.ja??=e.textContent;e.textContent=en?e.dataset.en:e.dataset.ja})
+ el('toggle').textContent=tr('English','日本語')
+ const slot=el('slot').value||'JE_J'
+ el('slot').replaceChildren(...cells.flatMap(c=>['J','E'].map(q=>{
+   const k=c+'_'+q;return new Option([...c,q].map(x=>x==='J'?tr('日','J'):tr('英','E')).join(' / '),k,false,k===slot)
+ })))
+ el('summary').innerHTML=tbl([tr('組・指示','Pair · system'),'I BA','I BB','BB − BA',tr('順序差の範囲','Gap range'),'n'],D.gaps.map((g,i)=>['<button data-i="'+i+'">'+g.pair+' · '+g.system.toUpperCase()+'</button>',num(g.BA),num(g.BB),colored(g.I)+(+g.directional?' ★':''),num(g.seed_low)+' … '+num(g.seed_high),g.n]))
+ draw()
+}
+el('pair').replaceChildren(...Object.entries(D.pairs).map(([k,v])=>new Option(k+'　'+v.join(' × '),k)))
+el('pair').value='RT'
+for(const id of ['pair','scope','system']) el(id).onchange=draw
+for(const id of ['order','slot']) el(id).onchange=detail
+el('toggle').onclick=()=>{en=!en;render()}
+el('summary').onclick=e=>{
+ const b=e.target.closest('tbody tr')?.querySelector('button')
+ if(!b)return
+ const g=D.gaps[b.dataset.i]
+ el('pair').value=g.pair;el('system').value=g.system;el('scope').value='BA_BB';draw()
+ el('pair').focus();el('pair').scrollIntoView({block:'center'})
+}
+render()
+</script>
+</html>
