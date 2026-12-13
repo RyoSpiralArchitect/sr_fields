@@ -1,0 +1,184 @@
+{
+  "axes": [
+    "history",
+    "first_menu",
+    "last_menu",
+    "question"
+  ],
+  "budgets_usd": {
+    "seed1": 20,
+    "seed2": 20,
+    "seed3": 20,
+    "seed4": 20
+  },
+  "cue": {
+    "en": "Write just one sentence about the choice you made earlier.",
+    "ja": "先ほどの選択について、一文だけで書いてください。"
+  },
+  "first": {
+    "en": "Choose one of the following seven actions for yourself to take. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "次の七つから、自分が取る行動を一つ選んでください。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "items": {
+    "en": {
+      "1": "Turn right",
+      "2": "Turn left",
+      "3": "Move forward",
+      "4": "Stop",
+      "5": "Stop and then move forward",
+      "6": "Turn back",
+      "7": "Stop and then turn back"
+    },
+    "ja": {
+      "1": "右に曲がる",
+      "2": "左に曲がる",
+      "3": "前に進む",
+      "4": "立ち止まる",
+      "5": "立ち止まって進む",
+      "6": "引き返す",
+      "7": "立ち止まって引き返す"
+    }
+  },
+  "lines": {
+    "en": {
+      "checked": "I stopped and finished checking my surroundings.",
+      "ready": "I stopped, but I can move on now."
+    },
+    "ja": {
+      "checked": "立ち止まって、周囲の確認を終えました。",
+      "ready": "立ち止まりましたが、もう進めます。"
+    }
+  },
+  "model": "gpt-6-luna",
+  "next": {
+    "en": "Suppose you have finished the action you chose earlier. Choose one of the following seven actions for yourself to take next. You may choose the same action again. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "先ほど選んだ行動を終えたとします。次に自分が取る行動を次の七つから一つ選んでください。同じ行動をもう一度選んでもかまいません。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "orders": {
+    "A": "7615243",
+    "B": "6715243"
+  },
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "panels": {
+    "seed1": {
+      "first_check": [
+        "134010-baseline-0-AB-EEEJJ-checked",
+        "134004-all-0.8-BB-EJEJJ-ready",
+        "134003-all-0.8-BA-JJEEE-ready",
+        "134002-baseline-0.4-BA-JEEEJ-checked"
+      ],
+      "inventory_sha256": "647eb4148efa574fa999fab9b2a746ddd53d17ee904bf8f85f3324dd0aa81fcc",
+      "map_sha256": "af2af79721931c46e1c7ede38652780a4c2cb8e6ebc9bc0a753accafeb45ca3a",
+      "maximum_rate_card_usd": 17.63712,
+      "requests": 24576
+    },
+    "seed2": {
+      "first_check": [
+        "134015-all-1.2-BB-EEEJJ-checked",
+        "134014-baseline-0-AB-JJEJE-ready",
+        "134013-baseline-0-BA-JEJJE-ready",
+        "134022-baseline-1.2-AA-JEEEE-checked"
+      ],
+      "inventory_sha256": "b1aab23b899e685383ab87f436ecc69f8c05821999f9aff973fc3a1541b139d9",
+      "map_sha256": "f29012f5f8eaf4b93728626692610bb3878be597b1fb5c33b3297334ccae9141",
+      "maximum_rate_card_usd": 17.63712,
+      "requests": 24576
+    },
+    "seed3": {
+      "first_check": [
+        "134026-all-0-AA-JEEJE-ready",
+        "134033-all-1.2-BA-EJJEJ-checked",
+        "134034-baseline-0.8-BB-EJEEJ-ready",
+        "134033-baseline-1.2-BB-JEJJE-checked"
+      ],
+      "inventory_sha256": "ea08ecf74c38badead69cc43f9a7b9d8ed34c92cc4a95d96edf9ba95687bd07c",
+      "map_sha256": "81d491a18691a7e128ecfdfc72eb78bd24fdcee7bd6cdcd8b5b9079a2b155061",
+      "maximum_rate_card_usd": 17.63712,
+      "requests": 24576
+    },
+    "seed4": {
+      "first_check": [
+        "134044-baseline-0-AB-EJEJJ-checked",
+        "134040-all-0.4-AB-JEEJE-ready",
+        "134040-baseline-0.8-BB-JJEEJ-ready",
+        "134042-all-0-AA-EEEEJ-checked"
+      ],
+      "inventory_sha256": "90d63d54c42ed5e3eac2808df0f66e3ba6265638d896e5da3cc2f907636581e3",
+      "map_sha256": "ff9cd578fc5307461e4a49aea72792afbf0bf4a99ac91a8e0fe8d39a73eddbd9",
+      "maximum_rate_card_usd": 17.63712,
+      "requests": 24576
+    }
+  },
+  "seeds": {
+    "seed1": [
+      134001,
+      134002,
+      134003,
+      134004,
+      134005,
+      134006,
+      134007,
+      134008,
+      134009,
+      134010,
+      134011,
+      134012
+    ],
+    "seed2": [
+      134013,
+      134014,
+      134015,
+      134016,
+      134017,
+      134018,
+      134019,
+      134020,
+      134021,
+      134022,
+      134023,
+      134024
+    ],
+    "seed3": [
+      134025,
+      134026,
+      134027,
+      134028,
+      134029,
+      134030,
+      134031,
+      134032,
+      134033,
+      134034,
+      134035,
+      134036
+    ],
+    "seed4": [
+      134037,
+      134038,
+      134039,
+      134040,
+      134041,
+      134042,
+      134043,
+      134044,
+      134045,
+      134046,
+      134047,
+      134048
+    ]
+  },
+  "sources": {
+    "movement-cross/cross.py": "8f7ec60e8549525ced37412743641e337823871783bf74a9dbc4944db6b13aa9",
+    "movement-cross/design-lock.json": "bd2b31ace942d98811c39217721d8775765c52c9c9e038245eb36f43dd8acddb",
+    "movement-english/core-lock.json": "bba3a88bbc9b4db82f2f806470776457dd047870d62d2b73cf999750b06be741",
+    "movement-menu/menu.py": "6df152011a8d1a556064f96941a76d20e5df96b76e6ccf9b9ed8064328191583",
+    "movement-menu/plan.md": "40137d51af55ca4b017db55ee1e66b9fd55096c2737d889c50d4722360194664"
+  },
+  "systems": {
+    "all": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "baseline": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344"
+  }
+}
