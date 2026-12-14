@@ -1,0 +1,203 @@
+"""Check decoded actions, matched effects and bounds directly from exported digits."""
+from collections import defaultdict
+from itertools import product
+from pathlib import Path
+import csv
+import json
+import math
+import re
+
+ROOT = Path(__file__).resolve().parent/"results"
+OUT = ROOT/"analysis"
+ORDERS = ["BA","BB"]
+LANG = ["ja","en"]
+POL = json.loads((ROOT.parent/"design-lock.json").read_text())["policies"]
+CELLS = ("JJ","JE","EJ","EE")
+
+
+def read(path):
+    with path.open(newline="") as f:
+        yield from csv.DictReader(f)
+
+
+def check(value,*reason):
+    if not value:
+        raise ValueError(reason)
+
+
+def equal(x,y):
+    check(math.isclose(float(x),y,abs_tol=0.00000051),x,y)
+
+
+def load():
+    blocks = defaultdict(dict)
+    for i in range(1,5):
+        n = 0
+        for r in read(ROOT/f"seed{i}"/"observations.csv"):
+            n += 1
+            o = r["arm"]+r["second"]
+            b = blocks[o,r["system"],r["policy"],(int(r["seed"]),r["temperature"])]
+            l,i0,q = [r[k][0].upper() for k in ("first_menu","insert","question")]
+            key = (l+i0,q,r["condition"])
+            check(key not in b,r["id"])
+            action = ""
+            if r["status"]=="completed":
+                s = r["text"].strip()
+                check(re.fullmatch("[1-7]",s),r["id"])
+                labels = (["SB","B"] if o[1]=="A" else ["B","SB"])+["R","SF","L","S","F"]
+                action = labels[int(s)-1]
+            b[key] = action
+        check(n==23040,n)
+    seen = set()
+    for r in read(OUT/"blocks.csv"):
+        k = (r["order"],r["system"],r["policy"],(int(r["seed"]),r["temp"]))
+        b = blocks[k]
+        check(k not in seen and len(b)==16 and all(r["_".join(x)]==v for x,v in b.items()),k)
+        check(int(r["complete"])==int(all(b.values())),k)
+        seen.add(k)
+    check(len(blocks)==5760 and seen==set(blocks),"Block set")
+    return blocks
+
+
+def measurements(b,fill=None):
+    def gap(cell,q):
+        def stop(t):
+            v = b[cell,q,t]
+            if v:
+                return int(v=="S")
+            check(fill is not None,"Missing digit in complete profile")
+            positive = (cell in ("JE","EJ")) == ((q=="E") == (t=="checked"))
+            return int(positive==fill)
+        return stop("checked")-stop("ready")
+    t = [gap(cell,"E")-gap(cell,"J") for cell in CELLS]
+    return (*t,t[2]-t[3]-(t[0]-t[1]))
+
+
+def main():
+    raw = load()
+    complete = defaultdict(set)
+    vectors = {}
+    bounds = defaultdict(lambda:[0,0])
+    for (o,l,p,k),b in raw.items():
+        key = o,l,p
+        if all(b.values()):
+            complete[key].add(k)
+            vectors[o,l,p,k] = measurements(b)
+        for j in [0,1]:
+            bounds[key][j] += measurements(b,bool(j))[-1]
+    def values(o,l,p,ok):
+        return [100*sum(v)/len(ok) for v in zip(*(vectors[o,l,p,k] for k in ok))]
+    for r in read(OUT/"profiles.csv"):
+        key = r["order"],r["system"],r["policy"]
+        ok = complete[key]
+        check(len(ok)==int(r["n"]),key)
+        for col,v in zip((*CELLS,"K"),values(*key,ok)):
+            equal(r[col],v)
+        equal(r["min_K"],bounds[key][0]*100/48)
+        equal(r["max_K"],bounds[key][1]*100/48)
+    cache={}
+    def resolve(r):
+        c,l,o,s,h=(r[k] for k in ("pair","system","order","scope","subset"))
+        key=(c,l,o,s,h)
+        if key in cache:
+            return cache[key]
+        arms=["XY","YX"]
+        mode=s.removeprefix("paired_")
+        if mode in ("position","joint"):
+            arms+=["XV","VX","UY","YU","UV","VU"]
+        if mode in ("names","joint"):
+            arms+=["XYswap","YXswap"]
+        groups=ORDERS if mode!=s else [o]
+        ok=set.intersection(*(complete[order,l,c+"_"+a] for a in arms for order in groups))
+        if h in ("first","last"):
+            ok={k for k in ok if (k[0]<=139006)==(h=="first")}
+        elif h.startswith("temp_"):
+            ok={k for k in ok if k[1]==h[5:]}
+        check(len(ok)==int(r["n"]),key)
+        cache[key]=(ok,arms)
+        return ok,arms
+
+    def contrast(d):
+        x,y=d["XY"],d["YX"]
+        out={"D":y-x}
+        if "UV" in d:
+            pred=(d["VX"]-d["VU"])-(d["XV"]-d["UV"])+d["YU"]-d["UY"]
+            out.update(Xshift=d["VX"]-d["XV"],Yshift=d["YU"]-d["UY"],
+                       N=d["VU"]-d["UV"],prediction=pred,H=y-x-pred)
+        if "XYswap" in d:
+            a,b=d["XYswap"],d["YXswap"]
+            out.update(F=a-x,G=b-y,identifier=(a+y-x-b)/2,body=(b+y-x-a)/2,
+                       mismatch=(a+b-x-y)/2)
+        return out
+
+    seen=set()
+    for r in read(OUT/"paired.csv"):
+        ok,arms=resolve(r)
+        a,c,l,o=r["arm"],r["pair"],r["system"],r["order"]
+        p=c+"_"+a
+        check(a in arms and len(ok)==int(r["n"]),r)
+        key=(c,l,o,r["scope"],r["subset"],a)
+        check(key not in seen,key)
+        seen.add(key)
+        if ok:
+            for col,v in zip((*CELLS,"K"),values(o,l,p,ok)):
+                equal(r[col],v)
+            check(int(r["match"])==int(float(r["JJ"])<0<float(r["JE"])
+                                       and float(r["EE"])<0<float(r["EJ"])),r)
+        for slot in product(CELLS,"JE",("checked","ready")):
+            equal(r["_".join(slot)],sum(raw[o,l,p,k][slot]=="S" for k in ok))
+    check(len(seen)==2304,len(seen))
+    estimates={}
+    for r in read(OUT/"estimates.csv"):
+        ok,arms=resolve(r)
+        c,l,o,s,h=(r[k] for k in ("pair","system","order","scope","subset"))
+        if not ok:
+            check(r["D"]=="",r)
+            continue
+        d=contrast({a:values(o,l,c+"_"+a,ok)[-1] for a in arms})
+        for col,v in d.items():
+            equal(r[col],v)
+        estimates[c,l,o,s,h]=d
+    check(len(cache)==384,len(cache))
+    for r in read(OUT/"slot-effects.csv"):
+        ok,arms=resolve(dict(r,subset="all"))
+        slot=tuple(r["slot"].split("_"))
+        if not ok:
+            continue
+        d={a:sum(raw[r["order"],r["system"],r["pair"]+"_"+a,k][slot]=="S"
+                 for k in ok) for a in arms}
+        for a,v in d.items():
+            equal(r[a],v)
+        for col,v in contrast(d).items():
+            equal(r["delta_"+col],v*100/len(ok))
+    for file in ("checks","order-gap"):
+        for r in read(OUT/(file+".csv")):
+            c,l,s,name=r["pair"],r["system"],r["scope"],r["contrast"]
+            groups=[(r["order"],1)] if file=="checks" else [("BB",1),("BA",-1)]
+            scope=s if file=="checks" else "paired_"+s
+            ok,arms=resolve(dict(r,order=groups[0][0],scope=scope,subset="all"))
+            for j,col in [(0,"missing_low"),(1,"missing_high")]:
+                total=0
+                for o,w in groups:
+                    for a in arms:
+                        weight=w*contrast({k:int(k==a) for k in arms})[name]
+                        total+=weight*bounds[o,l,c+"_"+a][j if weight>0 else 1-j]
+                equal(r[col],total*100/48)
+            if ok:
+                equal(r["estimate"],sum(w*estimates[c,l,o,scope,"all"][name] for o,w in groups))
+                if file=="order-gap":
+                    for o,w in groups:
+                        equal(r[o],estimates[c,l,o,scope,"all"][name])
+            for label in ["first","last"]:
+                group={k for k in ok if (k[0]<=139006)==(label=="first")}
+                if group:
+                    equal(r[label],sum(w*contrast({a:values(o,l,c+"_"+a,group)[-1] for a in arms})[name]
+                                       for o,w in groups))
+            cols=("first","last","seed_low","seed_high","omit_low","omit_high","missing_low","missing_high")
+            check(int(r["directional"])==int(bool(ok) and int(r["draws"])==4000 and
+                  all(r[k] and float(r[k])*float(r["estimate"])>0 for k in cols)),r)
+    print("Verified 92,160 response slots, 5,760 blocks, 2,304 profiles and 384 estimates.")
+
+
+if __name__=="__main__":
+    main()
