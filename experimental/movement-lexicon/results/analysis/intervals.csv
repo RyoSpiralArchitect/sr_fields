@@ -1,0 +1,5 @@
+source,target,matches,min_s,max_s
+previous,early,3072,32222.602,33240.707
+early,middle,12288,130.236,526.688
+middle,late,12288,137.487,515.434
+early,late,12288,461.911,859.674
