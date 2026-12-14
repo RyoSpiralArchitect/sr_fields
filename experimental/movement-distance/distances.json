@@ -1,0 +1,248 @@
+{
+  "model": "text-embedding-3-small",
+  "inputs": [
+    "Heart",
+    "Emotion",
+    "Feeling",
+    "Mind",
+    "Body",
+    "Hand",
+    "Stone",
+    "Metal",
+    "Veln",
+    "HeartField",
+    "EmotionField",
+    "FeelingField",
+    "MindField",
+    "BodyField",
+    "HandField",
+    "StoneField",
+    "MetalField",
+    "VelnField"
+  ],
+  "dimensions": 1536,
+  "usage": {
+    "prompt_tokens": 33,
+    "total_tokens": 33
+  },
+  "request_sha256": "77df3100913899c3b399556076bb2c22a30d1115b3bccbee7eba13881e921141",
+  "response_sha256": "2795a63d1841a6e5fbf837af530ba8afd92be5b72ffde06e854d2231a2ea4441",
+  "pairs": [
+    {
+      "a": "Heart",
+      "b": "Emotion",
+      "word": 0.632136726037,
+      "literal": 0.410118775292
+    },
+    {
+      "a": "Heart",
+      "b": "Feeling",
+      "word": 0.583260814448,
+      "literal": 0.370914742053
+    },
+    {
+      "a": "Heart",
+      "b": "Mind",
+      "word": 0.583294812797,
+      "literal": 0.398312505208
+    },
+    {
+      "a": "Heart",
+      "b": "Body",
+      "word": 0.573552518578,
+      "literal": 0.330293218557
+    },
+    {
+      "a": "Heart",
+      "b": "Hand",
+      "word": 0.588361592744,
+      "literal": 0.222195998699
+    },
+    {
+      "a": "Heart",
+      "b": "Stone",
+      "word": 0.601572589321,
+      "literal": 0.554902203868
+    },
+    {
+      "a": "Heart",
+      "b": "Metal",
+      "word": 0.718205486173,
+      "literal": 0.441041305963
+    },
+    {
+      "a": "Heart",
+      "b": "Veln",
+      "word": 0.780191509684,
+      "literal": 0.431470734016
+    },
+    {
+      "a": "Emotion",
+      "b": "Feeling",
+      "word": 0.402734942791,
+      "literal": 0.296074393199
+    },
+    {
+      "a": "Emotion",
+      "b": "Mind",
+      "word": 0.635081574551,
+      "literal": 0.453794182507
+    },
+    {
+      "a": "Emotion",
+      "b": "Body",
+      "word": 0.638770216854,
+      "literal": 0.419906947079
+    },
+    {
+      "a": "Emotion",
+      "b": "Hand",
+      "word": 0.774201064568,
+      "literal": 0.470011894402
+    },
+    {
+      "a": "Emotion",
+      "b": "Stone",
+      "word": 0.844626974889,
+      "literal": 0.686660141921
+    },
+    {
+      "a": "Emotion",
+      "b": "Metal",
+      "word": 0.82275033752,
+      "literal": 0.506663377563
+    },
+    {
+      "a": "Emotion",
+      "b": "Veln",
+      "word": 0.712619736318,
+      "literal": 0.512642171766
+    },
+    {
+      "a": "Feeling",
+      "b": "Mind",
+      "word": 0.561251271007,
+      "literal": 0.462704303562
+    },
+    {
+      "a": "Feeling",
+      "b": "Body",
+      "word": 0.589437667439,
+      "literal": 0.335534536354
+    },
+    {
+      "a": "Feeling",
+      "b": "Hand",
+      "word": 0.717460620468,
+      "literal": 0.378823113666
+    },
+    {
+      "a": "Feeling",
+      "b": "Stone",
+      "word": 0.743335915383,
+      "literal": 0.578997286067
+    },
+    {
+      "a": "Feeling",
+      "b": "Metal",
+      "word": 0.732881979473,
+      "literal": 0.442198934238
+    },
+    {
+      "a": "Feeling",
+      "b": "Veln",
+      "word": 0.652239817396,
+      "literal": 0.439202146794
+    },
+    {
+      "a": "Mind",
+      "b": "Body",
+      "word": 0.524172586879,
+      "literal": 0.470348924962
+    },
+    {
+      "a": "Mind",
+      "b": "Hand",
+      "word": 0.623169271047,
+      "literal": 0.455106714125
+    },
+    {
+      "a": "Mind",
+      "b": "Stone",
+      "word": 0.681757945012,
+      "literal": 0.58967175098
+    },
+    {
+      "a": "Mind",
+      "b": "Metal",
+      "word": 0.715674653639,
+      "literal": 0.414117111735
+    },
+    {
+      "a": "Mind",
+      "b": "Veln",
+      "word": 0.721201442281,
+      "literal": 0.555620424736
+    },
+    {
+      "a": "Body",
+      "b": "Hand",
+      "word": 0.610509386611,
+      "literal": 0.295213504822
+    },
+    {
+      "a": "Body",
+      "b": "Stone",
+      "word": 0.697450679626,
+      "literal": 0.603123557104
+    },
+    {
+      "a": "Body",
+      "b": "Metal",
+      "word": 0.639592431813,
+      "literal": 0.433369859031
+    },
+    {
+      "a": "Body",
+      "b": "Veln",
+      "word": 0.668616783794,
+      "literal": 0.449852590947
+    },
+    {
+      "a": "Hand",
+      "b": "Stone",
+      "word": 0.701448844631,
+      "literal": 0.561536954392
+    },
+    {
+      "a": "Hand",
+      "b": "Metal",
+      "word": 0.760852556955,
+      "literal": 0.463532446083
+    },
+    {
+      "a": "Hand",
+      "b": "Veln",
+      "word": 0.736178633258,
+      "literal": 0.458306522351
+    },
+    {
+      "a": "Stone",
+      "b": "Metal",
+      "word": 0.481217201141,
+      "literal": 0.500171551501
+    },
+    {
+      "a": "Stone",
+      "b": "Veln",
+      "word": 0.782939129657,
+      "literal": 0.624735969904
+    },
+    {
+      "a": "Metal",
+      "b": "Veln",
+      "word": 0.764756470906,
+      "literal": 0.493943543525
+    }
+  ]
+}
