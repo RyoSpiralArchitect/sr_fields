@@ -1,0 +1,30 @@
+{
+  "discover": {
+    "letter": {
+      "ja": ["友達への手紙、最初の一行だけ何度も書き直してる。どこから始めよう？", "その人にいちばん伝えたいことは何ですか？", "最初の一行に、何度も戻っているんですね。", "まず、二人で過ごした日のことを一つ書いてみましょう。"],
+      "en": ["I keep rewriting the first line of a letter to a friend. Where should I start?", "What do you most want to tell your friend?", "You keep coming back to that first line.", "Try starting with one memory of a day you spent together."]
+    },
+    "photo": {
+      "ja": ["昨日撮った写真、ぼやけた一枚が妙に気になる。どう思う？", "どのあたりに目が行きますか？", "そのぼやけた一枚が、どうも心に残るんですね。", "鮮明な一枚と並べて見てみましょう。"],
+      "en": ["One blurry photo I took yesterday keeps catching my eye. What do you think?", "Which part draws your eye?", "That one blurry picture has really stayed with you.", "Try putting it next to a sharp photo."]
+    },
+    "bench": {
+      "ja": ["駅前のベンチがなくなって、いつもの待ち合わせが少し違って感じる。どうしよう？", "あのベンチの何が好きでしたか？", "いつもの場所なのに、少し違う感じがするんですね。", "次は駅前の時計を目印にしてみましょう。"],
+      "en": ["The bench by the station is gone. Meeting there feels a little different now. What should I do?", "What did you like about that bench?", "It's the same meeting spot, yet it feels a little different.", "Try meeting by the station clock next time."]
+    }
+  },
+  "transfer": {
+    "music": {
+      "ja": ["短い曲を作っていて、最後の二小節だけ決まらない。どう終わろう？", "どんな余韻を残したいですか？", "最後の二小節で迷っているんですね。", "冒頭の旋律を短く戻してみましょう。"],
+      "en": ["I'm writing a short piece of music and can't settle on the last two bars. How should I end it?", "What feeling do you want to leave the listener with?", "Those last two bars are the part you're unsure about.", "Try bringing back a little of the opening melody."]
+    },
+    "cup": {
+      "ja": ["片づけていたら、欠けたカップが出てきた。なぜか手放せない。どう思う？", "そのカップにはどんな思い出がありますか？", "欠けていても、なぜか手放せないんですね。", "小さな花を飾る器にしてみましょう。"],
+      "en": ["I found a chipped cup while tidying up. Somehow I can't part with it. What do you think?", "What memories do you have of that cup?", "Even with that chip, you find it hard to let go of it.", "Try using it to hold a small flower."]
+    },
+    "lunch": {
+      "ja": ["昼休みにいつも寄っていた店が閉まって、時間がぽっかり空いた。どう過ごそう？", "その時間の何を楽しみにしていましたか？", "いつものお店が閉まって、ぽっかり時間が空いたんですね。", "近くの公園でお昼を食べてみましょう。"],
+      "en": ["The place I always went to at lunch closed. Now there's a gap in my day. How should I spend that time?", "What did you look forward to during that time?", "With your usual place closed, there's a gap in your day.", "Try having lunch in a nearby park."]
+    }
+  }
+}

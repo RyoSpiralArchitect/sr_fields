@@ -1,0 +1,138 @@
+{
+  "budgets": {
+    "a": 5,
+    "b": 5,
+    "c": 5,
+    "d": 5
+  },
+  "fields": [
+    "ThresholdField",
+    "GentleField",
+    "GroundField",
+    "DreamField",
+    "BetweenField",
+    "TranslationDrive",
+    "DriftDrive",
+    "HeartField",
+    "BodyField",
+    "ShieldField",
+    "RecursiveDrive",
+    "CollapseDrive"
+  ],
+  "inputs": {
+    "correction-scope-live/live.py": "8317916e31c0b11b4569e04b4912a3873b7adb5ec1522f746bbed1d28842fc6e",
+    "correction-scope-live/transport.py": "4b8de497dc4d88aef66ed2def9f738d672ede746ab507658dffebf3db58aec39",
+    "first-response-pairs/plan.md": "5d4fb6b38a41c78a13c6c2ea3956d43276516882072cb868616cd886880c8814",
+    "first-response-pairs/prompts.json": "da5fd0c531cb6ccf0af7f3ead1e27b046a77f1209fa195ad7aa67a8ebebc0a16",
+    "first-response-pairs/study.py": "f0e81bebc131e59cb50daf93146eb904190822aefe69e65cf323d6bf6bbdacad",
+    "movement-english/core.py": "9e2799b5ee74d1c64bd0b44b15492cde07e4e62033e45bbea233cb3d6fb7f008",
+    "movement-pairs/pairs.py": "67b7655da065876f05ef32f421729d8bb090d71fc71907ab4be19c1bca99a2a2",
+    "reading-size-and-choice-notice/design.py": "ffab5d24f8f7945678b26a35132f7b5c7f8e988f9962726612075fcfe823f376",
+    "seven-movements/collect.py": "1935da4ee500f178b4de0265998298ef00fe0d5be331960b37b508f8f1ae7f8a"
+  },
+  "menus": [
+    "QRS",
+    "QSR",
+    "RQS",
+    "RSQ",
+    "SQR",
+    "SRQ"
+  ],
+  "model": "gpt-6-luna",
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "panels": {
+    "a": {
+      "first_check": [
+        "letter-ja-SRQ-141002-0.4-BetweenField+RecursiveDrive",
+        "music-en-SQR-141004-0.4-BodyField+DreamField",
+        "cup-ja-QSR-141004-1-RecursiveDrive",
+        "lunch-en-SRQ-141004-1-TranslationDrive",
+        "music-ja-RQS-141003-0.4-none",
+        "music-en-QSR-141003-0.4-none"
+      ],
+      "inventory_sha256": "66fe295f94de8d2d7888bf1f2c86fc7a62607bb342d8264c63fc3defba2313c9",
+      "map_sha256": "5bde0e57b44807493a74bedce68d4ca7e9499ab526ea6999b294748d25a42685",
+      "maximum_rate_card_usd": 3.372789,
+      "requests": 10564
+    },
+    "b": {
+      "first_check": [
+        "bench-en-SRQ-141001-0.4-HeartField+ThresholdField",
+        "photo-ja-SRQ-141002-1-HeartField+BetweenField",
+        "music-en-QRS-141003-0.4-BodyField",
+        "letter-ja-SQR-141002-0.4-CollapseDrive",
+        "bench-ja-RSQ-141002-0.4-none",
+        "music-en-QRS-141003-0.4-none"
+      ],
+      "inventory_sha256": "0250b94611f0df045a3a43e9716bed394e6f9de01339b5307f0c9bfcf01b5c86",
+      "map_sha256": "5a70eb0d641aa12a360021ac855df9fd7e11d503571189a7f1bfa4d38a83af85",
+      "maximum_rate_card_usd": 3.320118,
+      "requests": 10409
+    },
+    "c": {
+      "first_check": [
+        "photo-ja-RQS-141002-1-TranslationDrive+DriftDrive",
+        "letter-en-SQR-141001-0.4-TranslationDrive+BodyField",
+        "bench-ja-QRS-141002-1-ThresholdField",
+        "lunch-en-RSQ-141003-0.4-DreamField",
+        "bench-en-QRS-141001-0.4-none",
+        "music-ja-QRS-141003-1-none"
+      ],
+      "inventory_sha256": "6305b9e3a52e5dc984f9fb1910ed2f0860090a284e9ea710f1fba9ff99a3bef8",
+      "map_sha256": "a1aca514c362e07276f0a78359f0c2b1dd6be649a9c2bc01c32427d58b6c7191",
+      "maximum_rate_card_usd": 3.319448,
+      "requests": 10417
+    },
+    "d": {
+      "first_check": [
+        "letter-en-QRS-141001-0.4-CollapseDrive+GentleField",
+        "music-ja-SRQ-141003-0.4-ShieldField",
+        "letter-ja-RSQ-141002-0.4-ThresholdField+RecursiveDrive",
+        "photo-en-SQR-141001-0.4-TranslationDrive",
+        "bench-ja-QSR-141002-0.4-none",
+        "letter-en-SQR-141001-1-none"
+      ],
+      "inventory_sha256": "b98a09c90f6e20e3991b96d1fe7b70f5de42d94f4b23895c659091fe7dc0c8ea",
+      "map_sha256": "06ea6da56217b3395051fff8f31ac48b320bae083814cbdfef6f0dfc68f46a9d",
+      "maximum_rate_card_usd": 3.304685,
+      "requests": 10370
+    }
+  },
+  "prior_pairs": {
+    "BT": [
+      "BetweenField",
+      "TranslationDrive"
+    ],
+    "HC": [
+      "HeartField",
+      "CollapseDrive"
+    ],
+    "RT": [
+      "RecursiveDrive",
+      "ThresholdField"
+    ]
+  },
+  "rates": {
+    "cache_write": 0.125,
+    "cached": 0.01,
+    "input": 0.1,
+    "output": 0.5
+  },
+  "seeds": {
+    "discover": [
+      141001,
+      141002
+    ],
+    "transfer": [
+      141003,
+      141004
+    ]
+  },
+  "temperatures": [
+    0.4,
+    1.0
+  ]
+}
