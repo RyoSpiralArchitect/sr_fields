@@ -26,12 +26,18 @@ def read_panel(path):
         header = next(rows)
         idx = header.index('status')
         statuses = Counter()
+        request_ids = {}
+        id_idx = header.index('id')
         for row in rows:
             if len(row) != len(header):
                 raise ValueError(f'Malformed row in {source}')
-            statuses[row[idx]] += 1
+            req_id, status = row[id_idx], row[idx]
+            if not req_id or request_ids.setdefault(req_id, status) != status:
+                raise ValueError(f'Empty ID or conflicting request statuses in {source}')
+            statuses[status] += 1
     requests = Counter(info['request_status'])
-    if (statuses != info.get('row_status', requests)
+    if (Counter(request_ids.values()) != requests
+            or statuses != info.get('row_status', requests)
             or requests.total() != info['attempted']
             or statuses.total() != info.get('projected_rows', info['attempted'])):
         raise ValueError(f'Coverage mismatch in {path}')
