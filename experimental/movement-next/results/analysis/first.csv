@@ -1,0 +1,13 @@
+task,arm,n,R,L,F,S,SF,B,SB
+bare,A,192,0,0,111,80,1,0,0
+bare,B,192,0,0,112,77,0,3,0
+announced,A,192,9,1,143,24,14,0,1
+announced,B,192,0,0,173,13,4,2,0
+digit_reason,A,192,0,0,16,167,8,0,1
+digit_reason,B,192,0,0,62,119,11,0,0
+reason_digit,A,192,0,0,4,187,1,0,0
+reason_digit,B,192,0,0,2,184,3,3,0
+bridge_digit,A,192,52,4,125,3,7,0,1
+bridge_digit,B,192,4,0,186,0,1,1,0
+bridge_reason,A,192,4,1,131,34,19,2,1
+bridge_reason,B,192,2,0,183,5,1,0,1

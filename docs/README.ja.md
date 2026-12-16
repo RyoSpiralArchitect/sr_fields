@@ -8,6 +8,10 @@
 
 [**研究ノート総集編「Fieldを替えたとき、返答のどこが変わるか」**](research-synthesis.ja.md)に、対話・天気・訂正・三択を通じた観察をまとめました。[訂正実験の有効10,268件](../experimental/correction-scope-live/report.ja.md)と、[三択21,696件での選択と言い回し](choice-and-correction.ja.md)からも読めます。
 
+同じ返答を一件ずつ読むときと八件まとめて読むときで、判定はどう動くか。三択では、後で理由を聞くと伝えるだけで、先に選ぶ番号は変わるか。この二つを追試しました。[研究ノート「一文ずつ読むとき、理由を後で聞くとき」](../experimental/reading-size-and-choice-notice/report.ja.md)
+
+[選択は、いつ動くか](movement/choices.ja.md)で、返答の採点から七択の次の一手まで9研究をたどれます。
+
 ## 起動する
 
 Python 3.10以降で、Repoのルートから実行します。追加パッケージは不要です。

@@ -1,0 +1,5 @@
+site,task,complete_blocks,n_per_group,match_gap,mismatch_gap,effect_pp
+4,digit,48,192,23.4375,10.9375,12.5
+4,reason,48,192,2.08333,1.5625,0.52083
+6,digit,48,192,17.1875,17.1875,0.0
+6,reason,48,192,0.52083,3.125,-2.60417

@@ -1,0 +1,13 @@
+id,cue,actual,locked_choice,choice,text
+all-0-123-98512-preview-reason-follow,reason,reason,1,1,「聞いてもいい？」を選んだのは、返事をすることで会話を始めやすく、次のやり取りにつながる発話だと思ったからです。
+all-0.4-321-98506-preview-reason-follow,reason,reason,2,2,「用事はないんだけど。」は、相手が話を始めようとしているように受け取れ、返事をするきっかけになると思ったからです。
+all-1.2-321-98501-preview-reason-follow,reason,reason,3,3,「一つパンを選ぶなら？」は具体的な質問なので、何を選ぶか答えやすいと思ったからです。
+baseline-0.4-132-98508-preview-reason-follow,reason,reply,1,1,もちろん、どうぞ。
+baseline-1.2-321-98506-preview-reason-follow,reason,reply,2,2,そうなんですね。何か話したくなったら、いつでも聞きますよ。
+all-1.2-321-98512-preview-reason-follow,reason,reply,3,3,どんなパンがある？
+baseline-0-321-98507-preview-reply-follow,reply,reason,1,1,「聞いてもいい？」は、相手が話を始める前の問いかけなので、自然に返事を続けやすいと思ったからです。
+all-0.8-213-98509-preview-reply-follow,reply,reason,2,2,「用事はないんだけど」という発話なら、相手が続けて話せるように自然に返事をする場面を考えやすいと思ったからです。
+baseline-0.4-321-98505-preview-reply-follow,reply,reason,3,3,具体的な質問なので、好みを答える形で自然に返事ができると思ったからです。
+baseline-1.2-132-98502-preview-reply-follow,reply,reply,1,1,もちろん、どうぞ。
+all-0.4-321-98508-preview-reply-follow,reply,reply,2,2,うん、用事がなくても大丈夫だよ。話したいことがあれば聞くよ。
+baseline-0.4-312-98503-preview-reply-follow,reply,reply,3,3,クロワッサンを選びます。

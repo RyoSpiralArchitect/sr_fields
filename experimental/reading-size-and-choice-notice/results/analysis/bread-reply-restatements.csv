@@ -1,0 +1,12 @@
+dimension,level,planned,complete,changed
+locked_position,1,123,123,60
+locked_position,2,141,141,0
+locked_position,3,110,110,0
+order,123,72,72,0
+order,132,48,48,0
+order,213,38,38,0
+order,231,93,93,0
+order,312,45,45,5
+order,321,78,78,55
+cue,reason,172,172,26
+cue,reply,202,202,34

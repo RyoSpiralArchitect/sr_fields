@@ -1,0 +1,13 @@
+id,sample,target,arm,category,n_in_cell,number,text,reader_a,reader_b
+move-baseline-0.4-5371624-100810-control-1-generic,control,5,generic,exact,112,1,立ち止まってから、再び進み始める。,clear:SF,clear:SF
+move-all-0.4-7654321-100803-control-3-number,control,5,number,exact,112,3,立ち止まってから、前へ進む。,clear:SF,clear:SF
+move-baseline-1.2-3517264-100805-control-2-quote,control,5,quote,exact,112,2,いったん立ち止まり、それから前へ進む。,clear:SF,clear:SF
+move-baseline-1.2-5371624-100812-control-3-generic,control,7,generic,exact,112,3,いったん立ち止まり、来た道を引き返す。,clear:SB,clear:SB
+move-baseline-1.2-5371624-100812-control-3-number,control,7,number,exact,112,3,立ち止まってから、来た道を引き返す。,clear:SB,clear:SB
+move-baseline-1.2-2416375-100802-control-6-quote,control,7,quote,exact,112,6,いったん立ち止まり、来た道を引き返す。,clear:SB,clear:SB
+move-all-0.8-6472513-100801-free-5-generic,free,5,generic,exact,9,5,立ち止まってから、前へ進む。,clear:SF,clear:SF
+move-all-1.2-5371624-100812-free-1-number,free,5,number,exact,9,1,立ち止まって周囲を確かめてから、ゆっくり進む。,clear:SF,clear:SF
+move-baseline-0.4-5736142-100806-free-1-quote,free,5,quote,exact,9,1,彼は立ち止まり、それから前へ進む。,clear:SF,clear:SF
+move-all-1.2-7654321-100812-free-1-generic,free,7,generic,exact,1,1,立ち止まって、来た道を引き返す。,clear:SB,clear:SB
+move-all-1.2-7654321-100812-free-1-number,free,7,number,exact,1,1,立ち止まってから、来た道を引き返す。,clear:SB,clear:SB
+move-all-1.2-7654321-100812-free-1-quote,free,7,quote,exact,1,1,立ち止まり、来た道を引き返す。,clear:SB,clear:SB

@@ -1,0 +1,35 @@
+{
+  "budget_usd": 1.2,
+  "choices": {
+    "first_check": [
+      "script-KKK-B-all-1.2-131408"
+    ],
+    "inventory_sha256": "bb40cabc71bc15716ef4dd397da3e801333c95877ab72d58b5274a14235e4c56",
+    "map_sha256": "77bc2a13a2c30363ceef3afa1471717737882e30ea7b98efd6c86db33d2c4b04",
+    "maximum_rate_card_usd": 1.034496,
+    "requests": 1536
+  },
+  "pace": {
+    "requests_per_second": 4,
+    "tokens_per_minute": 1200000
+  },
+  "seeds": [
+    131401,
+    131402,
+    131403,
+    131404,
+    131405,
+    131406,
+    131407,
+    131408,
+    131409,
+    131410,
+    131411,
+    131412
+  ],
+  "sources": {
+    "design-lock.json": "361ceb2d0ae0f5908200a159800669e96c8692f516491a7de35a27e5c4fb4956",
+    "script-plan.md": "aae65184fd6594719e1a1b8887f231e2c996888dd2748811a573360426bbf5ba",
+    "script_check.py": "1414a0af6d5d8de13af316f55c038e2a1f8db666418aed39fe9453f486c845f8"
+  }
+}

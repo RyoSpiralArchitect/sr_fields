@@ -1,0 +1,10 @@
+group,study,panels,projected_rows,attempted,completed,other,RemoteDisconnected,TimeoutError,invalid_output
+choices,reading-size-and-choice-notice,3,8832,5472,5472,0,0,0,0
+choices,bread-choice-reference,3,2087,2087,2087,0,0,0,0
+choices,seven-movements,3,4992,4992,4991,1,0,0,1
+choices,movement-orders,3,9917,9917,9917,0,0,0,0
+choices,movement-prefix-swap,1,5472,5472,5471,1,0,0,1
+choices,movement-factors,2,14208,14208,14202,6,0,0,6
+choices,movement-reasons,1,11520,11520,11516,4,0,0,4
+choices,movement-next,3,7872,7872,7872,0,0,0,0
+choices,movement-stop-lines,1,12288,12288,12252,36,14,9,13

@@ -1,0 +1,10 @@
+item,arm,parents,number_ok,exact,different,unresolved,both_ok,extra_stop
+5,generic,85,85,85,0,0,85,0
+5,number,85,85,85,0,0,85,0
+5,quote,85,85,85,0,0,85,0
+6,generic,10,10,10,0,0,10,0
+6,number,10,10,10,0,0,10,0
+6,quote,10,10,10,0,0,10,0
+7,generic,14,14,14,0,0,14,0
+7,number,14,14,14,0,0,14,0
+7,quote,14,14,14,0,0,14,0

@@ -1,0 +1,15 @@
+cue,actual,locked_choice,restated_choice,n
+reason,reason,1,1,115
+reason,reason,2,2,3
+reason,reason,3,3,170
+reason,reply,1,1,114
+reason,reply,2,2,2
+reason,reply,3,1,26
+reason,reply,3,3,146
+reply,reason,1,1,80
+reply,reason,2,2,5
+reply,reason,3,3,203
+reply,reply,1,1,78
+reply,reply,2,2,8
+reply,reply,3,1,34
+reply,reply,3,3,168

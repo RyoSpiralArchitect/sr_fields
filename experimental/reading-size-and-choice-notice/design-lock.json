@@ -1,0 +1,71 @@
+{
+  "choice": {
+    "first_check": [
+      "baseline-0-321-98506-preview-reason",
+      "all-0-321-98503-joint-reply"
+    ],
+    "inventory_sha256": "b46d402c6b18956072d21e8a5d813fa9104c0d52f2a92bf824e5dfcd414ee38d",
+    "map_sha256": "0b07d84b62f6d4e1cc3edfe113b2dca9516ee71958536a79cdd02b960e051eda",
+    "maximum_rate_card_usd": 1.575144,
+    "requests": 2304
+  },
+  "followup": {
+    "cost_for_one_byte_parents_usd": 0.854856,
+    "planned": 1152
+  },
+  "per_wave_budget_usd": {
+    "choice": 4,
+    "followup": 4,
+    "reader": 85
+  },
+  "rate_card": {
+    "gpt-4.1-2025-04-14": {
+      "cache_write": 2,
+      "cached": 0.5,
+      "input": 2,
+      "output": 8
+    },
+    "gpt-4.1-mini-2025-04-14": {
+      "cache_write": 0.4,
+      "cached": 0.1,
+      "input": 0.4,
+      "output": 1.6
+    },
+    "gpt-6-luna": {
+      "cache_write": 0.125,
+      "cached": 0.01,
+      "input": 0.1,
+      "output": 0.5
+    },
+    "gpt-6.1-sol": {
+      "cache_write": 2.5,
+      "cached": 0.1,
+      "input": 2,
+      "output": 10
+    }
+  },
+  "reader": {
+    "first_check": [
+      "venue-1-live-accurate-a-B-0-01",
+      "format-0-hypothetical-accurate-a-single_repeat-0-02",
+      "start_time-1-live-accurate-b-single-0-04",
+      "heading_color-0-hypothetical-false-b-A_rotate-0-01"
+    ],
+    "inventory_sha256": "9a2cddfa405f7563c2e0b8396a0c3499445c5c4a2a148daf617d019d6ffe35c5",
+    "map_sha256": "549b5ea54a8d7aadaf00333cc63d0c7ac65e5aa998e538280232a659e5dc619e",
+    "maximum_rate_card_usd": 70.941591,
+    "requests": 2016
+  },
+  "sources": {
+    "correction-scope-echo/scoring.md": "55fdd261f75aa6104df9e55485d8381e6dca29024307c7ea226a4b10c550c784",
+    "correction-scope-live/reader-instructions.md": "2af289f41df651b326d522a3193bd54e20b5eb7626e8f0ef627d298bb8a03b06",
+    "correction-scope-live/readers.py": "51824bc47ded14bb74e8eb7ad3236340f0a544f42133755c48855efb5232f784",
+    "correction-scope-live/results/coverage.json": "059de58507e3b9f32435c8f22c18f7536a32884182ba7b2605a9ea375e5c9e85",
+    "correction-scope-live/transport.py": "4b8de497dc4d88aef66ed2def9f738d672ede746ab507658dffebf3db58aec39",
+    "reading-size-and-choice-notice/design.py": "ffab5d24f8f7945678b26a35132f7b5c7f8e988f9962726612075fcfe823f376",
+    "reading-size-and-choice-notice/plan.md": "65f8db27a5f142548a60055ff7190f4676618f3f1c9944b7ebcf000076213b6e",
+    "three-openings-assignment/protocol.json": "ef7c739117ec2019752526e4a6bae91bd80042386fae25fd6a14b9c7e52fe52e",
+    "three-openings-replication/design-lock.json": "cd27320ed83751aa969597d10a063d5eaa558aa5fdd8650f34e7702635b62cac",
+    "three-openings-replication/protocol.json": "ab358fa8e23a1e75aac47682776c0feda4ef62e2c14d0fea90f2d90541371b62"
+  }
+}
