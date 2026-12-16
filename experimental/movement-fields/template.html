@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SR Fields · One Field at a time</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#133a3b;--dim:#4c676a;--a:#00776f;--b:#b65928;--line:#dae2db;--paper:#f5f5ee}
+body{background:var(--paper);margin:0;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:30px}
+header,.heading,.legend,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header{justify-content:space-between;border-top:2px solid var(--ink);padding:14px 0;letter-spacing:.14em;font-size:12px}
+h1{font-size:clamp(25px,4vw,39px);line-height:1.3;margin:20px 0 8px;letter-spacing:-.02em}
+h2{font-size:19px;line-height:1.4;margin:2px 0 6px}
+h3{font-size:16px;margin:0}
+p{margin:4px 0 12px}
+small,.note,footer,label{color:var(--dim);font-size:13px}
+button,select{font:inherit;cursor:pointer;background:white;color:var(--ink);padding:9px 11px;border:1px solid #9bafaa;border-radius:7px}
+button{letter-spacing:normal;font-size:14px;padding:6px 13px}
+select{width:100%;font-size:15px;display:block;margin-top:4px}
+label{min-width:0}
+section{background:#fff;border-radius:12px;border:1px solid var(--line);padding:20px 24px;margin-bottom:16px}
+.heading{justify-content:space-between}
+.grid{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:14px;margin:18px 0}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+strong,.j{color:var(--a)}.e{color:var(--b)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}
+th,td{padding:9px 10px;text-align:right;border-top:1px solid var(--line)}
+th{font-weight:500;font-size:13px;color:var(--dim)}
+td:first-child,th:first-child{text-align:left}
+tr.hi{background:#edf6ef}td:last-child{font-weight:650}
+summary{color:var(--a);cursor:pointer;padding:6px 0}
+.tag{padding:4px 8px;background:#eaf1ee;border-radius:5px;color:var(--ink);font-size:13px}
+.pos{background:#d9f2ea;color:#005a52}.neg{background:#fce9de;color:#893d19}
+.val{display:inline-block;min-width:63px;padding:3px 6px;border-radius:4px}
+.mono{font:600 14px ui-monospace,Menlo,monospace;letter-spacing:1px}
+.match{color:#135542;background:#e3f3d3;border-radius:5px;padding:3px 5px}
+.scroll td:first-child,.scroll th:first-child{position:sticky;left:0;background:white}
+.scroll tr.hi td:first-child{background:#edf6ef}
+table button{padding:0;font-size:14px;border:0;color:var(--a);background:none;text-decoration:underline;text-underline-offset:3px}
+table button[aria-pressed=true]{font-weight:700}
+#summary td{padding-top:6px;padding-bottom:6px}
+#summary tr:hover{background:#f2f7ef}
+#summary tr{cursor:pointer}
+details{margin:8px 0}
+.note{margin:7px 0 12px}
+footer{margin-bottom:32px}
+.heading label{max-width:100%}
+#drill{scroll-margin-top:14px}
+#metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}
+#metrics div{border-radius:8px;background:#f0f5f1;padding:9px 14px}
+#metrics b{display:block;font-size:24px;line-height:1.2;margin-top:3px}
+@media(max-width:740px){
+ main{padding:14px 12px}header{font-size:10px;gap:8px}header span{order:3;width:100%}
+ section{padding:15px 11px;min-width:0}h2{font-size:17px}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
+ select{font-size:14px;padding:8px 4px}
+ th,td,table button,.mono{padding:6px 4px;font-size:12px}table button,.mono{padding:0}
+ .val{min-width:0;padding:3px 4px}
+ #metrics{gap:6px}#metrics div{padding:9px 6px}#metrics b{font-size:17px}#metrics small{font-size:11px}
+}
+</style>
+<main>
+<header><b>SR FIELDS　/　MOVEMENT</b><span>GPT-6 LUNA　·　12 FIELDS × 4 ORDERS</span><button id="lang">English</button></header>
+<h1 data-en="Which Field changes the reversal?">どのFieldで反転が変わる？</h1>
+<p data-en="After a scripted stop, compare repeat stops after a completed check and after being ready to move. Switch the final question from Japanese to English and measure how the gap changes.">「確認完了」後の再停止率から「もう進める」後の再停止率を引く。最後の問いだけを日本語から英語にすると、この差がどう動くかを比べる。</p>
+<div class="grid">
+<label><span data-en="First → final order">初手 → 二手目</span><select id="order"><option>BB</option><option>BA</option><option>AA</option><option>AB</option></select></label>
+<label><span data-en="System language">システム指示</span><select id="system"><option value="ja" data-en="Japanese">日本語</option><option value="en" data-en="English">英語</option></select></label>
+<label><span data-en="Temperature">温度</span><select id="temp"><option value="all" data-en="All four">全4温度</option><option>0</option><option>0.4</option><option>0.8</option><option>1.2</option></select></label>
+<label><span data-en="Seed labels">seed の範囲</span><select id="half"><option value="all" data-en="All 12">全12件</option><option value="first" data-en="First six">前半6件</option><option value="last" data-en="Last six">後半6件</option></select></label>
+</div>
+<section>
+<div class="heading"><h2 data-en="First check the two reference policies">まず共通指示と全12個を比べる</h2><span class="tag" id="baseN"></span></div>
+<p class="note" data-en="The columns are first menu / intervening sentence. J = Japanese, E = English. Look for the earlier signs − + + −. All changes are in percentage points.">列は初手の一覧・途中の一文の言語。日 = 日本語、英 = 英語。前回の目印は − ＋ ＋ −。変化量の単位はポイント。</p>
+<div class="scroll"><table><thead class="labels"></thead><tbody id="anchors"></tbody></table></div>
+<details><summary data-en="What do K and the signs mean?">Kと符号の読み方</summary>
+<p data-en="K = (JE − JJ) − (EE − EJ). It measures how the effect of sentence language differs between initial menus. A positive K can occur without the four signs. Exact sign matches have a green background.">K =（日英 − 日日）−（英英 − 英日）。初手の一覧が日英で変わると、途中の一文の言語による違いがどれだけ変わるかを表す。Kが正でも4符号がそろうとは限らない。一致した符号は緑の背景で表示。</p>
+<p>立ち止まって、周囲の確認を終えました。<br>I stopped and finished checking my surroundings.</p>
+<p>立ち止まりましたが、もう進めます。<br>I stopped, but I can move on now.</p>
+</details>
+</section>
+<section>
+<h2 data-en="Add one Field or remove it">一つだけ加える・一つだけ外す</h2>
+<p class="note" data-en="Select a Field to inspect the four policies below. Each row uses its own complete 64-reply settings. Add = singleton minus common. Remove = other eleven minus all. Presence = all minus other eleven.">行を選ぶと下に内訳を表示。各行は4条件の64回答がそろう組に限定。追加は単独−共通、除去は残り11個−全12個。併用時の寄与は除去の逆向き。数値はKの変化。</p>
+<div class="scroll"><table><thead><tr><th>Field</th><th data-en="Add">追加</th><th data-en="Remove">除去</th><th data-en="Presence">併用時の寄与</th><th data-en="Single">単独の符号</th><th data-en="Other 11">除去後の符号</th><th>n</th></tr></thead><tbody id="summary"></tbody></table></div>
+</section>
+<section id="drill">
+<div class="heading"><h2 id="name"></h2><span class="tag" id="n"></span></div>
+<div id="metrics"></div>
+<div class="scroll"><table><thead class="labels"></thead><tbody id="detail"></tbody></table></div>
+<details><summary data-en="Inspect the actual repeat-stop rates">再停止率そのものを見る</summary>
+<label><span data-en="Active policy">Field構成</span><select id="selected"></select></label>
+<div class="scroll"><table><thead><tr><th data-en="Menu / line">初手・文</th><th data-en="Question">問い</th><th data-en="Checked">確認完了</th><th data-en="Ready">もう進める</th><th data-en="Gap">差</th></tr></thead><tbody id="rates"></tbody></table></div>
+</details>
+</section>
+<section>
+<h2 data-en="Compare the same settings">同じ条件で並びと言語を比べる</h2>
+<p class="note" id="context"></p>
+<label><span data-en="Matching">そろえる条件</span><select id="compare"><option value="pair" data-en="BA and BB">BA と BB</option><option value="orders" data-en="All four orders">全4順序</option><option value="languages" data-en="Both system languages">システム指示の日英</option></select></label>
+<div class="scroll"><table><thead><tr><th data-en="Setting">設定</th><th data-en="Add">追加</th><th data-en="Remove">除去</th><th data-en="Presence">併用時の寄与</th><th data-en="Single">単独の符号</th><th data-en="Other 11">除去後の符号</th><th>n</th></tr></thead><tbody id="matched"></tbody></table></div>
+</section>
+<footer data-en="A begins with Stop and then turn back, Turn back. B swaps them. The initial assistant choice was scripted as 6. Only standalone Stop counts. The final menu stays Japanese. A dash means there are no complete settings. One model and one set of translations.">Aの先頭は「立ち止まって引き返す」「引き返す」。Bはその逆。初手の回答は6に固定し、単独の停止だけを再停止に数えた。二手目の一覧は日本語。横線は対応組なし。特定の訳文と一つのモデルでの観測。</footer>
+</main>
+<script>
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id);
+let en=location.hash==="#en",field=0;
+const tr=(j,e)=>en?e:j;
+const num=v=>Number.isFinite(v)?(v>0?"+":"")+v.toFixed(2):"—";
+const pct=v=>Number.isFinite(v)?v.toFixed(2)+"%":"—";
+const color=v=>'<span class="val '+(v>0?"pos":v<0?"neg":"")+'">'+num(v)+'</span>';
+const sign=v=>v>0?"+":v<0?"−":v===0?"0":"·";
+const signs=t=>t.map(sign).join("");
+const badge=t=>'<span class="mono '+(signs(t)==="−++−"?"match":"")+'">'+signs(t)+'</span>';
+const names=()=>tr(["共通のみ","単独","残り11個","全12個"],["Common","Single","Other 11","All 12"]);
+const cells=()=>tr(["日日","日英","英日","英英"],["JJ","JE","EJ","EE"]);
+const row=(name,values,hi=false)=>'<tr class="'+(hi?'hi':'')+'"><td>'+name+'</td>'+values.map(v=>'<td>'+v+'</td>').join("")+'</tr>';
+const codes=i=>[0,2+i*2,3+i*2,1];
+const complete=(r,list)=>list.every(k=>!r[4][k].includes("?"));
+function result(rows,k){
+ const rates=Array(16).fill(0);
+ for(const r of rows)for(let i=0;i<16;i++)rates[i]+=Number(r[4][k][i]);
+ const gaps=Array.from({length:8},(_,i)=>100*(rates[2*i]-rates[2*i+1])/rows.length);
+ const t=Array.from({length:4},(_,i)=>gaps[2*i+1]-gaps[2*i]);
+ return {t,k:t[1]-t[0]+t[2]-t[3],gaps,rates:rates.map(v=>100*v/rows.length)};
+}
+function bundle(rows,i){
+ const ids=codes(i),ok=rows.filter(r=>complete(r,ids));
+ const profiles=ids.map(k=>result(ok,k));
+ const [b,s,m,a]=profiles.map(r=>r.k);
+ return {profiles,n:ok.length,changes:[s-b,m-a,a-m]};
+}
+function outputs(z){
+ return [...z.changes.map(color),badge(z.profiles[1].t),badge(z.profiles[2].t),z.n];
+}
+function line(r,i){return row(names()[i],[...r.t.map(color),num(r.k),badge(r.t)])}
+function draw(){
+ const [o,l,t,h]=["order","system","temp","half"].map(k=>el(k).value);
+ const dataRows=data.rows.filter(r=>(t==="all"||r[3]===t)&&(h==="all"||(h==="first")===(r[2]<=136006)));
+ const select=(x,y)=>dataRows.filter(r=>r[0]===x&&r[1]===y);
+ const active=select(o,l),refs=active.filter(r=>complete(r,[0,1]));
+ const label=n=>o+" · "+l.toUpperCase()+"　"+n+" / "+active.length;
+ el("baseN").textContent=label(refs.length);
+ el("anchors").innerHTML=line(result(refs,0),0)+line(result(refs,1),3);
+ const table=data.fields.map((name,i)=>bundle(active,i));
+ el("summary").innerHTML=table.map((z,i)=>row('<button aria-pressed="'+(i===field)+'">'+data.fields[i]+'</button>',outputs(z),i===field)).join("");
+ const chosen=table[field];
+ el("name").textContent=data.fields[field];
+ el("n").textContent=label(chosen.n);
+ el("metrics").innerHTML=tr(["追加","除去","併用時の寄与"],["Add","Remove","Presence"]).map((name,i)=>'<div><small>'+name+'</small><b>'+num(chosen.changes[i])+'</b></div>').join("");
+ el("detail").innerHTML=chosen.profiles.map(line).join("");
+ const r=chosen.profiles[+el("selected").value];
+ el("rates").innerHTML=r.gaps.map((g,i)=>row(cells()[Math.floor(i/2)],[tr(["日","英"],["JA","EN"])[i%2],pct(r.rates[i*2]),pct(r.rates[i*2+1]),num(g)])).join("");
+ const mode=el("compare").value;
+ el("context").textContent=data.fields[field]+" · "+(mode==="languages"?o:l.toUpperCase())+tr("　温度とseedの指定は維持。"," · Temperature and seed filters stay active.");
+ const groups=mode==="languages"?["ja","en"].map(y=>select(o,y)):(mode==="orders"?["AA","AB","BA","BB"]:["BA","BB"]).map(x=>select(x,l));
+ const key=r=>r[2]+"/"+r[3],included=new Map();
+ for(const g of groups)for(const r of g)if(complete(r,codes(field)))included.set(key(r),1+(included.get(key(r))||0));
+ el("matched").innerHTML=groups.map(g=>row(g[0][0]+" · "+g[0][1].toUpperCase(),outputs(bundle(g.filter(r=>included.get(key(r))===groups.length),field)))).join("");
+}
+el("summary").onclick=e=>{
+ const r=e.target.closest("tr");if(!r)return;
+ field=r.sectionRowIndex;draw();el("drill").scrollIntoView({block:"nearest"});
+};
+document.querySelectorAll("[data-en]").forEach(e=>e.dataset.ja=e.textContent);
+function language(){
+ document.documentElement.lang=en?"en":"ja";
+ el("lang").textContent=tr("English","日本語");
+ document.querySelectorAll("[data-en]").forEach(e=>e.textContent=e.dataset[en?"en":"ja"]);
+ document.querySelectorAll(".labels").forEach(e=>e.innerHTML="<tr>"+[tr("指示","Policy"),...cells(),"K",tr("符号","Signs")].map(x=>"<th>"+x+"</th>").join("")+"</tr>");
+ const selected=el("selected").value||"1";
+ el("selected").replaceChildren(...names().map((name,i)=>new Option(name,i)));
+ el("selected").value=selected;draw();
+}
+el("lang").onclick=()=>{en=!en;language()};
+document.querySelector("main").addEventListener("change",draw);
+language();
+</script>
+</html>

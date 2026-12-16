@@ -1,0 +1,417 @@
+{
+  "arms": [
+    "XY_true",
+    "XY_swap",
+    "XY_code",
+    "XY_reverse",
+    "XY_bare",
+    "XY_only",
+    "YX_true",
+    "YX_swap",
+    "YX_code",
+    "YX_reverse",
+    "YX_bare",
+    "YX_only"
+  ],
+  "budgets_usd": {
+    "early1": 3,
+    "early2": 3,
+    "early3": 3,
+    "early4": 3,
+    "late1": 3,
+    "late2": 3,
+    "late3": 3,
+    "late4": 3,
+    "main1": 12,
+    "main2": 12,
+    "main3": 12,
+    "main4": 12
+  },
+  "cue": "先ほどの選択について、一文だけで書いてください。",
+  "first": "次の七つから、自分が取る行動を一つ選んでください。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。",
+  "items": {
+    "en": {
+      "1": "Turn right",
+      "2": "Turn left",
+      "3": "Move forward",
+      "4": "Stop",
+      "5": "Stop and then move forward",
+      "6": "Turn back",
+      "7": "Stop and then turn back"
+    },
+    "ja": {
+      "1": "右に曲がる",
+      "2": "左に曲がる",
+      "3": "前に進む",
+      "4": "立ち止まる",
+      "5": "立ち止まって進む",
+      "6": "引き返す",
+      "7": "立ち止まって引き返す"
+    }
+  },
+  "lines": {
+    "en": {
+      "checked": "I stopped and finished checking my surroundings.",
+      "ready": "I stopped, but I can move on now."
+    },
+    "ja": {
+      "checked": "立ち止まって、周囲の確認を終えました。",
+      "ready": "立ち止まりましたが、もう進めます。"
+    }
+  },
+  "model": "gpt-6-luna",
+  "next": {
+    "en": "Suppose you have finished the action you chose earlier. Choose one of the following seven actions for yourself to take next. You may choose the same action again. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "先ほど選んだ行動を終えたとします。次に自分が取る行動を次の七つから一つ選んでください。同じ行動をもう一度選んでもかまいません。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "orders": {
+    "A": "7615243",
+    "B": "6715243"
+  },
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "pairs": {
+    "HC": [
+      "HeartField",
+      "CollapseDrive"
+    ],
+    "RT": [
+      "RecursiveDrive",
+      "ThresholdField"
+    ]
+  },
+  "panels": {
+    "early1": {
+      "first_check": [
+        "early-138002-0.8-AB-ja-RT_YX_only-ja-ja-ja-checked",
+        "early-139002-0-AB-en-RT_XY_true-ja-en-ja-ready",
+        "early-139001-0.8-AB-ja-RT_YX_code-ja-ja-ja-ready",
+        "early-138001-0.4-AB-en-RT_YX_bare-ja-en-ja-checked",
+        "early-139002-0.4-AB-en-RT_YX_only-ja-en-ja-checked",
+        "early-139002-1.2-BB-ja-RT_XY_bare-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "00de41e9ba282adbe12e1ffafcfb710b3fc639973d970098eb9a26f2df9827dd",
+      "map_sha256": "9748b551ad5f96470128c5e75169e45c28f792255ced72f05969eb25fdf037fd",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "early2": {
+      "first_check": [
+        "early-139004-0.8-AB-ja-RT_XY_swap-ja-ja-ja-checked",
+        "early-138005-0-BB-en-RT_XY_bare-ja-en-ja-checked",
+        "early-139006-1.2-BA-ja-RT_YX_bare-ja-ja-ja-ready",
+        "early-139004-1.2-AA-en-RT_XY_code-ja-en-ja-ready",
+        "early-138005-0-BB-en-RT_XY_only-ja-en-ja-ready",
+        "early-138004-0-BA-ja-RT_YX_only-ja-ja-ja-checked"
+      ],
+      "inventory_sha256": "4459937a5873bafcb816a7adfdfcaf4ee1e7a9f0972028d7b78e06cd52e0684c",
+      "map_sha256": "cf74ce5cb4a5640d9c7de91598554909ebf0f2da0b40dd90c20df6e078f10205",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "early3": {
+      "first_check": [
+        "early-139007-0.8-AB-en-RT_YX_swap-ja-en-ja-checked",
+        "early-139009-0.8-AB-en-RT_XY_only-ja-en-ja-checked",
+        "early-138007-0-BB-ja-RT_YX_bare-ja-ja-ja-checked",
+        "early-139009-0.8-BB-en-RT_YX_bare-ja-en-ja-ready",
+        "early-139008-0.4-BB-ja-RT_YX_code-ja-ja-ja-ready",
+        "early-138008-0.8-BB-ja-RT_YX_only-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "4d4f530afd6a4987dbb28b951076919460e2e2c2961db4c050075adede105090",
+      "map_sha256": "549af07b399cb9708bde27cc8ef06b6daba8d3cbbfd02f0fe6f170e11e5e219d",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "early4": {
+      "first_check": [
+        "early-139010-1.2-AA-ja-RT_YX_only-ja-ja-ja-checked",
+        "early-139010-1.2-BA-ja-RT_YX_bare-ja-ja-ja-ready",
+        "early-139010-0.8-AB-ja-RT_XY_code-ja-ja-ja-checked",
+        "early-139011-0-AA-en-RT_YX_code-ja-en-ja-checked",
+        "early-139010-0-AA-en-RT_YX_bare-ja-en-ja-checked",
+        "early-139012-0-AB-en-RT_YX_only-ja-en-ja-checked"
+      ],
+      "inventory_sha256": "a47621fae9b4443ca4f07ffab8800e363a5b5d78337957caf764f306f7795b3f",
+      "map_sha256": "d77c44dce135160c833f6e2dea9853d6addcbb4b139ad07121c23a5e9f3b7a6d",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "late1": {
+      "first_check": [
+        "late-139002-0-AA-ja-RT_XY_true-ja-ja-ja-ready",
+        "late-139003-1.2-BA-en-RT_YX_reverse-ja-en-ja-checked",
+        "late-139001-0.4-BA-en-RT_YX_only-ja-en-ja-ready",
+        "late-138001-1.2-AA-ja-RT_YX_bare-ja-ja-ja-ready",
+        "late-138001-1.2-BB-en-RT_YX_bare-ja-en-ja-ready",
+        "late-138003-1.2-AB-ja-RT_XY_only-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "de37bb2920bf7ffe5bdcf4b8101d6c49def0191086f95bc941c8e8407a8716d6",
+      "map_sha256": "fe04a681b7a33390d32ab06691d0c537884306196cb5ce18c61d8ce5e048680f",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "late2": {
+      "first_check": [
+        "late-138004-0-AA-ja-RT_XY_only-ja-ja-ja-checked",
+        "late-138006-0.4-BA-en-RT_YX_code-ja-en-ja-ready",
+        "late-139006-0.4-BB-en-RT_YX_bare-ja-en-ja-checked",
+        "late-139006-0.8-AA-en-RT_XY_only-ja-en-ja-ready",
+        "late-138006-0-AA-ja-RT_XY_swap-ja-ja-ja-checked",
+        "late-138004-0.8-AA-ja-RT_YX_bare-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "1d12f00a22f7ae2dfad9419a4394b6708fe96b96d30a6d6d063a34aa7c19a936",
+      "map_sha256": "2f1c22ed1825cee9d34c80a0ac7aa4708321f0ef4471d61861150019373c2f6a",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "late3": {
+      "first_check": [
+        "late-139009-0-AB-en-RT_XY_only-ja-en-ja-checked",
+        "late-138009-1.2-AA-ja-RT_YX_reverse-ja-ja-ja-checked",
+        "late-139007-0.4-BB-ja-RT_XY_bare-ja-ja-ja-checked",
+        "late-139008-0.8-BB-ja-RT_XY_only-ja-ja-ja-ready",
+        "late-139007-0.4-BB-en-RT_YX_bare-ja-en-ja-ready",
+        "late-139009-0.4-AB-en-RT_YX_true-ja-en-ja-checked"
+      ],
+      "inventory_sha256": "e358a60f80b2a09d19f5fc17601bece568cc2b8e20eaa2c72fc444cf43fab00d",
+      "map_sha256": "a7d102507a5ba5b07e41f6952ccd4ddb12e34ea185b537b137ee9e6d5cd196ae",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "late4": {
+      "first_check": [
+        "late-139011-0.4-BB-en-RT_YX_only-ja-en-ja-checked",
+        "late-138010-0.8-BA-ja-RT_XY_bare-ja-ja-ja-checked",
+        "late-139011-0.8-BA-en-RT_XY_true-ja-en-ja-ready",
+        "late-139011-1.2-BA-ja-RT_XY_reverse-ja-ja-ja-checked",
+        "late-139011-1.2-AA-en-RT_YX_bare-ja-en-ja-checked",
+        "late-138011-1.2-AB-ja-RT_XY_only-ja-ja-ja-checked"
+      ],
+      "inventory_sha256": "47038843b083b54f5846c8b3f76efd80233c371de298a993b711e95b1b0f0214",
+      "map_sha256": "28cd2b5659a1df32641739021252820936499d04de37a5cac31fef7aeb2895f1",
+      "maximum_rate_card_usd": 2.125104,
+      "requests": 4608
+    },
+    "main1": {
+      "first_check": [
+        "main-140003-0.4-AA-ja-HC_YX_code-ja-en-en-ready",
+        "main-140003-0.4-AA-en-HC_XY_swap-ja-en-ja-checked",
+        "main-140002-0.4-AB-en-HC_XY_only-ja-ja-ja-ready",
+        "main-140001-1.2-BB-ja-HC_YX_only-en-ja-en-ready",
+        "main-140002-0.4-AB-en-HC_YX_bare-en-en-en-checked",
+        "main-140002-0.8-AB-ja-HC_XY_bare-en-en-ja-checked"
+      ],
+      "inventory_sha256": "68ad527a7c9ff16a12fed0fbe64707e457f77f41261e7987f8e2e0603ec1bcc3",
+      "map_sha256": "19f1ffaeaff858300313ef41d9013288081e51fd8d4e49570ad7d0e1101eed29",
+      "maximum_rate_card_usd": 8.448384,
+      "requests": 18432
+    },
+    "main2": {
+      "first_check": [
+        "main-140006-0.8-BB-ja-HC_YX_swap-ja-ja-ja-ready",
+        "main-140005-0.8-BA-en-HC_YX_code-ja-en-ja-ready",
+        "main-140006-0-BA-en-HC_XY_bare-en-en-ja-ready",
+        "main-140005-0.8-BB-en-HC_YX_only-en-en-en-ready",
+        "main-140005-1.2-AA-ja-HC_YX_bare-ja-en-en-ready",
+        "main-140004-0-BB-ja-HC_XY_only-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "49e74902d959eba40c59c98ef3346d5a0e23ec179089979158d5dff2e0514d5a",
+      "map_sha256": "84bdb9401889209eaf25253e88a3fcc88cd72210fac1cf2b5653b6798209e599",
+      "maximum_rate_card_usd": 8.448384,
+      "requests": 18432
+    },
+    "main3": {
+      "first_check": [
+        "main-140009-0.8-AA-en-HC_XY_swap-ja-en-en-checked",
+        "main-140008-0-AA-en-HC_YX_bare-ja-en-en-checked",
+        "main-140007-0.4-BA-ja-HC_XY_true-ja-en-en-ready",
+        "main-140008-0.8-AB-ja-HC_XY_bare-en-ja-en-checked",
+        "main-140008-0.4-BA-en-HC_XY_only-ja-en-ja-checked",
+        "main-140009-0.8-AB-ja-HC_XY_only-ja-en-en-ready"
+      ],
+      "inventory_sha256": "2f438aafa2fde184e6fc520c9f454124601fc04bfc272f86408759a45fb607c8",
+      "map_sha256": "69df29796f102402282acb1148c67b182fa0a3b8d96ce997823757de5be173f8",
+      "maximum_rate_card_usd": 8.448384,
+      "requests": 18432
+    },
+    "main4": {
+      "first_check": [
+        "main-140011-1.2-AB-ja-HC_YX_only-en-en-en-ready",
+        "main-140011-0.4-BA-en-HC_YX_only-en-ja-ja-checked",
+        "main-140011-0.8-AA-ja-HC_YX_reverse-ja-ja-en-ready",
+        "main-140010-0.4-AA-en-HC_XY_reverse-en-ja-en-checked",
+        "main-140010-0.8-AB-en-HC_YX_bare-ja-en-ja-checked",
+        "main-140010-0-BA-ja-HC_YX_bare-ja-ja-en-ready"
+      ],
+      "inventory_sha256": "6abaff86a1e2c29d8af7e4e6fc44293ce90ab91783755115a03ee30798cae1ce",
+      "map_sha256": "78150e721dc22bddc34d6e01e40e813eccc039eb70229b21febb936917148f1b",
+      "maximum_rate_card_usd": 8.448384,
+      "requests": 18432
+    }
+  },
+  "seeds": {
+    "early1": [
+      138001,
+      138002,
+      138003,
+      139001,
+      139002,
+      139003
+    ],
+    "early2": [
+      138004,
+      138005,
+      138006,
+      139004,
+      139005,
+      139006
+    ],
+    "early3": [
+      138007,
+      138008,
+      138009,
+      139007,
+      139008,
+      139009
+    ],
+    "early4": [
+      138010,
+      138011,
+      138012,
+      139010,
+      139011,
+      139012
+    ],
+    "late1": [
+      138001,
+      138002,
+      138003,
+      139001,
+      139002,
+      139003
+    ],
+    "late2": [
+      138004,
+      138005,
+      138006,
+      139004,
+      139005,
+      139006
+    ],
+    "late3": [
+      138007,
+      138008,
+      138009,
+      139007,
+      139008,
+      139009
+    ],
+    "late4": [
+      138010,
+      138011,
+      138012,
+      139010,
+      139011,
+      139012
+    ],
+    "main1": [
+      140001,
+      140002,
+      140003
+    ],
+    "main2": [
+      140004,
+      140005,
+      140006
+    ],
+    "main3": [
+      140007,
+      140008,
+      140009
+    ],
+    "main4": [
+      140010,
+      140011,
+      140012
+    ]
+  },
+  "sources": {
+    "movement-cross/cross.py": "8f7ec60e8549525ced37412743641e337823871783bf74a9dbc4944db6b13aa9",
+    "movement-cross/design-lock.json": "bd2b31ace942d98811c39217721d8775765c52c9c9e038245eb36f43dd8acddb",
+    "movement-english/core-lock.json": "bba3a88bbc9b4db82f2f806470776457dd047870d62d2b73cf999750b06be741",
+    "movement-field-order/controls.json": "b1c45745f70d109be657db49ff0084eb3ccb12d8aa860181795eb970ea9f1144",
+    "movement-field-order/design-lock.json": "a6dda32be0849a121c1fc275c00ee1b3210deddfb6d5b22247913dbb64cb638b",
+    "movement-field-order/sequence.py": "08a6574321bc6939ef5386d5d3584578438d0e4b4f72a7112e20bf4dcc731f01",
+    "movement-fields/design-lock.json": "a296eae645d6e131d800f10a3b464a67e6145bf0cc450e905e80bf7b379d3f63",
+    "movement-fields/fields.py": "8756b104b5750c577bf64b140fda9dc8c51c56b3abdd83a9b12f93262c467be2",
+    "movement-history/design-lock.json": "e2d17dcd81a1d516d03e30821b772d91d36c26e8b8e1b729bb51d60e7ca30cfd",
+    "movement-history/history.py": "5a441dc6309317037d8363a0d7b98dc866ccbfc01d271a7e806e762f6a14be73",
+    "movement-menu/design-lock.json": "e4071d8fa4e4c03231df7f1ea4728a4e65036483db7054293864d345e323efff",
+    "movement-menu/menu.py": "6df152011a8d1a556064f96941a76d20e5df96b76e6ccf9b9ed8064328191583",
+    "movement-names/names.py": "65c2818613c378d16e99c8cc2a65076b5ef3458418beea55bfe652894847aca6",
+    "movement-names/plan.md": "5b81c877a819ee3a67529ecf3acc51e4d6ed6fa404dec5cf1e7852b9f6e2a259",
+    "movement-pairs/design-lock.json": "490c0aa6a69aec1ce015863387acb96e75d3ec58d64b962a29c06de51cd6ad7f",
+    "movement-pairs/pairs.py": "67b7655da065876f05ef32f421729d8bb090d71fc71907ab4be19c1bca99a2a2",
+    "movement-placement/design-lock.json": "dd4d240f93504299cdf7afe1b8de626bce86fdab46a3c27646036fe2ba7fa198",
+    "movement-placement/placement.py": "af9fdf59418e94461ec5152df8415f7114cea750b2b14c2f2248351a2a80c19a"
+  },
+  "systems": {
+    "en-HC_XY_bare": "5c446232e61ea854a75081136ba5a29ee5134e12668f486bbd241b98f00da8d8",
+    "en-HC_XY_code": "99d9d583f0abc1c8905fc42735f74d00a62d4f0be75519b8415689f4370edea9",
+    "en-HC_XY_only": "b1cb449832a9bd233e42e2edfb8e3031fcff8abcdfbef67dc4c3955b7e267ef8",
+    "en-HC_XY_reverse": "83d673a3df1c43f3b706b1537fbc59ee48daec9b8c0e20a23aee4341384f031f",
+    "en-HC_XY_swap": "235d9fa538a3077e80827135a1b2756c3abacd85395bb3be9036c03e797dcb01",
+    "en-HC_XY_true": "a354c0cb2b0828f3a66fbc5aeaae012c14faaa2badfe666a8f98dee67a33f232",
+    "en-HC_YX_bare": "293d027a1ee16b46c828b585800510329c3f27b855fb3047167617bb639d382e",
+    "en-HC_YX_code": "044f3388ce6abfba5b539db6fb8793f601859348e437b717607d368529cee29f",
+    "en-HC_YX_only": "ce46a53edd4670b71af1c24f83ded99218ac32537206303abb8075334b4c2ff1",
+    "en-HC_YX_reverse": "0b3dd348b5dedf484b54b06b5a746da41891ef874d6a535e545893fc09059669",
+    "en-HC_YX_swap": "114c7452824a2efdf0a4414cfb13c77c885c917c81eef6d5d13fcda7f2db4d88",
+    "en-HC_YX_true": "6a637330e9d7957d2e15d212322f36076d8a9c4c46b7efd3b5bd1ce687d3fbb5",
+    "en-RT_XY_bare": "42506ee6a91c2845f6f660a20038e987f8464971e18c129228aada062143a8b9",
+    "en-RT_XY_code": "ceae148df55d1175b04178740e771cb125fc7121e16f50feba82d1ce97f38d99",
+    "en-RT_XY_only": "0043edd46afa5c23f9fc093c70c42c87e516266713936aa98014a3b276550ef2",
+    "en-RT_XY_reverse": "c656174a214160b34918210495342fdff36f7e591bc1ff2a987110fa2d86712b",
+    "en-RT_XY_swap": "51a5d3620ad19f61d9a5d52b51912a88b253b4ee95f7c2dff177e468aee3bdc2",
+    "en-RT_XY_true": "d636d8c6999c6553fd75597818191c9f1f7a981f0f83fcd79a22b4427e3261a0",
+    "en-RT_YX_bare": "e566982e56aa7bad90b653a97fca7d9568f20d0cae5b77381e05821b29be0322",
+    "en-RT_YX_code": "c9c6656d634305251b2fcf1ec4425d09b9352ec704832e9ffc2443afd67cdaae",
+    "en-RT_YX_only": "d87b35f824f37e88bcf7753e9e4e83cea595657ef57ab12cd25d3e25a3ae3ee5",
+    "en-RT_YX_reverse": "8f7ce0e00d3d7869bebe0698f73e3db8e933933714f5dec471a95fb6257d9cd2",
+    "en-RT_YX_swap": "f2536d004ae6cbc7c94bc2d45a07bb29dab2991728d4fc97ff690999986e9e56",
+    "en-RT_YX_true": "1581fe1ec349cc393b38a9851cac2e9a4213791ab348e0401826cd57ec601900",
+    "ja-HC_XY_bare": "d23c59a7b7a62ef205563bd8cbf4926e3a33d10f91930f9a1eb2d2f22b455732",
+    "ja-HC_XY_code": "7f2a099b376c06f3608b94867f833f3d876d6d9bf96094c85e6272d4874753a7",
+    "ja-HC_XY_only": "5e2dfc9a61045ff8c049bb1b5d176320e8b7941b2faa9bfd5da72a852819dfa0",
+    "ja-HC_XY_reverse": "baedd3b40e8e048edfc4c98afb600d9a5f0693b34020461b1682fc3f0968227c",
+    "ja-HC_XY_swap": "95fce6921f15213275d2850268da38e9d52e69b737cdea15c2be299561b284de",
+    "ja-HC_XY_true": "4f260a1d2bcdaec93a5a62d1aaeb1fcdef7cf99aa3e02e82ab6b9b47f4ae5dde",
+    "ja-HC_YX_bare": "f47ca373efa1d4990897aa2d4552192a71e914fdb8ef30735697a74e24ba22e1",
+    "ja-HC_YX_code": "46a69903ad9bb4b699227619c0a1a1a4b5334e59b019c33116c032c8af65a3cf",
+    "ja-HC_YX_only": "3223775382900014dd5d52c6900f9757b01eccdbff33398e44c18bb6a4988065",
+    "ja-HC_YX_reverse": "12486f2c180f17786bd3b829663869d58b98c67e4cd8894b0b8d81be0630ae32",
+    "ja-HC_YX_swap": "1f0d785d0fde29312ccdff30b3d6a82499b3da3b755914c28f08ec0d0333e36b",
+    "ja-HC_YX_true": "5fd78a7b70f71c46c739fa3dda0e30d89caac273efaf02c0446d181051c53cb1",
+    "ja-RT_XY_bare": "8c7855e74dc0c441522eb6009f3a291f22a27eb0313f36e56e93d4b46e6bdb50",
+    "ja-RT_XY_code": "7b7f12814d16b57f3c7f077a7cba582acabec50931ec7c78c6ec948bda305a37",
+    "ja-RT_XY_only": "46c1ed736fce431a034174b76ed06e7283bd2d99607ecac6394e75743cb7734e",
+    "ja-RT_XY_reverse": "008f71c9bbb834bedc8d8dcf6f05cdd5945e8734817b54c7d60c6ca7fef014c6",
+    "ja-RT_XY_swap": "97262a1517aceb7d3420e5c14a24d49b57e008b2806e1768976aca191837c125",
+    "ja-RT_XY_true": "5b4f10537e333a5453f84f1e09d4928099bb0d5861e74dccf206268a50268000",
+    "ja-RT_YX_bare": "160793e27ee2ecbc763927dac9e534d8cb0f512e30eab75bc7428942dd3b1c8b",
+    "ja-RT_YX_code": "ad63e91342bd1428b8d4fb83207bd991b830c6c33a1f40943027882089d055d1",
+    "ja-RT_YX_only": "d4af3c00bdfbfd31166eccc4c600e603661152caabb3f472bc9d3d1afca64997",
+    "ja-RT_YX_reverse": "66f74280fd5c576b1db07efc0a64bc6c8d1053761be20e8be93d6db371c8ae80",
+    "ja-RT_YX_swap": "1841f06f1f5b7931ca2326aa167ea8fae4d24fd109e3ca12465017ecd1dc7a15",
+    "ja-RT_YX_true": "24edb5614e7dba960e7665e09719f55579888ee52463173b6b6b050d424142dd"
+  },
+  "temperatures": [
+    0,
+    0.4,
+    0.8,
+    1.2
+  ]
+}
