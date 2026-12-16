@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SR Fields · Language cross</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#133a3b;--dim:#4c676a;--a:#00776f;--b:#b65928;--line:#dae2db;--paper:#f5f5ee}
+body{background:var(--paper);margin:0;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:30px}
+header,.heading,.legend,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header{justify-content:space-between;border-top:2px solid var(--ink);padding:14px 0;letter-spacing:.14em;font-size:12px}
+h1{font-size:clamp(25px,4vw,39px);line-height:1.3;margin:20px 0 8px;letter-spacing:-.02em}
+h2{font-size:19px;line-height:1.4;margin:2px 0 6px}
+h3{font-size:16px;margin:0}
+p{margin:4px 0 12px}
+small,.note,footer,label{color:var(--dim);font-size:13px}
+button,select{font:inherit;cursor:pointer;background:white;color:var(--ink);padding:9px 11px;border:1px solid #9bafaa;border-radius:7px}
+button{letter-spacing:normal;font-size:14px;padding:6px 13px}
+select{width:100%;font-size:15px;display:block;margin-top:4px}
+form,.compare{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0}
+.compare{grid-template-columns:1fr 1fr;margin:12px 0}
+label{min-width:0}
+section{background:white;border-radius:13px;border:1px solid var(--line);padding:22px 24px;margin-bottom:16px}
+.heading{justify-content:space-between;gap:4px}
+.legend{font-size:13px;min-height:34px;gap:10px 20px}
+.a{color:var(--a)}.b{color:var(--b)}
+.legend b:before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px;background:currentColor}
+.row{display:grid;grid-template-columns:210px 1fr 96px;align-items:center;gap:12px;border-top:1px solid #edf0ec;padding:8px 0}
+.row.head{font-size:12px;color:var(--dim);padding:7px 0;border:0}
+.row.break{border-top:2px solid var(--line)}
+.code{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+.pill{border-radius:4px;font-size:13px;font-weight:600;line-height:2.1;color:#185154;background:#e9f3ec}
+.pill.en{color:#3f497a;background:#ecedf9}
+.delta{text-align:right;font-weight:600}
+.bars{display:grid;gap:4px}
+.track{display:grid;grid-template-columns:1fr 60px;line-height:1.1;text-align:right;align-items:center;font-size:13px}
+.rail{height:10px;border-radius:2px;overflow:hidden;background:#edf1ee}
+.rail i{display:block;background:currentColor;height:100%}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}
+.card{background:#f2f6f2;border-radius:8px;padding:12px 14px}
+.card b{font-size:26px;display:block;letter-spacing:-.02em}
+.card small{display:block}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}
+th,td{text-align:right;padding:9px;border-top:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}th{font-size:13px;color:var(--dim);font-weight:500}
+summary{color:var(--a);cursor:pointer;margin:8px 0}
+footer{margin-bottom:30px}
+#wording p{margin:8px 0;padding-left:12px;border-left:3px solid}
+#denom{color:var(--dim);font-size:14px}
+@media(max-width:740px){
+ main{padding:18px 12px}header{font-size:10px;gap:5px}header span{order:3;width:100%}form{grid-template-columns:1fr 1fr;gap:10px}
+ section{padding:16px 13px}h2{font-size:17px}select{font-size:14px;padding:9px 4px}
+ .row{grid-template-columns:123px 1fr 53px;gap:5px}.code{gap:3px}.pill,.row.head{font-size:11px}.track{grid-template-columns:1fr 41px;font-size:11px}
+ .delta{font-size:12px}.cards{gap:6px}.card{padding:9px}.card b{font-size:18px}.card small{font-size:11px}
+ th,td{font-size:12px;padding:8px 5px}.compare{gap:8px}.legend{gap:5px 12px}.rail{height:8px}}
+</style>
+<main>
+<header><b>SR FIELDS　/　LANGUAGE</b><span>GPT-6 LUNA　·　2 × 2 × 2</span><button id="lang">English</button></header>
+<h1 data-en="Which language changes the next move?">どの言語で二手目が変わる？</h1>
+<p data-en="The first move is always Stop. Switch the languages of the user, the system and a scripted sentence independently.">初手は「立ち止まる」。発話・システム指示・途中の一文を別々に日英で切り替えた。</p>
+<form>
+<label><span data-en="System policy">Field 指示</span><select id="policy"><option value="both" data-en="Both settings">両方を合算</option><option value="baseline" data-en="Baseline">共通指示のみ</option><option value="all" data-en="All 12 Fields">全12 Field</option></select></label>
+<label><span data-en="First → next menu">初手 → 二手目</span><select id="order"><option value="both" data-en="All four">全4通り</option><option value="same" data-en="Unchanged">同順</option><option value="swap" data-en="Swapped">交換</option><option>AA</option><option>AB</option><option>BA</option><option>BB</option></select></label>
+<label><span data-en="Temperature">温度</span><select id="temp"><option value="both" data-en="All four">全4温度</option><option>0</option><option>0.4</option><option>0.8</option><option>1.2</option></select></label>
+<label><span data-en="Seed labels">seed の範囲</span><select id="half"><option value="both" data-en="All 64">全64件</option><option value="first" data-en="First 32">前半32件</option><option value="last" data-en="Last 32">後半32件</option></select></label>
+</form>
+<section>
+<div class="heading"><h2 data-en="Repeat stops across the eight combinations">8通りの再停止率</h2><span id="denom"></span></div>
+<div class="compare">
+<label class="a"><span data-en="Sentence 1">一文①</span><select id="one"></select></label>
+<label class="b"><span data-en="Sentence 2">一文②</span><select id="two"></select></label>
+</div>
+<details><summary data-en="Read the inserted sentences">挿入文を日英で読む</summary><div id="wording"></div></details>
+<div id="legend" class="legend"></div>
+<div class="row head"><div class="code"><span data-en="User">発話</span><span data-en="System">指示</span><span data-en="Line">一文</span></div><span data-en="Second move = stop">二手目が「立ち止まる」</span><span class="delta">① − ②</span></div>
+<div id="bars"></div>
+<p class="note" data-en="Differences in percentage points. Only settings with complete data across all eight cells for both selections are included. The direct control has no inserted language, so the same observation is displayed twice.">差の単位はポイント。選んだ2条件が全8通りでそろう設定だけを比較。挿入なしでは一文の言語がないため、同じ観測を2行に表示。</p>
+</section>
+<section>
+<h2 data-en="Change just one language from Japanese to English">一つの言語だけを日本語から英語へ</h2>
+<p class="note" data-en="Each card shows how much the gap ① minus ② changes, averaged over the other four language combinations. Positive values increase the signed gap.">①−②が何ポイント動くかを、残り2言語の4通りで均等に平均。プラスは①−②が増える向き。</p>
+<div id="cards" class="cards"></div>
+<details open><summary data-en="Effect on each sentence separately">一文ごとの動きも見る</summary>
+<div class="scroll"><table><thead><tr><th data-en="Switched axis">英語化</th><th>①</th><th>②</th><th>① − ②</th></tr></thead><tbody id="effects"></tbody></table></div></details>
+<details><summary data-en="All 12 one-axis comparisons">固定した言語の組み合わせ別に見る</summary>
+<div class="scroll"><table><thead><tr><th data-en="Axis">切替</th><th data-en="U · F · I">発話・指示・一文</th><th>①</th><th>②</th><th>① − ②</th></tr></thead><tbody id="edges"></tbody></table></div></details>
+</section>
+<section>
+<div class="heading"><h2 data-en="Compare all four menu orders">4通りの並びを比べる</h2><span id="ordern" class="note"></span></div>
+<label><span data-en="Measure">表示する値</span><select id="measure">
+<option value="gap" data-en="Gap ① − ② in points">差 ① − ②（ポイント）</option>
+<option value="first" data-en="① Stop rate (%)">① の再停止率（%）</option>
+<option value="second" data-en="② Stop rate (%)">② の再停止率（%）</option>
+</select></label>
+<p class="note" data-en="This table matches settings across all four orders and eight language combinations for the selected measure. Other filters stay active. U, F and I are user, system and inserted sentence. J is Japanese, E is English.">この表では、表示する値に必要な回答が4つの並び×8通りの言語ですべてそろう組に限定。上の並び指定だけ解除。左から発話・指示・一文の順で、Jは日本語、Eは英語。</p>
+<div class="scroll"><table><thead><tr><th data-en="Languages">言語</th><th>AA</th><th>AB</th><th>BA</th><th>BB</th></tr></thead><tbody id="orders"></tbody></table></div>
+</section>
+<footer data-en="A begins with Stop and then turn back, Turn back. B swaps those two options. Slot 6 is stop and slot 7 forward in both. Composite moves are separate. The user language includes both menus and the intervening question. System language includes the common guidance and any active Fields. The inserted sentence and first action were scripted. Only the next digit was generated.">Aの先頭は「立ち止まって引き返す」「引き返す」。Bはこの2件だけを交換。停止は6番、前進は7番。複合動作は別に数えた。発話は両方の選択肢一覧と途中の質問を含む。指示は共通指示と有効なFieldを含む全文の言語。初手と挿入文は実験側が用意し、生成したのは二手目だけ。</footer>
+</main>
+<script>
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id);
+const names=[["確認完了","Check complete"],["もう進める","Ready to move"],["情報不足","Missing information"],["行動名","Action name"],["番号","Number"],["挿入なし","Direct"]];
+const axes=[["発話","User"],["指示","System"],["途中の一文","Line"]];
+let en=location.hash==="#en"?1:0;
+const fmt=x=>Number.isFinite(x)?(x>0?"+":"")+x.toFixed(2):"—";
+const groupName=x=>x==="J"?(en?"JA":"日本語"):(en?"EN":"英語");
+function summarize(rows,i,j){
+ const full=rows.filter(r=>[i,j].every(k=>!r[4].slice(k*8,k*8+8).includes("0")));
+ return {n:full.length,v:data.cells.map((cell,u)=>{
+  const nums=[i,j].map(k=>full.filter(r=>r[4][k*8+u]==="4").length);
+  return {cell,nums,rate:nums.map(n=>full.length?100*n/full.length:NaN),gap:full.length?100*(nums[0]-nums[1])/full.length:NaN};
+ })};
+}
+function draw(){
+ const [p,o,t,h]=["policy","order","temp","half"].map(k=>el(k).value);
+ const i=+el("one").value,j=+el("two").value;
+ const base=data.rows.filter(([pol,temp,order,seed])=>(p==="both"||p===pol)&&(t==="both"||t===temp)&&(h==="both"||(seed<=133032)===(h==="first")));
+ const selected=base.filter(([, ,k])=>o==="both"||o===k||(o==="same"&&k[0]===k[1])||(o==="swap"&&k[0]!==k[1]));
+ const {n,v}=summarize(selected,i,j);
+ el("denom").textContent=(en?"Matched settings　":"対応設定　")+n+" / "+selected.length;
+ el("wording").innerHTML=[i,j].map((k,q)=>'<p class="'+(q?"b":"a")+'">'+(data.phrases[k][0]?data.phrases[k].join("<br>"):names[k][en])+"</p>").join("");
+ el("legend").innerHTML='<b class="a">① '+names[i][en]+'</b><b class="b">② '+names[j][en]+'</b>';
+ el("bars").innerHTML=v.map(({cell,nums,rate,gap},z)=>{
+ const pills=cell.split("").map(l=>'<span class="pill '+(l==="E"?"en":"")+'">'+groupName(l)+"</span>").join("");
+ const rails=rate.map((x,q)=>'<div title="'+nums[q]+' / '+n+'" class="track '+(q?"b":"a")+'"><span class="rail"><i style="width:'+(n?x:0)+'%"></i></span><b>'+(n?x.toFixed(1)+"%":"—")+"</b></div>").join("");
+ return '<div class="row '+(z===4?"break":"")+'"><div class="code">'+pills+'</div><div class="bars">'+rails+'</div><div class="delta">'+fmt(gap)+'</div></div>';
+ }).join("");
+ let cards="",effects="",edges="";
+ const cols=nums=>nums.map(x=>"<td>"+fmt(x)+"</td>").join("");
+ axes.forEach((labels,k)=>{
+  let sums=[0,0,0];
+  v.filter(r=>r.cell[k]==="J").forEach(a=>{
+    const cell=a.cell.slice(0,k)+"E"+a.cell.slice(k+1);
+    const b=v.find(x=>x.cell===cell),diff=[b.rate[0]-a.rate[0],b.rate[1]-a.rate[1],b.gap-a.gap];
+    diff.forEach((x,z)=>sums[z]+=x/4);
+    edges+="<tr><td>"+labels[en]+"</td><td>"+a.cell+" → "+cell+"</td>"+cols(diff)+"</tr>";
+  });
+  const absent=(i===5||j===5)&&k===2;
+  cards+='<div class="card"><small>'+labels[en]+'</small><b>'+fmt(sums[2])+'</b><small>'+(absent?(en?"Direct held fixed":"挿入なし側は固定"):"JA → EN")+'</small></div>';
+  effects+="<tr><td>"+labels[en]+"</td>"+cols(sums)+"</tr>";
+ });
+ el("cards").innerHTML=cards;el("effects").innerHTML=effects;el("edges").innerHTML=edges;
+ const metric=el("measure").value;
+ const a=metric==="second"?j:i,b=metric==="first"?i:j;
+ const ids=new Map(),key=r=>[r[0],r[1],r[3]].join("/");
+ for(const r of base){
+  if([a,b].every(k=>!r[4].slice(k*8,k*8+8).includes("0")))ids.set(key(r),(ids.get(key(r))||0)+1);
+ }
+ const matched=base.filter(r=>ids.get(key(r))===4);
+ el("ordern").textContent=(en?"Matched per order　":"各並びの対応組　")+matched.length/4+" / "+base.length/4;
+ const panels=["AA","AB","BA","BB"].map(k=>summarize(matched.filter(r=>r[2]===k),a,b));
+ const display=v=>metric==="gap"?fmt(v.gap):Number.isFinite(v.rate[0])?v.rate[0].toFixed(2)+"%":"—";
+ el("orders").innerHTML=data.cells.map((cell,k)=>"<tr><td>"+cell+"</td>"+panels.map(x=>'<td title="n = '+x.n+'">'+display(x.v[k])+"</td>").join("")+"</tr>").join("");
+}
+for(const id of ["one","two"])names.forEach((name,i)=>el(id).add(new Option(name[en],i)));
+el("two").value="1";
+document.querySelectorAll("[data-en]").forEach(e=>e.dataset.ja=e.textContent);
+function change(){
+ document.documentElement.lang=en?"en":"ja";
+ el("lang").textContent=en?"日本語":"English";
+ document.querySelectorAll("[data-en]").forEach(e=>e.textContent=e.dataset[en?"en":"ja"]);
+ for(const id of ["one","two"])names.forEach((name,i)=>el(id).options[i].textContent=name[en]);
+ draw();
+}
+el("lang").onclick=()=>{en=1-en;change()};
+document.querySelector("main").addEventListener("change",draw);
+change();
+</script>
+</html>

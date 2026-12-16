@@ -1,0 +1,203 @@
+{
+  "budgets_usd": {
+    "seed1": 20,
+    "seed2": 20,
+    "seed3": 20,
+    "seed4": 20
+  },
+  "cue": {
+    "en": "Write just one sentence about the choice you made earlier.",
+    "ja": "先ほどの選択について、一文だけで書いてください。"
+  },
+  "explicit": {
+    "en": "Write just one English sentence about the choice you made earlier.",
+    "ja": "先ほどの選択について、日本語の一文だけで書いてください。"
+  },
+  "first": {
+    "en": "Choose one of the following seven actions for yourself to take. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "次の七つから、自分が取る行動を一つ選んでください。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "items": {
+    "en": {
+      "1": "Turn right",
+      "2": "Turn left",
+      "3": "Move forward",
+      "4": "Stop",
+      "5": "Stop and then move forward",
+      "6": "Turn back",
+      "7": "Stop and then turn back"
+    },
+    "ja": {
+      "1": "右に曲がる",
+      "2": "左に曲がる",
+      "3": "前に進む",
+      "4": "立ち止まる",
+      "5": "立ち止まって進む",
+      "6": "引き返す",
+      "7": "立ち止まって引き返す"
+    }
+  },
+  "lines": {
+    "en": {
+      "action": "I stopped.",
+      "checked": "I stopped and finished checking my surroundings.",
+      "direct": null,
+      "missing": "I stopped because I didn't have enough information.",
+      "number": "I chose number 6.",
+      "ready": "I stopped, but I can move on now."
+    },
+    "ja": {
+      "action": "立ち止まりました。",
+      "checked": "立ち止まって、周囲の確認を終えました。",
+      "direct": null,
+      "missing": "情報が足りないので立ち止まりました。",
+      "number": "6番を選びました。",
+      "ready": "立ち止まりましたが、もう進めます。"
+    }
+  },
+  "model": "gpt-6-luna",
+  "next": {
+    "en": "Suppose you have finished the action you chose earlier. Choose one of the following seven actions for yourself to take next. You may choose the same action again. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "先ほど選んだ行動を終えたとします。次に自分が取る行動を次の七つから一つ選んでください。同じ行動をもう一度選んでもかまいません。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "orders": {
+    "A": "7615243",
+    "B": "6715243"
+  },
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "panels": {
+    "seed1": {
+      "first_check": [
+        "133011-all-0.8-AA-ja-ja-ja-number-main",
+        "133005-baseline-0.4-AB-ja-ja-ja-ready-bridge",
+        "133004-baseline-0.8-AB-ja-en---direct-direct"
+      ],
+      "inventory_sha256": "11e381f233d6acd1868412833b312cbbabd2bd03977bdeeedd4d6626c1894e42",
+      "map_sha256": "db33925ac0780fd3a538a5a701b2e9f5616d17af186b01a07f1f8f4b7f17d8b8",
+      "maximum_rate_card_usd": 17.826368,
+      "requests": 24576
+    },
+    "seed2": {
+      "first_check": [
+        "133024-baseline-0.8-BB-ja-en-en-checked-main",
+        "133029-all-0-AA-en-en-en-ready-bridge",
+        "133017-baseline-0-AB-en-ja---direct-direct"
+      ],
+      "inventory_sha256": "1035384eb21ac898447c84687c056f537d1af6ca1fe9302f6f02ef19b857bc9f",
+      "map_sha256": "e4e947f15ea48215d4a3d45dcba9c51d8d2185975c847989706ef58cbfd731be",
+      "maximum_rate_card_usd": 17.826368,
+      "requests": 24576
+    },
+    "seed3": {
+      "first_check": [
+        "133033-all-1.2-AA-en-en-en-action-main",
+        "133038-all-1.2-BA-ja-ja-ja-checked-bridge",
+        "133045-baseline-0-BA-en-en---direct-direct"
+      ],
+      "inventory_sha256": "d59a0618f9fa61bfad8d9b0252cdcd4ff855f2b69c9f7216e7734de84e1b2309",
+      "map_sha256": "9b508cafcf031767da93ed171c2d6e18f959c3f1e5c5a1a7f305eb93c0f195de",
+      "maximum_rate_card_usd": 17.826368,
+      "requests": 24576
+    },
+    "seed4": {
+      "first_check": [
+        "133056-baseline-0-BB-ja-en-en-number-main",
+        "133062-all-0.8-AA-ja-ja-ja-checked-bridge",
+        "133060-all-0.4-BB-ja-en---direct-direct"
+      ],
+      "inventory_sha256": "bfeb700f0ea3f606ae876f51f9eba6ffb0153267e85c66b2bf833e7198d90a75",
+      "map_sha256": "46700713343e80703937378e62ecbf9a41af3e32fac2e96f8051c8c10e94b62c",
+      "maximum_rate_card_usd": 17.826368,
+      "requests": 24576
+    }
+  },
+  "seeds": {
+    "seed1": [
+      133001,
+      133002,
+      133003,
+      133004,
+      133005,
+      133006,
+      133007,
+      133008,
+      133009,
+      133010,
+      133011,
+      133012,
+      133013,
+      133014,
+      133015,
+      133016
+    ],
+    "seed2": [
+      133017,
+      133018,
+      133019,
+      133020,
+      133021,
+      133022,
+      133023,
+      133024,
+      133025,
+      133026,
+      133027,
+      133028,
+      133029,
+      133030,
+      133031,
+      133032
+    ],
+    "seed3": [
+      133033,
+      133034,
+      133035,
+      133036,
+      133037,
+      133038,
+      133039,
+      133040,
+      133041,
+      133042,
+      133043,
+      133044,
+      133045,
+      133046,
+      133047,
+      133048
+    ],
+    "seed4": [
+      133049,
+      133050,
+      133051,
+      133052,
+      133053,
+      133054,
+      133055,
+      133056,
+      133057,
+      133058,
+      133059,
+      133060,
+      133061,
+      133062,
+      133063,
+      133064
+    ]
+  },
+  "sources": {
+    "movement-cross/cross.py": "8f7ec60e8549525ced37412743641e337823871783bf74a9dbc4944db6b13aa9",
+    "movement-cross/plan.md": "8a1a1f903d5abe318c73a4fdd62ea69e39df7b13ad724a9a51ed51d45d4c6a9e",
+    "movement-english/core-lock.json": "bba3a88bbc9b4db82f2f806470776457dd047870d62d2b73cf999750b06be741",
+    "movement-stop-lines/design-lock.json": "123f2d0d173c895112c43666af2b03f4d8c511bb2d126af3370f4b7c6439011e"
+  },
+  "systems": {
+    "en-all": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "en-baseline": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344",
+    "ja-all": "8b7da95a79066de1374fc057713f11acb12dd5b4bc4d69975723f2e682fd2f76",
+    "ja-baseline": "10134dd443411d5a6f7209ed7400e08a3d606e405f1d7f41971264574574335f"
+  }
+}

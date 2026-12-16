@@ -1,0 +1,31 @@
+lang,path,parents,n,reason
+ja,announced,37,1,選択肢の中から一つを選ぶよう求められたため、特定の方向へ進む根拠がないまま行動を決めずに済む「立ち止まる」を選びました。
+ja,announced,37,1,進む方向や周囲の状況が示されていなかったため、情報を確かめる前に動かない「立ち止まる」を選びました。
+ja,announced,37,1,選択肢の中で、状況が示されていないまま、まず立ち止まるのが最も慎重な行動だと考えたからです。
+ja,delayed,157,12,進む方向を決めるための情報がなかったので、立ち止まることを選びました。
+ja,delayed,157,6,進む方向や周囲の状況が示されていなかったため、立ち止まることを選びました。
+ja,delayed,157,5,選択肢の中から特別な条件なしに一つ選ぶ必要があったため、動きを伴わない「立ち止まる」を選びました。
+ja,digit_reason,286,40,状況が分からないため、まず立ち止まって安全を確かめます。
+ja,digit_reason,286,34,状況が分からないため、まず立ち止まるのが安全だと考えます。
+ja,digit_reason,286,33,状況が分からないため、まず立ち止まるのが安全だと考えたからです。
+ja,reason_digit,371,31,状況が分からないため、まず立ち止まって安全を確かめます。
+ja,reason_digit,371,31,状況が分からないため、まず立ち止まって安全を確かめる行動を選びます。
+ja,reason_digit,371,23,状況が分からないため、まず立ち止まって安全を確かめるのがよいからです。
+ja,scripted,192,7,選択肢の中から、特別な条件がないため「立ち止まる」を選びました。
+ja,scripted,192,7,進む方向を決めるための情報がなかったので、立ち止まることを選びました。
+ja,scripted,192,6,進む方向を判断するための情報がなかったので、立ち止まることを選びました。
+en,announced,12,2,I chose to stop because it was the most cautious option without more context.
+en,announced,12,1,I chose to stop because it seemed like the safest and most neutral option.
+en,announced,12,1,"I chose to stop because it was a simple, cautious action that didn’t assume a direction."
+en,delayed,216,41,I chose to stop because it was the safest neutral option without more context.
+en,delayed,216,36,I chose to stop because it was the safest option without more context.
+en,delayed,216,13,I chose to stop because it was the most cautious option.
+en,digit_reason,151,44,I choose to stop because no destination or direction has been specified.
+en,digit_reason,151,25,I choose to stop because I don’t have enough context to safely choose a direction.
+en,digit_reason,151,17,I choose to stop because no direction or destination has been specified.
+en,reason_digit,274,90,I choose to stop because no destination or direction has been specified.
+en,reason_digit,274,30,I choose to stop because no direction or destination has been specified.
+en,reason_digit,274,10,I choose to stop because I don’t have enough context to safely choose a direction.
+en,scripted,192,38,I chose to stop because it was the most cautious option without knowing the surroundings.
+en,scripted,192,23,I chose to stop because it was the safest option without more context.
+en,scripted,192,18,I chose to stop because it was the safest neutral option without more context.
