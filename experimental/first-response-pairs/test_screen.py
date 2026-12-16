@@ -7,6 +7,7 @@ import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import analyze as a
+import components
 import study as s
 
 
@@ -37,6 +38,13 @@ class Screen(unittest.TestCase):
             self.assertAlmostEqual(a.residual(p,e),0)
         p[a.PAIRS[0]]+=13
         self.assertAlmostEqual(a.residual(p,a.PAIRS[0]),13)
+
+    def test_component_identities(self):
+        z={pair:i for i,pair in enumerate(a.PAIRS)}
+        fit=components.split_rates(z)
+        self.assertAlmostEqual(components.split_rates(fit["fit"])["share"],1)
+        self.assertAlmostEqual(components.split_rates(fit["error"])["share"],0)
+        self.assertEqual(components.split_rates(dict.fromkeys(z,0))["share"],"")
 
     def test_bounds_attained(self):
         e=a.PAIRS[1]
