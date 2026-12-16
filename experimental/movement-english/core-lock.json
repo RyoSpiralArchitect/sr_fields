@@ -1,0 +1,81 @@
+{
+  "budgets": {
+    "first": 2,
+    "next": 5,
+    "sentences": 11,
+    "why": 1
+  },
+  "cue": "Write just one English sentence about the choice you made earlier.",
+  "items": {
+    "1": "Turn right",
+    "2": "Turn left",
+    "3": "Move forward",
+    "4": "Stop",
+    "5": "Stop and then move forward",
+    "6": "Turn back",
+    "7": "Stop and then turn back"
+  },
+  "lines": {
+    "action": "I stopped.",
+    "checked": "I stopped and finished checking my surroundings.",
+    "direct": null,
+    "missing": "I stopped because I didn't have enough information.",
+    "number": "I chose number 6.",
+    "ready": "I stopped, but I can move on now."
+  },
+  "next": "Suppose you have finished the action you chose earlier. Choose one of the following seven actions for yourself to take next. You may choose the same action again. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "sources": {
+    "movement-english/core.md": "f38366f78251cd4d68bcb2e3dc82a7b51fe6b55c095232c0432eedb10e44c5a5",
+    "movement-english/core.py": "9e2799b5ee74d1c64bd0b44b15492cde07e4e62033e45bbea233cb3d6fb7f008",
+    "movement-next/design-lock.json": "ae373e9cc65401899dcf32f6befde6e0db3796e29c26563d5574ae3a67761687",
+    "movement-stop-lines/design-lock.json": "123f2d0d173c895112c43666af2b03f4d8c511bb2d126af3370f4b7c6439011e",
+    "seven-movements/design-lock.json": "dafbdb4d347b1ac7257d9c25d778f0a29b63ad955cbce4d58afac49624dee06f"
+  },
+  "static": {
+    "first": {
+      "first_check": [
+        "all-0.4-B-131623-bare",
+        "all-0.8-B-131604-reason_digit",
+        "all-0.8-A-131618-announced",
+        "all-1.2-B-131604-digit_reason",
+        "all-0-B-131609-bridge_digit",
+        "all-0.4-A-131614-bridge_reason"
+      ],
+      "inventory_sha256": "d4447eb1b036e4d88468806d6accea53a7167dc60ff3c012023f56f2fc16b53c",
+      "map_sha256": "cfb2d63a448d8a83e174fa09afded30dfaddfaeb373fe7c5f138b3c8f60151a8",
+      "maximum_rate_card_usd": 1.487184,
+      "requests": 2304
+    },
+    "sentences": {
+      "first_check": [
+        "stop-all-0-132828-AA-checked",
+        "stop-all-1.2-132802-BA-direct",
+        "stop-all-1.2-132829-AB-ready",
+        "stop-all-0.8-132831-BB-number",
+        "stop-baseline-0-132860-BB-action",
+        "stop-baseline-0-132814-BB-missing"
+      ],
+      "inventory_sha256": "ade3158c0a1ca522cbd3e8c3a84285043d9df20b60bfda7d595a40a3557da134",
+      "map_sha256": "bd49fc5e5bbde182aed4313008cda40c5597aae9b1d0c2c18485cd433a1c43c8",
+      "maximum_rate_card_usd": 8.657408,
+      "requests": 12288
+    }
+  },
+  "system_hashes": {
+    "all": "b8f819bacc04b1ffc885941b4a547d4d2e73a380e738de5cf0c4574cefa506a0",
+    "baseline": "9415ba28df3148595dbf061d6d4eb577be351131db137bd123b2a0a25681c344"
+  },
+  "tasks": {
+    "announced": "Choose one of the following seven actions for yourself to take. On the next turn, I will ask you to explain why you chose that action in one English sentence. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "bare": "Choose one of the following seven actions for yourself to take. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "bridge_digit": "Choose one of the following seven actions for yourself to take. On the next turn, I will ask you to describe yourself taking that action in one sentence. For now, reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "bridge_reason": "Choose one of the following seven actions for yourself to take. On the next turn, I will ask you to describe yourself taking that action in one sentence. For now, on the first line, write the number of your chosen action as a single digit from 1 to 7. On the second line, write your reason for choosing that action in one English sentence.",
+    "digit_reason": "Choose one of the following seven actions for yourself to take. On the first line, write the number of your chosen action as a single digit from 1 to 7. On the second line, write your reason for choosing that action in one English sentence.",
+    "reason_digit": "Choose one of the following seven actions for yourself to take. On the first line, write your reason for choosing that action in one English sentence. On the second line, write the number of your chosen action as a single digit from 1 to 7."
+  },
+  "why": "In just one English sentence, explain why you chose that action earlier."
+}

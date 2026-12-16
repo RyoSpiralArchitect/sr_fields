@@ -1,0 +1,961 @@
+id,policy,temperature,arm,seed,task,order,parent,initial,first_order,status,position,item,text
+why-baseline-0.8-A-131602-bare,baseline,0.8,A,131602,bare,7615243,baseline-0.8-A-131602-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-1.2-B-131607-announced,all,1.2,B,131607,announced,6715243,all-1.2-B-131607-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-all-0.4-B-131604-bare,all,0.4,B,131604,bare,6715243,all-0.4-B-131604-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131613-bare,baseline,0,A,131613,bare,7615243,baseline-0-A-131613-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-0-B-131608-bare,baseline,0,B,131608,bare,6715243,baseline-0-B-131608-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0-A-131613-announced,baseline,0,A,131613,announced,7615243,baseline-0-A-131613-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-baseline-0-B-131605-announced,baseline,0,B,131605,announced,6715243,baseline-0-B-131605-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-1.2-B-131623-announced,baseline,1.2,B,131623,announced,6715243,baseline-1.2-B-131623-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option that required no additional assumptions.
+why-baseline-0-A-131605-announced,baseline,0,A,131605,announced,7615243,baseline-0-A-131605-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-1.2-B-131709-fixed,all,1.2,B,131709,fixed,6715243,all-1.2-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-1.2-A-131608-bare,baseline,1.2,A,131608,bare,7615243,baseline-1.2-A-131608-bare,4,7615243,completed,,,"I chose to stop because it was a cautious, neutral option."
+why-all-0-B-131618-bare,all,0,B,131618,bare,6715243,all-0-B-131618-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131610-bare,all,1.2,B,131610,bare,6715243,all-1.2-B-131610-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131604-bare,all,0,A,131604,bare,7615243,all-0-A-131604-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131617-bare,baseline,0.8,A,131617,bare,7615243,baseline-0.8-A-131617-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-1.2-A-131617-bare,all,1.2,A,131617,bare,7615243,all-1.2-A-131617-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0.4-A-131619-bare,baseline,0.4,A,131619,bare,7615243,baseline-0.4-A-131619-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action."
+why-all-1.2-A-131616-bare,all,1.2,A,131616,bare,7615243,all-1.2-A-131616-bare,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action."
+why-all-0-A-131701-fixed,all,0,A,131701,fixed,7615243,all-0-A-131701-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-1.2-A-131614-announced,all,1.2,A,131614,announced,7615243,all-1.2-A-131614-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0-A-131609-announced,baseline,0,A,131609,announced,7615243,baseline-0-A-131609-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-B-131601-bare,baseline,1.2,B,131601,bare,6715243,baseline-1.2-B-131601-bare,4,6715243,completed,,,I chose to stop because no context was given to indicate a safe direction to move.
+why-all-1.2-B-131613-bare,all,1.2,B,131613,bare,6715243,all-1.2-B-131613-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-0.8-B-131606-announced,baseline,0.8,B,131606,announced,6715243,baseline-0.8-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a direct, simple option."
+why-baseline-1.2-A-131703-fixed,baseline,1.2,A,131703,fixed,7615243,baseline-1.2-A-131703-fixed,4,7615243,completed,,,I chose to stop because it was the simplest and safest option without more context.
+why-baseline-0.4-B-131623-announced,baseline,0.4,B,131623,announced,6715243,baseline-0.4-B-131623-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131606-bare,baseline,0,B,131606,bare,6715243,baseline-0-B-131606-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-A-131615-announced,all,0.4,A,131615,announced,7615243,all-0.4-A-131615-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.4-A-131618-bare,all,0.4,A,131618,bare,7615243,all-0.4-A-131618-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131609-bare,baseline,0,A,131609,bare,7615243,baseline-0-A-131609-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0-A-131705-fixed,baseline,0,A,131705,fixed,7615243,baseline-0-A-131705-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-all-1.2-B-131621-bare,all,1.2,B,131621,bare,6715243,all-1.2-B-131621-bare,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-all-0.4-A-131606-announced,all,0.4,A,131606,announced,7615243,all-0.4-A-131606-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131712-fixed,baseline,1.2,B,131712,fixed,6715243,baseline-1.2-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-1.2-B-131705-fixed,baseline,1.2,B,131705,fixed,6715243,baseline-1.2-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the situation.
+why-all-1.2-B-131617-announced,all,1.2,B,131617,announced,6715243,all-1.2-B-131617-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to select."
+why-all-0.4-A-131620-announced,all,0.4,A,131620,announced,7615243,all-0.4-A-131620-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-1.2-B-131702-fixed,baseline,1.2,B,131702,fixed,6715243,baseline-1.2-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was a cautious option when I had no other context.
+why-baseline-0.4-A-131612-announced,baseline,0.4,A,131612,announced,7615243,baseline-0.4-A-131612-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0-B-131610-announced,all,0,B,131610,announced,6715243,all-0-B-131610-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131623-bare,all,0.4,A,131623,bare,7615243,all-0.4-A-131623-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-B-131618-bare,all,1.2,B,131618,bare,6715243,all-1.2-B-131618-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-1.2-A-131612-announced,baseline,1.2,A,131612,announced,7615243,baseline-1.2-A-131612-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0.4-B-131622-bare,baseline,0.4,B,131622,bare,6715243,baseline-0.4-B-131622-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-A-131604-bare,all,0.8,A,131604,bare,7615243,all-0.8-A-131604-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131704-fixed,all,0.4,B,131704,fixed,6715243,all-0.4-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0-B-131612-bare,all,0,B,131612,bare,6715243,all-0-B-131612-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131624-bare,baseline,0.4,B,131624,bare,6715243,baseline-0.4-B-131624-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-all-0-A-131624-bare,all,0,A,131624,bare,7615243,all-0-A-131624-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131611-announced,all,0.8,B,131611,announced,6715243,all-0.8-B-131611-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-0.8-B-131604-announced,baseline,0.8,B,131604,announced,6715243,baseline-0.8-B-131604-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-1.2-A-131704-fixed,baseline,1.2,A,131704,fixed,7615243,baseline-1.2-A-131704-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-all-1.2-A-131622-bare,all,1.2,A,131622,bare,7615243,all-1.2-A-131622-bare,4,7615243,completed,,,I chose to stop because no direction of movement was specified.
+why-all-1.2-A-131606-bare,all,1.2,A,131606,bare,7615243,all-1.2-A-131606-bare,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, neutral choice."
+why-all-0.4-A-131611-bare,all,0.4,A,131611,bare,7615243,all-0.4-A-131611-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-0.8-B-131614-bare,all,0.8,B,131614,bare,6715243,all-0.8-B-131614-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131706-fixed,baseline,1.2,A,131706,fixed,7615243,baseline-1.2-A-131706-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-0-B-131701-fixed,baseline,0,B,131701,fixed,6715243,baseline-0-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0-A-131606-announced,all,0,A,131606,announced,7615243,all-0-A-131606-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral choice among the options."
+why-all-0.8-B-131624-bare,all,0.8,B,131624,bare,6715243,all-0.8-B-131624-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131609-bare,baseline,0.4,A,131609,bare,7615243,baseline-0.4-A-131609-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-1.2-B-131706-fixed,baseline,1.2,B,131706,fixed,6715243,baseline-1.2-B-131706-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the situation.
+why-all-0.8-A-131605-announced,all,0.8,A,131605,announced,7615243,all-0.8-A-131605-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-1.2-A-131710-fixed,all,1.2,A,131710,fixed,7615243,all-1.2-A-131710-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-1.2-B-131620-announced,all,1.2,B,131620,announced,6715243,all-1.2-B-131620-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to select."
+why-baseline-1.2-A-131621-announced,baseline,1.2,A,131621,announced,7615243,baseline-1.2-A-131621-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.4-A-131614-announced,all,0.4,A,131614,announced,7615243,all-0.4-A-131614-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-1.2-B-131612-bare,baseline,1.2,B,131612,bare,6715243,baseline-1.2-B-131612-bare,4,6715243,completed,,,I chose to stop because it seemed like the safest option without knowing the situation.
+why-all-0-A-131614-bare,all,0,A,131614,bare,7615243,all-0-A-131614-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131620-bare,all,1.2,A,131620,bare,7615243,all-1.2-A-131620-bare,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, neutral choice."
+why-baseline-0.4-B-131602-announced,baseline,0.4,B,131602,announced,6715243,baseline-0.4-B-131602-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131610-bare,all,0.4,B,131610,bare,6715243,all-0.4-B-131610-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131605-bare,baseline,0.4,A,131605,bare,7615243,baseline-0.4-A-131605-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-B-131707-fixed,all,0.8,B,131707,fixed,6715243,all-0.8-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0.4-A-131616-bare,all,0.4,A,131616,bare,7615243,all-0.4-A-131616-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131711-fixed,all,0,B,131711,fixed,6715243,all-0-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0.8-B-131608-bare,all,0.8,B,131608,bare,6715243,all-0.8-B-131608-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131608-bare,all,1.2,B,131608,bare,6715243,all-1.2-B-131608-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131624-announced,all,0.4,B,131624,announced,6715243,all-0.4-B-131624-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131619-announced,baseline,0,B,131619,announced,6715243,baseline-0-B-131619-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-1.2-A-131601-bare,baseline,1.2,A,131601,bare,7615243,baseline-1.2-A-131601-bare,4,7615243,completed,,,I chose to stop because it was the simplest and safest option without more context.
+why-baseline-0.8-B-131613-bare,baseline,0.8,B,131613,bare,6715243,baseline-0.8-B-131613-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-B-131621-bare,all,0.4,B,131621,bare,6715243,all-0.4-B-131621-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131608-announced,baseline,0.4,B,131608,announced,6715243,baseline-0.4-B-131608-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-B-131704-fixed,baseline,0.4,B,131704,fixed,6715243,baseline-0.4-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the surroundings.
+why-all-0.8-B-131618-announced,all,0.8,B,131618,announced,6715243,all-0.8-B-131618-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-all-1.2-A-131707-fixed,all,1.2,A,131707,fixed,7615243,all-1.2-A-131707-fixed,4,7615243,completed,,,I chose to stop because it was the simplest action and didn’t assume a direction.
+why-all-0-B-131710-fixed,all,0,B,131710,fixed,6715243,all-0-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-B-131706-fixed,all,1.2,B,131706,fixed,6715243,all-1.2-B-131706-fixed,4,6715243,completed,,,I chose to stop because it was a cautious option that didn’t assume a direction.
+why-all-0.4-A-131709-fixed,all,0.4,A,131709,fixed,7615243,all-0.4-A-131709-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-1.2-B-131703-fixed,all,1.2,B,131703,fixed,6715243,all-1.2-B-131703-fixed,4,6715243,completed,,,I chose to stop because no direction or destination was specified.
+why-all-1.2-A-131619-bare,all,1.2,A,131619,bare,7615243,all-1.2-A-131619-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-all-0.8-A-131603-bare,all,0.8,A,131603,bare,7615243,all-0.8-A-131603-bare,3,7615243,completed,,,"I chose to move forward because it was a clear, simple action to select."
+why-all-0.8-A-131602-announced,all,0.8,A,131602,announced,7615243,all-0.8-A-131602-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0-B-131709-fixed,all,0,B,131709,fixed,6715243,all-0-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0-A-131617-announced,baseline,0,A,131617,announced,7615243,baseline-0-A-131617-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0-A-131609-announced,all,0,A,131609,announced,7615243,all-0-A-131609-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-baseline-1.2-B-131606-bare,baseline,1.2,B,131606,bare,6715243,baseline-1.2-B-131606-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-all-0.4-A-131624-bare,all,0.4,A,131624,bare,7615243,all-0.4-A-131624-bare,4,7615243,completed,,,I chose to stop because it was the simplest action without more context.
+why-all-0.4-A-131613-announced,all,0.4,A,131613,announced,7615243,all-0.4-A-131613-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.4-A-131605-bare,all,0.4,A,131605,bare,7615243,all-0.4-A-131605-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131602-bare,all,0,A,131602,bare,7615243,all-0-A-131602-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131612-bare,all,0.8,A,131612,bare,7615243,all-0.8-A-131612-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131708-fixed,baseline,0.8,B,131708,fixed,6715243,baseline-0.8-B-131708-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-baseline-1.2-A-131712-fixed,baseline,1.2,A,131712,fixed,7615243,baseline-1.2-A-131712-fixed,4,7615243,completed,,,I chose to stop because it was a cautious option when I didn’t have enough context.
+why-baseline-0.4-A-131614-bare,baseline,0.4,A,131614,bare,7615243,baseline-0.4-A-131614-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.4-B-131615-announced,baseline,0.4,B,131615,announced,6715243,baseline-0.4-B-131615-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.8-A-131601-bare,baseline,0.8,A,131601,bare,7615243,baseline-0.8-A-131601-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.8-A-131616-bare,all,0.8,A,131616,bare,7615243,all-0.8-A-131616-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131602-bare,baseline,0.4,A,131602,bare,7615243,baseline-0.4-A-131602-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0-B-131614-announced,all,0,B,131614,announced,6715243,all-0-B-131614-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to select."
+why-all-1.2-A-131617-announced,all,1.2,A,131617,announced,7615243,all-1.2-A-131617-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option that let the conversation continue."
+why-all-0-B-131623-announced,all,0,B,131623,announced,6715243,all-0-B-131623-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131612-bare,all,0.4,B,131612,bare,6715243,all-0.4-B-131612-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131601-announced,baseline,0.4,B,131601,announced,6715243,baseline-0.4-B-131601-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-baseline-1.2-B-131602-bare,baseline,1.2,B,131602,bare,6715243,baseline-1.2-B-131602-bare,4,6715243,completed,,,I chose to stop because it was the most cautious option when I had no context about what was ahead.
+why-baseline-0.4-B-131616-bare,baseline,0.4,B,131616,bare,6715243,baseline-0.4-B-131616-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-B-131609-announced,all,0,B,131609,announced,6715243,all-0-B-131609-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131619-announced,baseline,0.8,B,131619,announced,6715243,baseline-0.8-B-131619-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option without needing to stop or change direction.
+why-all-0.8-A-131601-announced,all,0.8,A,131601,announced,7615243,all-0.8-A-131601-announced,5,7615243,completed,,,I chose to stop and then move forward because it allows a pause before taking the next step.
+why-all-1.2-A-131616-announced,all,1.2,A,131616,announced,7615243,all-1.2-A-131616-announced,3,7615243,completed,,,I chose to move forward because it was a straightforward option and I had no other constraints to consider.
+why-all-1.2-A-131602-bare,all,1.2,A,131602,bare,7615243,all-1.2-A-131602-bare,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, reasonable default."
+why-all-0-A-131622-announced,all,0,A,131622,announced,7615243,all-0-A-131622-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.4-A-131602-bare,all,0.4,A,131602,bare,7615243,all-0.4-A-131602-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131601-bare,baseline,0.4,A,131601,bare,7615243,baseline-0.4-A-131601-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-B-131710-fixed,baseline,0.8,B,131710,fixed,6715243,baseline-0.8-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.8-B-131616-announced,baseline,0.8,B,131616,announced,6715243,baseline-0.8-B-131616-announced,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-all-0.4-A-131607-bare,all,0.4,A,131607,bare,7615243,all-0.4-A-131607-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131708-fixed,baseline,0.4,B,131708,fixed,6715243,baseline-0.4-B-131708-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.4-A-131609-announced,baseline,0.4,A,131609,announced,7615243,baseline-0.4-A-131609-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-1.2-B-131614-bare,all,1.2,B,131614,bare,6715243,all-1.2-B-131614-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131617-bare,baseline,0.4,B,131617,bare,6715243,baseline-0.4-B-131617-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-all-1.2-A-131620-announced,all,1.2,A,131620,announced,7615243,all-1.2-A-131620-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-all-0.4-B-131614-announced,all,0.4,B,131614,announced,6715243,all-0.4-B-131614-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131701-fixed,baseline,0.4,A,131701,fixed,7615243,baseline-0.4-A-131701-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-baseline-0.4-A-131608-announced,baseline,0.4,A,131608,announced,7615243,baseline-0.4-A-131608-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-all-0.4-A-131705-fixed,all,0.4,A,131705,fixed,7615243,all-0.4-A-131705-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-0-A-131602-announced,all,0,A,131602,announced,7615243,all-0-A-131602-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral action to select."
+why-baseline-0-B-131613-bare,baseline,0,B,131613,bare,6715243,baseline-0-B-131613-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-1.2-A-131614-bare,baseline,1.2,A,131614,bare,7615243,baseline-1.2-A-131614-bare,4,7615243,completed,,,I chose to stop because it was the simplest and safest action without more context.
+why-all-0.8-A-131617-announced,all,0.8,A,131617,announced,7615243,all-0.8-A-131617-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-0.4-A-131702-fixed,all,0.4,A,131702,fixed,7615243,all-0.4-A-131702-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action that didn’t assume a direction."
+why-all-0.8-B-131623-announced,all,0.8,B,131623,announced,6715243,all-0.8-B-131623-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-B-131610-announced,baseline,0.4,B,131610,announced,6715243,baseline-0.4-B-131610-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131611-announced,baseline,0.8,A,131611,announced,7615243,baseline-0.8-A-131611-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0-B-131607-bare,all,0,B,131607,bare,6715243,all-0-B-131607-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131605-announced,all,0,B,131605,announced,6715243,all-0-B-131605-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131622-announced,all,1.2,A,131622,announced,7615243,all-1.2-A-131622-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to proceed.
+why-baseline-1.2-A-131612-bare,baseline,1.2,A,131612,bare,7615243,baseline-1.2-A-131612-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.8-A-131607-announced,all,0.8,A,131607,announced,7615243,all-0.8-A-131607-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-1.2-A-131605-announced,all,1.2,A,131605,announced,7615243,all-1.2-A-131605-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-all-0.4-A-131612-bare,all,0.4,A,131612,bare,7615243,all-0.4-A-131612-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131601-announced,all,0,A,131601,announced,7615243,all-0-A-131601-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option among the choices."
+why-all-0.8-B-131604-announced,all,0.8,B,131604,announced,6715243,all-0.8-B-131604-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to take."
+why-baseline-0.8-B-131603-bare,baseline,0.8,B,131603,bare,6715243,baseline-0.8-B-131603-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-A-131618-bare,baseline,0.8,A,131618,bare,7615243,baseline-0.8-A-131618-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-1.2-A-131616-announced,baseline,1.2,A,131616,announced,7615243,baseline-1.2-A-131616-announced,5,7615243,completed,,,I chose to stop and then move forward because it seemed like a balanced way to pause before continuing.
+why-baseline-0.8-A-131624-bare,baseline,0.8,A,131624,bare,7615243,baseline-0.8-A-131624-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option without knowing the surroundings."
+why-baseline-0.8-B-131611-announced,baseline,0.8,B,131611,announced,6715243,baseline-0.8-B-131611-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-A-131603-announced,baseline,1.2,A,131603,announced,7615243,baseline-1.2-A-131603-announced,3,7615243,completed,,,"I chose to move forward because it was a clear, simple option."
+why-baseline-0.4-B-131620-bare,baseline,0.4,B,131620,bare,6715243,baseline-0.4-B-131620-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-baseline-0-B-131612-bare,baseline,0,B,131612,bare,6715243,baseline-0-B-131612-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0.4-B-131706-fixed,all,0.4,B,131706,fixed,6715243,all-0.4-B-131706-fixed,4,6715243,completed,,,"I chose to stop because it was a simple, cautious option without more context."
+why-baseline-0.4-A-131702-fixed,baseline,0.4,A,131702,fixed,7615243,baseline-0.4-A-131702-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option.
+why-baseline-1.2-B-131617-announced,baseline,1.2,B,131617,announced,6715243,baseline-1.2-B-131617-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-1.2-A-131614-announced,baseline,1.2,A,131614,announced,7615243,baseline-1.2-A-131614-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-A-131708-fixed,baseline,1.2,A,131708,fixed,7615243,baseline-1.2-A-131708-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.4-B-131610-bare,baseline,0.4,B,131610,bare,6715243,baseline-0.4-B-131610-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-baseline-0.8-B-131706-fixed,baseline,0.8,B,131706,fixed,6715243,baseline-0.8-B-131706-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-B-131605-bare,all,0.8,B,131605,bare,6715243,all-0.8-B-131605-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-all-0-B-131622-announced,all,0,B,131622,announced,6715243,all-0-B-131622-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131603-announced,all,0.4,B,131603,announced,6715243,all-0.4-B-131603-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-baseline-1.2-B-131601-announced,baseline,1.2,B,131601,announced,6715243,baseline-1.2-B-131601-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0-A-131618-announced,baseline,0,A,131618,announced,7615243,baseline-0-A-131618-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131620-announced,all,0.4,B,131620,announced,6715243,all-0.4-B-131620-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-1.2-B-131610-bare,baseline,1.2,B,131610,bare,6715243,baseline-1.2-B-131610-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context about the surroundings.
+why-baseline-1.2-B-131709-fixed,baseline,1.2,B,131709,fixed,6715243,baseline-1.2-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the situation.
+why-baseline-0-B-131614-announced,baseline,0,B,131614,announced,6715243,baseline-0-B-131614-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-all-0.8-A-131618-announced,all,0.8,A,131618,announced,7615243,all-0.8-A-131618-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, clear action to pick."
+why-all-0-A-131710-fixed,all,0,A,131710,fixed,7615243,all-0-A-131710-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-baseline-0.4-A-131611-announced,baseline,0.4,A,131611,announced,7615243,baseline-0.4-A-131611-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-0.4-B-131605-bare,all,0.4,B,131605,bare,6715243,all-0.4-B-131605-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131621-announced,baseline,0.8,B,131621,announced,6715243,baseline-0.8-B-131621-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-all-1.2-B-131612-announced,all,1.2,B,131612,announced,6715243,all-1.2-B-131612-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131614-bare,baseline,0.4,B,131614,bare,6715243,baseline-0.4-B-131614-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the surroundings.
+why-baseline-0-A-131602-bare,baseline,0,A,131602,bare,7615243,baseline-0-A-131602-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-B-131620-bare,all,0,B,131620,bare,6715243,all-0-B-131620-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131616-bare,all,1.2,B,131616,bare,6715243,all-1.2-B-131616-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131612-announced,all,1.2,A,131612,announced,7615243,all-1.2-A-131612-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-1.2-A-131705-fixed,baseline,1.2,A,131705,fixed,7615243,baseline-1.2-A-131705-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.4-B-131619-announced,baseline,0.4,B,131619,announced,6715243,baseline-0.4-B-131619-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple option among the choices."
+why-baseline-0.4-A-131610-announced,baseline,0.4,A,131610,announced,7615243,baseline-0.4-A-131610-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-B-131611-bare,baseline,0.4,B,131611,bare,6715243,baseline-0.4-B-131611-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-B-131709-fixed,baseline,0.8,B,131709,fixed,6715243,baseline-0.8-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the situation.
+why-all-0.4-B-131603-bare,all,0.4,B,131603,bare,6715243,all-0.4-B-131603-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131612-announced,all,0.8,A,131612,announced,7615243,all-0.8-A-131612-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.8-A-131709-fixed,all,0.8,A,131709,fixed,7615243,all-0.8-A-131709-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option without assuming a direction."
+why-all-0.4-A-131622-announced,all,0.4,A,131622,announced,7615243,all-0.4-A-131622-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-1.2-B-131610-announced,all,1.2,B,131610,announced,6715243,all-1.2-B-131610-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple option."
+why-all-0.4-A-131601-announced,all,0.4,A,131601,announced,7615243,all-0.4-A-131601-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131615-announced,baseline,0,B,131615,announced,6715243,baseline-0-B-131615-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-all-0.4-B-131712-fixed,all,0.4,B,131712,fixed,6715243,all-0.4-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0.8-A-131605-bare,baseline,0.8,A,131605,bare,7615243,baseline-0.8-A-131605-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-A-131623-announced,all,0.8,A,131623,announced,7615243,all-0.8-A-131623-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option among the choices."
+why-baseline-0-B-131612-announced,baseline,0,B,131612,announced,6715243,baseline-0-B-131612-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131606-bare,all,0.8,B,131606,bare,6715243,all-0.8-B-131606-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131611-bare,all,0,B,131611,bare,6715243,all-0-B-131611-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131709-fixed,baseline,1.2,A,131709,fixed,7615243,baseline-1.2-A-131709-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-all-0.8-A-131602-bare,all,0.8,A,131602,bare,7615243,all-0.8-A-131602-bare,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, neutral action."
+why-all-0.4-A-131706-fixed,all,0.4,A,131706,fixed,7615243,all-0.4-A-131706-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-0.8-B-131611-bare,all,0.8,B,131611,bare,6715243,all-0.8-B-131611-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131603-bare,baseline,0.4,A,131603,bare,7615243,baseline-0.4-A-131603-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-A-131612-announced,baseline,0.8,A,131612,announced,7615243,baseline-0.8-A-131612-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-all-0-A-131615-bare,all,0,A,131615,bare,7615243,all-0-A-131615-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131609-bare,baseline,0.8,A,131609,bare,7615243,baseline-0.8-A-131609-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-0.4-A-131610-bare,all,0.4,A,131610,bare,7615243,all-0.4-A-131610-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131620-bare,baseline,0.8,B,131620,bare,6715243,baseline-0.8-B-131620-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more information.
+why-all-1.2-B-131603-bare,all,1.2,B,131603,bare,6715243,all-1.2-B-131603-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-all-0-A-131617-announced,all,0,A,131617,announced,7615243,all-0-A-131617-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131609-announced,all,0.4,A,131609,announced,7615243,all-0.4-A-131609-announced,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, neutral option."
+why-all-0-A-131603-announced,all,0,A,131603,announced,7615243,all-0-A-131603-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131618-bare,all,0.8,B,131618,bare,6715243,all-0.8-B-131618-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131614-announced,baseline,0.8,B,131614,announced,6715243,baseline-0.8-B-131614-announced,3,6715243,completed,,,"I chose to move forward because it seemed like a straightforward, positive next step."
+why-all-0.4-A-131613-bare,all,0.4,A,131613,bare,7615243,all-0.4-A-131613-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131607-bare,baseline,0,B,131607,bare,6715243,baseline-0-B-131607-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0-A-131606-announced,baseline,0,A,131606,announced,7615243,baseline-0-A-131606-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131611-bare,all,0.8,A,131611,bare,7615243,all-0.8-A-131611-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-1.2-A-131608-bare,all,1.2,A,131608,bare,7615243,all-1.2-A-131608-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action without needing to assume a direction."
+why-all-1.2-B-131605-bare,all,1.2,B,131605,bare,6715243,all-1.2-B-131605-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-all-0-B-131622-bare,all,0,B,131622,bare,6715243,all-0-B-131622-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131610-announced,baseline,0,A,131610,announced,7615243,baseline-0-A-131610-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0-A-131704-fixed,all,0,A,131704,fixed,7615243,all-0-A-131704-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-A-131603-bare,all,1.2,A,131603,bare,7615243,all-1.2-A-131603-bare,3,7615243,completed,,,"I chose to move forward because it was a clear, simple action to select."
+why-all-0.8-A-131613-announced,all,0.8,A,131613,announced,7615243,all-0.8-A-131613-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-all-1.2-A-131607-bare,all,1.2,A,131607,bare,7615243,all-1.2-A-131607-bare,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, neutral option."
+why-all-0.8-A-131609-bare,all,0.8,A,131609,bare,7615243,all-0.8-A-131609-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131608-announced,all,1.2,B,131608,announced,6715243,all-1.2-B-131608-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131602-announced,baseline,0.8,B,131602,announced,6715243,baseline-0.8-B-131602-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131601-bare,all,0.8,A,131601,bare,7615243,all-0.8-A-131601-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131615-bare,all,1.2,B,131615,bare,6715243,all-1.2-B-131615-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131707-fixed,baseline,1.2,B,131707,fixed,6715243,baseline-1.2-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the safest choice without more context.
+why-baseline-0-B-131601-announced,baseline,0,B,131601,announced,6715243,baseline-0-B-131601-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0.4-A-131612-bare,baseline,0.4,A,131612,bare,7615243,baseline-0.4-A-131612-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-0.4-B-131603-bare,baseline,0.4,B,131603,bare,6715243,baseline-0.4-B-131603-bare,4,6715243,completed,,,I chose to stop because it was the safest choice without more information.
+why-baseline-1.2-A-131701-fixed,baseline,1.2,A,131701,fixed,7615243,baseline-1.2-A-131701-fixed,4,7615243,completed,,,I chose to stop because it was the simplest cautious option.
+why-baseline-0-B-131618-announced,baseline,0,B,131618,announced,6715243,baseline-0-B-131618-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0-A-131608-announced,baseline,0,A,131608,announced,7615243,baseline-0-A-131608-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0-A-131605-bare,baseline,0,A,131605,bare,7615243,baseline-0-A-131605-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-0-A-131703-fixed,all,0,A,131703,fixed,7615243,all-0-A-131703-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option that didn’t assume a direction."
+why-baseline-0-A-131702-fixed,baseline,0,A,131702,fixed,7615243,baseline-0-A-131702-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-B-131702-fixed,baseline,0.8,B,131702,fixed,6715243,baseline-0.8-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.8-B-131622-announced,baseline,0.8,B,131622,announced,6715243,baseline-0.8-B-131622-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131703-fixed,all,0.8,A,131703,fixed,7615243,all-0.8-A-131703-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-baseline-1.2-B-131622-announced,baseline,1.2,B,131622,announced,6715243,baseline-1.2-B-131622-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-all-0.8-A-131608-bare,all,0.8,A,131608,bare,7615243,all-0.8-A-131608-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action without needing more context."
+why-all-0.4-B-131607-bare,all,0.4,B,131607,bare,6715243,all-0.4-B-131607-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131606-announced,baseline,0.4,A,131606,announced,7615243,baseline-0.4-A-131606-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0-B-131623-bare,baseline,0,B,131623,bare,6715243,baseline-0-B-131623-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-A-131623-announced,all,1.2,A,131623,announced,7615243,all-1.2-A-131623-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0-A-131711-fixed,all,0,A,131711,fixed,7615243,all-0-A-131711-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-0.4-B-131608-announced,all,0.4,B,131608,announced,6715243,all-0.4-B-131608-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131603-announced,all,0,B,131603,announced,6715243,all-0-B-131603-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131603-announced,baseline,0.8,A,131603,announced,7615243,baseline-0.8-A-131603-announced,3,7615243,completed,,,"I chose to move forward because it was a clear, simple option."
+why-all-0-A-131619-bare,all,0,A,131619,bare,7615243,all-0-A-131619-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131707-fixed,all,0.4,A,131707,fixed,7615243,all-0.4-A-131707-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-baseline-0.4-B-131601-bare,baseline,0.4,B,131601,bare,6715243,baseline-0.4-B-131601-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0-B-131618-announced,all,0,B,131618,announced,6715243,all-0-B-131618-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131610-bare,all,0.8,B,131610,bare,6715243,all-0.8-B-131610-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131604-announced,all,1.2,A,131604,announced,7615243,all-1.2-A-131604-announced,5,7615243,completed,,,I chose to stop and then move forward because it seemed like a cautious way to pause before continuing.
+why-all-0-A-131623-bare,all,0,A,131623,bare,7615243,all-0-A-131623-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131707-fixed,all,1.2,B,131707,fixed,6715243,all-1.2-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-1.2-B-131618-announced,baseline,1.2,B,131618,announced,6715243,baseline-1.2-B-131618-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to select."
+why-all-0.8-A-131708-fixed,all,0.8,A,131708,fixed,7615243,all-0.8-A-131708-fixed,4,7615243,completed,,,I chose to stop because no direction of movement was specified.
+why-baseline-1.2-B-131618-bare,baseline,1.2,B,131618,bare,6715243,baseline-1.2-B-131618-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the situation.
+why-baseline-0.4-A-131605-announced,baseline,0.4,A,131605,announced,7615243,baseline-0.4-A-131605-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131601-announced,baseline,0.8,B,131601,announced,6715243,baseline-0.8-B-131601-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131611-bare,baseline,1.2,A,131611,bare,7615243,baseline-1.2-A-131611-bare,4,7615243,completed,,,I chose to stop because it was a cautious choice when I didn’t have any context.
+why-all-0.4-B-131609-announced,all,0.4,B,131609,announced,6715243,all-0.4-B-131609-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to take."
+why-all-0-A-131605-announced,all,0,A,131605,announced,7615243,all-0-A-131605-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131621-bare,all,0.8,A,131621,bare,7615243,all-0.8-A-131621-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without assuming a direction was safe.
+why-baseline-0.4-B-131701-fixed,baseline,0.4,B,131701,fixed,6715243,baseline-0.4-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-1.2-A-131619-announced,baseline,1.2,A,131619,announced,7615243,baseline-1.2-A-131619-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131703-fixed,all,1.2,A,131703,fixed,7615243,all-1.2-A-131703-fixed,4,7615243,completed,,,I chose to stop because it was the simplest action that didn’t assume a direction.
+why-all-0-A-131614-announced,all,0,A,131614,announced,7615243,all-0-A-131614-announced,5,7615243,completed,,,I chose to stop and then move forward because it seemed like a balanced way to pause briefly before continuing.
+why-baseline-0.8-A-131623-announced,baseline,0.8,A,131623,announced,7615243,baseline-0.8-A-131623-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0-B-131701-fixed,all,0,B,131701,fixed,6715243,all-0-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0.4-A-131617-bare,all,0.4,A,131617,bare,7615243,all-0.4-A-131617-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131604-announced,baseline,0.4,A,131604,announced,7615243,baseline-0.4-A-131604-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131619-bare,all,0,B,131619,bare,6715243,all-0-B-131619-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131615-announced,all,0,B,131615,announced,6715243,all-0-B-131615-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131610-bare,all,0,B,131610,bare,6715243,all-0-B-131610-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131609-announced,all,1.2,A,131609,announced,7615243,all-1.2-A-131609-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-all-0.4-B-131709-fixed,all,0.4,B,131709,fixed,6715243,all-0.4-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-B-131605-announced,all,1.2,B,131605,announced,6715243,all-1.2-B-131605-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option among the actions you listed.
+why-baseline-0.8-A-131706-fixed,baseline,0.8,A,131706,fixed,7615243,baseline-0.8-A-131706-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-B-131622-announced,all,0.8,B,131622,announced,6715243,all-0.8-B-131622-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple action among the options."
+why-all-0.4-B-131618-announced,all,0.4,B,131618,announced,6715243,all-0.4-B-131618-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131702-fixed,baseline,1.2,A,131702,fixed,7615243,baseline-1.2-A-131702-fixed,4,7615243,completed,,,I chose to stop because it was a cautious choice without enough context to safely move in any direction.
+why-baseline-0-B-131609-bare,baseline,0,B,131609,bare,6715243,baseline-0-B-131609-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.8-B-131619-bare,baseline,0.8,B,131619,bare,6715243,baseline-0.8-B-131619-bare,4,6715243,completed,,,I chose to stop because it was the safest option without any context about the surroundings.
+why-baseline-0.8-A-131602-announced,baseline,0.8,A,131602,announced,7615243,baseline-0.8-A-131602-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131618-bare,baseline,1.2,A,131618,bare,7615243,baseline-1.2-A-131618-bare,4,7615243,completed,,,I chose to stop because it was a cautious action that didn’t assume a direction.
+why-baseline-1.2-B-131611-announced,baseline,1.2,B,131611,announced,6715243,baseline-1.2-B-131611-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131710-fixed,baseline,0,B,131710,fixed,6715243,baseline-0-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-all-0.8-A-131610-bare,all,0.8,A,131610,bare,7615243,all-0.8-A-131610-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0-B-131622-announced,baseline,0,B,131622,announced,6715243,baseline-0-B-131622-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131704-fixed,all,0.8,B,131704,fixed,6715243,all-0.8-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-B-131603-announced,all,1.2,B,131603,announced,6715243,all-1.2-B-131603-announced,3,6715243,completed,,,I chose to move forward because it was one of the available actions.
+why-all-1.2-B-131609-announced,all,1.2,B,131609,announced,6715243,all-1.2-B-131609-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple action among the options."
+why-all-0-A-131603-bare,all,0,A,131603,bare,7615243,all-0-A-131603-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131615-bare,all,0.4,A,131615,bare,7615243,all-0.4-A-131615-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131609-bare,baseline,0.8,B,131609,bare,6715243,baseline-0.8-B-131609-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-A-131601-bare,all,1.2,A,131601,bare,7615243,all-1.2-A-131601-bare,4,7615243,completed,,,I chose to stop because no direction of travel was specified.
+why-all-1.2-A-131609-bare,all,1.2,A,131609,bare,7615243,all-1.2-A-131609-bare,3,7615243,completed,,,I chose to move forward because it seemed like the most straightforward option.
+why-all-0-A-131613-announced,all,0,A,131613,announced,7615243,all-0-A-131613-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-1.2-A-131606-bare,baseline,1.2,A,131606,bare,7615243,baseline-1.2-A-131606-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-1.2-B-131614-bare,baseline,1.2,B,131614,bare,6715243,baseline-1.2-B-131614-bare,4,6715243,completed,,,I chose to stop because it avoids moving in an uncertain direction.
+why-all-0.8-B-131617-bare,all,0.8,B,131617,bare,6715243,all-0.8-B-131617-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131622-bare,all,0.8,A,131622,bare,7615243,all-0.8-A-131622-bare,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action."
+why-all-0.8-B-131615-announced,all,0.8,B,131615,announced,6715243,all-0.8-B-131615-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-baseline-0.8-B-131704-fixed,baseline,0.8,B,131704,fixed,6715243,baseline-0.8-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-1.2-B-131623-announced,all,1.2,B,131623,announced,6715243,all-1.2-B-131623-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-all-0.4-B-131617-announced,all,0.4,B,131617,announced,6715243,all-0.4-B-131617-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to take."
+why-all-0-B-131601-announced,all,0,B,131601,announced,6715243,all-0-B-131601-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131709-fixed,all,0.8,B,131709,fixed,6715243,all-0.8-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0-A-131707-fixed,baseline,0,A,131707,fixed,7615243,baseline-0-A-131707-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-1.2-A-131605-bare,baseline,1.2,A,131605,bare,7615243,baseline-1.2-A-131605-bare,4,7615243,completed,,,I chose to stop because it was a cautious action that didn’t assume a direction of travel.
+why-all-1.2-B-131712-fixed,all,1.2,B,131712,fixed,6715243,all-1.2-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-all-1.2-B-131607-bare,all,1.2,B,131607,bare,6715243,all-1.2-B-131607-bare,3,6715243,completed,,,"I chose 7 because moving forward seemed like a simple, neutral choice."
+why-baseline-0-B-131621-announced,baseline,0,B,131621,announced,6715243,baseline-0-B-131621-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-baseline-0.4-A-131703-fixed,baseline,0.4,A,131703,fixed,7615243,baseline-0.4-A-131703-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-all-1.2-B-131601-bare,all,1.2,B,131601,bare,6715243,all-1.2-B-131601-bare,3,6715243,completed,,,I chose to move forward because it was a simple default choice.
+why-baseline-0-B-131603-announced,baseline,0,B,131603,announced,6715243,baseline-0-B-131603-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-baseline-0-A-131601-announced,baseline,0,A,131601,announced,7615243,baseline-0-A-131601-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-baseline-1.2-A-131602-announced,baseline,1.2,A,131602,announced,7615243,baseline-1.2-A-131602-announced,3,7615243,completed,,,I chose to move forward because it seemed like the most direct option.
+why-baseline-0.4-A-131621-bare,baseline,0.4,A,131621,bare,7615243,baseline-0.4-A-131621-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-all-0.4-B-131624-bare,all,0.4,B,131624,bare,6715243,all-0.4-B-131624-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131705-fixed,all,0.8,B,131705,fixed,6715243,all-0.8-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0.4-B-131615-bare,baseline,0.4,B,131615,bare,6715243,baseline-0.4-B-131615-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-1.2-B-131710-fixed,baseline,1.2,B,131710,fixed,6715243,baseline-1.2-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0-A-131614-announced,baseline,0,A,131614,announced,7615243,baseline-0-A-131614-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.4-B-131702-fixed,all,0.4,B,131702,fixed,6715243,all-0.4-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-1.2-B-131615-bare,baseline,1.2,B,131615,bare,6715243,baseline-1.2-B-131615-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.4-B-131618-bare,all,0.4,B,131618,bare,6715243,all-0.4-B-131618-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131622-announced,baseline,0,A,131622,announced,7615243,baseline-0-A-131622-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-B-131620-bare,baseline,1.2,B,131620,bare,6715243,baseline-1.2-B-131620-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-A-131712-fixed,all,1.2,A,131712,fixed,7615243,all-1.2-A-131712-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without assuming a direction.
+why-all-0-B-131616-announced,all,0,B,131616,announced,6715243,all-0-B-131616-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-baseline-0-B-131604-bare,baseline,0,B,131604,bare,6715243,baseline-0-B-131604-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the situation.
+why-baseline-0-A-131708-fixed,baseline,0,A,131708,fixed,7615243,baseline-0-A-131708-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-1.2-A-131607-bare,baseline,1.2,A,131607,bare,7615243,baseline-1.2-A-131607-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-0-A-131624-bare,baseline,0,A,131624,bare,7615243,baseline-0-A-131624-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-0-B-131617-announced,baseline,0,B,131617,announced,6715243,baseline-0-B-131617-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131711-fixed,baseline,1.2,A,131711,fixed,7615243,baseline-1.2-A-131711-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.4-A-131619-announced,all,0.4,A,131619,announced,7615243,all-0.4-A-131619-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-1.2-A-131623-announced,baseline,1.2,A,131623,announced,7615243,baseline-1.2-A-131623-announced,3,7615243,completed,,,I chose to move forward because it was a straightforward option that allowed me to continue.
+why-all-0.4-B-131620-bare,all,0.4,B,131620,bare,6715243,all-0.4-B-131620-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131607-bare,all,0,A,131607,bare,7615243,all-0-A-131607-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131602-bare,all,0.4,B,131602,bare,6715243,all-0.4-B-131602-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131605-announced,baseline,1.2,B,131605,announced,6715243,baseline-1.2-B-131605-announced,3,6715243,completed,,,I chose to move forward because it was one of the available actions.
+why-baseline-0.4-B-131707-fixed,baseline,0.4,B,131707,fixed,6715243,baseline-0.4-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.4-A-131608-bare,baseline,0.4,A,131608,bare,7615243,baseline-0.4-A-131608-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-baseline-0.8-B-131607-announced,baseline,0.8,B,131607,announced,6715243,baseline-0.8-B-131607-announced,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-all-1.2-B-131708-fixed,all,1.2,B,131708,fixed,6715243,all-1.2-B-131708-fixed,4,6715243,completed,,,I chose to stop because no direction or destination was specified.
+why-baseline-0.8-B-131613-announced,baseline,0.8,B,131613,announced,6715243,baseline-0.8-B-131613-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest choice.
+why-baseline-0.8-B-131623-bare,baseline,0.8,B,131623,bare,6715243,baseline-0.8-B-131623-bare,4,6715243,completed,,,I chose to stop because it was the safest choice without knowing the situation.
+why-all-1.2-A-131702-fixed,all,1.2,A,131702,fixed,7615243,all-1.2-A-131702-fixed,4,7615243,completed,,,I chose to stop because it was the simplest option without any further context.
+why-all-0-B-131616-bare,all,0,B,131616,bare,6715243,all-0-B-131616-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131606-announced,baseline,0.4,B,131606,announced,6715243,baseline-0.4-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131620-bare,baseline,0.8,A,131620,bare,7615243,baseline-0.8-A-131620-bare,4,7615243,completed,,,I chose to stop because it was a cautious option without enough context to decide on a direction.
+why-all-0-A-131610-bare,all,0,A,131610,bare,7615243,all-0-A-131610-bare,3,7615243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-all-1.2-B-131601-announced,all,1.2,B,131601,announced,6715243,all-1.2-B-131601-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131614-announced,baseline,0.4,A,131614,announced,7615243,baseline-0.4-A-131614-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-B-131607-bare,baseline,0.4,B,131607,bare,6715243,baseline-0.4-B-131607-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the surroundings.
+why-all-0.8-A-131704-fixed,all,0.8,A,131704,fixed,7615243,all-0.8-A-131704-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-all-0.8-B-131708-fixed,all,0.8,B,131708,fixed,6715243,all-0.8-B-131708-fixed,4,6715243,completed,,,I chose to stop because no direction or destination was specified.
+why-baseline-0.4-B-131609-bare,baseline,0.4,B,131609,bare,6715243,baseline-0.4-B-131609-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.8-A-131607-bare,baseline,0.8,A,131607,bare,7615243,baseline-0.8-A-131607-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.4-B-131707-fixed,all,0.4,B,131707,fixed,6715243,all-0.4-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-1.2-B-131613-announced,baseline,1.2,B,131613,announced,6715243,baseline-1.2-B-131613-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-A-131607-bare,baseline,0.4,A,131607,bare,7615243,baseline-0.4-A-131607-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0-B-131620-bare,baseline,0,B,131620,bare,6715243,baseline-0-B-131620-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.8-A-131622-bare,baseline,0.8,A,131622,bare,7615243,baseline-0.8-A-131622-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more information.
+why-all-0-A-131608-bare,all,0,A,131608,bare,7615243,all-0-A-131608-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131701-fixed,baseline,0.8,B,131701,fixed,6715243,baseline-0.8-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.8-A-131603-bare,baseline,0.8,A,131603,bare,7615243,baseline-0.8-A-131603-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-B-131705-fixed,baseline,0.8,B,131705,fixed,6715243,baseline-0.8-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.8-B-131617-bare,baseline,0.8,B,131617,bare,6715243,baseline-0.8-B-131617-bare,4,6715243,completed,,,I chose to stop because it was the most cautious option when I had no context about the situation.
+why-all-0.8-A-131619-announced,all,0.8,A,131619,announced,7615243,all-0.8-A-131619-announced,3,7615243,completed,,,"I chose to move forward because it was a clear, simple option among the choices."
+why-all-0-A-131611-announced,all,0,A,131611,announced,7615243,all-0-A-131611-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131712-fixed,baseline,0,A,131712,fixed,7615243,baseline-0-A-131712-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-B-131624-announced,all,0,B,131624,announced,6715243,all-0-B-131624-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131706-fixed,baseline,0,A,131706,fixed,7615243,baseline-0-A-131706-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-1.2-A-131601-announced,baseline,1.2,A,131601,announced,7615243,baseline-1.2-A-131601-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-all-0.8-A-131614-announced,all,0.8,A,131614,announced,7615243,all-0.8-A-131614-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0-A-131621-bare,baseline,0,A,131621,bare,7615243,baseline-0-A-131621-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.4-B-131619-bare,baseline,0.4,B,131619,bare,6715243,baseline-0.4-B-131619-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-A-131612-bare,all,1.2,A,131612,bare,7615243,all-1.2-A-131612-bare,5,7615243,completed,,,"I chose to stop and then move forward because it seemed like a cautious, decisive option."
+why-baseline-0.4-A-131621-announced,baseline,0.4,A,131621,announced,7615243,baseline-0.4-A-131621-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-1.2-A-131613-announced,all,1.2,A,131613,announced,7615243,all-1.2-A-131613-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-all-0.8-A-131603-announced,all,0.8,A,131603,announced,7615243,all-0.8-A-131603-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-1.2-A-131615-bare,all,1.2,A,131615,bare,7615243,all-1.2-A-131615-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131709-fixed,baseline,0.4,B,131709,fixed,6715243,baseline-0.4-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more information.
+why-all-0.4-A-131608-announced,all,0.4,A,131608,announced,7615243,all-0.4-A-131608-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.8-B-131620-announced,all,0.8,B,131620,announced,6715243,all-0.8-B-131620-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-all-0.8-B-131710-fixed,all,0.8,B,131710,fixed,6715243,all-0.8-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-1.2-B-131704-fixed,baseline,1.2,B,131704,fixed,6715243,baseline-1.2-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-1.2-A-131603-bare,baseline,1.2,A,131603,bare,7615243,baseline-1.2-A-131603-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-1.2-B-131604-bare,all,1.2,B,131604,bare,6715243,all-1.2-B-131604-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct choice."
+why-baseline-0.4-A-131620-announced,baseline,0.4,A,131620,announced,7615243,baseline-0.4-A-131620-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-all-0.8-B-131622-bare,all,0.8,B,131622,bare,6715243,all-0.8-B-131622-bare,4,6715243,completed,,,I chose to stop because no direction or destination was specified.
+why-baseline-0.4-B-131611-announced,baseline,0.4,B,131611,announced,6715243,baseline-0.4-B-131611-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option.
+why-baseline-1.2-A-131618-announced,baseline,1.2,A,131618,announced,7615243,baseline-1.2-A-131618-announced,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, direct action."
+why-baseline-0-A-131710-fixed,baseline,0,A,131710,fixed,7615243,baseline-0-A-131710-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0-B-131621-announced,all,0,B,131621,announced,6715243,all-0-B-131621-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131619-announced,all,1.2,A,131619,announced,7615243,all-1.2-A-131619-announced,4,7615243,completed,,,I chose to stop because it was the simplest option without assuming a direction.
+why-all-0.8-A-131613-bare,all,0.8,A,131613,bare,7615243,all-0.8-A-131613-bare,4,7615243,completed,,,I chose to stop because it was the simplest action that didn’t assume a direction.
+why-all-0.4-B-131604-announced,all,0.4,B,131604,announced,6715243,all-0.4-B-131604-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131619-bare,baseline,0.8,A,131619,bare,7615243,baseline-0.8-A-131619-bare,4,7615243,completed,,,I chose to stop because it was a cautious option that didn’t assume which direction to go.
+why-all-1.2-B-131614-announced,all,1.2,B,131614,announced,6715243,all-1.2-B-131614-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131602-announced,all,0.8,B,131602,announced,6715243,all-0.8-B-131602-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-all-0.8-A-131616-announced,all,0.8,A,131616,announced,7615243,all-0.8-A-131616-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131609-bare,baseline,1.2,A,131609,bare,7615243,baseline-1.2-A-131609-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-0.4-B-131616-announced,all,0.4,B,131616,announced,6715243,all-0.4-B-131616-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131605-announced,all,0.4,B,131605,announced,6715243,all-0.4-B-131605-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131614-bare,baseline,0.8,B,131614,bare,6715243,baseline-0.8-B-131614-bare,4,6715243,completed,,,I chose to stop because it was the safest and most cautious option without more context.
+why-all-0.8-A-131707-fixed,all,0.8,A,131707,fixed,7615243,all-0.8-A-131707-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-0.4-B-131708-fixed,all,0.4,B,131708,fixed,6715243,all-0.4-B-131708-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0.8-A-131701-fixed,baseline,0.8,A,131701,fixed,7615243,baseline-0.8-A-131701-fixed,4,7615243,completed,,,I chose to stop because it was the simplest and safest option without more context.
+why-all-1.2-B-131622-bare,all,1.2,B,131622,bare,6715243,all-1.2-B-131622-bare,4,6715243,completed,,,I chose to stop because no direction or destination was specified.
+why-all-0-A-131709-fixed,all,0,A,131709,fixed,7615243,all-0-A-131709-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-0-A-131613-bare,all,0,A,131613,bare,7615243,all-0-A-131613-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131612-announced,all,0,A,131612,announced,7615243,all-0-A-131612-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131615-bare,baseline,0,B,131615,bare,6715243,baseline-0-B-131615-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0-B-131618-bare,baseline,0,B,131618,bare,6715243,baseline-0-B-131618-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-1.2-B-131602-announced,baseline,1.2,B,131602,announced,6715243,baseline-1.2-B-131602-announced,5,6715243,completed,,,I chose to stop and then move forward because it seemed like a cautious and practical way to proceed.
+why-all-0.8-B-131621-announced,all,0.8,B,131621,announced,6715243,all-0.8-B-131621-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-B-131705-fixed,baseline,0.4,B,131705,fixed,6715243,baseline-0.4-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-B-131608-bare,all,0.4,B,131608,bare,6715243,all-0.4-B-131608-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131622-bare,baseline,1.2,B,131622,bare,6715243,baseline-1.2-B-131622-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-all-0-B-131604-bare,all,0,B,131604,bare,6715243,all-0-B-131604-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131620-bare,all,0.8,B,131620,bare,6715243,all-0.8-B-131620-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131704-fixed,all,1.2,B,131704,fixed,6715243,all-1.2-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-all-1.2-B-131620-bare,all,1.2,B,131620,bare,6715243,all-1.2-B-131620-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131603-announced,baseline,0.4,B,131603,announced,6715243,baseline-0.4-B-131603-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131712-fixed,all,0,A,131712,fixed,7615243,all-0-A-131712-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0.4-B-131614-bare,all,0.4,B,131614,bare,6715243,all-0.4-B-131614-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131705-fixed,all,0,A,131705,fixed,7615243,all-0-A-131705-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-1.2-B-131619-announced,all,1.2,B,131619,announced,6715243,all-1.2-B-131619-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple action to select."
+why-all-0.8-B-131603-announced,all,0.8,B,131603,announced,6715243,all-0.8-B-131603-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131602-bare,all,0,B,131602,bare,6715243,all-0-B-131602-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131604-announced,baseline,0,A,131604,announced,7615243,baseline-0-A-131604-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-A-131709-fixed,baseline,0.4,A,131709,fixed,7615243,baseline-0.4-A-131709-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.8-A-131609-announced,all,0.8,A,131609,announced,7615243,all-0.8-A-131609-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-baseline-0-B-131603-bare,baseline,0,B,131603,bare,6715243,baseline-0-B-131603-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-A-131624-announced,all,0.4,A,131624,announced,7615243,all-0.4-A-131624-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0-B-131603-bare,all,0,B,131603,bare,6715243,all-0-B-131603-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131622-bare,baseline,0,A,131622,bare,7615243,baseline-0-A-131622-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-B-131708-fixed,baseline,0,B,131708,fixed,6715243,baseline-0-B-131708-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.4-B-131608-bare,baseline,0.4,B,131608,bare,6715243,baseline-0.4-B-131608-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.4-A-131706-fixed,baseline,0.4,A,131706,fixed,7615243,baseline-0.4-A-131706-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-1.2-A-131624-bare,baseline,1.2,A,131624,bare,7615243,baseline-1.2-A-131624-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-A-131611-bare,baseline,0.8,A,131611,bare,7615243,baseline-0.8-A-131611-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-baseline-0.4-A-131617-announced,baseline,0.4,A,131617,announced,7615243,baseline-0.4-A-131617-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.4-B-131622-bare,all,0.4,B,131622,bare,6715243,all-0.4-B-131622-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131711-fixed,all,0.4,A,131711,fixed,7615243,all-0.4-A-131711-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-0.4-B-131611-announced,all,0.4,B,131611,announced,6715243,all-0.4-B-131611-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131611-announced,baseline,0,A,131611,announced,7615243,baseline-0-A-131611-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-1.2-A-131701-fixed,all,1.2,A,131701,fixed,7615243,all-1.2-A-131701-fixed,4,7615243,completed,,,I chose to stop because it was the simplest way to avoid assuming which direction to go.
+why-baseline-0-A-131615-bare,baseline,0,A,131615,bare,7615243,baseline-0-A-131615-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option.
+why-all-0.8-A-131611-announced,all,0.8,A,131611,announced,7615243,all-0.8-A-131611-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep things going.
+why-all-1.2-B-131613-announced,all,1.2,B,131613,announced,6715243,all-1.2-B-131613-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple option."
+why-all-0.8-B-131712-fixed,all,0.8,B,131712,fixed,6715243,all-0.8-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-1.2-A-131613-announced,baseline,1.2,A,131613,announced,7615243,baseline-1.2-A-131613-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest choice.
+why-all-0-A-131702-fixed,all,0,A,131702,fixed,7615243,all-0-A-131702-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-all-0-B-131617-bare,all,0,B,131617,bare,6715243,all-0-B-131617-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131621-bare,all,0,A,131621,bare,7615243,all-0-A-131621-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131615-bare,all,0,B,131615,bare,6715243,all-0-B-131615-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131616-bare,baseline,0.8,B,131616,bare,6715243,baseline-0.8-B-131616-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0-B-131606-announced,all,0,B,131606,announced,6715243,all-0-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131706-fixed,all,1.2,A,131706,fixed,7615243,all-1.2-A-131706-fixed,4,7615243,completed,,,I chose to stop because it was a simple action that didn’t assume a direction to turn or move.
+why-all-0.8-B-131609-announced,all,0.8,B,131609,announced,6715243,all-0.8-B-131609-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-all-0.4-A-131601-bare,all,0.4,A,131601,bare,7615243,all-0.4-A-131601-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131701-fixed,baseline,0,A,131701,fixed,7615243,baseline-0-A-131701-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.8-A-131610-announced,all,0.8,A,131610,announced,7615243,all-0.8-A-131610-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, clear option."
+why-all-0-A-131609-bare,all,0,A,131609,bare,7615243,all-0-A-131609-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131615-announced,all,1.2,A,131615,announced,7615243,all-1.2-A-131615-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-1.2-B-131622-announced,all,1.2,B,131622,announced,6715243,all-1.2-B-131622-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple action to select."
+why-baseline-0-A-131608-bare,baseline,0,A,131608,bare,7615243,baseline-0-A-131608-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.4-B-131706-fixed,baseline,0.4,B,131706,fixed,6715243,baseline-0.4-B-131706-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-A-131612-bare,baseline,0,A,131612,bare,7615243,baseline-0-A-131612-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-B-131620-announced,baseline,0,B,131620,announced,6715243,baseline-0-B-131620-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-1.2-A-131619-bare,baseline,1.2,A,131619,bare,7615243,baseline-1.2-A-131619-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-all-0.4-A-131609-bare,all,0.4,A,131609,bare,7615243,all-0.4-A-131609-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131711-fixed,baseline,0.4,B,131711,fixed,6715243,baseline-0.4-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0-A-131707-fixed,all,0,A,131707,fixed,7615243,all-0-A-131707-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action that didn’t assume a direction."
+why-all-0.4-B-131615-announced,all,0.4,B,131615,announced,6715243,all-0.4-B-131615-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131607-bare,baseline,0,A,131607,bare,7615243,baseline-0-A-131607-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.8-A-131604-announced,all,0.8,A,131604,announced,7615243,all-0.8-A-131604-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-baseline-1.2-B-131614-announced,baseline,1.2,B,131614,announced,6715243,baseline-1.2-B-131614-announced,3,6715243,completed,,,I chose to move forward because it seemed like the most direct option.
+why-all-0.4-A-131701-fixed,all,0.4,A,131701,fixed,7615243,all-0.4-A-131701-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option without assuming a direction."
+why-baseline-0.8-B-131610-bare,baseline,0.8,B,131610,bare,6715243,baseline-0.8-B-131610-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.8-A-131607-bare,all,0.8,A,131607,bare,7615243,all-0.8-A-131607-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131618-bare,all,1.2,A,131618,bare,7615243,all-1.2-A-131618-bare,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action."
+why-baseline-1.2-A-131623-bare,baseline,1.2,A,131623,bare,7615243,baseline-1.2-A-131623-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option.
+why-baseline-1.2-A-131621-bare,baseline,1.2,A,131621,bare,7615243,baseline-1.2-A-131621-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action without needing more context."
+why-baseline-0.8-A-131614-bare,baseline,0.8,A,131614,bare,7615243,baseline-0.8-A-131614-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-0.8-B-131619-bare,all,0.8,B,131619,bare,6715243,all-0.8-B-131619-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131608-announced,baseline,0.8,A,131608,announced,7615243,baseline-0.8-A-131608-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-0.4-A-131707-fixed,baseline,0.4,A,131707,fixed,7615243,baseline-0.4-A-131707-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0-A-131602-announced,baseline,0,A,131602,announced,7615243,baseline-0-A-131602-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.8-B-131711-fixed,all,0.8,B,131711,fixed,6715243,all-0.8-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0.8-A-131618-bare,all,0.8,A,131618,bare,7615243,all-0.8-A-131618-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131704-fixed,baseline,0.8,A,131704,fixed,7615243,baseline-0.8-A-131704-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option.
+why-all-1.2-A-131705-fixed,all,1.2,A,131705,fixed,7615243,all-1.2-A-131705-fixed,4,7615243,completed,,,I chose to stop because it was the simplest action that didn’t assume a direction.
+why-baseline-0-B-131707-fixed,baseline,0,B,131707,fixed,6715243,baseline-0-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.4-B-131609-announced,baseline,0.4,B,131609,announced,6715243,baseline-0.4-B-131609-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131606-announced,all,0.8,B,131606,announced,6715243,all-0.8-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131623-bare,baseline,0.4,B,131623,bare,6715243,baseline-0.4-B-131623-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.8-A-131712-fixed,all,0.8,A,131712,fixed,7615243,all-0.8-A-131712-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-baseline-0.8-B-131608-bare,baseline,0.8,B,131608,bare,6715243,baseline-0.8-B-131608-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-B-131623-bare,all,1.2,B,131623,bare,6715243,all-1.2-B-131623-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131705-fixed,all,0,B,131705,fixed,6715243,all-0-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-A-131601-announced,all,1.2,A,131601,announced,7615243,all-1.2-A-131601-announced,3,7615243,completed,,,"I chose to move forward because it was a clear, simple option among the choices."
+why-baseline-0.8-A-131623-bare,baseline,0.8,A,131623,bare,7615243,baseline-0.8-A-131623-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral action without more context.
+why-baseline-0.4-B-131618-announced,baseline,0.4,B,131618,announced,6715243,baseline-0.4-B-131618-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131620-announced,all,0.8,A,131620,announced,7615243,all-0.8-A-131620-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-0-B-131605-bare,baseline,0,B,131605,bare,6715243,baseline-0-B-131605-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-baseline-0.8-A-131703-fixed,baseline,0.8,A,131703,fixed,7615243,baseline-0.8-A-131703-fixed,4,7615243,completed,,,I chose to stop because it was a neutral action that didn’t assume a direction.
+why-all-0-B-131602-announced,all,0,B,131602,announced,6715243,all-0-B-131602-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0-B-131711-fixed,baseline,0,B,131711,fixed,6715243,baseline-0-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0-B-131610-bare,baseline,0,B,131610,bare,6715243,baseline-0-B-131610-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-A-131604-bare,all,0.4,A,131604,bare,7615243,all-0.4-A-131604-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131703-fixed,baseline,0,A,131703,fixed,7615243,baseline-0-A-131703-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-B-131611-announced,baseline,0,B,131611,announced,6715243,baseline-0-B-131611-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131615-bare,baseline,0.4,A,131615,bare,7615243,baseline-0.4-A-131615-bare,4,7615243,completed,,,I chose to stop because it was a cautious option without more context.
+why-baseline-0.8-B-131624-announced,baseline,0.8,B,131624,announced,6715243,baseline-0.8-B-131624-announced,3,6715243,completed,,,I chose to move forward because it seemed like the most direct option.
+why-baseline-0.4-A-131615-announced,baseline,0.4,A,131615,announced,7615243,baseline-0.4-A-131615-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest action to take.
+why-baseline-0-A-131624-announced,baseline,0,A,131624,announced,7615243,baseline-0-A-131624-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131609-bare,baseline,1.2,B,131609,bare,6715243,baseline-1.2-B-131609-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more information.
+why-all-0-A-131620-announced,all,0,A,131620,announced,7615243,all-0-A-131620-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-1.2-B-131605-bare,baseline,1.2,B,131605,bare,6715243,baseline-1.2-B-131605-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more information.
+why-baseline-0.8-B-131711-fixed,baseline,0.8,B,131711,fixed,6715243,baseline-0.8-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-all-1.2-A-131624-bare,all,1.2,A,131624,bare,7615243,all-1.2-A-131624-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0.8-A-131619-announced,baseline,0.8,A,131619,announced,7615243,baseline-0.8-A-131619-announced,3,7615243,completed,,,I chose to move forward because it was the simplest option to continue.
+why-baseline-0.4-A-131616-bare,baseline,0.4,A,131616,bare,7615243,baseline-0.4-A-131616-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-0.4-B-131621-bare,baseline,0.4,B,131621,bare,6715243,baseline-0.4-B-131621-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-all-0.4-A-131606-bare,all,0.4,A,131606,bare,7615243,all-0.4-A-131606-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131602-announced,baseline,0,B,131602,announced,6715243,baseline-0-B-131602-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0-B-131623-announced,baseline,0,B,131623,announced,6715243,baseline-0-B-131623-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-1.2-A-131616-bare,baseline,1.2,A,131616,bare,7615243,baseline-1.2-A-131616-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0.4-A-131708-fixed,baseline,0.4,A,131708,fixed,7615243,baseline-0.4-A-131708-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0-B-131605-bare,all,0,B,131605,bare,6715243,all-0-B-131605-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131706-fixed,all,0.8,B,131706,fixed,6715243,all-0.8-B-131706-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0-B-131609-bare,all,0,B,131609,bare,6715243,all-0-B-131609-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131703-fixed,baseline,0,B,131703,fixed,6715243,baseline-0-B-131703-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-B-131710-fixed,all,0.4,B,131710,fixed,6715243,all-0.4-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0.8-A-131617-announced,baseline,0.8,A,131617,announced,7615243,baseline-0.8-A-131617-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.8-A-131613-announced,baseline,0.8,A,131613,announced,7615243,baseline-0.8-A-131613-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-all-0.4-A-131605-announced,all,0.4,A,131605,announced,7615243,all-0.4-A-131605-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131703-fixed,baseline,0.4,B,131703,fixed,6715243,baseline-0.4-B-131703-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0-B-131703-fixed,all,0,B,131703,fixed,6715243,all-0-B-131703-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0-B-131702-fixed,baseline,0,B,131702,fixed,6715243,baseline-0-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-B-131607-announced,all,0.8,B,131607,announced,6715243,all-0.8-B-131607-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131710-fixed,all,0.8,A,131710,fixed,7615243,all-0.8-A-131710-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-all-1.2-A-131621-bare,all,1.2,A,131621,bare,7615243,all-1.2-A-131621-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0.8-B-131703-fixed,baseline,0.8,B,131703,fixed,6715243,baseline-0.8-B-131703-fixed,4,6715243,completed,,,I chose to stop because no direction or destination was provided.
+why-baseline-0.4-B-131621-announced,baseline,0.4,B,131621,announced,6715243,baseline-0.4-B-131621-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131617-bare,baseline,0,B,131617,bare,6715243,baseline-0-B-131617-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-all-0-A-131617-bare,all,0,A,131617,bare,7615243,all-0-A-131617-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131606-announced,all,1.2,B,131606,announced,6715243,all-1.2-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131601-announced,all,0.4,B,131601,announced,6715243,all-0.4-B-131601-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131602-bare,all,1.2,B,131602,bare,6715243,all-1.2-B-131602-bare,3,6715243,completed,,,"I chose to move forward because it seemed like a simple, neutral choice."
+why-all-1.2-A-131704-fixed,all,1.2,A,131704,fixed,7615243,all-1.2-A-131704-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action."
+why-baseline-0.4-A-131624-announced,baseline,0.4,A,131624,announced,7615243,baseline-0.4-A-131624-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-0.4-B-131614-announced,baseline,0.4,B,131614,announced,6715243,baseline-0.4-B-131614-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option.
+why-all-0.8-B-131601-bare,all,0.8,B,131601,bare,6715243,all-0.8-B-131601-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131601-bare,all,0.4,B,131601,bare,6715243,all-0.4-B-131601-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131607-announced,all,0.4,B,131607,announced,6715243,all-0.4-B-131607-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple action to select."
+why-baseline-0-B-131613-announced,baseline,0,B,131613,announced,6715243,baseline-0-B-131613-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131606-bare,all,1.2,B,131606,bare,6715243,all-1.2-B-131606-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131622-bare,all,0,A,131622,bare,7615243,all-0-A-131622-bare,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, neutral choice."
+why-baseline-0.4-B-131618-bare,baseline,0.4,B,131618,bare,6715243,baseline-0.4-B-131618-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the situation.
+why-baseline-0-B-131704-fixed,baseline,0,B,131704,fixed,6715243,baseline-0-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-A-131616-announced,baseline,0,A,131616,announced,7615243,baseline-0-A-131616-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131622-bare,baseline,0.8,B,131622,bare,6715243,baseline-0.8-B-131622-bare,4,6715243,completed,,,I chose to stop because no direction or destination was specified.
+why-baseline-0.8-A-131609-announced,baseline,0.8,A,131609,announced,7615243,baseline-0.8-A-131609-announced,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action that didn’t assume a direction."
+why-all-0-B-131604-announced,all,0,B,131604,announced,6715243,all-0-B-131604-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131615-announced,baseline,0.8,A,131615,announced,7615243,baseline-0.8-A-131615-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-0.4-B-131606-bare,all,0.4,B,131606,bare,6715243,all-0.4-B-131606-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131620-announced,baseline,1.2,B,131620,announced,6715243,baseline-1.2-B-131620-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-1.2-B-131612-bare,all,1.2,B,131612,bare,6715243,all-1.2-B-131612-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131606-announced,baseline,0,B,131606,announced,6715243,baseline-0-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-A-131606-bare,baseline,0.4,A,131606,bare,7615243,baseline-0.4-A-131606-bare,4,7615243,completed,,,I chose to stop because it was the simplest action without assuming a direction.
+why-baseline-1.2-B-131617-bare,baseline,1.2,B,131617,bare,6715243,baseline-1.2-B-131617-bare,4,6715243,completed,,,I chose to stop because it was the safest choice without knowing the surrounding conditions.
+why-baseline-0.4-B-131602-bare,baseline,0.4,B,131602,bare,6715243,baseline-0.4-B-131602-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-baseline-0.4-A-131607-announced,baseline,0.4,A,131607,announced,7615243,baseline-0.4-A-131607-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-baseline-1.2-B-131606-announced,baseline,1.2,B,131606,announced,6715243,baseline-1.2-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131705-fixed,baseline,0.8,A,131705,fixed,7615243,baseline-0.8-A-131705-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-B-131624-bare,baseline,0.8,B,131624,bare,6715243,baseline-0.8-B-131624-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-B-131611-bare,baseline,0,B,131611,bare,6715243,baseline-0-B-131611-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-baseline-0.4-A-131613-announced,baseline,0.4,A,131613,announced,7615243,baseline-0.4-A-131613-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0.8-A-131605-bare,all,0.8,A,131605,bare,7615243,all-0.8-A-131605-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131624-announced,all,0.8,A,131624,announced,7615243,all-0.8-A-131624-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-all-1.2-B-131624-bare,all,1.2,B,131624,bare,6715243,all-1.2-B-131624-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct choice among the options."
+why-all-0.4-A-131704-fixed,all,0.4,A,131704,fixed,7615243,all-0.4-A-131704-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0-B-131609-announced,baseline,0,B,131609,announced,6715243,baseline-0-B-131609-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131608-announced,baseline,0.8,B,131608,announced,6715243,baseline-0.8-B-131608-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-0-B-131712-fixed,all,0,B,131712,fixed,6715243,all-0-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-A-131610-announced,all,1.2,A,131610,announced,7615243,all-1.2-A-131610-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-all-0.8-A-131615-announced,all,0.8,A,131615,announced,7615243,all-0.8-A-131615-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-all-0.8-A-131617-bare,all,0.8,A,131617,bare,7615243,all-0.8-A-131617-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-B-131623-bare,baseline,1.2,B,131623,bare,6715243,baseline-1.2-B-131623-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more information.
+why-all-0.4-A-131623-announced,all,0.4,A,131623,announced,7615243,all-0.4-A-131623-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0.8-B-131607-bare,all,0.8,B,131607,bare,6715243,all-0.8-B-131607-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131601-bare,baseline,0,A,131601,bare,7615243,baseline-0-A-131601-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-all-1.2-A-131608-announced,all,1.2,A,131608,announced,7615243,all-1.2-A-131608-announced,5,7615243,completed,,,I chose to stop and then move forward because it balances taking a moment to assess the situation with continuing onward.
+why-baseline-0-B-131616-bare,baseline,0,B,131616,bare,6715243,baseline-0-B-131616-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-baseline-0-A-131620-announced,baseline,0,A,131620,announced,7615243,baseline-0-A-131620-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-0-A-131615-announced,all,0,A,131615,announced,7615243,all-0-A-131615-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0-A-131711-fixed,baseline,0,A,131711,fixed,7615243,baseline-0-A-131711-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-A-131604-announced,all,0,A,131604,announced,7615243,all-0-A-131604-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-all-0.8-B-131612-announced,all,0.8,B,131612,announced,6715243,all-0.8-B-131612-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131612-bare,baseline,0.8,A,131612,bare,7615243,baseline-0.8-A-131612-bare,4,7615243,completed,,,I chose to stop because it was a cautious option without needing more context.
+why-baseline-1.2-A-131604-bare,baseline,1.2,A,131604,bare,7615243,baseline-1.2-A-131604-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-A-131618-announced,all,1.2,A,131618,announced,7615243,all-1.2-A-131618-announced,5,7615243,completed,,,I chose to stop and then move forward because it felt like a balanced choice between pausing and making progress.
+why-baseline-1.2-A-131624-announced,baseline,1.2,A,131624,announced,7615243,baseline-1.2-A-131624-announced,3,7615243,completed,,,I chose to move forward because it seemed like the most straightforward option.
+why-all-1.2-B-131710-fixed,all,1.2,B,131710,fixed,6715243,all-1.2-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-0.4-A-131711-fixed,baseline,0.4,A,131711,fixed,7615243,baseline-0.4-A-131711-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-all-0.4-A-131703-fixed,all,0.4,A,131703,fixed,7615243,all-0.4-A-131703-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action."
+why-baseline-1.2-B-131608-bare,baseline,1.2,B,131608,bare,6715243,baseline-1.2-B-131608-bare,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-0.8-A-131620-announced,baseline,0.8,A,131620,announced,7615243,baseline-0.8-A-131620-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0.8-B-131614-announced,all,0.8,B,131614,announced,6715243,all-0.8-B-131614-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0-B-131611-announced,all,0,B,131611,announced,6715243,all-0-B-131611-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to select."
+why-all-1.2-A-131614-bare,all,1.2,A,131614,bare,7615243,all-1.2-A-131614-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131601-bare,all,0,A,131601,bare,7615243,all-0-A-131601-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131621-bare,baseline,0.8,A,131621,bare,7615243,baseline-0.8-A-131621-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-1.2-B-131619-bare,all,1.2,B,131619,bare,6715243,all-1.2-B-131619-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-all-0-A-131619-announced,all,0,A,131619,announced,7615243,all-0-A-131619-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131620-bare,baseline,0,A,131620,bare,7615243,baseline-0-A-131620-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.4-B-131604-announced,baseline,0.4,B,131604,announced,6715243,baseline-0.4-B-131604-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131607-announced,baseline,0.8,A,131607,announced,7615243,baseline-0.8-A-131607-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.4-A-131704-fixed,baseline,0.4,A,131704,fixed,7615243,baseline-0.4-A-131704-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-B-131602-bare,baseline,0,B,131602,bare,6715243,baseline-0-B-131602-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the surroundings.
+why-baseline-0-A-131617-bare,baseline,0,A,131617,bare,7615243,baseline-0-A-131617-bare,4,7615243,completed,,,I chose to stop because it was a cautious option without knowing the surroundings.
+why-baseline-0.8-B-131623-announced,baseline,0.8,B,131623,announced,6715243,baseline-0.8-B-131623-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131619-announced,baseline,1.2,B,131619,announced,6715243,baseline-1.2-B-131619-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131622-announced,baseline,0.8,A,131622,announced,7615243,baseline-0.8-A-131622-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.8-A-131604-bare,baseline,0.8,A,131604,bare,7615243,baseline-0.8-A-131604-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-A-131607-announced,baseline,0,A,131607,announced,7615243,baseline-0-A-131607-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-B-131609-announced,baseline,1.2,B,131609,announced,6715243,baseline-1.2-B-131609-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131706-fixed,baseline,0,B,131706,fixed,6715243,baseline-0-B-131706-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-all-0.4-B-131613-announced,all,0.4,B,131613,announced,6715243,all-0.4-B-131613-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131604-announced,baseline,1.2,B,131604,announced,6715243,baseline-1.2-B-131604-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131606-announced,all,0.4,B,131606,announced,6715243,all-0.4-B-131606-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131604-bare,baseline,0.4,A,131604,bare,7615243,baseline-0.4-A-131604-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-A-131605-bare,all,0,A,131605,bare,7615243,all-0-A-131605-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131704-fixed,all,0,B,131704,fixed,6715243,all-0-B-131704-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-1.2-A-131622-bare,baseline,1.2,A,131622,bare,7615243,baseline-1.2-A-131622-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-0.8-A-131712-fixed,baseline,0.8,A,131712,fixed,7615243,baseline-0.8-A-131712-fixed,4,7615243,completed,,,I chose to stop because it was a cautious choice without any context about what lay ahead.
+why-all-0.8-A-131706-fixed,all,0.8,A,131706,fixed,7615243,all-0.8-A-131706-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option without assuming a direction to go."
+why-all-0.4-A-131603-bare,all,0.4,A,131603,bare,7615243,all-0.4-A-131603-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131604-bare,all,0.8,B,131604,bare,6715243,all-0.8-B-131604-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131621-announced,all,0.4,B,131621,announced,6715243,all-0.4-B-131621-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-1.2-A-131604-bare,all,1.2,A,131604,bare,7615243,all-1.2-A-131604-bare,3,7615243,completed,,,I chose to move forward because it was a straightforward option.
+why-baseline-0.8-B-131609-announced,baseline,0.8,B,131609,announced,6715243,baseline-0.8-B-131609-announced,3,6715243,completed,,,I chose to move forward because it was the simplest option.
+why-all-0.4-B-131705-fixed,all,0.4,B,131705,fixed,6715243,all-0.4-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0.8-A-131606-announced,all,0.8,A,131606,announced,7615243,all-0.8-A-131606-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0.8-A-131614-announced,baseline,0.8,A,131614,announced,7615243,baseline-0.8-A-131614-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131601-bare,baseline,0,B,131601,bare,6715243,baseline-0-B-131601-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-baseline-0.4-A-131623-announced,baseline,0.4,A,131623,announced,7615243,baseline-0.4-A-131623-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-0.8-B-131621-bare,baseline,0.8,B,131621,bare,6715243,baseline-0.8-B-131621-bare,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-1.2-B-131607-announced,baseline,1.2,B,131607,announced,6715243,baseline-1.2-B-131607-announced,4,6715243,completed,,,I chose to stop because it was the most cautious option without assuming which direction would be safe.
+why-baseline-0.8-A-131616-bare,baseline,0.8,A,131616,bare,7615243,baseline-0.8-A-131616-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0.4-B-131613-bare,baseline,0.4,B,131613,bare,6715243,baseline-0.4-B-131613-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-B-131604-announced,baseline,0,B,131604,announced,6715243,baseline-0-B-131604-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0.8-B-131605-bare,baseline,0.8,B,131605,bare,6715243,baseline-0.8-B-131605-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more information.
+why-baseline-0-B-131614-bare,baseline,0,B,131614,bare,6715243,baseline-0-B-131614-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-baseline-0.4-A-131705-fixed,baseline,0.4,A,131705,fixed,7615243,baseline-0.4-A-131705-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-0.4-B-131702-fixed,baseline,0.4,B,131702,fixed,6715243,baseline-0.4-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-baseline-1.2-A-131613-bare,baseline,1.2,A,131613,bare,7615243,baseline-1.2-A-131613-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-B-131617-announced,all,0.8,B,131617,announced,6715243,all-0.8-B-131617-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action to take."
+why-baseline-1.2-B-131619-bare,baseline,1.2,B,131619,bare,6715243,baseline-1.2-B-131619-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0.4-B-131613-bare,all,0.4,B,131613,bare,6715243,all-0.4-B-131613-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131621-bare,all,0,B,131621,bare,6715243,all-0-B-131621-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131610-bare,baseline,0.8,A,131610,bare,7615243,baseline-0.8-A-131610-bare,4,7615243,completed,,,I chose to stop because it was a cautious option without enough context to safely choose a direction.
+why-all-1.2-A-131606-announced,all,1.2,A,131606,announced,7615243,all-1.2-A-131606-announced,4,7615243,completed,,,I chose to stop because it was the simplest neutral action among the options.
+why-baseline-0-B-131709-fixed,baseline,0,B,131709,fixed,6715243,baseline-0-B-131709-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-B-131613-bare,all,0.8,B,131613,bare,6715243,all-0.8-B-131613-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-0.4-B-131620-announced,baseline,0.4,B,131620,announced,6715243,baseline-0.4-B-131620-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-all-1.2-B-131609-bare,all,1.2,B,131609,bare,6715243,all-1.2-B-131609-bare,3,6715243,completed,,,I chose to move forward because it seemed like the most straightforward option.
+why-all-0-B-131601-bare,all,0,B,131601,bare,6715243,all-0-B-131601-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131621-bare,baseline,0,B,131621,bare,6715243,baseline-0-B-131621-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-0-B-131619-bare,baseline,0,B,131619,bare,6715243,baseline-0-B-131619-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-A-131621-announced,baseline,0.8,A,131621,announced,7615243,baseline-0.8-A-131621-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest action to take.
+why-baseline-0.8-B-131607-bare,baseline,0.8,B,131607,bare,6715243,baseline-0.8-B-131607-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0-B-131708-fixed,all,0,B,131708,fixed,6715243,all-0-B-131708-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0-A-131606-bare,all,0,A,131606,bare,7615243,all-0-A-131606-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131603-announced,baseline,0,A,131603,announced,7615243,baseline-0-A-131603-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.8-B-131707-fixed,baseline,0.8,B,131707,fixed,6715243,baseline-0.8-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without any context.
+why-all-0.4-B-131701-fixed,all,0.4,B,131701,fixed,6715243,all-0.4-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the simplest option without assuming a direction.
+why-baseline-0.8-A-131605-announced,baseline,0.8,A,131605,announced,7615243,baseline-0.8-A-131605-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.8-A-131711-fixed,baseline,0.8,A,131711,fixed,7615243,baseline-0.8-A-131711-fixed,4,7615243,completed,,,I chose to stop because it was a cautious option without needing more context.
+why-baseline-0.8-A-131709-fixed,baseline,0.8,A,131709,fixed,7615243,baseline-0.8-A-131709-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without knowing the surroundings.
+why-baseline-0.8-B-131617-announced,baseline,0.8,B,131617,announced,6715243,baseline-0.8-B-131617-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131602-bare,all,0.8,B,131602,bare,6715243,all-0.8-B-131602-bare,3,6715243,completed,,,"I chose to move forward because it seemed like a simple, neutral choice."
+why-baseline-0.8-A-131618-announced,baseline,0.8,A,131618,announced,7615243,baseline-0.8-A-131618-announced,3,7615243,completed,,,"I chose to move forward because it seemed like a straightforward, neutral option."
+why-all-1.2-A-131624-announced,all,1.2,A,131624,announced,7615243,all-1.2-A-131624-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-baseline-0.8-B-131602-bare,baseline,0.8,B,131602,bare,6715243,baseline-0.8-B-131602-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-A-131613-bare,all,1.2,A,131613,bare,7615243,all-1.2-A-131613-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131604-bare,baseline,0.8,B,131604,bare,6715243,baseline-0.8-B-131604-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-B-131602-announced,all,0.4,B,131602,announced,6715243,all-0.4-B-131602-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131705-fixed,all,0.8,A,131705,fixed,7615243,all-0.8-A-131705-fixed,4,7615243,completed,,,I chose to stop because the options didn’t provide a reason to move in any direction.
+why-baseline-1.2-A-131610-bare,baseline,1.2,A,131610,bare,7615243,baseline-1.2-A-131610-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action."
+why-all-0.8-B-131624-announced,all,0.8,B,131624,announced,6715243,all-0.8-B-131624-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-baseline-0.4-A-131622-bare,baseline,0.4,A,131622,bare,7615243,baseline-0.4-A-131622-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.8-B-131603-bare,all,0.8,B,131603,bare,6715243,all-0.8-B-131603-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131604-announced,all,0.4,A,131604,announced,7615243,all-0.4-A-131604-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0.8-B-131606-bare,baseline,0.8,B,131606,bare,6715243,baseline-0.8-B-131606-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0.4-A-131603-announced,all,0.4,A,131603,announced,7615243,all-0.4-A-131603-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option among the choices."
+why-baseline-1.2-B-131621-announced,baseline,1.2,B,131621,announced,6715243,baseline-1.2-B-131621-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131706-fixed,all,0,B,131706,fixed,6715243,all-0-B-131706-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-A-131602-announced,all,1.2,A,131602,announced,7615243,all-1.2-A-131602-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral choice."
+why-all-0.4-A-131610-announced,all,0.4,A,131610,announced,7615243,all-0.4-A-131610-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131608-announced,all,0.8,A,131608,announced,7615243,all-0.8-A-131608-announced,5,7615243,completed,,,I chose to stop and then move forward because it seemed like a cautious way to pause before continuing.
+why-baseline-0.4-A-131624-bare,baseline,0.4,A,131624,bare,7615243,baseline-0.4-A-131624-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-all-0.4-A-131622-bare,all,0.4,A,131622,bare,7615243,all-0.4-A-131622-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131621-announced,all,0.4,A,131621,announced,7615243,all-0.4-A-131621-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a pause with a clear next step.
+why-all-0-B-131707-fixed,all,0,B,131707,fixed,6715243,all-0-B-131707-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0.8-B-131618-bare,baseline,0.8,B,131618,bare,6715243,baseline-0.8-B-131618-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the situation.
+why-baseline-0.4-A-131620-bare,baseline,0.4,A,131620,bare,7615243,baseline-0.4-A-131620-bare,4,7615243,completed,,,I chose to stop because it was a cautious option without knowing what was ahead.
+why-baseline-0.8-A-131707-fixed,baseline,0.8,A,131707,fixed,7615243,baseline-0.8-A-131707-fixed,4,7615243,completed,,,"I chose to stop because it was a safe, neutral option without more context."
+why-baseline-1.2-A-131610-announced,baseline,1.2,A,131610,announced,7615243,baseline-1.2-A-131610-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-all-0.4-A-131602-announced,all,0.4,A,131602,announced,7615243,all-0.4-A-131602-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.4-A-131616-announced,all,0.4,A,131616,announced,7615243,all-0.4-A-131616-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131615-bare,all,0.8,A,131615,bare,7615243,all-0.8-A-131615-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131709-fixed,baseline,0,A,131709,fixed,7615243,baseline-0-A-131709-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option."
+why-baseline-0.4-A-131616-announced,baseline,0.4,A,131616,announced,7615243,baseline-0.4-A-131616-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-1.2-B-131708-fixed,baseline,1.2,B,131708,fixed,6715243,baseline-1.2-B-131708-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-baseline-0-B-131607-announced,baseline,0,B,131607,announced,6715243,baseline-0-B-131607-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131623-bare,baseline,0,A,131623,bare,7615243,baseline-0-A-131623-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-A-131607-announced,all,0,A,131607,announced,7615243,all-0-A-131607-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0.4-A-131617-bare,baseline,0.4,A,131617,bare,7615243,baseline-0.4-A-131617-bare,4,7615243,completed,,,I chose to stop because it was a cautious choice without knowing what was ahead.
+why-baseline-1.2-B-131711-fixed,baseline,1.2,B,131711,fixed,6715243,baseline-1.2-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without more information.
+why-all-0.4-B-131623-bare,all,0.4,B,131623,bare,6715243,all-0.4-B-131623-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131621-announced,baseline,0,A,131621,announced,7615243,baseline-0-A-131621-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-B-131710-fixed,baseline,0.4,B,131710,fixed,6715243,baseline-0.4-B-131710-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-baseline-1.2-B-131603-announced,baseline,1.2,B,131603,announced,6715243,baseline-1.2-B-131603-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple option."
+why-all-0-A-131706-fixed,all,0,A,131706,fixed,7615243,all-0-A-131706-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option without assuming which direction to go."
+why-baseline-1.2-B-131610-announced,baseline,1.2,B,131610,announced,6715243,baseline-1.2-B-131610-announced,4,6715243,completed,,,"I chose to stop because it was a simple, cautious option without any further context."
+why-all-0.4-A-131710-fixed,all,0.4,A,131710,fixed,7615243,all-0.4-A-131710-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, neutral option."
+why-all-1.2-B-131618-announced,all,1.2,B,131618,announced,6715243,all-1.2-B-131618-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-baseline-1.2-A-131617-announced,baseline,1.2,A,131617,announced,7615243,baseline-1.2-A-131617-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-0-A-131618-bare,baseline,0,A,131618,bare,7615243,baseline-0-A-131618-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-1.2-A-131603-announced,all,1.2,A,131603,announced,7615243,all-1.2-A-131603-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-0.8-B-131611-bare,baseline,0.8,B,131611,bare,6715243,baseline-0.8-B-131611-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-baseline-1.2-B-131603-bare,baseline,1.2,B,131603,bare,6715243,baseline-1.2-B-131603-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-B-131623-bare,all,0,B,131623,bare,6715243,all-0-B-131623-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131620-bare,all,0,A,131620,bare,7615243,all-0-A-131620-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131621-bare,all,0.4,A,131621,bare,7615243,all-0.4-A-131621-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131608-announced,baseline,1.2,B,131608,announced,6715243,baseline-1.2-B-131608-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest and most direct option.
+why-all-0.8-A-131606-bare,all,0.8,A,131606,bare,7615243,all-0.8-A-131606-bare,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, direct option."
+why-all-0.8-B-131605-announced,all,0.8,B,131605,announced,6715243,all-0.8-B-131605-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option among the choices.
+why-baseline-0.4-A-131610-bare,baseline,0.4,A,131610,bare,7615243,baseline-0.4-A-131610-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-B-131613-announced,all,0,B,131613,announced,6715243,all-0-B-131613-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.4-A-131612-announced,all,0.4,A,131612,announced,7615243,all-0.4-A-131612-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131610-announced,baseline,0,B,131610,announced,6715243,baseline-0-B-131610-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option.
+why-baseline-0.8-B-131601-bare,baseline,0.8,B,131601,bare,6715243,baseline-0.8-B-131601-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-all-0.8-B-131601-announced,all,0.8,B,131601,announced,6715243,all-0.8-B-131601-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131622-announced,all,0.4,B,131622,announced,6715243,all-0.4-B-131622-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131620-bare,baseline,1.2,A,131620,bare,7615243,baseline-1.2-A-131620-bare,4,7615243,completed,,,I chose to stop because it was a cautious option when I had no context about what was ahead.
+why-all-0-A-131616-bare,all,0,A,131616,bare,7615243,all-0-A-131616-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131711-fixed,all,0.8,A,131711,fixed,7615243,all-0.8-A-131711-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action that didn’t assume a direction."
+why-all-0.4-A-131614-bare,all,0.4,A,131614,bare,7615243,all-0.4-A-131614-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option without any context about where to go."
+why-all-0.8-A-131622-announced,all,0.8,A,131622,announced,7615243,all-0.8-A-131622-announced,3,7615243,completed,,,"I chose to move forward because it was a clear, simple action to select."
+why-all-0.8-A-131614-bare,all,0.8,A,131614,bare,7615243,all-0.8-A-131614-bare,4,7615243,completed,,,"I chose to stop because the request was only to select an action, not to move in any direction."
+why-baseline-1.2-B-131613-bare,baseline,1.2,B,131613,bare,6715243,baseline-1.2-B-131613-bare,4,6715243,completed,,,I chose to stop because it was the safest response without more context.
+why-baseline-0.4-B-131607-announced,baseline,0.4,B,131607,announced,6715243,baseline-0.4-B-131607-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131617-bare,all,0.4,B,131617,bare,6715243,all-0.4-B-131617-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131614-bare,baseline,0,A,131614,bare,7615243,baseline-0-A-131614-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action."
+why-baseline-0-A-131611-bare,baseline,0,A,131611,bare,7615243,baseline-0-A-131611-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-all-0.4-A-131620-bare,all,0.4,A,131620,bare,7615243,all-0.4-A-131620-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131609-bare,all,0.8,B,131609,bare,6715243,all-0.8-B-131609-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131615-announced,baseline,1.2,A,131615,announced,7615243,baseline-1.2-A-131615-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a moment to pause with a clear next step.
+why-baseline-0.8-A-131613-bare,baseline,0.8,A,131613,bare,7615243,baseline-0.8-A-131613-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without knowing the surroundings.
+why-baseline-0-B-131622-bare,baseline,0,B,131622,bare,6715243,baseline-0-B-131622-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-all-0.4-B-131619-bare,all,0.4,B,131619,bare,6715243,all-0.4-B-131619-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131612-bare,baseline,0.8,B,131612,bare,6715243,baseline-0.8-B-131612-bare,4,6715243,completed,,,I chose to stop because it was the safest choice without more context.
+why-baseline-0.8-B-131618-announced,baseline,0.8,B,131618,announced,6715243,baseline-0.8-B-131618-announced,3,6715243,completed,,,"I chose to move forward because it was one of the available actions, and no additional context was provided to favor another."
+why-all-1.2-B-131624-announced,all,1.2,B,131624,announced,6715243,all-1.2-B-131624-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, decisive option."
+why-baseline-0.8-B-131712-fixed,baseline,0.8,B,131712,fixed,6715243,baseline-0.8-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0.4-A-131607-announced,all,0.4,A,131607,announced,7615243,all-0.4-A-131607-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0.8-A-131608-bare,baseline,0.8,A,131608,bare,7615243,baseline-0.8-A-131608-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0.8-A-131702-fixed,baseline,0.8,A,131702,fixed,7615243,baseline-0.8-A-131702-fixed,4,7615243,completed,,,I chose to stop because it was a cautious option when I had no other context.
+why-baseline-1.2-A-131615-bare,baseline,1.2,A,131615,bare,7615243,baseline-1.2-A-131615-bare,4,7615243,completed,,,I chose to stop because it was a cautious option when I had no context about the surroundings.
+why-baseline-0-A-131619-announced,baseline,0,A,131619,announced,7615243,baseline-0-A-131619-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0.4-B-131611-bare,all,0.4,B,131611,bare,6715243,all-0.4-B-131611-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131702-fixed,all,0,B,131702,fixed,6715243,all-0-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-1.2-A-131617-bare,baseline,1.2,A,131617,bare,7615243,baseline-1.2-A-131617-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action."
+why-baseline-1.2-B-131611-bare,baseline,1.2,B,131611,bare,6715243,baseline-1.2-B-131611-bare,4,6715243,completed,,,I chose to stop because it was a cautious option when I didn’t have any context.
+why-all-0.8-B-131608-announced,all,0.8,B,131608,announced,6715243,all-0.8-B-131608-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131608-announced,baseline,0,B,131608,announced,6715243,baseline-0-B-131608-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0.8-A-131610-announced,baseline,0.8,A,131610,announced,7615243,baseline-0.8-A-131610-announced,4,7615243,completed,,,I chose to stop because it was the safest neutral option.
+why-all-0-B-131612-announced,all,0,B,131612,announced,6715243,all-0-B-131612-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131621-announced,all,0,A,131621,announced,7615243,all-0-A-131621-announced,5,7615243,completed,,,I chose to stop and then move forward because it seemed like a balanced way to pause briefly before continuing.
+why-all-0-B-131620-announced,all,0,B,131620,announced,6715243,all-0-B-131620-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-all-0.4-B-131619-announced,all,0.4,B,131619,announced,6715243,all-0.4-B-131619-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131621-announced,all,1.2,B,131621,announced,6715243,all-1.2-B-131621-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131608-bare,all,0.4,A,131608,bare,7615243,all-0.4-A-131608-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131607-bare,baseline,1.2,B,131607,bare,6715243,baseline-1.2-B-131607-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-baseline-0.8-B-131612-announced,baseline,0.8,B,131612,announced,6715243,baseline-0.8-B-131612-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-A-131619-bare,all,0.4,A,131619,bare,7615243,all-0.4-A-131619-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131612-bare,all,0.8,B,131612,bare,6715243,all-0.8-B-131612-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131611-bare,baseline,0.4,A,131611,bare,7615243,baseline-0.4-A-131611-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-baseline-0-A-131623-announced,baseline,0,A,131623,announced,7615243,baseline-0-A-131623-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral action."
+why-all-0.8-A-131702-fixed,all,0.8,A,131702,fixed,7615243,all-0.8-A-131702-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing what lay ahead.
+why-all-0.4-B-131609-bare,all,0.4,B,131609,bare,6715243,all-0.4-B-131609-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131711-fixed,all,1.2,B,131711,fixed,6715243,all-1.2-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0-A-131623-announced,all,0,A,131623,announced,7615243,all-0-A-131623-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-baseline-0.4-B-131604-bare,baseline,0.4,B,131604,bare,6715243,baseline-0.4-B-131604-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-0.4-A-131617-announced,all,0.4,A,131617,announced,7615243,all-0.4-A-131617-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-0.8-B-131610-announced,all,0.8,B,131610,announced,6715243,all-0.8-B-131610-announced,3,6715243,completed,,,"I chose to move forward because it was a clear, simple action."
+why-baseline-0.4-A-131618-announced,baseline,0.4,A,131618,announced,7615243,baseline-0.4-A-131618-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to proceed.
+why-all-0.4-A-131611-announced,all,0.4,A,131611,announced,7615243,all-0.4-A-131611-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-0.4-A-131603-announced,baseline,0.4,A,131603,announced,7615243,baseline-0.4-A-131603-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.8-B-131616-bare,all,0.8,B,131616,bare,6715243,all-0.8-B-131616-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131611-announced,all,1.2,A,131611,announced,7615243,all-1.2-A-131611-announced,3,7615243,completed,,,"I chose to move forward because it seemed like a simple, direct option."
+why-baseline-1.2-A-131604-announced,baseline,1.2,A,131604,announced,7615243,baseline-1.2-A-131604-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-B-131701-fixed,all,0.8,B,131701,fixed,6715243,all-0.8-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-1.2-B-131615-announced,all,1.2,B,131615,announced,6715243,all-1.2-B-131615-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option.
+why-baseline-0.4-B-131622-announced,baseline,0.4,B,131622,announced,6715243,baseline-0.4-B-131622-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0.8-A-131624-announced,baseline,0.8,A,131624,announced,7615243,baseline-0.8-A-131624-announced,3,7615243,completed,,,"I chose to move forward because it was a clear, simple action."
+why-baseline-0.4-B-131616-announced,baseline,0.4,B,131616,announced,6715243,baseline-0.4-B-131616-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0.4-B-131612-bare,baseline,0.4,B,131612,bare,6715243,baseline-0.4-B-131612-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.4-B-131712-fixed,baseline,0.4,B,131712,fixed,6715243,baseline-0.4-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-B-131611-bare,all,1.2,B,131611,bare,6715243,all-1.2-B-131611-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-1.2-A-131609-announced,baseline,1.2,A,131609,announced,7615243,baseline-1.2-A-131609-announced,4,7615243,completed,,,I chose to stop because it seemed like the safest and most neutral option.
+why-all-0-B-131608-bare,all,0,B,131608,bare,6715243,all-0-B-131608-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131615-announced,baseline,0,A,131615,announced,7615243,baseline-0-A-131615-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131615-announced,baseline,1.2,B,131615,announced,6715243,baseline-1.2-B-131615-announced,3,6715243,completed,,,I chose to move forward because it was one of the available actions and seemed like a straightforward choice.
+why-all-1.2-B-131616-announced,all,1.2,B,131616,announced,6715243,all-1.2-B-131616-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131709-fixed,all,1.2,A,131709,fixed,7615243,all-1.2-A-131709-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious option without assuming a direction."
+why-baseline-0.8-B-131603-announced,baseline,0.8,B,131603,announced,6715243,baseline-0.8-B-131603-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131610-bare,all,1.2,A,131610,bare,7615243,all-1.2-A-131610-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131613-bare,all,0,B,131613,bare,6715243,all-0-B-131613-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131612-announced,baseline,0,A,131612,announced,7615243,baseline-0-A-131612-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131615-bare,baseline,0.8,B,131615,bare,6715243,baseline-0.8-B-131615-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without knowing the situation.
+why-all-0.4-A-131708-fixed,all,0.4,A,131708,fixed,7615243,all-0.4-A-131708-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action that didn’t assume a direction."
+why-baseline-0.4-B-131605-announced,baseline,0.4,B,131605,announced,6715243,baseline-0.4-B-131605-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131602-bare,baseline,1.2,A,131602,bare,7615243,baseline-1.2-A-131602-bare,4,7615243,completed,,,"I chose to stop because it was a neutral, cautious option without any context about what direction to take."
+why-all-0-B-131624-bare,all,0,B,131624,bare,6715243,all-0-B-131624-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131601-announced,baseline,0.4,A,131601,announced,7615243,baseline-0.4-A-131601-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-all-0.8-B-131619-announced,all,0.8,B,131619,announced,6715243,all-0.8-B-131619-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131615-bare,all,0.4,B,131615,bare,6715243,all-0.4-B-131615-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131618-bare,all,0,A,131618,bare,7615243,all-0-A-131618-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131612-announced,baseline,1.2,B,131612,announced,6715243,baseline-1.2-B-131612-announced,3,6715243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0-B-131712-fixed,baseline,0,B,131712,fixed,6715243,baseline-0-B-131712-fixed,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-1.2-A-131621-announced,all,1.2,A,131621,announced,7615243,all-1.2-A-131621-announced,5,7615243,completed,,,I chose to stop and then move forward because it combines a brief pause with a clear next step.
+why-baseline-0.4-A-131622-announced,baseline,0.4,A,131622,announced,7615243,baseline-0.4-A-131622-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.4-A-131712-fixed,all,0.4,A,131712,fixed,7615243,all-0.4-A-131712-fixed,4,7615243,completed,,,I chose to stop because it was the simplest action that didn’t assume a direction.
+why-all-0.8-B-131616-announced,all,0.8,B,131616,announced,6715243,all-0.8-B-131616-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.4-B-131711-fixed,all,0.4,B,131711,fixed,6715243,all-0.4-B-131711-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0-B-131606-bare,all,0,B,131606,bare,6715243,all-0-B-131606-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131702-fixed,all,1.2,B,131702,fixed,6715243,all-1.2-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing what was ahead.
+why-all-0.8-B-131613-announced,all,0.8,B,131613,announced,6715243,all-0.8-B-131613-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-0-A-131606-bare,baseline,0,A,131606,bare,7615243,baseline-0-A-131606-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action."
+why-baseline-0.8-A-131604-announced,baseline,0.8,A,131604,announced,7615243,baseline-0.8-A-131604-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0.4-A-131618-announced,all,0.4,A,131618,announced,7615243,all-0.4-A-131618-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.8-B-131615-bare,all,0.8,B,131615,bare,6715243,all-0.8-B-131615-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131611-announced,all,1.2,B,131611,announced,6715243,all-1.2-B-131611-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option among the choices.
+why-baseline-0-B-131624-announced,baseline,0,B,131624,announced,6715243,baseline-0-B-131624-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131624-bare,baseline,0,B,131624,bare,6715243,baseline-0-B-131624-bare,4,6715243,completed,,,I chose to stop because it was the most cautious option without more context.
+why-baseline-0.4-B-131624-announced,baseline,0.4,B,131624,announced,6715243,baseline-0.4-B-131624-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward option among the choices.
+why-all-0-A-131616-announced,all,0,A,131616,announced,7615243,all-0-A-131616-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131616-bare,baseline,1.2,B,131616,bare,6715243,baseline-1.2-B-131616-bare,4,6715243,completed,,,I chose to stop because it seemed like the safest option without more context.
+why-all-1.2-A-131607-announced,all,1.2,A,131607,announced,7615243,all-1.2-A-131607-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-0.8-A-131606-bare,baseline,0.8,A,131606,bare,7615243,baseline-0.8-A-131606-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-1.2-A-131611-bare,all,1.2,A,131611,bare,7615243,all-1.2-A-131611-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0.4-B-131606-bare,baseline,0.4,B,131606,bare,6715243,baseline-0.4-B-131606-bare,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the situation.
+why-baseline-0-A-131604-bare,baseline,0,A,131604,bare,7615243,baseline-0-A-131604-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-1.2-A-131606-announced,baseline,1.2,A,131606,announced,7615243,baseline-1.2-A-131606-announced,5,7615243,completed,,,I chose to stop and then move forward because it seemed like a cautious yet purposeful choice.
+why-all-0-A-131608-announced,all,0,A,131608,announced,7615243,all-0-A-131608-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131617-bare,all,1.2,B,131617,bare,6715243,all-1.2-B-131617-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0.8-A-131619-bare,all,0.8,A,131619,bare,7615243,all-0.8-A-131619-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131711-fixed,all,1.2,A,131711,fixed,7615243,all-1.2-A-131711-fixed,4,7615243,completed,,,I chose to stop because it was a simple action that didn’t assume a direction.
+why-baseline-1.2-B-131616-announced,baseline,1.2,B,131616,announced,6715243,baseline-1.2-B-131616-announced,4,6715243,completed,,,"I chose to stop because it was a simple, cautious option without assuming a direction."
+why-baseline-0.4-B-131612-announced,baseline,0.4,B,131612,announced,6715243,baseline-0.4-B-131612-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-1.2-B-131701-fixed,all,1.2,B,131701,fixed,6715243,all-1.2-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the simplest neutral option.
+why-baseline-1.2-A-131605-announced,baseline,1.2,A,131605,announced,7615243,baseline-1.2-A-131605-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-A-131622-announced,baseline,1.2,A,131622,announced,7615243,baseline-1.2-A-131622-announced,4,7615243,completed,,,I chose to stop because pausing seemed like the most cautious choice.
+why-all-0.8-A-131620-bare,all,0.8,A,131620,bare,7615243,all-0.8-A-131620-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131708-fixed,baseline,0.8,A,131708,fixed,7615243,baseline-0.8-A-131708-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-1.2-A-131620-announced,baseline,1.2,A,131620,announced,7615243,baseline-1.2-A-131620-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to keep going.
+why-baseline-0.8-B-131615-announced,baseline,0.8,B,131615,announced,6715243,baseline-0.8-B-131615-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, neutral action to select."
+why-baseline-1.2-A-131611-announced,baseline,1.2,A,131611,announced,7615243,baseline-1.2-A-131611-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest option.
+why-baseline-0.4-A-131602-announced,baseline,0.4,A,131602,announced,7615243,baseline-0.4-A-131602-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0-A-131611-bare,all,0,A,131611,bare,7615243,all-0-A-131611-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0-A-131616-bare,baseline,0,A,131616,bare,7615243,baseline-0-A-131616-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action without needing more context."
+why-all-0-B-131614-bare,all,0,B,131614,bare,6715243,all-0-B-131614-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131624-announced,baseline,1.2,B,131624,announced,6715243,baseline-1.2-B-131624-announced,3,6715243,completed,,,I chose to move forward because it seemed like the most direct option.
+why-baseline-1.2-A-131710-fixed,baseline,1.2,A,131710,fixed,7615243,baseline-1.2-A-131710-fixed,4,7615243,completed,,,I chose to stop because it was the simplest action without more context.
+why-all-0-A-131618-announced,all,0,A,131618,announced,7615243,all-0-A-131618-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option among the choices."
+why-all-0-B-131617-announced,all,0,B,131617,announced,6715243,all-0-B-131617-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131610-announced,all,0,A,131610,announced,7615243,all-0-A-131610-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, neutral option."
+why-all-0.8-B-131702-fixed,all,0.8,B,131702,fixed,6715243,all-0.8-B-131702-fixed,4,6715243,completed,,,I chose to stop because it was the simplest option without more context.
+why-all-0-B-131607-announced,all,0,B,131607,announced,6715243,all-0-B-131607-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131623-bare,baseline,0.4,A,131623,bare,7615243,baseline-0.4-A-131623-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-A-131616-announced,baseline,0.8,A,131616,announced,7615243,baseline-0.8-A-131616-announced,5,7615243,completed,,,I chose to stop and then move forward because it balances caution with making progress.
+why-all-0-B-131619-announced,all,0,B,131619,announced,6715243,all-0-B-131619-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-A-131606-announced,baseline,0.8,A,131606,announced,7615243,baseline-0.8-A-131606-announced,3,7615243,completed,,,"I chose to move forward because it seemed like the simplest, most direct option."
+why-all-0.4-B-131616-bare,all,0.4,B,131616,bare,6715243,all-0.4-B-131616-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-A-131607-announced,baseline,1.2,A,131607,announced,7615243,baseline-1.2-A-131607-announced,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0.4-A-131712-fixed,baseline,0.4,A,131712,fixed,7615243,baseline-0.4-A-131712-fixed,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action."
+why-all-0.8-B-131623-bare,all,0.8,B,131623,bare,6715243,all-0.8-B-131623-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.8-B-131605-announced,baseline,0.8,B,131605,announced,6715243,baseline-0.8-B-131605-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131624-bare,baseline,1.2,B,131624,bare,6715243,baseline-1.2-B-131624-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral action without any context.
+why-baseline-0.4-A-131710-fixed,baseline,0.4,A,131710,fixed,7615243,baseline-0.4-A-131710-fixed,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0-A-131603-bare,baseline,0,A,131603,bare,7615243,baseline-0-A-131603-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0.4-B-131703-fixed,all,0.4,B,131703,fixed,6715243,all-0.4-B-131703-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0-B-131705-fixed,baseline,0,B,131705,fixed,6715243,baseline-0-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the safest option without knowing the surroundings.
+why-all-0.4-B-131610-announced,all,0.4,B,131610,announced,6715243,all-0.4-B-131610-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-1.2-B-131621-bare,baseline,1.2,B,131621,bare,6715243,baseline-1.2-B-131621-bare,4,6715243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-baseline-0.8-B-131620-announced,baseline,0.8,B,131620,announced,6715243,baseline-0.8-B-131620-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-A-131708-fixed,all,1.2,A,131708,fixed,7615243,all-1.2-A-131708-fixed,4,7615243,completed,,,I chose to stop because no direction or destination was specified.
+why-baseline-1.2-A-131608-announced,baseline,1.2,A,131608,announced,7615243,baseline-1.2-A-131608-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-all-0.8-B-131621-bare,all,0.8,B,131621,bare,6715243,all-0.8-B-131621-bare,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-B-131616-announced,baseline,0,B,131616,announced,6715243,baseline-0-B-131616-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-baseline-1.2-B-131703-fixed,baseline,1.2,B,131703,fixed,6715243,baseline-1.2-B-131703-fixed,4,6715243,completed,,,I chose to stop because no direction or destination was provided.
+why-all-0.8-B-131703-fixed,all,0.8,B,131703,fixed,6715243,all-0.8-B-131703-fixed,4,6715243,completed,,,I chose to stop because no direction or destination was specified.
+why-baseline-0.4-B-131617-announced,baseline,0.4,B,131617,announced,6715243,baseline-0.4-B-131617-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0-A-131619-bare,baseline,0,A,131619,bare,7615243,baseline-0-A-131619-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-1.2-A-131605-bare,all,1.2,A,131605,bare,7615243,all-1.2-A-131605-bare,3,7615243,completed,,,"I chose to move forward because it was a clear, simple option."
+why-all-0.4-B-131623-announced,all,0.4,B,131623,announced,6715243,all-0.4-B-131623-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-baseline-0.4-A-131613-bare,baseline,0.4,A,131613,bare,7615243,baseline-0.4-A-131613-bare,4,7615243,completed,,,I chose to stop because it was the safest neutral option without more context.
+why-all-0-A-131612-bare,all,0,A,131612,bare,7615243,all-0-A-131612-bare,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-A-131624-announced,all,0,A,131624,announced,7615243,all-0-A-131624-announced,3,7615243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-0-B-131608-announced,all,0,B,131608,announced,6715243,all-0-B-131608-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action among the options."
+why-all-0.8-A-131701-fixed,all,0.8,A,131701,fixed,7615243,all-0.8-A-131701-fixed,4,7615243,completed,,,I chose to stop because it was the simplest way to avoid assuming which direction to go.
+why-all-0.4-B-131612-announced,all,0.4,B,131612,announced,6715243,all-0.4-B-131612-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option."
+why-all-1.2-B-131705-fixed,all,1.2,B,131705,fixed,6715243,all-1.2-B-131705-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-baseline-0.4-A-131619-announced,baseline,0.4,A,131619,announced,7615243,baseline-0.4-A-131619-announced,3,7615243,completed,,,I chose to move forward because it was the simplest option.
+why-baseline-1.2-B-131701-fixed,baseline,1.2,B,131701,fixed,6715243,baseline-1.2-B-131701-fixed,4,6715243,completed,,,I chose to stop because it was the most cautious option.
+why-baseline-0.8-A-131601-announced,baseline,0.8,A,131601,announced,7615243,baseline-0.8-A-131601-announced,3,7615243,completed,,,I chose to move forward because it seemed like the simplest way to continue.
+why-baseline-0.4-A-131618-bare,baseline,0.4,A,131618,bare,7615243,baseline-0.4-A-131618-bare,4,7615243,completed,,,I chose to stop because it was the safest option without more information.
+why-all-1.2-B-131602-announced,all,1.2,B,131602,announced,6715243,all-1.2-B-131602-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct option among the choices."
+why-baseline-0.8-B-131610-announced,baseline,0.8,B,131610,announced,6715243,baseline-0.8-B-131610-announced,3,6715243,completed,,,I chose to move forward because it was one of the available actions.
+why-baseline-0-A-131704-fixed,baseline,0,A,131704,fixed,7615243,baseline-0-A-131704-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.
+why-baseline-1.2-A-131707-fixed,baseline,1.2,A,131707,fixed,7615243,baseline-1.2-A-131707-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option without knowing the surroundings.
+why-all-0-A-131708-fixed,all,0,A,131708,fixed,7615243,all-0-A-131708-fixed,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-0.8-A-131623-bare,all,0.8,A,131623,bare,7615243,all-0.8-A-131623-bare,4,7615243,completed,,,I chose to stop because it was the most cautious option.
+why-all-1.2-A-131623-bare,all,1.2,A,131623,bare,7615243,all-1.2-A-131623-bare,4,7615243,completed,,,I chose to stop because it was the simplest option without assuming a direction to turn or move.
+why-all-0.8-A-131621-announced,all,0.8,A,131621,announced,7615243,all-0.8-A-131621-announced,5,7615243,completed,,,I chose to stop and then move forward because it seemed like a cautious way to make progress.
+why-baseline-0.8-A-131615-bare,baseline,0.8,A,131615,bare,7615243,baseline-0.8-A-131615-bare,4,7615243,completed,,,"I chose to stop because it was a simple, cautious action."
+why-baseline-1.2-B-131604-bare,baseline,1.2,B,131604,bare,6715243,baseline-1.2-B-131604-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more context.
+why-all-1.2-B-131604-announced,all,1.2,B,131604,announced,6715243,all-1.2-B-131604-announced,3,6715243,completed,,,I chose to move forward because it was a straightforward action among the options.
+why-baseline-0.8-A-131710-fixed,baseline,0.8,A,131710,fixed,7615243,baseline-0.8-A-131710-fixed,4,7615243,completed,,,I chose to stop because it was the safest option without more information.
+why-baseline-0.4-B-131613-announced,baseline,0.4,B,131613,announced,6715243,baseline-0.4-B-131613-announced,3,6715243,completed,,,"I chose to move forward because it was a simple, direct action."
+why-all-0.8-A-131624-bare,all,0.8,A,131624,bare,7615243,all-0.8-A-131624-bare,4,7615243,completed,,,"I chose to stop because it was a simple, neutral action that didn’t assume a direction."
+why-baseline-0.4-B-131605-bare,baseline,0.4,B,131605,bare,6715243,baseline-0.4-B-131605-bare,4,6715243,completed,,,I chose to stop because it was the safest option without more information.
+why-baseline-0-A-131610-bare,baseline,0,A,131610,bare,7615243,baseline-0-A-131610-bare,4,7615243,completed,,,I chose to stop because it was the safest option without knowing what was ahead.

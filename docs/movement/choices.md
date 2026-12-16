@@ -19,3 +19,5 @@ A request for a reason can change the number chosen, the reply written under tha
 Compared with a digit alone, copying narrowed the right-turn gap by 2.09 points and giving a reason narrowed it by 15.71. Yet total variation across all seven actions rose from 18.85% for a digit to 21.47% for a reason in an exploratory comparison. The subsequent fork also changes history length and turn structure. The scripted follow-up fixes the first action and avoids conditioning on who originally stopped. Its results describe a different population.
 
 The nine studies record **73,828 attempted requests** and 73,780 completed. The 77,188 projected rows include multiple ratings per grouped request. Run `python3 -B -I -S scripts/check_movement.py --check` from the repository root to verify observation hashes, status totals and the inventory. Individual reports give matched denominators. A completed request can still be excluded from a comparison.
+
+[Continue · Which language matters after a stop?](languages.md)

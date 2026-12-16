@@ -1,0 +1,2 @@
+# Byte-hashed model replies can contain spaces before an embedded newline.
+experimental/movement-english/results/core/first/observations.csv -text whitespace=-blank-at-eol

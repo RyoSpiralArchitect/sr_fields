@@ -134,6 +134,15 @@ jobs:
           python -B -I -S scripts/check_movement.py --check
           python -B -I -S experimental/movement-next/test_study.py
           python -B -I -S experimental/movement-stop-lines/test_sweep.py
+      - name: Check language and history studies offline
+        run: |
+          for study in movement-cross movement-menu movement-history; do
+            python -B -I -S "experimental/$study/analyze.py"
+          done
+          for study in movement-english movement-cross movement-menu movement-history; do
+            python -B -I -S -m unittest discover -s "experimental/$study" -p 'test_*.py'
+            python -B -I -S "experimental/$study/verify.py"
+          done
       - name: Check regenerated research tables against the committed versions
         run: git diff --exit-code -- experimental
       - name: Save the offline download

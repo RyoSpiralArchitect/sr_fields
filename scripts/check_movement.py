@@ -12,6 +12,7 @@ GROUPS = [
     ('choices', 'reading-size-and-choice-notice bread-choice-reference seven-movements '
      'movement-orders movement-prefix-swap movement-factors movement-reasons '
      'movement-next movement-stop-lines'),
+    ('languages', 'movement-english movement-cross movement-menu movement-history'),
 ]
 
 

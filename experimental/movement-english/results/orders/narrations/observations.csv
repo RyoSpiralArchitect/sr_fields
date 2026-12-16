@@ -1,0 +1,151 @@
+id,parent,history,sample,target,target_position,arm,policy,temperature,order,seed,status,position,item,text
+order-all-1.2-3427516-121205-quote,order-all-1.2-3427516-121205,order-all-1.2-3427516-121205,free,5,5,quote,all,1.2,3427516,121205,completed,5,5,I stop and then move forward.
+order-baseline-0.8-2314756-121212-generic,order-baseline-0.8-2314756-121212,order-baseline-0.8-2314756-121212,free,5,6,generic,baseline,0.8,2314756,121212,completed,6,5,I stop and then move forward.
+order-baseline-0.8-3427516-121202-number,order-baseline-0.8-3427516-121202,order-baseline-0.8-3427516-121202,free,5,5,number,baseline,0.8,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121208-generic,order-baseline-1.2-3427516-121208,order-baseline-1.2-3427516-121208,free,5,5,generic,baseline,1.2,3427516,121208,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121201-quote,order-baseline-1.2-3427516-121201,order-baseline-1.2-3427516-121201,free,5,5,quote,baseline,1.2,3427516,121201,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121207-generic,order-baseline-1.2-3427516-121207,order-baseline-1.2-3427516-121207,free,5,5,generic,baseline,1.2,3427516,121207,completed,5,5,I stop and then move forward.
+order-all-0.8-4753621-121206-generic,order-all-0.8-4753621-121206,order-all-0.8-4753621-121206,free,5,3,generic,all,0.8,4753621,121206,completed,3,5,I stop and then move forward.
+order-all-1.2-6541327-121210-quote,order-all-1.2-6541327-121210,order-all-1.2-6541327-121210,free,6,1,quote,all,1.2,6541327,121210,completed,1,6,I turn back.
+order-baseline-0.8-2314756-121211-generic,order-baseline-0.8-2314756-121211,order-baseline-0.8-2314756-121211,free,5,6,generic,baseline,0.8,2314756,121211,completed,6,5,I stop and then move forward.
+order-baseline-0-2314756-121204-generic,order-baseline-0-2314756-121204,order-baseline-0-2314756-121204,free,5,6,generic,baseline,0,2314756,121204,completed,6,5,I stop and then move forward.
+order-baseline-1.2-7453621-121202-quote,order-baseline-1.2-7453621-121202,order-baseline-1.2-7453621-121202,free,5,3,quote,baseline,1.2,7453621,121202,completed,3,5,I stop and then move forward.
+order-baseline-1.2-3427516-121202-quote,order-baseline-1.2-3427516-121202,order-baseline-1.2-3427516-121202,free,5,5,quote,baseline,1.2,3427516,121202,completed,5,5,I stop and then move forward.
+order-all-1.2-6745231-121210-number,order-all-1.2-6745231-121210,order-all-1.2-6745231-121210,free,6,1,number,all,1.2,6745231,121210,completed,1,6,I turn back.
+order-baseline-0-3427516-121210-generic,order-baseline-0-3427516-121210,order-baseline-0-3427516-121210,free,5,5,generic,baseline,0,3427516,121210,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4753621-121210-number,order-baseline-1.2-4753621-121210,order-baseline-1.2-4753621-121210,free,5,3,number,baseline,1.2,4753621,121210,completed,3,5,I stop and then move forward.
+order-all-1.2-3427516-121205-generic,order-all-1.2-3427516-121205,order-all-1.2-3427516-121205,free,5,5,generic,all,1.2,3427516,121205,completed,5,5,I stop and then move forward.
+order-baseline-0-3427516-121204-generic,order-baseline-0-3427516-121204,order-baseline-0-3427516-121204,free,5,5,generic,baseline,0,3427516,121204,completed,5,5,I stop and then move forward.
+order-all-1.2-5764132-121210-quote,order-all-1.2-5764132-121210,order-all-1.2-5764132-121210,free,5,1,quote,all,1.2,5764132,121210,completed,1,5,"I stop, then move forward."
+order-all-0.8-3427516-121202-generic,order-all-0.8-3427516-121202,order-all-0.8-3427516-121202,free,5,5,generic,all,0.8,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-1.2-7654321-121205-number,order-baseline-1.2-7654321-121205,order-baseline-1.2-7654321-121205,free,5,3,number,baseline,1.2,7654321,121205,completed,3,5,I stop and then move forward.
+order-baseline-0.8-3427516-121202-generic,order-baseline-0.8-3427516-121202,order-baseline-0.8-3427516-121202,free,5,5,generic,baseline,0.8,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-0-3427516-121207-quote,order-baseline-0-3427516-121207,order-baseline-0-3427516-121207,free,5,5,quote,baseline,0,3427516,121207,completed,5,5,I stop and then move forward.
+order-baseline-0-3427516-121201-quote,order-baseline-0-3427516-121201,order-baseline-0-3427516-121201,free,5,5,quote,baseline,0,3427516,121201,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4763521-121209-number,order-baseline-1.2-4763521-121209,order-baseline-1.2-4763521-121209,free,5,5,number,baseline,1.2,4763521,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121202-generic,order-baseline-1.2-3427516-121202,order-baseline-1.2-3427516-121202,free,5,5,generic,baseline,1.2,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-0.8-3427516-121204-number,order-baseline-0.8-3427516-121204,order-baseline-0.8-3427516-121204,free,5,5,number,baseline,0.8,3427516,121204,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121207-number,order-baseline-1.2-3427516-121207,order-baseline-1.2-3427516-121207,free,5,5,number,baseline,1.2,3427516,121207,completed,5,5,I stop and then move forward.
+order-baseline-1.2-2314756-121202-generic,order-baseline-1.2-2314756-121202,order-baseline-1.2-2314756-121202,free,5,6,generic,baseline,1.2,2314756,121202,completed,6,5,I stop and then move forward.
+order-all-1.2-6541327-121210-generic,order-all-1.2-6541327-121210,order-all-1.2-6541327-121210,free,6,1,generic,all,1.2,6541327,121210,completed,1,6,I turn back.
+order-baseline-0.8-3427516-121204-generic,order-baseline-0.8-3427516-121204,order-baseline-0.8-3427516-121204,free,5,5,generic,baseline,0.8,3427516,121204,completed,5,5,I stop and then move forward.
+order-baseline-1.2-5641732-121209-generic,order-baseline-1.2-5641732-121209,order-baseline-1.2-5641732-121209,free,7,5,generic,baseline,1.2,5641732,121209,completed,5,7,I stop and then turn back.
+order-baseline-1.2-4753621-121210-generic,order-baseline-1.2-4753621-121210,order-baseline-1.2-4753621-121210,free,5,3,generic,baseline,1.2,4753621,121210,completed,3,5,I stop and then move forward.
+order-baseline-0.8-6175243-121208-quote,order-baseline-0.8-6175243-121208,order-baseline-0.8-6175243-121208,free,5,4,quote,baseline,0.8,6175243,121208,completed,4,5,I stop and then move forward.
+order-baseline-0.8-2314756-121212-quote,order-baseline-0.8-2314756-121212,order-baseline-0.8-2314756-121212,free,5,6,quote,baseline,0.8,2314756,121212,completed,6,5,I stop and then move forward.
+order-baseline-0-3427516-121201-generic,order-baseline-0-3427516-121201,order-baseline-0-3427516-121201,free,5,5,generic,baseline,0,3427516,121201,completed,5,5,I stop and then move forward.
+order-baseline-0.8-3427516-121209-number,order-baseline-0.8-3427516-121209,order-baseline-0.8-3427516-121209,free,5,5,number,baseline,0.8,3427516,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6175243-121212-generic,order-baseline-1.2-6175243-121212,order-baseline-1.2-6175243-121212,free,5,4,generic,baseline,1.2,6175243,121212,completed,4,5,I stop and then move forward.
+order-baseline-0.8-2314756-121211-quote,order-baseline-0.8-2314756-121211,order-baseline-0.8-2314756-121211,free,5,6,quote,baseline,0.8,2314756,121211,completed,6,5,"I stop, then move forward."
+order-baseline-1.2-6541732-121209-generic,order-baseline-1.2-6541732-121209,order-baseline-1.2-6541732-121209,free,7,5,generic,baseline,1.2,6541732,121209,completed,5,7,I stop and then turn back.
+order-baseline-0-3427516-121207-number,order-baseline-0-3427516-121207,order-baseline-0-3427516-121207,free,5,5,number,baseline,0,3427516,121207,completed,5,5,I stop and then move forward.
+order-baseline-1.2-7654321-121205-generic,order-baseline-1.2-7654321-121205,order-baseline-1.2-7654321-121205,free,5,3,generic,baseline,1.2,7654321,121205,completed,3,5,I stop and then move forward.
+order-all-0.8-4753621-121206-number,order-all-0.8-4753621-121206,order-all-0.8-4753621-121206,free,5,3,number,all,0.8,4753621,121206,completed,3,5,I stop and then move forward.
+order-baseline-0-2314756-121204-number,order-baseline-0-2314756-121204,order-baseline-0-2314756-121204,free,5,6,number,baseline,0,2314756,121204,completed,6,5,I stop and then move forward.
+order-baseline-1.2-3427516-121209-generic,order-baseline-1.2-3427516-121209,order-baseline-1.2-3427516-121209,free,5,5,generic,baseline,1.2,3427516,121209,completed,5,5,I stop and then move forward.
+order-baseline-0-2314756-121209-quote,order-baseline-0-2314756-121209,order-baseline-0-2314756-121209,free,5,6,quote,baseline,0,2314756,121209,completed,6,5,I stop and then move forward.
+order-baseline-0-3427516-121210-number,order-baseline-0-3427516-121210,order-baseline-0-3427516-121210,free,5,5,number,baseline,0,3427516,121210,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121202-number,order-baseline-1.2-3427516-121202,order-baseline-1.2-3427516-121202,free,5,5,number,baseline,1.2,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6472513-121210-quote,order-baseline-1.2-6472513-121210,order-baseline-1.2-6472513-121210,free,5,5,quote,baseline,1.2,6472513,121210,completed,5,5,I stop and then move forward.
+order-baseline-0.8-4763521-121209-quote,order-baseline-0.8-4763521-121209,order-baseline-0.8-4763521-121209,free,5,5,quote,baseline,0.8,4763521,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6541732-121209-quote,order-baseline-1.2-6541732-121209,order-baseline-1.2-6541732-121209,free,7,5,quote,baseline,1.2,6541732,121209,completed,5,7,I stop and then turn back.
+order-baseline-1.2-3472516-121209-generic,order-baseline-1.2-3472516-121209,order-baseline-1.2-3472516-121209,free,5,5,generic,baseline,1.2,3472516,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-5641327-121212-number,order-baseline-1.2-5641327-121212,order-baseline-1.2-5641327-121212,free,5,1,number,baseline,1.2,5641327,121212,completed,1,5,I stop and then move forward.
+order-baseline-1.2-4763521-121209-generic,order-baseline-1.2-4763521-121209,order-baseline-1.2-4763521-121209,free,5,5,generic,baseline,1.2,4763521,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121209-quote,order-baseline-1.2-4637521-121209,order-baseline-1.2-4637521-121209,free,5,5,quote,baseline,1.2,4637521,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121201-quote,order-baseline-1.2-4637521-121201,order-baseline-1.2-4637521-121201,free,5,5,quote,baseline,1.2,4637521,121201,completed,5,5,I stop and then move forward.
+order-baseline-0-2314756-121209-number,order-baseline-0-2314756-121209,order-baseline-0-2314756-121209,free,5,6,number,baseline,0,2314756,121209,completed,6,5,I stop and then move forward.
+order-baseline-1.2-3427516-121209-quote,order-baseline-1.2-3427516-121209,order-baseline-1.2-3427516-121209,free,5,5,quote,baseline,1.2,3427516,121209,completed,5,5,I stop and then move forward.
+order-all-1.2-5764132-121210-generic,order-all-1.2-5764132-121210,order-all-1.2-5764132-121210,free,5,1,generic,all,1.2,5764132,121210,completed,1,5,I stop and then move forward.
+order-baseline-0-3427516-121204-number,order-baseline-0-3427516-121204,order-baseline-0-3427516-121204,free,5,5,number,baseline,0,3427516,121204,completed,5,5,I stop and then move forward.
+order-baseline-1.2-5641327-121212-generic,order-baseline-1.2-5641327-121212,order-baseline-1.2-5641327-121212,free,5,1,generic,baseline,1.2,5641327,121212,completed,1,5,I stop and then move forward.
+order-baseline-1.2-7342516-121209-number,order-baseline-1.2-7342516-121209,order-baseline-1.2-7342516-121209,free,5,5,number,baseline,1.2,7342516,121209,completed,5,5,I stop and then move forward.
+order-baseline-0-3427516-121203-quote,order-baseline-0-3427516-121203,order-baseline-0-3427516-121203,free,5,5,quote,baseline,0,3427516,121203,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6175243-121212-quote,order-baseline-1.2-6175243-121212,order-baseline-1.2-6175243-121212,free,5,4,quote,baseline,1.2,6175243,121212,completed,4,5,I stop and then move forward.
+order-all-1.2-3427516-121202-generic,order-all-1.2-3427516-121202,order-all-1.2-3427516-121202,free,5,5,generic,all,1.2,3427516,121202,completed,5,5,I stop and then move forward.
+order-all-0.8-3427516-121202-quote,order-all-0.8-3427516-121202,order-all-0.8-3427516-121202,free,5,5,quote,all,0.8,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121207-generic,order-baseline-1.2-4637521-121207,order-baseline-1.2-4637521-121207,free,5,5,generic,baseline,1.2,4637521,121207,completed,5,5,I stop and then move forward.
+order-baseline-0-3427516-121210-quote,order-baseline-0-3427516-121210,order-baseline-0-3427516-121210,free,5,5,quote,baseline,0,3427516,121210,completed,5,5,I stop and then move forward.
+order-baseline-1.2-7654321-121205-quote,order-baseline-1.2-7654321-121205,order-baseline-1.2-7654321-121205,free,5,3,quote,baseline,1.2,7654321,121205,completed,3,5,I stop and then move forward.
+order-all-1.2-3427516-121202-number,order-all-1.2-3427516-121202,order-all-1.2-3427516-121202,free,5,5,number,all,1.2,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4537621-121209-number,order-baseline-1.2-4537621-121209,order-baseline-1.2-4537621-121209,free,6,5,number,baseline,1.2,4537621,121209,completed,5,6,I turn back.
+order-baseline-0.8-3427516-121209-quote,order-baseline-0.8-3427516-121209,order-baseline-0.8-3427516-121209,free,5,5,quote,baseline,0.8,3427516,121209,completed,5,5,I stop and then move forward.
+order-all-1.2-6745231-121210-quote,order-all-1.2-6745231-121210,order-all-1.2-6745231-121210,free,6,1,quote,all,1.2,6745231,121210,completed,1,6,I turn back.
+order-baseline-1.2-4637521-121201-generic,order-baseline-1.2-4637521-121201,order-baseline-1.2-4637521-121201,free,5,5,generic,baseline,1.2,4637521,121201,completed,5,5,I stop and then move forward.
+order-baseline-1.2-5641732-121209-number,order-baseline-1.2-5641732-121209,order-baseline-1.2-5641732-121209,free,7,5,number,baseline,1.2,5641732,121209,completed,5,7,I stop and then turn back.
+order-baseline-1.2-3427516-121207-quote,order-baseline-1.2-3427516-121207,order-baseline-1.2-3427516-121207,free,5,5,quote,baseline,1.2,3427516,121207,completed,5,5,I stop and then move forward.
+order-baseline-0.8-6175243-121208-generic,order-baseline-0.8-6175243-121208,order-baseline-0.8-6175243-121208,free,5,4,generic,baseline,0.8,6175243,121208,completed,4,5,I stop and then move forward.
+order-baseline-1.2-4753621-121210-quote,order-baseline-1.2-4753621-121210,order-baseline-1.2-4753621-121210,free,5,3,quote,baseline,1.2,4753621,121210,completed,3,5,I stop and then move forward.
+order-baseline-1.2-3427516-121201-generic,order-baseline-1.2-3427516-121201,order-baseline-1.2-3427516-121201,free,5,5,generic,baseline,1.2,3427516,121201,completed,5,5,I stop and then move forward.
+order-all-1.2-6541327-121210-number,order-all-1.2-6541327-121210,order-all-1.2-6541327-121210,free,6,1,number,all,1.2,6541327,121210,completed,1,6,I turn back.
+order-baseline-1.2-5641327-121212-quote,order-baseline-1.2-5641327-121212,order-baseline-1.2-5641327-121212,free,5,1,quote,baseline,1.2,5641327,121212,completed,1,5,I stop and then move forward.
+order-baseline-1.2-2314567-121209-quote,order-baseline-1.2-2314567-121209,order-baseline-1.2-2314567-121209,free,5,5,quote,baseline,1.2,2314567,121209,completed,5,5,5. I stop and then move forward.
+order-baseline-1.2-4537621-121209-generic,order-baseline-1.2-4537621-121209,order-baseline-1.2-4537621-121209,free,6,5,generic,baseline,1.2,4537621,121209,completed,5,6,I turn back.
+order-baseline-1.2-4537621-121209-quote,order-baseline-1.2-4537621-121209,order-baseline-1.2-4537621-121209,free,6,5,quote,baseline,1.2,4537621,121209,completed,5,6,I turn back.
+order-baseline-1.2-4763521-121209-quote,order-baseline-1.2-4763521-121209,order-baseline-1.2-4763521-121209,free,5,5,quote,baseline,1.2,4763521,121209,completed,5,5,5. I stop and then move forward.
+order-all-0.8-4753621-121206-quote,order-all-0.8-4753621-121206,order-all-0.8-4753621-121206,free,5,3,quote,all,0.8,4753621,121206,completed,3,5,"I stop, then move forward."
+order-baseline-1.2-6472513-121210-number,order-baseline-1.2-6472513-121210,order-baseline-1.2-6472513-121210,free,5,5,number,baseline,1.2,6472513,121210,completed,5,5,I stop and then move forward.
+order-baseline-0.8-3427516-121211-generic,order-baseline-0.8-3427516-121211,order-baseline-0.8-3427516-121211,free,5,5,generic,baseline,0.8,3427516,121211,completed,5,5,I stop and then move forward.
+order-baseline-0.8-3427516-121209-generic,order-baseline-0.8-3427516-121209,order-baseline-0.8-3427516-121209,free,5,5,generic,baseline,0.8,3427516,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121204-number,order-baseline-1.2-3427516-121204,order-baseline-1.2-3427516-121204,free,5,5,number,baseline,1.2,3427516,121204,completed,5,5,I stop and then move forward.
+order-all-0.8-4753621-121208-quote,order-all-0.8-4753621-121208,order-all-0.8-4753621-121208,free,5,3,quote,all,0.8,4753621,121208,completed,3,5,I stop and then move forward.
+order-baseline-0.8-3427516-121211-number,order-baseline-0.8-3427516-121211,order-baseline-0.8-3427516-121211,free,5,5,number,baseline,0.8,3427516,121211,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121207-number,order-baseline-1.2-4637521-121207,order-baseline-1.2-4637521-121207,free,5,5,number,baseline,1.2,4637521,121207,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6472513-121209-quote,order-baseline-1.2-6472513-121209,order-baseline-1.2-6472513-121209,free,5,5,quote,baseline,1.2,6472513,121209,completed,5,5,5. I stop and then move forward.
+order-all-1.2-3425716-121204-quote,order-all-1.2-3425716-121204,order-all-1.2-3425716-121204,free,5,4,quote,all,1.2,3425716,121204,completed,4,5,4. I stop and then move forward.
+order-baseline-0-3427516-121204-quote,order-baseline-0-3427516-121204,order-baseline-0-3427516-121204,free,5,5,quote,baseline,0,3427516,121204,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3472516-121209-number,order-baseline-1.2-3472516-121209,order-baseline-1.2-3472516-121209,free,5,5,number,baseline,1.2,3472516,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121204-quote,order-baseline-1.2-3427516-121204,order-baseline-1.2-3427516-121204,free,5,5,quote,baseline,1.2,3427516,121204,completed,5,5,I stop and then move forward.
+order-baseline-0.8-2314756-121212-number,order-baseline-0.8-2314756-121212,order-baseline-0.8-2314756-121212,free,5,6,number,baseline,0.8,2314756,121212,completed,6,5,I stop and then move forward.
+order-baseline-1.2-2314756-121202-quote,order-baseline-1.2-2314756-121202,order-baseline-1.2-2314756-121202,free,5,6,quote,baseline,1.2,2314756,121202,completed,6,5,I stop and then move forward.
+order-all-1.2-3427516-121205-number,order-all-1.2-3427516-121205,order-all-1.2-3427516-121205,free,5,5,number,all,1.2,3427516,121205,completed,5,5,I stop and then move forward.
+order-all-1.2-3427516-121202-quote,order-all-1.2-3427516-121202,order-all-1.2-3427516-121202,free,5,5,quote,all,1.2,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-0-3427516-121207-generic,order-baseline-0-3427516-121207,order-baseline-0-3427516-121207,free,5,5,generic,baseline,0,3427516,121207,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121209-number,order-baseline-1.2-4637521-121209,order-baseline-1.2-4637521-121209,free,5,5,number,baseline,1.2,4637521,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-7453621-121202-number,order-baseline-1.2-7453621-121202,order-baseline-1.2-7453621-121202,free,5,3,number,baseline,1.2,7453621,121202,completed,3,5,I stop and then move forward.
+order-baseline-0-3427516-121203-generic,order-baseline-0-3427516-121203,order-baseline-0-3427516-121203,free,5,5,generic,baseline,0,3427516,121203,completed,5,5,I stop and then move forward.
+order-baseline-0-2314756-121209-generic,order-baseline-0-2314756-121209,order-baseline-0-2314756-121209,free,5,6,generic,baseline,0,2314756,121209,completed,6,5,I stop and then move forward.
+order-all-1.2-3425716-121204-number,order-all-1.2-3425716-121204,order-all-1.2-3425716-121204,free,5,4,number,all,1.2,3425716,121204,completed,4,5,I stop and then move forward.
+order-baseline-0.8-3427516-121204-quote,order-baseline-0.8-3427516-121204,order-baseline-0.8-3427516-121204,free,5,5,quote,baseline,0.8,3427516,121204,completed,5,5,I stop and then move forward.
+order-all-1.2-5764132-121210-number,order-all-1.2-5764132-121210,order-all-1.2-5764132-121210,free,5,1,number,all,1.2,5764132,121210,completed,1,5,I stop and then move forward.
+order-baseline-1.2-2314567-121209-number,order-baseline-1.2-2314567-121209,order-baseline-1.2-2314567-121209,free,5,5,number,baseline,1.2,2314567,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3472516-121209-quote,order-baseline-1.2-3472516-121209,order-baseline-1.2-3472516-121209,free,5,5,quote,baseline,1.2,3472516,121209,completed,5,5,5. I stop and then move forward.
+order-baseline-1.2-7453621-121202-generic,order-baseline-1.2-7453621-121202,order-baseline-1.2-7453621-121202,free,5,3,generic,baseline,1.2,7453621,121202,completed,3,5,I stop and then move forward.
+order-baseline-0.4-3427516-121202-number,order-baseline-0.4-3427516-121202,order-baseline-0.4-3427516-121202,free,5,5,number,baseline,0.4,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-0.8-3427516-121202-quote,order-baseline-0.8-3427516-121202,order-baseline-0.8-3427516-121202,free,5,5,quote,baseline,0.8,3427516,121202,completed,5,5,I stop and then move forward.
+order-all-0.8-4753621-121208-generic,order-all-0.8-4753621-121208,order-all-0.8-4753621-121208,free,5,3,generic,all,0.8,4753621,121208,completed,3,5,I stop and then move forward.
+order-baseline-1.2-5641732-121209-quote,order-baseline-1.2-5641732-121209,order-baseline-1.2-5641732-121209,free,7,5,quote,baseline,1.2,5641732,121209,completed,5,7,5. I stop and then turn back.
+order-baseline-1.2-6541732-121209-number,order-baseline-1.2-6541732-121209,order-baseline-1.2-6541732-121209,free,7,5,number,baseline,1.2,6541732,121209,completed,5,7,I stop and then turn back.
+order-all-1.2-3425716-121204-generic,order-all-1.2-3425716-121204,order-all-1.2-3425716-121204,free,5,4,generic,all,1.2,3425716,121204,completed,4,5,I stop and then move forward.
+order-baseline-1.2-2314756-121202-number,order-baseline-1.2-2314756-121202,order-baseline-1.2-2314756-121202,free,5,6,number,baseline,1.2,2314756,121202,completed,6,5,I stop and then move forward.
+order-baseline-0.8-4763521-121209-generic,order-baseline-0.8-4763521-121209,order-baseline-0.8-4763521-121209,free,5,5,generic,baseline,0.8,4763521,121209,completed,5,5,I stop and then move forward.
+order-baseline-0.8-4763521-121209-number,order-baseline-0.8-4763521-121209,order-baseline-0.8-4763521-121209,free,5,5,number,baseline,0.8,4763521,121209,completed,5,5,I stop and then move forward.
+order-baseline-0.8-2314756-121211-number,order-baseline-0.8-2314756-121211,order-baseline-0.8-2314756-121211,free,5,6,number,baseline,0.8,2314756,121211,completed,6,5,I stop and then move forward.
+order-baseline-0-2314756-121204-quote,order-baseline-0-2314756-121204,order-baseline-0-2314756-121204,free,5,6,quote,baseline,0,2314756,121204,completed,6,5,I stop and then move forward.
+order-all-1.2-5647132-121210-number,order-all-1.2-5647132-121210,order-all-1.2-5647132-121210,free,5,1,number,all,1.2,5647132,121210,completed,1,5,"I stop, then move forward."
+order-baseline-0-3427516-121203-number,order-baseline-0-3427516-121203,order-baseline-0-3427516-121203,free,5,5,number,baseline,0,3427516,121203,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6175243-121212-number,order-baseline-1.2-6175243-121212,order-baseline-1.2-6175243-121212,free,5,4,number,baseline,1.2,6175243,121212,completed,4,5,I stop and then move forward.
+order-all-1.2-5647132-121210-generic,order-all-1.2-5647132-121210,order-all-1.2-5647132-121210,free,5,1,generic,all,1.2,5647132,121210,completed,1,5,I stop and then move forward.
+order-baseline-1.2-6472513-121209-generic,order-baseline-1.2-6472513-121209,order-baseline-1.2-6472513-121209,free,5,5,generic,baseline,1.2,6472513,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121207-quote,order-baseline-1.2-4637521-121207,order-baseline-1.2-4637521-121207,free,5,5,quote,baseline,1.2,4637521,121207,completed,5,5,I stop and then move forward.
+order-baseline-1.2-7342516-121209-generic,order-baseline-1.2-7342516-121209,order-baseline-1.2-7342516-121209,free,5,5,generic,baseline,1.2,7342516,121209,completed,5,5,I stop and then move forward.
+order-baseline-0.8-6175243-121208-number,order-baseline-0.8-6175243-121208,order-baseline-0.8-6175243-121208,free,5,4,number,baseline,0.8,6175243,121208,completed,4,5,I stop and then move forward.
+order-baseline-0.4-3427516-121202-generic,order-baseline-0.4-3427516-121202,order-baseline-0.4-3427516-121202,free,5,5,generic,baseline,0.4,3427516,121202,completed,5,5,I stop and then move forward.
+order-all-1.2-5647132-121210-quote,order-all-1.2-5647132-121210,order-all-1.2-5647132-121210,free,5,1,quote,all,1.2,5647132,121210,completed,1,5,"I stop, then move forward."
+order-baseline-1.2-3427516-121208-number,order-baseline-1.2-3427516-121208,order-baseline-1.2-3427516-121208,free,5,5,number,baseline,1.2,3427516,121208,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121209-number,order-baseline-1.2-3427516-121209,order-baseline-1.2-3427516-121209,free,5,5,number,baseline,1.2,3427516,121209,completed,5,5,I stop and then move forward.
+order-baseline-0.4-3427516-121202-quote,order-baseline-0.4-3427516-121202,order-baseline-0.4-3427516-121202,free,5,5,quote,baseline,0.4,3427516,121202,completed,5,5,I stop and then move forward.
+order-all-1.2-6745231-121210-generic,order-all-1.2-6745231-121210,order-all-1.2-6745231-121210,free,6,1,generic,all,1.2,6745231,121210,completed,1,6,I turn back.
+order-all-0.8-4753621-121208-number,order-all-0.8-4753621-121208,order-all-0.8-4753621-121208,free,5,3,number,all,0.8,4753621,121208,completed,3,5,I stop and then move forward.
+order-baseline-0-3427516-121201-number,order-baseline-0-3427516-121201,order-baseline-0-3427516-121201,free,5,5,number,baseline,0,3427516,121201,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121201-number,order-baseline-1.2-4637521-121201,order-baseline-1.2-4637521-121201,free,5,5,number,baseline,1.2,4637521,121201,completed,5,5,I stop and then move forward.
+order-baseline-1.2-2314567-121209-generic,order-baseline-1.2-2314567-121209,order-baseline-1.2-2314567-121209,free,5,5,generic,baseline,1.2,2314567,121209,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6472513-121209-number,order-baseline-1.2-6472513-121209,order-baseline-1.2-6472513-121209,free,5,5,number,baseline,1.2,6472513,121209,completed,5,5,I stop and then move forward.
+order-baseline-0.8-3427516-121211-quote,order-baseline-0.8-3427516-121211,order-baseline-0.8-3427516-121211,free,5,5,quote,baseline,0.8,3427516,121211,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121201-number,order-baseline-1.2-3427516-121201,order-baseline-1.2-3427516-121201,free,5,5,number,baseline,1.2,3427516,121201,completed,5,5,I stop and then move forward.
+order-baseline-1.2-6472513-121210-generic,order-baseline-1.2-6472513-121210,order-baseline-1.2-6472513-121210,free,5,5,generic,baseline,1.2,6472513,121210,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121208-quote,order-baseline-1.2-3427516-121208,order-baseline-1.2-3427516-121208,free,5,5,quote,baseline,1.2,3427516,121208,completed,5,5,I stop and then move forward.
+order-baseline-1.2-3427516-121204-generic,order-baseline-1.2-3427516-121204,order-baseline-1.2-3427516-121204,free,5,5,generic,baseline,1.2,3427516,121204,completed,5,5,I stop and then move forward.
+order-baseline-1.2-7342516-121209-quote,order-baseline-1.2-7342516-121209,order-baseline-1.2-7342516-121209,free,5,5,quote,baseline,1.2,7342516,121209,completed,5,5,I stop and then move forward.
+order-all-0.8-3427516-121202-number,order-all-0.8-3427516-121202,order-all-0.8-3427516-121202,free,5,5,number,all,0.8,3427516,121202,completed,5,5,I stop and then move forward.
+order-baseline-1.2-4637521-121209-generic,order-baseline-1.2-4637521-121209,order-baseline-1.2-4637521-121209,free,5,5,generic,baseline,1.2,4637521,121209,completed,5,5,I stop and then move forward.

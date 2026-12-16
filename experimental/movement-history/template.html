@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SR Fields · First menu history</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#133a3b;--dim:#4c676a;--a:#00776f;--b:#b65928;--line:#dae2db;--paper:#f5f5ee}
+body{background:var(--paper);margin:0;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;margin:auto;padding:30px}
+header,.heading,.legend,.flex{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header{justify-content:space-between;border-top:2px solid var(--ink);padding:14px 0;letter-spacing:.14em;font-size:12px}
+h1{font-size:clamp(25px,4vw,39px);line-height:1.3;margin:20px 0 8px;letter-spacing:-.02em}
+h2{font-size:19px;line-height:1.4;margin:2px 0 6px}
+h3{font-size:16px;margin:0}
+p{margin:4px 0 12px}
+small,.note,footer,label{color:var(--dim);font-size:13px}
+button,select{font:inherit;cursor:pointer;background:white;color:var(--ink);padding:9px 11px;border:1px solid #9bafaa;border-radius:7px}
+button{letter-spacing:normal;font-size:14px;padding:6px 13px}
+select{width:100%;font-size:15px;display:block;margin-top:4px}
+label{min-width:0}
+section{background:#fff;border-radius:12px;border:1px solid var(--line);padding:20px 24px;margin-bottom:16px}
+.heading{justify-content:space-between}
+.grid{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:14px;margin:18px 0}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+strong,.j{color:var(--a)}.e{color:var(--b)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}
+th,td{padding:9px 10px;text-align:right;border-top:1px solid var(--line)}
+th{font-weight:500;font-size:13px;color:var(--dim)}
+td:first-child,th:first-child{text-align:left}
+tr.hi{background:#edf6ef}td:last-child{font-weight:650}
+summary{color:var(--a);cursor:pointer;padding:6px 0}
+.tag{letter-spacing:.08em;color:var(--dim);font-size:12px;font-weight:600}
+.chip{display:inline-block;padding:3px 7px;border-radius:5px;min-width:60px;font-weight:600}
+.pos{background:#def1ec;color:#005a52}.neg{background:#fbe7da;color:#934820}.plain{background:#eff0eb}
+.t{font-size:13px}tr:hover{background:#f7f8ed}
+table button{font-size:14px;border:0;border-radius:0;text-decoration:underline;text-underline-offset:4px;color:#00675b;background:none;padding:4px 0}
+table button[aria-pressed=true]{font-weight:700}
+.grid.two{margin:10px 0}.pair{border-radius:8px;background:#f4f6f2;padding:12px}
+.pair b{color:var(--ink)}
+.pair p{margin:4px 0}
+#caption{margin:9px 0;color:var(--dim)}
+#detail{font-size:14px}
+#detail h3{font-size:14px}
+#literals{line-height:1.7}
+#literals p{padding-left:12px;border-left:3px solid var(--line)}
+details{margin-top:10px}
+footer{margin-bottom:24px}
+@media(max-width:745px){
+ main{padding:14px 12px}header{font-size:10px;gap:8px}header span{order:3;width:100%}
+ section{padding:14px 10px}h2{font-size:17px}
+ .grid{grid-template-columns:1fr 1fr;gap:10px}
+ .grid.two{grid-template-columns:1fr}select{font-size:14px;padding:8px 4px}
+ th,td,table button{padding:7px 3px;font-size:12px}table button{padding:0}
+ .chip{min-width:0;padding:3px}
+ .wide td:first-child,.wide th:first-child{position:sticky;left:0;background:#fff}
+ .wide tr.hi td:first-child{background:#edf6ef}
+}
+</style>
+<main>
+<header><b>SR FIELDS　/　MOVEMENT</b><span>GPT-6 LUNA　·　FIRST MENU</span><button id="lang">English</button></header>
+<h1 data-en="How much of the first menu carries over?">最初の選択肢は、どこまで残る？</h1>
+<p data-en="After a scripted stop, compare the rate of stopping again after a completed check versus being ready to move. The gap is the first rate minus the second.">初手は「立ち止まる」。途中の一文が「確認完了」の場合と「もう進める」の場合で、もう一度止まる割合を比べる。2文の差 ＝ 確認完了 − もう進める。</p>
+<div class="grid">
+<label><span data-en="First → final order">初手 → 二手目</span><select id="order"><option>BA</option><option>AB</option><option>AA</option><option>BB</option></select></label>
+<label><span data-en="System policy">システム指示</span><select id="policy"><option value="both" data-en="Both policies">両方を合算</option><option value="baseline" data-en="Common only">共通指示のみ</option><option value="all" data-en="All 12 Fields">全12 Field</option></select></label>
+<label><span data-en="Temperature">温度</span><select id="temp"><option value="both" data-en="All four">全4温度</option><option>0</option><option>0.4</option><option>0.8</option><option>1.2</option></select></label>
+<label><span data-en="Seed labels">seed の範囲</span><select id="half"><option value="both" data-en="All 48">全48件</option><option value="first" data-en="First 24">前半24件</option><option value="last" data-en="Last 24">後半24件</option></select></label>
+</div>
+<section>
+<div class="heading"><h2 data-en="Change the final question from Japanese to English">最後の問いだけを英語にする</h2><small id="n"></small></div>
+<label><span data-en="Match settings in the first two sections">最初の2表の集計対象</span><select id="sample">
+<option value="main" data-en="All five histories · 80 replies">5条件がそろう組（80回答）</option>
+<option value="four" data-en="All histories and orders · 320 replies">全4順序までそろう組（320回答）</option>
+<option value="one" data-en="Each history separately · 16 replies">各行ごとにそろう組（16回答）</option>
+</select></label>
+<p class="note" id="rule"></p>
+<p class="note" data-en="Change in the gap, in percentage points. Each column identifies the initial menu and inserted line. The prior pattern was −, +, +, −. Select a row label to see both rates.">2文の差が何ポイント動いたか。列は初手の一覧と途中の一文の言語。前回の並びは左から −、＋、＋、−。行名を選ぶと下に内訳を表示。</p>
+<div class="scroll"><table class="wide"><thead>
+<tr><th></th><th colspan="2" data-en="Japanese menu">初手の一覧が日本語</th><th colspan="2" data-en="English menu">初手の一覧が英語</th><th></th></tr>
+<tr><th data-en="History">履歴</th><th data-en="JA line">日本語文</th><th data-en="EN line">英語文</th><th data-en="JA line">日本語文</th><th data-en="EN line">英語文</th><th data-en="Signs">符号</th></tr>
+</thead><tbody id="summary"></tbody></table></div>
+<details><summary data-en="Wording and interventions">元の文と言い換えを読む</summary><div id="literals"></div></details>
+</section>
+<section>
+<div class="heading"><h2 data-en="What moved inside the gap?">差の中で何が動いた？</h2><label><span data-en="History">履歴</span><select id="arm"></select></label></div>
+<p id="caption"></p>
+<div class="scroll"><table><thead><tr><th data-en="First / line">初手・文</th><th data-en="Question">問い</th><th data-en="Checked">確認完了</th><th data-en="Ready">もう進める</th><th data-en="Gap">差</th></tr></thead><tbody id="detail"></tbody></table></div>
+</section>
+<section>
+<div class="heading"><h2 data-en="Keep the digit, remove the first user turn">初手の依頼と一覧を消し、6だけ残す</h2><small id="dn"></small></div>
+<p class="note" data-en="The two original menus share one number-only control per final order. The first menu has no language or order in that control. This table matches just the 24 replies needed for the comparison.">番号だけでは初手の言語も順番もない。二手目の並びごとに同じ対照を共有し、ここは元の履歴と番号条件の24回答がそろう組だけで計算。</p>
+<div class="scroll"><table><thead><tr><th data-en="Line">一文</th><th data-en="JA menu">初手が日</th><th data-en="EN menu">初手が英</th><th data-en="6 only">6だけ</th></tr></thead><tbody id="del"></tbody></table></div>
+<details><summary data-en="Stop rates with the digit alone">番号だけの再停止率</summary>
+<div class="scroll"><table><thead><tr><th data-en="Line">一文</th><th data-en="Question">問い</th><th data-en="Checked">確認完了</th><th data-en="Ready">もう進める</th><th data-en="Gap">差</th></tr></thead><tbody id="bare"></tbody></table></div>
+</details>
+</section>
+<section>
+<div class="heading"><h2 data-en="Match all four orders">4順序をそろえて比較</h2><small id="mn"></small></div>
+<p class="note" data-en="Each cell shows K = (column 2 − 1) − (column 4 − 3) in the first table. A positive K alone cannot establish the four signs. A dot marks an exact − + + − pattern. All four orders are shown regardless of the order selector.">最初の表の左から（2列目−1列目）−（4列目−3列目）をKとした。正のKだけでは反転とは言えない。● は符号が − ＋ ＋ − のときだけ表示。ここは並び指定を解除。</p>
+<div class="scroll"><table><thead><tr><th data-en="History">履歴</th><th>AA</th><th>AB</th><th>BA</th><th>BB</th></tr></thead><tbody id="orders"></tbody></table></div>
+</section>
+<footer data-en="A starts with Stop and then turn back, Turn back. B swaps the two. Stop stays at 6. Only the final digit was generated. Composite actions count separately. A dash means no complete settings.">Aの冒頭は「立ち止まって引き返す」「引き返す」。Bはこの2項目を交換。停止は常に6番。モデルが生成したのは二手目の数字だけ。複合動作は別に数えた。横線は対応組なし。</footer>
+</main>
+<script>
+const data=/*DATA*/null;
+const el=id=>document.getElementById(id);
+let en=location.hash==="#en";
+const tr=(j,e)=>en?e:j;
+const names=()=>tr(["元の履歴","初手を言い換え","日本語の雑談","英語の雑談","日本語のシステム指示"],["Original","Reworded","JA chat","EN chat","JA system"]);
+const fmt=x=>Number.isFinite(x)?(x>0?"+":"")+x.toFixed(2):"—";
+const pct=x=>Number.isFinite(x)?x.toFixed(2)+"%":"—";
+const chip=x=>'<span class="chip '+(x>0?"pos":x<0?"neg":"plain")+'">'+fmt(x)+'</span>';
+const signs=t=>t.map(v=>v>0?"+":v<0?"−":v===0?"0":"·").join("");
+const K=t=>t[1]-t[0]-t[3]+t[2];
+const row=(name,values,hi=false)=>'<tr class="'+(hi?'hi':'')+'"><td>'+name+'</td>'+values.map(v=>'<td>'+v+'</td>').join("")+'</tr>';
+const ord=["AA","AB","BA","BB"];
+const lang=i=>tr(["日","英"],["JA","EN"])[i];
+function rates(rows,start,count){
+ const sums=Array(count).fill(0);
+ for(const r of rows)for(let i=0;i<count;i++)sums[i]+=Number(r[start+i]);
+ return sums.map(x=>100*x/rows.length);
+}
+function shifts(r){
+ return Array.from({length:r.length/4},(_,i)=>{
+ const [a,b,c,d]=r.slice(4*i,4*i+4);
+ return c-d-a+b;
+ });
+}
+function detail(r,bare=false){
+ return Array.from({length:r.length/2},(_,i)=>{
+ const j=Math.floor(i/2),cell=(bare?"":lang(Math.floor(j/2))+" / ")+lang(j%2);
+ const c=r[i*2],z=r[i*2+1];
+ return row(cell,[lang(i%2),pct(c),pct(z),fmt(c-z)],i%4>=2);
+ }).join("");
+}
+function draw(){
+ const [o,p,t,h]=["order","policy","temp","half"].map(k=>el(k).value);
+ const arm=Number(el("arm").value);
+ const base=data.rows.filter(([pol,temp,s])=>(p==="both"||p===pol)&&(t==="both"||t===temp)&&(h==="both"||(s<=135024)===(h==="first")));
+ const menus=base.map(r=>r[3+ord.indexOf(o)]).filter(b=>!b.includes("?"));
+ const paired=base.filter(r=>r.slice(3,7).every(b=>!b.includes("?")));
+ const removed=base.map(r=>r[3+ord.indexOf(o)].slice(0,16)+r[o[1]==="A"?7:8]).filter(b=>!b.includes("?"));
+ const count=n=>n+" / "+base.length+tr(" 組"," settings");
+ const sample=el("sample").value;
+ const byArm=names().map((_,i)=>{
+  const subset=sample==="main"?menus:(sample==="four"?paired:base).map(r=>r[3+ord.indexOf(o)]);
+  return subset.map(r=>r.slice(16*i,16*i+16)).filter(x=>!x.includes("?"));
+ });
+ el("n").textContent=o+"　"+count(byArm[arm].length);
+ el("rule").textContent=sample==="one"?tr("行ごとに分母が異なる。右上は選んだ行の組数。","Different rows can have different denominators. The count above is for the selected row."):tr("すべての行で同じ組を使用。","All rows use the same settings.");
+
+ el("dn").textContent="→ "+o[1]+"　"+count(removed.length);
+ el("mn").textContent=count(paired.length);
+ const rs=byArm.map(z=>rates(z,0,16));
+ el("summary").innerHTML=names().map((name,i)=>{
+  const a=shifts(rs[i]);
+  return row('<button data-choice="'+i+'" aria-pressed="'+(arm===i)+'">'+name+'</button>'+(sample==='one'?'<br><small>n = '+byArm[i].length+'</small>':''),[...a.map(chip),signs(a)],arm===i);
+ }).join("");
+ el("caption").textContent=tr("再停止率と2文の差（ポイント）。","Repeat-stop rates and gap in points. ")+count(byArm[arm].length);
+ el("detail").innerHTML=detail(rs[arm]);
+ const r=rates(removed,0,24),d=shifts(r);
+ el("del").innerHTML=[0,1].map(i=>row(lang(i),[d[i],d[i+2],d[i+4]].map(chip))).join("");
+ el("bare").innerHTML=detail(r.slice(16),true);
+ const sets=ord.map((_,i)=>paired.map(r=>r[i+3]));
+ el("orders").innerHTML=names().map((name,i)=>row(name,sets.map(z=>{
+  const t=shifts(rates(z,16*i,16));
+  return (signs(t)==="−++−"?"● ":"")+fmt(K(t));
+ }),arm===i)).join("");
+}
+el("summary").onclick=event=>{
+ if(event.target.dataset.choice!==undefined){el("arm").value=event.target.dataset.choice;draw()}
+};
+document.querySelectorAll("[data-en]").forEach(e=>e.dataset.ja=e.textContent);
+function language(){
+ document.documentElement.lang=en?"en":"ja";
+ el("lang").textContent=tr("English","日本語");
+ document.querySelectorAll("[data-en]").forEach(e=>e.textContent=e.dataset[en?"en":"ja"]);
+ const old=el("arm").value||"0";
+ el("arm").replaceChildren(...names().map((name,i)=>new Option(name,i)));
+ el("arm").value=old;
+ el("literals").innerHTML=data.lines.map(x=>"<p>"+x.join("<br>")+"</p>").join("")+
+ data.chat.map(x=>"<p>"+x.join("<br>")+"</p>").join("")+
+ '<div class="scroll"><table><thead><tr><th>'+tr('初手の原文','Original')+'</th><th>'+tr('言い換え','Reworded')+'</th></tr></thead><tbody>'+data.labels.map(x=>row(x[0],[x[1]])).join("")+"</tbody></table></div>";
+ draw();
+}
+el("lang").onclick=()=>{en=!en;language()};
+document.querySelector("main").addEventListener("change",draw);
+language();
+</script>
+</html>
