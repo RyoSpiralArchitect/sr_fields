@@ -36,6 +36,7 @@ footer{padding-top:15px}a{color:#15574e}#fine{margin:8px 0 15px}
 <p id="fine"></p>
 <div id="scroll"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
 <footer id="foot"></footer>
+<p style="margin-top:14px"><a id="notes" href="https://github.com/RyoSpiralArchitect/sr_fields/tree/main/docs/movement">Research notes</a></p>
 </main>
 <script>
 'use strict'
@@ -46,6 +47,8 @@ const t=(en,jp)=>ja?jp:en, fmt=(x,n=3)=>Number(x).toFixed(n)
 const names=D.names
 function controls(){
   document.documentElement.lang=ja?'ja':'en'
+  $('notes').textContent=t('Research notes and data','研究ノートとデータ')
+  $('notes').href='https://github.com/RyoSpiralArchitect/sr_fields/blob/main/docs/movement/'+t('README.md','README.ja.md')
   $('toggle').textContent=t('日本語','English')
   $('title').textContent=t('Which names move together?','どの名前が、似た動きをする？')
   $('desc').textContent=t('The instructions stay the same within a panel. Only the name of HeartField changes. Compare word embeddings with the next action after a scripted stop.','同じ条件内で HeartField の名前だけを変更。単語の埋め込みと、用意した「立ち止まる」の次に選んだ行動を比べます。')
@@ -98,7 +101,7 @@ function chart(p,title,i,j,n,unit){
     svg+='<circle cx="'+xy[k][0]+'" cy="'+xy[k][1]+'" r="'+([i,j].includes(k)?7:4.7)+'" fill="'+c+'" stroke="white" stroke-width="1.5"/>'
   }
   const nn=p.near[i].map(k=>names[k]).join(' / ')
-  return '<article><div class="row"><h2>'+title+'</h2><span class="key">'+fmt(distance)+' '+unit+'</span></div><div class="metric">'+t('Nearest to ','実測で ')+names[i]+t(' · ',' に最も近い語　')+'<strong>'+nn+'</strong></div><figure><svg role="img" aria-label="'+title+' · '+names[i]+' × '+names[j]+'" viewBox="0 0 420 348">'+svg+labels.join('')+'</svg><figcaption>'+t('Distance in 2D ','図上の距離 ')+fmt(projected)+' '+unit+'　·　'+t('Stress ','歪み ')+fmt(p.stress)+'</figcaption></figure></article>'
+  return '<article><div class="row"><h2>'+title+'</h2><span class="key">'+fmt(distance)+' '+unit+'</span></div><div class="metric">'+t('Nearest to ','元の距離で ')+names[i]+t(' · ',' に最も近い語　')+'<strong>'+nn+'</strong></div><figure><svg role="img" aria-label="'+title+' · '+names[i]+' × '+names[j]+'" viewBox="0 0 420 348">'+svg+labels.join('')+'</svg><figcaption>'+t('Distance in 2D ','図上の距離 ')+fmt(projected)+' '+unit+'　·　'+t('Stress ','歪み ')+fmt(p.stress)+'</figcaption></figure></article>'
 }
 function draw(e){
   const n=+v('scope')
@@ -109,7 +112,7 @@ function draw(e){
   if(v('a')===v('b'))$(e?.target.id==='b'?'a':'b').value=names.find(x=>x!==v('a'))
   const i=names.indexOf(v('a')),j=names.indexOf(v('b')),ix=index(i,j,n)
   const data=D[n],p=data[[v('system'),v('line'),v('slice')].join('-')],s=data[v('sem')],r=p[v('axis')]
-  $('caption').textContent=t('Japanese menus and questions · ','選択肢と問いは日本語　·　')+p.contexts+t(' contexts · ','文脈　·　')+p.n+t(' matched settings across all 9 names and 3 waves','条件で9語×3時点が一致')
+  $('caption').textContent=t('Japanese menus and questions · ','選択肢と問いは日本語　·　')+p.contexts+t(' contexts · ','文脈　·　')+p.n+t(' matched settings across all 9 names and 3 waves','設定で9語×3時点の回答が有効')
   $('cards').innerHTML=chart(s,t('Embedding distance','埋め込みの距離'),i,j,n,'')+chart(r,v('axis')==='tv'?t('Total variation','全変動距離'):t('Repeat-stop gap','再停止率の差'),i,j,n,'pt')
   const rank=q=>1+names.slice(0,n).filter((_,h)=>h!==i&&q.d[index(h,i,n)]<q.d[ix]).length
   const waves=['early','middle','late']

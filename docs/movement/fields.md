@@ -19,3 +19,5 @@ For the supplementary mean, subtracting the [English upper bound from the Japane
 A separate same-input check in that study returned to the RecursiveDrive and ThresholdField example. On the 46 English Ready settings shared by all three times in the earlier seed group, the order gap went **+67.4 → 0.0 → +4.3**. The large gap did not persist. The corresponding 45 Checked settings gave **+20.0 → +17.8 → +33.3**. More observations can reveal which contrasts move together.
 
 Five studies, **491,520 attempts**, 490,033 completed. Comparisons requiring different numbers of valid answers can have different denominators.
+
+[Continue · Which distance are we comparing?](names.md)

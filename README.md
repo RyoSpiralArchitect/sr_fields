@@ -8,9 +8,7 @@ The SpiralReality Field Observatory is a local workbench for exploring when to l
 
 [**Collected research notes**](docs/research-synthesis.md) follow the dialogue, weather, correction and three-choice experiments in English and Japanese. Start with the [10,268 eligible correction-study responses](experimental/correction-scope-live/report.md) or compare [choice and wording across 21,696 three-choice replies](docs/choice-and-correction.md).
 
-Two follow-up experiments track what changes when a judge reads eight responses together and when Luna learns before choosing that it will later have to explain its choice. [Paired reader and two-stage choice results](experimental/reading-size-and-choice-notice/README.md)
-
-[When does a choice change?](docs/movement/choices.md) follows nine studies from judging a reply to choosing a second move.
+[**What repeats after a stop?**](docs/movement/README.md) connects 20 studies of reading, choice, language, Field order and names. [Compare the maps](https://ryospiralarchitect.github.io/sr_fields/movement-atlas/) of word distances and observed actions.
 
 The repository connects three layers:
 

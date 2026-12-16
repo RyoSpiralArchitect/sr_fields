@@ -149,6 +149,18 @@ jobs:
             python -B -I -S -m unittest discover -s "experimental/$study" -p 'test_*.py'
             python -B -I -S "experimental/$study/verify.py"
           done
+      - name: Reconcile shared trials and publish the movement maps
+        run: |
+          for study in movement-lexicon movement-distance; do
+            python -B -I -S -m unittest discover -s "experimental/$study" -p 'test_*.py'
+            python -B -I -S "experimental/$study/verify.py"
+          done
+          python -B -I -S scripts/compare_movement_waves.py --check
+          python -B -I -S experimental/movement-atlas/test_maps.py
+          python -B -I -S experimental/movement-atlas/build.py --check
+          python -B -I -S experimental/movement-atlas/diagnose.py --check
+          mkdir -p build/public-artifact/movement-atlas
+          cp experimental/movement-atlas/index.html build/public-artifact/movement-atlas/
       - name: Check regenerated research tables against the committed versions
         run: git diff --exit-code -- experimental
       - name: Save the offline download
