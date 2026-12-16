@@ -14,3 +14,5 @@ Read the two stop rates before subtracting them. A scripted Stop is followed by 
 In that last comparison, switching the question increased repeat stops by 149 after Checked and 145 after Ready. The net four in 310 conceal both changes. Even assigning every missing value in the direction most favorable to a positive result gives −0.52 points over all 384 planned sets. The 65 additional settings contribute −16, turning +4 into −12. Three directions survive the inclusion and missing-data checks over the full design. This does not extend to every temperature or Field subset. At temperature 1.2 with a Japanese first menu and reply, the change was +3.33 versus −21.61 overall.
 
 These four studies account for **391,330 attempted requests**, 390,910 completed. Different estimates use different shared settings. The first row reuses earlier Japanese data, counted once in [the preceding studies](choices.md).
+
+[Continue · Which part of the Field travels with the effect?](fields.md)
