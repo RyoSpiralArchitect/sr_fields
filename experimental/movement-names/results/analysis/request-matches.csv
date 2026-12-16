@@ -1,0 +1,4 @@
+comparison,n,min_seconds,max_seconds
+138_early,768,48902.37,49907.09
+139_early,768,3088.31,4462.3
+early_late,18432,879.85,1293.14

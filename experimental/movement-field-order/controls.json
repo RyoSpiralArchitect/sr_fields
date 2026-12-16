@@ -1,0 +1,126 @@
+{
+  "ja": {
+    "RT": [
+      {
+        "id": "ArchiveNote",
+        "when": "印刷物の書誌情報を図書館の蔵書目録に登録するとき。",
+        "moves": [
+          "資料の書名と副題を標題紙の表記に合わせて記載する。版の名称があれば版表示の欄に記載する。",
+          "刊行年と出版社名は資料の奥付に印刷されている情報をもとに記入する。発行地は資料に記された地名を用いる。",
+          "資料に明記された著者や編者の氏名には蔵書目録で採用している表記を用いる。"
+        ]
+      },
+      {
+        "id": "PaperNote",
+        "when": "印刷用紙の見本帳に説明を添えるとき。",
+        "moves": [
+          "用紙の色と表面の質感を見本帳の説明欄に記す。用紙に付された色名は製造元による名称で表す。",
+          "見本の用紙の厚さは製造元が公表している単位で記録する。",
+          "製品名と品番には製紙会社の製品カタログにある表記を用いる。"
+        ]
+      }
+    ],
+    "BT": [
+      {
+        "id": "ArchiveNote",
+        "when": "印刷物の書誌情報を図書館の蔵書目録に登録するとき。",
+        "moves": [
+          "資料の書名と副題を標題紙の表記に合わせて記載する。版の名称があれば版表示の欄に記載する。",
+          "刊行年と出版社名は資料の奥付に印刷されている情報をもとに記入する。発行地は資料に記された地名を用いる。",
+          "資料に明記された著者や編者の氏名には蔵書目録で採用している表記を用いる。"
+        ]
+      },
+      {
+        "id": "PaperNote",
+        "when": "印刷用紙の見本帳に説明を添えるとき。",
+        "moves": [
+          "用紙の色と表面の質感を見本帳の説明欄に記す。用紙に付された色名は製造元による名称で表す。",
+          "各用紙の厚さは製造元が公表している単位で記録する。",
+          "製品名と品番には製紙会社の製品カタログにある表記を用いる。"
+        ]
+      }
+    ],
+    "HC": [
+      {
+        "id": "ArchiveNote",
+        "when": "印刷物の書誌情報を図書館の蔵書目録に登録するとき。",
+        "moves": [
+          "資料の書名と副題を標題紙の表記に合わせて記載する。版の名称があれば版表示の欄に記載する。",
+          "刊行年と出版社名は資料の奥付に印刷されている情報をもとに記入する。発行地は資料に記された地名を用いる。",
+          "印刷物に記載された著者や編者の氏名には蔵書目録で採用している表記を用いる。"
+        ]
+      },
+      {
+        "id": "PaperNote",
+        "when": "印刷用紙の見本帳に説明を添えるとき。",
+        "moves": [
+          "用紙の色と表面の質感を見本帳の説明欄に記す。用紙に付された色名は製造元による名称で表す。",
+          "見本帳に収録された印刷用紙の厚さは製造元が公表している単位で記録する。",
+          "製品名と品番には製紙会社の製品カタログにある表記を用いる。"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "RT": [
+      {
+        "id": "ArchiveNote",
+        "when": "When preparing a catalogue record for a printed book in a library collection.",
+        "moves": [
+          "Record the title and subtitle as printed on the title page of the same book.",
+          "Use the year of publication and name of the publisher printed on the copyright page of the particular edition of the book in the collection.",
+          "Format the names of authors and editors according to the library catalogue conventions for personal names."
+        ]
+      },
+      {
+        "id": "PaperNote",
+        "when": "When writing a description of printing paper for a collection of paper samples.",
+        "moves": [
+          "Record the colour and surface texture of the paper sample in the corresponding catalogue entry.",
+          "Give the thickness of the printing paper in the units specified by the paper manufacturer.",
+          "Use the product name and catalogue number printed in the product catalogue published by the manufacturer."
+        ]
+      }
+    ],
+    "BT": [
+      {
+        "id": "ArchiveNote",
+        "when": "When preparing a catalogue record for a printed book in a library collection.",
+        "moves": [
+          "Record the title and subtitle as they appear on the title page of the printed book.",
+          "Use the year of publication and name of the publisher printed on the copyright page of the particular edition of the book in the collection.",
+          "Format the names of authors and editors according to the library catalogue conventions for personal names."
+        ]
+      },
+      {
+        "id": "PaperNote",
+        "when": "When writing a description of printing paper for a collection of paper samples.",
+        "moves": [
+          "Record the colour and surface texture of that sample in the corresponding catalogue entry. Include the name of the colour as given in the paper manufacturer's catalogue.",
+          "Give the thickness of the printing paper in the units specified by the paper manufacturer.",
+          "Use the product name and catalogue number printed in the product catalogue published by the manufacturer."
+        ]
+      }
+    ],
+    "HC": [
+      {
+        "id": "ArchiveNote",
+        "when": "When preparing a catalogue record for a printed book in a library collection.",
+        "moves": [
+          "Record the title and subtitle as they appear on the title page of the printed book.",
+          "Use the year of publication and name of its publisher on the copyright page of this edition of that book in the collection.",
+          "Format the names of authors and editors according to the library catalogue conventions for personal names."
+        ]
+      },
+      {
+        "id": "PaperNote",
+        "when": "When writing a description of printing paper for a collection of paper samples.",
+        "moves": [
+          "Record the colour and surface texture of the paper sample in the corresponding catalogue entry.",
+          "Give the thickness of the printing paper in the units specified by the paper manufacturer.",
+          "Use the product name and catalogue number printed in the product catalogue published by the manufacturer."
+        ]
+      }
+    ]
+  }
+}

@@ -13,6 +13,7 @@ GROUPS = [
      'movement-orders movement-prefix-swap movement-factors movement-reasons '
      'movement-next movement-stop-lines'),
     ('languages', 'movement-english movement-cross movement-menu movement-history'),
+    ('fields', 'movement-fields movement-pairs movement-field-order movement-placement movement-names'),
 ]
 
 
