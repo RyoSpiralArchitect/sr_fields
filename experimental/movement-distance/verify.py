@@ -113,6 +113,32 @@ def exact(sem,behavior,anchor=False):
     return sum(stat(p)>=baseline for p in perms)/math.factorial(7 if anchor else 8)
 
 
+def check_headlines(tests, source, p_values):
+    """Match the four rows to independently checked full-panel results."""
+    expected = set(product(("ja", "en"), ("ready", "checked")))
+    check(set(source) == set(p_values) == expected, "Missing reference tests")
+    indexed = {}
+    for r in tests:
+        key = r["system"], r["line"]
+        check(key in expected and key not in indexed, ("Unexpected or repeated headline", key))
+        for column, value in source[key].items():
+            check(r[column] == value, ("Headline differs from correlations", key, column))
+        eq(r["p"], p_values[key])
+        if r["line"] == "checked":
+            check(r["adjusted"] == r["stable"] == "", ("Exploratory flags", key))
+        indexed[key] = r
+    check(set(indexed) == expected, "Incomplete headline coverage")
+    primary = sorted((k for k in expected if k[1] == "ready"), key=p_values.get)
+    running = 0
+    for i, key in enumerate(primary):
+        r = indexed[key]
+        running = max(running, min(1, (len(primary) - i) * p_values[key]))
+        eq(r["adjusted"], running)
+        fields = (*TIMES, "seed_low", "seed_high", "first", "last", "omit_min", "omit_max")
+        eq(r["stable"], int(running <= .05 and all(
+            r[k] and float(r[k])*float(r["rho"]) > 0 for k in fields)))
+
+
 def verify():
     d,good=inventory()
     dist={(r["a"],r["b"]):r for r in json.loads((ROOT/"distances.json").read_text())["pairs"]}
@@ -139,6 +165,7 @@ def verify():
         eq(r["literal"],dist[a,b]["literal"])
         eq(r["series"],WORDS.index(b)-WORDS.index(a))
         gaps,variation=[],[]
+        waves={}
         for w in TIMES:
             local=[]
             for c in cs:
@@ -147,34 +174,39 @@ def verify():
                 check(size and size==y.total(),c)
                 local.append(abs(x["6"]-y["6"])/size)
                 variation.append((x-y).total()/size)
+            waves[w]=round(mean(local),12)
             eq(r[w],mean(local)*100)
             gaps.extend(local)
         eq(r["stop"],100*mean(gaps))
         eq(r["tv"],100*mean(variation))
-        results[r["system"],r["line"],sub][a,b]=dict(r,stop=round(mean(gaps),12),tv=round(mean(variation),12))
+        results[r["system"],r["line"],sub][a,b]=dict(r,stop=round(mean(gaps),12),tv=round(mean(variation),12),**waves)
     check(len(results)==52,"Subsets")
     print("Verified complete-case matching, 1,872 stop and seven-action distances.")
+    source,p_values={},{}
     for r in table("correlations"):
         rows=results[r["system"],r["line"],r["subset"]]
         pairs={"real":list(combinations(WORDS[:8],2)),"nine":EDGES,"heart":EDGES[:7],"heart8":EDGES[:8]}[r["scope"]]
         x=[float(rows[k][r["axis"]]) for k in pairs]
-        for metric,col in (("stop","rho"),("tv","tv_rho")):
+        for metric,col in (("stop","rho"),("tv","tv_rho"),*((w,w) for w in TIMES)):
             y=[rows[k][metric] for k in pairs]
             if len(set(y))>1:
                 eq(r[col],test_stat(x,y))
             else:
                 check(not r[col],r)
-            if metric=="stop" and r["p"]:
-                eq(r["p"],exact(x,y,r["scope"]=="heart"))
-    tests=list(table("checks"))
-    prim=sorted((r for r in tests if r["line"]=="ready"),key=lambda r:float(r["p"]))
-    check(len(prim)==2,"Primary tests")
-    p=min(1,2*float(prim[0]["p"]))
-    eq(prim[0]["adjusted"],p)
-    eq(prim[1]["adjusted"],max(p,float(prim[1]["p"])))
-    for r in prim:
-        fields=(*TIMES,"seed_low","seed_high","first","last","omit_min","omit_max")
-        eq(r["stable"],int(float(r["adjusted"])<=.05 and all(float(r[k])*float(r["rho"])>0 for k in fields)))
+        if r["subset"] == "full" and r["scope"] in ("real","heart") and r["axis"] != "spelling":
+            p = exact(x, [rows[k]["stop"] for k in pairs], r["scope"] == "heart")
+            eq(r["p"], p)
+            if r["scope"] == "real" and r["axis"] == "word":
+                key = r["system"], r["line"]
+                check(key not in source, ("Duplicate reference", key))
+                sizes = [len(v) for c,v in good.items() if c[:2] == key]
+                counts = len(sizes), sum(sizes), min(sizes), max(sizes), len(pairs)
+                for col, value in zip(("contexts","n","minimum","maximum","pairs"), counts):
+                    eq(r[col], value)
+                source[key], p_values[key] = r, p
+        else:
+            check(not r["p"], ("Unexpected p value", r))
+    check_headlines(table("checks"), source, p_values)
     print("Verified rank correlations, exact label permutations, Holm correction and primary flags.")
 
 

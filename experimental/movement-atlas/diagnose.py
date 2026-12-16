@@ -33,7 +33,7 @@ def rows(data):
                 yield [n, system, line, subset, axis, p['stress'],
                        *[round(shared(nn, other), 4) for other in
                          (panels['word']['near'], panels['literal']['near'], shown)],
-                       '/'.join(names[i] for i in nn[0]), metal, math.dist(xy[0], xy[7]),
+                       '/'.join(names[i] for i in nn[0]), metal, round(math.dist(xy[0], xy[7]), 6),
                        1 + sum(d < metal for d in p['d'][:n-1])]
 
 

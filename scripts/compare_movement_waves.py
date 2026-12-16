@@ -135,9 +135,12 @@ def main():
     header = FACTORS + ['name'] + [s+'_'+k for s in ['old','new'] for k in fields]
     emit('overlap.csv', [header]+[[round(x, 6) if isinstance(x, float) else x for x in r] for r in data])
     checks = [
-        ['sample','cells','mean_r','depth_r','old_dips','new_dips','both_dips'],
+        ['sample','cells','mean_r','depth_r','raw_old_dips','raw_new_dips','raw_both_dips'],
         summary('per_name', data),
         summary('without_focus', [r for r in data if r[:6] != FOCUS]),
+        summary('ready_without_focus', [r for r in data if r[1] == 'ready' and r[:6] != FOCUS]),
+        summary('without_veln', [r for r in data if r[5] != 'Veln']),
+        summary('complete_48', [r for r in data if r[6] == 48]),
         summary('four_names_complete', common),
         summary('within_context', common, True),
         summary('disjoint_seeds', split),

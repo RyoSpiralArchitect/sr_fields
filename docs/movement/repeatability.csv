@@ -1,6 +1,9 @@
-sample,cells,mean_r,depth_r,old_dips,new_dips,both_dips
+sample,cells,mean_r,depth_r,raw_old_dips,raw_new_dips,raw_both_dips
 per_name,256,0.96404,0.110389,80,64,22
 without_focus,255,0.963887,-0.023217,79,63,21
+ready_without_focus,127,0.964619,-0.036192,37,20,5
+without_veln,192,0.964165,0.145302,56,47,14
+complete_48,222,0.963572,0.143385,71,58,21
 four_names_complete,256,0.964052,0.110359,81,64,23
 within_context,256,0.903506,0.07584,81,64,23
 disjoint_seeds,256,0.903753,0.053864,61,52,13

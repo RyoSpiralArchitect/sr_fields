@@ -20,8 +20,13 @@ def pairs(n):
     return list(itertools.combinations(range(n), 2))
 
 
+def length(z):
+    # All coordinates are small. Fix the operation order across platform libm variants.
+    return math.sqrt(z.real * z.real + z.imag * z.imag)
+
+
 def stress(points, targets):
-    residual = sum((abs(points[i] - points[j]) - d) ** 2
+    residual = sum((length(points[i] - points[j]) - d) ** 2
                    for (i, j), d in zip(pairs(len(points)), targets))
     return math.sqrt(residual / sum(d * d for d in targets))
 
@@ -30,9 +35,9 @@ def align(z, ref):
     """Least squares alignment of centered configurations, including reflection."""
     def rotate(x):
         dot = sum(a.conjugate() * b for a, b in zip(x, ref))
-        return [v * dot / (abs(dot) or 1) for v in x] if dot else x
+        return [v * dot / (length(dot) or 1) for v in x] if dot else x
     candidates = [rotate(z), rotate([v.conjugate() for v in z])]
-    return min(candidates, key=lambda x: sum(abs(a - b) ** 2 for a, b in zip(x, ref)))
+    return min(candidates, key=lambda x: sum(length(a - b) ** 2 for a, b in zip(x, ref)))
 
 
 def embed(n, targets):
@@ -48,15 +53,15 @@ def embed(n, targets):
             y = [0j] * n
             for (i, j), d in edges:
                 delta = x[i] - x[j]
-                u = delta * (d / (n * abs(delta))) if delta else 0j
+                u = delta * (d / (n * length(delta))) if delta else 0j
                 y[i] += u
                 y[j] -= u
-            step = sum(abs(a - b) ** 2 for a, b in zip(x, y))
+            step = sum(length(a - b) ** 2 for a, b in zip(x, y))
             x = y
-            if step < 1e-16 * sum(abs(a) ** 2 for a in x):
+            if step < 1e-16 * sum(length(a) ** 2 for a in x):
                 break
         score = stress(x, targets)
-        if score < best:
+        if score < best - 1e-12:
             best, result = score, x
     return result
 
@@ -112,14 +117,23 @@ def build():
     return result
 
 
-def compare(actual, expected):
-    if isinstance(expected, dict):
-        return actual.keys() == expected.keys() and all(compare(actual[k], v) for k, v in expected.items())
-    if isinstance(expected, list):
-        return len(actual) == len(expected) and all(map(compare, actual, expected))
-    if isinstance(expected, float):
-        return abs(actual - expected) < 0.000002
-    return actual == expected
+def compare(actual, expected, path=()):
+    """Require exact inputs and neighbors. Only fitted values have roundoff tolerance."""
+    if isinstance(expected, dict) and isinstance(actual, dict) and actual.keys() == expected.keys():
+        for k, v in expected.items():
+            compare(actual[k], v, path + (k,))
+        return
+    if isinstance(expected, list) and isinstance(actual, list) and len(actual) == len(expected):
+        for i, (x, y) in enumerate(zip(actual, expected)):
+            compare(x, y, path + (str(i),))
+        return
+    if isinstance(expected, float) and ('xy' in path or 'stress' in path):
+        tolerance = 1e-5 if 'xy' in path else 1e-7
+        if math.isclose(actual, expected, rel_tol=0, abs_tol=tolerance):
+            return
+    elif actual == expected:
+        return
+    raise ValueError(f"Mismatch at {'/'.join(path)}: {str(actual)[:64]} vs {str(expected)[:64]}")
 
 
 def main():
@@ -133,9 +147,9 @@ def main():
     else:
         prefix, suffix = template.split('%%DATA%%')
         text = output.read_text()
-        if not (text.startswith(prefix) and text.endswith(suffix)
-                and compare(json.loads(text[len(prefix):-len(suffix)]), result)):
-            raise SystemExit('Map or template drift')
+        if not (text.startswith(prefix) and text.endswith(suffix)):
+            raise SystemExit('Template drift')
+        compare(json.loads(text[len(prefix):-len(suffix)]), result)
     print('524 metric MDS fits, 52 panels, two vocabularies, source', result['source'])
 
 

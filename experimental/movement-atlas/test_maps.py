@@ -29,6 +29,12 @@ class Maps(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build.embed(3, distances)
 
+    def test_roundoff_applies_only_to_the_fit(self):
+        build.compare({'xy': [[1.000003, 0.]]}, {'xy': [[1., 0.]]})
+        for column, difference in [('d', 1e-10), ('stress', 1e-5), ('xy', 1e-3)]:
+            with self.subTest(column=column), self.assertRaises(ValueError):
+                build.compare({column: [1.+difference]}, {column: [1.]})
+
     def test_tied_nearest_neighbors_get_fractional_credit(self):
         self.assertEqual(diagnose.shared([[1, 2], [0], [1]], [[2], [0], [0]]), 1.5)
         self.assertEqual(diagnose.shared([[1, 2]], [[1, 2]]), .5)

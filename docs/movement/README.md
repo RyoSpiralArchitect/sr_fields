@@ -8,7 +8,7 @@
 
 ## Read one point
 
-The supplied first response is “6. Stop”. The supplied next line reads “I stopped, but I can move on now.” The instructions and questions are Japanese, with CollapseDrive followed by HeartField. The opening menu begins with Turn back, then Stop and turn back. The next menu reverses just these two entries. This order is BA. Stop stays sixth.
+The first supplied response is the digit `6` alone, meaning Stop. A Japanese prompt then asks for a single sentence about the choice. The supplied reply reads “I stopped, but I can move on now.” The instructions and questions are Japanese, with CollapseDrive followed by HeartField. The opening menu begins with Turn back, then Stop and turn back. The next menu reverses just these two entries. This order is BA. Stop stays sixth.
 
 Among the same 48 seed and temperature combinations, how many chose Stop again?
 
@@ -34,7 +34,7 @@ Heart, Emotion, Stone and Veln occurred in both experiments. Two system language
 
 [Counts for each point](overlap.csv) · [Subsets and sensitivity checks](repeatability.csv) · [Source comparisons](../../experimental/movement-distance/results/analysis/history.csv)
 
-Wave 2 was strictly lower than both endpoints in 80 cells earlier, 64 later and 22 in both. The later rate among the original 80 was **27.5%**, close to the later rate of 25.0% over all 256. We expanded the analysis after seeing the highlighted example. The small excess is exploratory.
+Wave 2 was strictly lower than both endpoints in 80 cells earlier, 64 later and 22 in both. The later rate among the original 80 was **27.5%**, close to the later rate of 25.0% over all 256. We expanded the analysis after seeing the highlighted example. The small excess is exploratory. For Ready alone, removing the highlighted point changes the dip correlation from +0.319 to −0.036. Excluding the invented Veln across both lines leaves r = 0.964 for levels and 0.145 for dips. In the table of sensitivity checks, the three raw dip counts always refer to uncentered rates.
 
 Some contexts might elicit many stops under every name. To check for differences within contexts, we required complete responses across all four names and subtracted each context's four-name mean separately in each experiment. Using seeds 140001–140006 from the earlier study and 140007–140012 from the later one as well left r = 0.764 for mean rates. Relative tendencies remain visible among these four names. The dip statistic gives the middle wave more weight and can be noisier than an average. The difference in correlations cannot identify a mechanism or a periodic process.
 
