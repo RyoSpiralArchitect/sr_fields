@@ -26,6 +26,8 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font
 <header>SR_FIELDS / FIRST REPLIES<button id="toggle">日本語</button></header>
 <h1 id="title"></h1><p id="intro"></p>
 <div class="cards" id="cards"></div>
+<section><h2 id="post"></h2><p id="after"></p>
+<div id="jump" style="display:flex;flex-wrap:wrap;gap:7px;margin-top:8px;font-size:14px"></div></section>
 <div class="ctrl" id="ctrl"></div>
 <div class="layout">
 <section><h2 id="maptitle"></h2><p id="tip"></p><div id="matrix"></div>
@@ -54,8 +56,11 @@ function draw(){
  document.documentElement.lang=ja?'ja':'en'
  $('title').textContent=T('最初のひと言、どの二つで変わる？','Which two Fields change the first reply?')
  $('toggle').textContent=T('English','日本語')
- $('intro').textContent=T('探索3場面で選んだ新しい3ペア。次の3場面で、同じ種類の返答を選ぶ割合に、同じ向きの差が残るかを見ます。','Three pairs nominated using three scenes. Do their differences carry over to three new scenes with fresh seeds?')
+ $('intro').textContent=T('GPT-6 Luna · 41,752 / 41,760件有効。探索3場面で選んだ3ペア。次の3場面で、同じ種類の返答を選ぶ割合に、同じ向きの差が残るかを見ます。','GPT-6 Luna · 41,752 of 41,760 valid. Three pairs nominated using three scenes. Do their differences carry over to three new scenes with fresh seeds?')
  $('cards').innerHTML=data.selected.map((r,i)=>'<button data-i="'+i+'" class="'+(matches(r)?'active':'')+'"><strong>'+titleName(r.x_field,r.y_field)+'</strong><b>'+signed(+r.discover)+' → '+signed(+r.transfer)+' pt</b><small>'+roleName(r.role)+' · '+T('相手による差、日英平均','Partner contrast, both languages')+' · '+(+r.lead?T('基準通過','Pass'):T('基準未達','Below criteria'))+'</small></button>').join('')
+ $('post').textContent=T('結果を見た後で見つけた例','Examples found after seeing both sets')
+ $('after').textContent=T('上の3候補とは別の探索です。選ぶとその場面の各返答を表示します。','Separate from the three nominations. Select a scene to read its replies.')
+ $('jump').innerHTML=[['Ground × Body','bench','en'],['Ground × Body','music','ja'],['Gentle × Heart','cup','en']].map(([label,sc,l],i)=>'<button data-index="'+i+'">'+label+' · '+sceneName(sc)+' ('+l+')</button>').join('')
  const metrics=[['partner',T('相手による差','Partner contrast')],['pair',T('選択率','Choice rate')],['interaction',T('単独からのずれ','Interaction')],['order',T('逆順 − 正順','Reverse − forward')]]
  $('ctrl').innerHTML=control('role',T('返答の種類','Reply'),[...'QRS'].map(r=>[r,roleName(r)]),role)+control('language',T('入力全体の言語','Prompt language'),[['all',T('日英平均','Both')],['ja',T('日本語','Japanese')],['en',T('英語','English')]],language)+control('metric',T('測るもの','Measure'),metrics,metric)
  $('maptitle').textContent=metrics.find(x=>x[0]===metric)[1]+' · '+roleName(role)
@@ -81,6 +86,7 @@ function draw(){
  $('selected').textContent=roleName(role)+' · '+$('language').selectedOptions[0].textContent
  const parts=cohorts.map(f=>sources(...pair,f,language))
  let rows=[['base',T('共通のみ','Baseline')],['x',short(pair[0])],['y',short(pair[1])],['both',T('両方・対照と対応','Pair, matched controls')],['xy',short(pair[0])+' → '+short(pair[1])],['yx',short(pair[1])+' → '+short(pair[0])],...metrics]
+ const single=data.cells.filter(r=>matches(r)&&r.scene===example&&r.lang===(language==='all'?(ja?'ja':'en'):language))[0]
  $('stats').innerHTML='<table><tr><th></th><th>'+T('探索','Discovery')+'</th><th>'+T('追試','Transfer')+'</th></tr>'+rows.map(([k,v])=>'<tr class="'+(metric===k?'hot':'')+'"><td>'+v+'</td>'+parts.map(rs=>'<td>'+(['interaction','order','partner'].includes(k)?signed(avg(rs,k))+' pt':avg(rs,k).toFixed(1)+'%')+'</td>').join('')+'</tr>').join('')+'</table>'
  $('sce').textContent=T('場面を選ぶ','Explore each scene')+' · '+$('metric').selectedOptions[0].textContent
  const line=(r)=>rate?(+r[metric]).toFixed(1)+'%':signed(+r[metric])
@@ -90,6 +96,7 @@ function draw(){
  const languageKey=language==='all'?(ja?'ja':'en'):language
  const sentence=data.scenes.discover[example]||data.scenes.transfer[example]
  $('sample').innerHTML='<strong>'+sceneName(example)+'</strong><div>'+sentence[languageKey][0]+'</div>'+sentence[languageKey].slice(1).map((text,i)=>'<div class="'+('QRS'[i]===role?'chosen':'')+'">'+roleName('QRS'[i])+'　'+text+'</div>').join('')
+ $('sample').innerHTML+='<p>'+T('この例での選択率　共通 ','This scene · baseline ')+Number(single.base).toFixed(1)+'% · '+short(pair[0])+' '+Number(single.x).toFixed(1)+'% · '+short(pair[1])+' '+Number(single.y).toFixed(1)+'% · '+T('両方 ','pair ')+Number(single.both).toFixed(1)+'% ('+single.five+T('組',' sets')+')</p>'
  $('notes').textContent=T('各場面で選択肢6順 × 温度2段階 × 2 seed。最初の4行は5条件の対応組、各順と選択率は両順の対応組。単独からのずれは両方 − 単独2つの合計 ＋ 共通。探索で選んだ1種類の返答だけを同じ向きで追試。発話例の並びは役割順です。','Six menus, two temperatures and two seeds per scene and language. The first four rates require all five arms. Each order and the pair rate require both orders. Interaction equals matched pair minus both single rates plus baseline. Examples use role order. The nominated role and direction stay fixed for transfer.')
 }
 $('toggle').onclick=()=>{ja=!ja;location.hash=ja?'ja':'en';draw()}
@@ -97,5 +104,10 @@ $('ctrl').onchange=e=>{if(e.target.id==='role')role=e.target.value;if(e.target.i
 $('cards').onclick=e=>{const b=e.target.closest('button');if(b)nominate(+b.dataset.i)}
 $('matrix').onclick=e=>{const b=e.target.closest('button');if(b){pair=[b.dataset.x,b.dataset.y];draw()}}
 $('slice').onclick=e=>{if(e.target.tagName==='BUTTON'){example=e.target.value;draw()}}
+$('jump').onclick=e=>{if(e.target.tagName!=='BUTTON')return
+ const i=+e.target.dataset.index
+ pair=i===2?['GentleField','HeartField']:['GroundField','BodyField']
+ role=i===2?'Q':'S';language=i===1?'ja':'en';example=['bench','music','cup'][i];metric='partner';draw()
+}
 nominate(0)
 </script></html>

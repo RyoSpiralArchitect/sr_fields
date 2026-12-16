@@ -41,8 +41,9 @@ python3 -B -I -S study.py check
 python3 -B -I -S test_screen.py
 python3 -B -I -S analyze.py --check
 python3 -B -I -S components.py --check
+python3 -B -I -S followup.py --check
 python3 -B -I -S verify.py
 python3 -B -I -S reader.py --check
 ```
 
-Use the write flag in place of the check flag on the three derived outputs to regenerate them. Verification with the original private journals additionally uses `python3 -B -I -S study.py replay`. Live collection requires an explicit run and a panel ID. Original failures stay in the journals.
+Use the write flag in place of the check flag on the four derived outputs to regenerate them. Verification with the original private journals additionally uses `python3 -B -I -S study.py replay`. Live collection requires an explicit run and a panel ID. Original failures stay in the journals.

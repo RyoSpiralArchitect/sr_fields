@@ -1,0 +1,13 @@
+role,metric,edges,pearson,same_sign
+Q,pair,63,0.726906,63
+Q,partner,63,0.007904,31
+Q,order,63,0.095509,27
+Q,interaction,63,0.094064,44
+R,pair,63,0.803631,63
+R,partner,63,-0.125646,23
+R,order,63,0.341351,34
+R,interaction,63,0.27633,38
+S,pair,63,0.501674,55
+S,partner,63,-0.012591,28
+S,order,63,0.06509,24
+S,interaction,63,0.299659,34
