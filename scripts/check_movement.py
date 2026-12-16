@@ -14,6 +14,7 @@ GROUPS = [
      'movement-next movement-stop-lines'),
     ('languages', 'movement-english movement-cross movement-menu movement-history'),
     ('fields', 'movement-fields movement-pairs movement-field-order movement-placement movement-names'),
+    ('atlas', 'movement-lexicon movement-distance'),
 ]
 
 

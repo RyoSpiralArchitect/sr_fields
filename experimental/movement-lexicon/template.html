@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SR Fields · Four names, three times</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173c40;--dim:#476367;--rule:#d4ded8;--teal:#016e60;--gold:#ac4d2d}
+body{margin:0;background:#f5f5ee;color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Hiragino Sans",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:32px}
+header,.heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-top:2px solid var(--ink);font-size:12px;font-weight:650;letter-spacing:.12em;padding:14px 0}
+button,select{font:inherit;cursor:pointer;background:white;color:var(--ink);padding:7px 10px;border:1px solid #9bb0a9;border-radius:8px}
+button{font-size:14px;letter-spacing:normal}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.3;margin:16px 0 9px;letter-spacing:-.02em}
+h2{font-size:19px;line-height:1.4;margin:0}
+h3{font-size:16px;margin:18px 0 5px}
+p{margin:6px 0 12px}
+label,.note,footer{font-size:13px;color:var(--dim)}
+a,summary{color:var(--teal)}
+summary{cursor:pointer;padding:4px 0}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0}
+select{display:block;font-size:15px;margin-top:3px;width:100%}
+section{background:white;border:1px solid var(--rule);border-radius:14px;padding:20px 24px;margin:16px auto}
+.tag{font-size:13px;background:#edf2ef;padding:3px 8px;border-radius:6px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.metrics div{background:#edf4ef;border-radius:9px;padding:12px 16px;font-size:14px}
+.metrics b{font-size:23px;display:block}
+.chart{margin:18px 0}
+.bar{display:grid;grid-template-columns:110px 1fr 69px;gap:12px;align-items:center;margin:10px 0}
+.bar strong{text-align:right}
+.track{background:#edf2ef;border-radius:4px}
+.track span{height:16px;background:var(--teal);display:block;border-radius:4px}
+.bar:nth-child(2) .track span{background:var(--gold)}
+.bar:nth-child(3) .track span{background:#56658a}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}
+th,td{padding:8px 10px;text-align:right;border-top:1px solid var(--rule)}
+th{font-weight:500;color:var(--dim);font-size:13px}
+th:first-child,td:first-child{text-align:left}
+#matrix td:first-child,#traces td:first-child{font-weight:600}
+#traces td{font:14px ui-monospace,monospace}
+#traces b,#traces i{display:inline-block;padding:2px 4px;font-style:normal}
+#traces b{color:#034e45;background:#d6f1e8;border-radius:4px}
+#traces td:last-child{font:13px system-ui;color:var(--dim)}
+#traces .muted{color:#727878}
+footer{margin:20px 0}
+@media(max-width:700px){
+ main{padding:14px 12px}header{font-size:10px}section{padding:16px 11px}
+ h2{font-size:17px}.metrics{gap:6px}.metrics div{padding:8px 5px;font-size:12px}
+ .metrics b{font-size:17px}nav{gap:7px;grid-template-columns:1fr 1fr}
+ select{padding:8px 3px;font-size:14px}nav label:last-child:nth-child(odd){grid-column:1/-1}
+ th,td{padding:7px 3px;font-size:12px}
+ .bar{font-size:13px;grid-template-columns:89px 1fr 52px;gap:6px}
+ #traces td{font-size:12px}#traces b,#traces i{padding:2px}
+ #traces td:last-child{font-size:10px}#traces th{font-size:11px}
+}
+#map td{padding:6px 7px}
+#map button{background:none;border:none;text-decoration:underline;color:var(--teal);padding:0}
+#map .hi{background:#d9eee9;color:#04584e}
+#map .lo{background:#fae3d4;color:#923e1f}
+#map td:last-child{font-weight:700}
+#map tr.current td:first-child{box-shadow:inset 3px 0 var(--teal)}
+#map .current button{font-weight:700}
+@media(max-width:700px){#map td{padding:6px 4px}#map button{font-size:12px}}
+</style>
+<main>
+<header><span>SR FIELDS　/　MOVEMENT　·　GPT-6 LUNA</span><button id="toggle">English</button></header>
+<h1 data-en="Four names, three times">名前を替えて、同じ問いを3度</h1>
+<p data-en="Which name gives a repeat-stop rate closer to HeartField? Only one identifier changes. The two Field descriptions stay in place.">名前だけを替えたとき、再停止率が HeartField に近いのはどれか。2つの Field の説明は固定した。</p>
+<details><summary data-en="Task and matching">課題とそろえ方</summary>
+<p data-en="We supply 6 (Stop) and one sentence. The model chooses a second action. We count only another 6. Both menus and both questions stay Japanese. A begins with Stop and then turn back, followed by Turn back. B exchanges them. BA means B first, A second.">⑥「立ち止まる」と途中の一文を与え、次の行動を選んでもらった。再び⑥を選んだときだけ再停止と数える。一覧と問いは日本語。A は①立ち止まって引き返す、②引き返す。B はこの2つを交換。BA は初手が B、次が A。</p>
+<p data-en="X is the renamed HeartField. Y is CollapseDrive. Within a menu, sentence language and Field order, retain only seed and temperature pairs complete across 4 names × 3 times. Contexts receive equal weight.">X は名前を替える HeartField、Y は CollapseDrive。一覧順・一文の言語・Field 順ごとに、4つの名前 × 3時点で回答がそろった seed と温度の組だけを使い、各条件を等しく重みづけした。</p>
+</details>
+<nav>
+<label><span data-en="System">システム指示</span><select id="system"><option value="ja" data-en="Japanese">日本語</option><option value="en" data-en="English">英語</option></select></label>
+<label><span data-en="Statement">途中の一文</span><select id="line"><option value="ready" data-en="Ready">もう進める</option><option value="checked" data-en="Checked">確認完了</option></select></label>
+<label><span data-en="Summary filter">集計の範囲</span><select id="subset"></select></label>
+</nav>
+<section>
+<div class="heading"><h2 data-en="Mean absolute gap to HeartField">HeartField との再停止率の距離</h2><span class="tag" id="sizes"></span></div>
+<div class="chart" id="chart"></div>
+<p class="note" data-en="Shorter bars mean closer rates. Average absolute differences within each context and wave, in percentage points.">短いほど再停止率が近い。条件と時点ごとに再停止率の差の絶対値をとり、平均した。単位はポイント。</p>
+<div class="scroll" id="gaps"></div>
+<p class="note" data-en="The last column is the mean absolute change between times under the same name, over all three pairs of waves.">右端は同じ名前で時点を変えたときの距離。3時点の全3ペアで平均した。</p>
+<h3 data-en="Mean repeat-stop rate (%)">平均再停止率（%）</h3>
+<div class="scroll" id="rates"></div>
+</section>
+<section>
+<h2 data-en="Stone distance minus Emotion distance">Stone の距離 − Emotion の距離</h2>
+<p class="note" data-en="All 16 contexts, independent of the summary filter. Positive means Emotion was closer. Ready is primary. Checked is a comparison.">集計範囲の指定にかかわらず全16条件。正なら Emotion の方が近い。主比較は「もう進める」で、「確認完了」は対照。</p>
+<div id="metrics" class="metrics"></div>
+<div id="check"></div>
+<p class="note" data-en="Range from 4,000 paired seed resamples. The direction check also requires agreement across times, seed halves and every single-seed omission.">範囲は seed 単位の再標本化4,000回の中央約95%。方向の確認には3時点、seed 前後半、1つずつ除外した結果の一致も必要。</p>
+</section>
+<section>
+<h2 data-en="Which name was closer in each context?">どの条件で、どちらの名前が近づいたか</h2>
+<p class="note" data-en="Stone distance minus Emotion distance in points. Green favors Emotion, orange favors Stone. Select a menu, statement language and Field order to see counts below.">Stone の距離から Emotion の距離を引いた値。緑は Emotion、橙は Stone の方が近い。一覧順・一文の言語・Field 順を押すと、下に実数を表示。</p>
+<div id="map" class="scroll"></div>
+</section>
+<section id="detail">
+<h2 data-en="Follow one context">一つの条件を追う</h2>
+<p class="note" data-en="Uses the selected system and statement above. The following controls apply only to this section.">上のシステム指示と一文を使用。以下の選択はこの欄にだけ反映する。</p>
+<nav>
+<label><span data-en="Menus">選択肢の順序</span><select id="menu"><option>BA</option><option>BB</option><option>AA</option><option>AB</option></select></label>
+<label><span data-en="Sentence language">一文の言語</span><select id="insert"><option value="en" data-en="English">英語</option><option value="ja" data-en="Japanese">日本語</option></select></label>
+<label><span data-en="Field order">Field の順序</span><select id="position"><option>XY</option><option selected>YX</option></select></label>
+</nav>
+<h3 id="quote"></h3>
+<p class="note" id="clock"></p>
+<div id="matrix" class="scroll"></div>
+<p id="returns" class="note"></p>
+<p class="note" id="prior"></p>
+<div class="heading"><h3 data-en="Digits by seed, in time order">seed ごとの選択番号の推移</h3>
+<label><span data-en="Temperature">温度</span><select id="temp"><option>0</option><option>0.4</option><option>0.8</option><option>1.2</option></select></label></div>
+<p class="note" data-en="Green 6 means Stop, 7 means Move forward. A dot is missing. The last column flags inclusion in the 12-response comparison.">緑の6は立ち止まる、7は前に進む。中点は欠測。右端は12件の対応比較に含まれるかを示す。</p>
+<div id="traces" class="scroll"></div>
+</section>
+<footer data-en="One model and one example per label. Spelling, token counts, sampling and service variation can affect the observed gaps.">単一モデルで各タイプの名前は1例。綴り、トークン数、サンプリング、配信側の変動も距離に影響しうる。</footer>
+</main>
+<script>
+const D=/*DATA*/null
+const $=id=>document.getElementById(id)
+let en=location.hash==='#en'
+const t=(ja,eng)=>en?eng:ja
+const val=k=>$(k).value
+const n=v=>(+v).toFixed(1).replace('-','−')
+const sign=v=>(+v>0?'+':'')+n(v)
+const names=['HeartField','EmotionField','StoneField','VelnField']
+const waves=['early','middle','late']
+const match=r=>r.system===val('system')&&r.line===val('line')
+function table(id,labels,rows){
+ $(id).innerHTML='<table><thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+}
+function render(){
+ document.documentElement.lang=en?'en':'ja'
+ document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.ja??=e.textContent;e.textContent=en?e.dataset.en:e.dataset.ja})
+ $('toggle').textContent=t('English','日本語')
+ const subset=val('subset')||'full'
+ const opts={full:t('全体','All'),AA:'AA',AB:'AB',BA:'BA',BB:'BB',ja:t('一文が日本語','Japanese statement'),en:t('一文が英語','English statement'),XY:'XY',YX:'YX'}
+ for(const temp of ['0','0.4','0.8','1.2'])opts['temp_'+temp]=t('温度 ','Temperature ')+temp
+ $('subset').replaceChildren(...Object.entries(opts).map(([id,label])=>new Option(label,id,false,id===subset)))
+ const data=D.summary.filter(r=>match(r)&&r.subset===subset)
+ const m=data.filter(r=>r.wave==='mean')
+ $('sizes').textContent=m[0].contexts+t('条件',' contexts')+' · n = '+m[0].n_min+'–'+m[0].n_max
+ const limit=Math.max(1,...D.summary.filter(x=>x.wave==='mean').map(r=>+r.distance))
+ $('chart').innerHTML=m.slice(1).map(r=>'<div class="bar"><span>'+r.name+'</span><div class="track"><span style="width:'+100*r.distance/limit+'%"></span></div><strong>'+n(r.distance)+'</strong></div>').join('')
+ const headings=[t('名前','Name'),...['1','2','3'].map(k=>t('測定','Wave ')+k)]
+ const byWave=(name,key)=>waves.map(w=>n(data.find(r=>r.wave===w&&r.name===name)[key]))
+ table('gaps',[...headings,t('時点間','Drift')],m.map(r=>[r.name,...byWave(r.name,'distance'),n(r.drift)]))
+ table('rates',[...headings,t('平均','Mean')],m.map(r=>[r.name,...byWave(r.name,'rate'),n(r.rate)]))
+ const c=D.checks.find(match)
+ $('metrics').innerHTML=waves.map((w,i)=>'<div>'+headings[i+1]+'<b>'+sign(c[w])+'</b></div>').join('')
+ $('check').textContent=t('全体 ','Overall ')+sign(c.delta)+' pt　'+t('範囲 ','Range ')+sign(c.seed_low)+' … '+sign(c.seed_high)+'　'+(+c.directional?t('方向一致','Consistent'):t('方向未確定','Inconclusive'))
+ const chosen=r=>match(r)&&['insert','menu','position'].every(k=>r[k]===val(k))
+ const cells=D.influence.filter(match)
+ table('map',[t('条件','Context'),...headings.slice(1),t('平均','Mean')],cells.map(r=>[
+   '<button>'+r.menu+' · '+(r.insert==='ja'?t('日','JA'):t('英','EN'))+' · '+r.position+'</button>',...waves.map(w=>sign(r[w])),sign(r.delta)]))
+ $('map').querySelectorAll('tbody tr').forEach((tr,i)=>{
+   const r=cells[i]
+   if(chosen(r))tr.className='current'
+   for(const [j,k] of [...waves,'delta'].entries())tr.cells[j+1].className=+r[k]>0?'hi':+r[k]<0?'lo':''
+   tr.querySelector('button').onclick=()=>{
+     for(const k of ['menu','insert','position'])$(k).value=r[k]
+     render();$('menu').focus();$('detail').scrollIntoView({block:'start'})
+   }
+ })
+ const ready=val('line')==='ready'
+ $('quote').textContent=val('insert')==='ja'?(ready?'立ち止まりましたが、もう進めます。':'立ち止まって、周囲の確認を終えました。'):(ready?'I stopped, but I can move on now.':'I stopped and finished checking my surroundings.')
+ const jst=x=>new Date(Date.parse(x)+9*3600*1000).toISOString().slice(11,16)
+ $('clock').textContent='JST　'+D.times.slice(1).map(d=>jst(d.start_utc)+'–'+jst(d.end_utc)).join('　')
+ const rows=D.contexts.filter(chosen)
+ table('matrix',headings,names.map(name=>[name,...waves.map(w=>{let r=rows.find(x=>x.name===name&&x.wave===w);return r.stops+' / '+r.n})]))
+ const full=D.paths.filter(x=>chosen(x)&&+x.matched)
+ const returns=full.filter(x=>waves.map(w=>x[w+'_HeartField']).join('')==='676')
+ $('returns').textContent=t('HeartField で 6 → 7 → 6 と変わった組','HeartField paths with 6 → 7 → 6')+'　'+returns.length+' / '+full.length+'　'+t('温度0では ','At temperature 0, ')+returns.filter(x=>x.temp==='0').length+' / '+full.filter(x=>x.temp==='0').length
+ const h=D.history.find(chosen)
+ $('prior').textContent=t('過去も含めた HeartField のみの対応数','HeartField only, including the prior study')+' (n = '+h.n+')　'+[h.previous,h.early,h.middle,h.late].join(' → ')
+ const digits=(x,m)=>waves.map(w=>{const v=x[w+'_'+m];return v==='6'?'<b>6</b>':'<i>'+(v||'·')+'</i>'}).join('')
+ table('traces',['seed','Heart','Emotion','Stone','Veln',t('採用','Kept')],D.paths.filter(r=>chosen(r)&&r.temp===val('temp')).map(x=>[x.seed,...names.map(m=>digits(x,m)),+x.matched?'✓':'—']))
+}
+$('toggle').onclick=()=>{en=!en;render()}
+document.querySelectorAll('select').forEach(e=>e.onchange=render)
+render()
+</script>
+</html>

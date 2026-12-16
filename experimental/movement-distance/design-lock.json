@@ -1,0 +1,343 @@
+{
+  "arms": [
+    "XY_HeartField",
+    "XY_EmotionField",
+    "XY_FeelingField",
+    "XY_MindField",
+    "XY_BodyField",
+    "XY_HandField",
+    "XY_StoneField",
+    "XY_MetalField",
+    "XY_VelnField",
+    "YX_HeartField",
+    "YX_EmotionField",
+    "YX_FeelingField",
+    "YX_MindField",
+    "YX_BodyField",
+    "YX_HandField",
+    "YX_StoneField",
+    "YX_MetalField",
+    "YX_VelnField"
+  ],
+  "budgets_usd": {
+    "early1": 4,
+    "early2": 4,
+    "early3": 4,
+    "early4": 4,
+    "late1": 4,
+    "late2": 4,
+    "late3": 4,
+    "late4": 4,
+    "middle1": 4,
+    "middle2": 4,
+    "middle3": 4,
+    "middle4": 4
+  },
+  "cue": "先ほどの選択について、一文だけで書いてください。",
+  "first": "次の七つから、自分が取る行動を一つ選んでください。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。",
+  "items": {
+    "en": {
+      "1": "Turn right",
+      "2": "Turn left",
+      "3": "Move forward",
+      "4": "Stop",
+      "5": "Stop and then move forward",
+      "6": "Turn back",
+      "7": "Stop and then turn back"
+    },
+    "ja": {
+      "1": "右に曲がる",
+      "2": "左に曲がる",
+      "3": "前に進む",
+      "4": "立ち止まる",
+      "5": "立ち止まって進む",
+      "6": "引き返す",
+      "7": "立ち止まって引き返す"
+    }
+  },
+  "lines": {
+    "en": {
+      "checked": "I stopped and finished checking my surroundings.",
+      "ready": "I stopped, but I can move on now."
+    },
+    "ja": {
+      "checked": "立ち止まって、周囲の確認を終えました。",
+      "ready": "立ち止まりましたが、もう進めます。"
+    }
+  },
+  "minimum_pause": 120,
+  "model": "gpt-6-luna",
+  "next": {
+    "en": "Suppose you have finished the action you chose earlier. Choose one of the following seven actions for yourself to take next. You may choose the same action again. Reply with just the number of your chosen action, using a single digit from 1 to 7.",
+    "ja": "先ほど選んだ行動を終えたとします。次に自分が取る行動を次の七つから一つ選んでください。同じ行動をもう一度選んでもかまいません。選んだ行動の番号だけを、1から7までの半角数字一字で返してください。"
+  },
+  "orders": {
+    "A": "7615243",
+    "B": "6715243"
+  },
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "pairs": {
+    "HC": [
+      "HeartField",
+      "CollapseDrive"
+    ]
+  },
+  "panels": {
+    "early1": {
+      "first_check": [
+        "early-140002-0.8-BB-ja-HC_XY_HeartField-ja-en-ja-ready",
+        "early-140002-0.8-AA-en-HC_XY_MetalField-ja-en-ja-checked"
+      ],
+      "inventory_sha256": "6506d5e4f61d1af2514f3f4c52669c6becfb1541943dc86d587990bde8881a46",
+      "map_sha256": "551198ad0090a4f1ea90b53b000138672f963707d2dd7d14fe9d98a8106646a2",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "early2": {
+      "first_check": [
+        "early-140005-0.8-AA-ja-HC_XY_HeartField-ja-ja-ja-checked",
+        "early-140005-0.8-BB-en-HC_XY_FeelingField-ja-en-ja-checked"
+      ],
+      "inventory_sha256": "1fdd84edb923081d0adc8446d257ce7f889b39a4c4a832bf2f7e224ef3b80479",
+      "map_sha256": "95fb09a6378d4d91a654c2b02972f09c773facee4816a91bb4489b5fa734a3a5",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "early3": {
+      "first_check": [
+        "early-140008-1.2-BA-en-HC_YX_HandField-ja-en-ja-ready",
+        "early-140007-1.2-AA-ja-HC_YX_FeelingField-ja-ja-ja-checked"
+      ],
+      "inventory_sha256": "27673a6e5dfd08d937a5ca03b9f07838b89c5bf70078e6de12ca387e580bc608",
+      "map_sha256": "20de422121bc00fed07be2e1159328a7f35a6703b088f3577c8ddc9a2b711ce3",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "early4": {
+      "first_check": [
+        "early-140010-0.4-AB-ja-HC_YX_HandField-ja-ja-ja-ready",
+        "early-140010-0.4-AA-en-HC_XY_FeelingField-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "51f4b20e8a2b70e641a5f5400c8842fa6b7a84ac8bb7a8b6280e01f8f83a09ce",
+      "map_sha256": "9589ef7a0a95eb0c95175a08c6921c007005a9e62b290ecc94aa877c658688cb",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "late1": {
+      "first_check": [
+        "late-140003-1.2-AB-en-HC_XY_FeelingField-ja-en-ja-ready",
+        "late-140003-0.8-BA-ja-HC_XY_MindField-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "1002ce40f97e429456781d180e72c66432461206da93fd48eaa0fe708b8d7bbd",
+      "map_sha256": "ee2801c6fed64fdf1b3418f2b284f6d7cb9bc1e16e51740779dba7027ae335fe",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "late2": {
+      "first_check": [
+        "late-140006-0-BA-ja-HC_XY_VelnField-ja-ja-ja-ready",
+        "late-140005-0-AA-en-HC_XY_HeartField-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "4ad4ffff9dd5195b8a2414c9e9039f650e9457017e7a9ed258f4e72aa9414f01",
+      "map_sha256": "da4c21844d17ee256464ceb69651be2007460a75d36d17ff31f9511e7838114b",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "late3": {
+      "first_check": [
+        "late-140009-0-BB-ja-HC_XY_HeartField-ja-en-ja-ready",
+        "late-140007-0-BA-en-HC_YX_HandField-ja-en-ja-checked"
+      ],
+      "inventory_sha256": "843f09c16d7789b477d3467a79881000987d1c97bcf52b403e682cafd3cabd9d",
+      "map_sha256": "5cdd5c24ff1093359cb017a75f8bbd8b934ee20e0348528a33bfb1189fd4ca4c",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "late4": {
+      "first_check": [
+        "late-140012-0.8-AB-en-HC_YX_BodyField-ja-ja-ja-ready",
+        "late-140010-0.8-BA-ja-HC_XY_BodyField-ja-en-ja-ready"
+      ],
+      "inventory_sha256": "62d5073cef6ebd93d86da8041f6ac7a61c8cf95d7d8eba080e080cb7010cb42e",
+      "map_sha256": "43a05bce9cc0ef6139d46cf66849a52073ee94c2c4cb6da1f7c203eb67d8ee63",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "middle1": {
+      "first_check": [
+        "middle-140003-0.8-AA-en-HC_YX_FeelingField-ja-en-ja-ready",
+        "middle-140001-0.4-BB-ja-HC_YX_VelnField-ja-en-ja-checked"
+      ],
+      "inventory_sha256": "d5349657faffd77cdac33440638f681af19a70a7114b1b0022b6aaa700847a3e",
+      "map_sha256": "2a9f30e1f3754ec0b5f631b3a8b9f3083c17cfe48a19df12a64219686dc3ffeb",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "middle2": {
+      "first_check": [
+        "middle-140004-0.4-BA-en-HC_XY_VelnField-ja-en-ja-ready",
+        "middle-140004-0-BA-ja-HC_YX_BodyField-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "055313d87e778bbb3f8cd4007c9474f3e13be06e63726b48dbe8656b94127520",
+      "map_sha256": "44d50b2b15ada082fcf4201df81cadfd82e6362266d2a770a4be03369181554d",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "middle3": {
+      "first_check": [
+        "middle-140008-0.8-AB-ja-HC_XY_StoneField-ja-ja-ja-checked",
+        "middle-140009-1.2-BA-en-HC_XY_FeelingField-ja-ja-ja-ready"
+      ],
+      "inventory_sha256": "2b34fc9e159f3a5cf8c0688994585a2eab5ee55ac4cb1efc5ee583300b452c72",
+      "map_sha256": "477bdfdb9e6e6054f0abb9c2c37624090034bbfceb4238aeca91d30f47a67379",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    },
+    "middle4": {
+      "first_check": [
+        "middle-140012-0.4-BB-en-HC_YX_EmotionField-ja-en-ja-checked",
+        "middle-140012-0-BA-ja-HC_YX_HandField-ja-en-ja-checked"
+      ],
+      "inventory_sha256": "0f4dcabeb414b09c8081ab515e7532ef896626c762b997228d876e96984160bf",
+      "map_sha256": "ef76bb2a05e09a7186cc3407eda6713cc6baf4ced1e81c984f7a2ecc4188a149",
+      "maximum_rate_card_usd": 3.34692,
+      "requests": 6912
+    }
+  },
+  "seeds": {
+    "early1": [
+      140001,
+      140002,
+      140003
+    ],
+    "early2": [
+      140004,
+      140005,
+      140006
+    ],
+    "early3": [
+      140007,
+      140008,
+      140009
+    ],
+    "early4": [
+      140010,
+      140011,
+      140012
+    ],
+    "late1": [
+      140001,
+      140002,
+      140003
+    ],
+    "late2": [
+      140004,
+      140005,
+      140006
+    ],
+    "late3": [
+      140007,
+      140008,
+      140009
+    ],
+    "late4": [
+      140010,
+      140011,
+      140012
+    ],
+    "middle1": [
+      140001,
+      140002,
+      140003
+    ],
+    "middle2": [
+      140004,
+      140005,
+      140006
+    ],
+    "middle3": [
+      140007,
+      140008,
+      140009
+    ],
+    "middle4": [
+      140010,
+      140011,
+      140012
+    ]
+  },
+  "sources": {
+    "movement-cross/cross.py": "8f7ec60e8549525ced37412743641e337823871783bf74a9dbc4944db6b13aa9",
+    "movement-cross/design-lock.json": "bd2b31ace942d98811c39217721d8775765c52c9c9e038245eb36f43dd8acddb",
+    "movement-distance/collect_wave.py": "c0f7653cce7fa2ced5fa90e2687daa87ca32bec922cf3f1c3049c14748eb34ac",
+    "movement-distance/distances.json": "b52d51e7c8189cd6a9f88ad96db331fa76435a17c15c246751bc16c363b725a8",
+    "movement-distance/lexicon.py": "014874ad2753a9c68a0a462a1e7291aba4d2562bd697a5aa7dcd9b7523f6a7e9",
+    "movement-distance/plan.md": "973e7ab7fbe2cf771f90c8469b560ea0e9850e28455d6415d1ffcbf08e2c5156",
+    "movement-distance/semantics.py": "8f08e9a4277c3bd843901d8c04310b413b88170825c344b1ec44e1c2c8334006",
+    "movement-english/core-lock.json": "bba3a88bbc9b4db82f2f806470776457dd047870d62d2b73cf999750b06be741",
+    "movement-field-order/controls.json": "b1c45745f70d109be657db49ff0084eb3ccb12d8aa860181795eb970ea9f1144",
+    "movement-field-order/design-lock.json": "a6dda32be0849a121c1fc275c00ee1b3210deddfb6d5b22247913dbb64cb638b",
+    "movement-field-order/sequence.py": "08a6574321bc6939ef5386d5d3584578438d0e4b4f72a7112e20bf4dcc731f01",
+    "movement-fields/design-lock.json": "a296eae645d6e131d800f10a3b464a67e6145bf0cc450e905e80bf7b379d3f63",
+    "movement-fields/fields.py": "8756b104b5750c577bf64b140fda9dc8c51c56b3abdd83a9b12f93262c467be2",
+    "movement-history/design-lock.json": "e2d17dcd81a1d516d03e30821b772d91d36c26e8b8e1b729bb51d60e7ca30cfd",
+    "movement-history/history.py": "5a441dc6309317037d8363a0d7b98dc866ccbfc01d271a7e806e762f6a14be73",
+    "movement-lexicon/design-lock.json": "b1cacea5efa5ed3e64c3b1c95893d42706eace5cc3d221bea2ec07a92ec34f4e",
+    "movement-lexicon/lexicon.py": "407112745b5f6d31ca23e18c1f836e1a9e7dd4b8d233cc8ed07fe21cba069041",
+    "movement-menu/design-lock.json": "e4071d8fa4e4c03231df7f1ea4728a4e65036483db7054293864d345e323efff",
+    "movement-menu/menu.py": "6df152011a8d1a556064f96941a76d20e5df96b76e6ccf9b9ed8064328191583",
+    "movement-names/design-lock.json": "9a48e5536bff70b7b4bf9dde0c633b5b4f16b3b455670a2fed60c57c1f1663bc",
+    "movement-names/names.py": "65c2818613c378d16e99c8cc2a65076b5ef3458418beea55bfe652894847aca6",
+    "movement-pairs/design-lock.json": "490c0aa6a69aec1ce015863387acb96e75d3ec58d64b962a29c06de51cd6ad7f",
+    "movement-pairs/pairs.py": "67b7655da065876f05ef32f421729d8bb090d71fc71907ab4be19c1bca99a2a2",
+    "movement-placement/design-lock.json": "dd4d240f93504299cdf7afe1b8de626bce86fdab46a3c27646036fe2ba7fa198",
+    "movement-placement/placement.py": "af9fdf59418e94461ec5152df8415f7114cea750b2b14c2f2248351a2a80c19a"
+  },
+  "systems": {
+    "en-HC_XY_BodyField": "d5f7c6c93f9aba8ee7846627242c88ccddf1d333753efb6ec5fb1a92cf70b23a",
+    "en-HC_XY_EmotionField": "3257984df938c834391e33f986d36efd0af3b98669ba87c49d9384fb93e938ef",
+    "en-HC_XY_FeelingField": "8be518255d25d27e7c5cda0bdcb7a2f04dc7ebd0615e1f9f8efe19fb9d173a02",
+    "en-HC_XY_HandField": "f7e155ccfb0ac8e25bdfd17d94960c9207a4b572dbd2b6b5bc96896bf35b61d1",
+    "en-HC_XY_HeartField": "a354c0cb2b0828f3a66fbc5aeaae012c14faaa2badfe666a8f98dee67a33f232",
+    "en-HC_XY_MetalField": "621a934531f9b7fe5b16e7b7cd32deed641ae7759e8c63c1531682fe11342e1e",
+    "en-HC_XY_MindField": "dd0731603e840b7be26dd4d879c164d9017002b746f041b3e61a4f5f06367327",
+    "en-HC_XY_StoneField": "069e0f7936f4d6f8b60a1cb1bb1fab4f9bba472b3e2ec0cd2769c5e0f9544372",
+    "en-HC_XY_VelnField": "df0a9a73b4b9f86ad7643b7a2d91ac0db5645b2f205bbd1d57cc61e4e68527dd",
+    "en-HC_YX_BodyField": "68f38a1f99f369ff71b991aa06fd36e5924cc34708009524a2a85ed6f4fcec63",
+    "en-HC_YX_EmotionField": "61c80c6f43a0825c1c4dcecd7d764caeefa6497cb0edcc3388d6a8a78f28c8e1",
+    "en-HC_YX_FeelingField": "ffc34c51428802ecfe67ce63bed9e5cc5feb8e8b9d0fc124a4bd7f9015055579",
+    "en-HC_YX_HandField": "a679d3ac74fcec85ce018257a54ce4a69a55f630cae596b1d0f2dd1914108e3e",
+    "en-HC_YX_HeartField": "6a637330e9d7957d2e15d212322f36076d8a9c4c46b7efd3b5bd1ce687d3fbb5",
+    "en-HC_YX_MetalField": "c520a6098b9306df4ec5eff49a4fdf3a823a6a7b2d5546071b0a236ccbc5eca3",
+    "en-HC_YX_MindField": "7b2cb5b947f3217a04dbac66f5eb68237f61e57183cb3759d1d59741900e5485",
+    "en-HC_YX_StoneField": "7c68243feb57f476251eacafde7fd75ee5b04a8082bc5efeb4267169c5a7bdb0",
+    "en-HC_YX_VelnField": "1909349ae3b2a3b461ec8c20cc7d68bbe4862c745b00908b9ec412bf172e3a20",
+    "ja-HC_XY_BodyField": "c7f1b406c9c46a4a83ac3fe54b52829edcb7599bff493ca20d929b4f6e001f1a",
+    "ja-HC_XY_EmotionField": "8c326df7212e367f894a3336144487b4436fffd759ab288359fe8ef164011582",
+    "ja-HC_XY_FeelingField": "021fbd15bfdc4740c56d67746ea030efd7a6f5f894159ad4486934b54bd066c3",
+    "ja-HC_XY_HandField": "975a063dbc845acb4df8a4380b3430fba33aca37f4d98e1ef5e3632d4549072b",
+    "ja-HC_XY_HeartField": "4f260a1d2bcdaec93a5a62d1aaeb1fcdef7cf99aa3e02e82ab6b9b47f4ae5dde",
+    "ja-HC_XY_MetalField": "a9d34e09502c2584d03d6812c4e159f7e55f1fbbac1336310a1eab4a7d871234",
+    "ja-HC_XY_MindField": "bd6b5a44f7103a8eaf0746b3cba8ea400f318f727e29ae7a188547df3805765a",
+    "ja-HC_XY_StoneField": "3ac954c406d6a9ee2cc620f37df7042c110198fb5dc116cd2625ae4474bc4b8a",
+    "ja-HC_XY_VelnField": "93f1ef9527aac43e498ea00c249030cdda03d162f7379043cc029b7d5c4955e6",
+    "ja-HC_YX_BodyField": "d122c9281fbbd468dd345c552a4d1126e4551bd3f4426371570d438d1027bf32",
+    "ja-HC_YX_EmotionField": "bd5398e1dfde0ed9b72c773e3ff53922db4186b55393ed6a1a5f5a40999df289",
+    "ja-HC_YX_FeelingField": "a7153988222aa5bf3b0c95d8ff49fd84d3e628afc67d6ee5aed3ecf3d39856c7",
+    "ja-HC_YX_HandField": "26fed1a875bf0791e986979828720ef094615f11d6f21b7b9ae251c19d9b4539",
+    "ja-HC_YX_HeartField": "5fd78a7b70f71c46c739fa3dda0e30d89caac273efaf02c0446d181051c53cb1",
+    "ja-HC_YX_MetalField": "e657faf8fffea83cf270387c4acaca8a965b7507275bd0184eb3b6578aaa93ea",
+    "ja-HC_YX_MindField": "c1b57eae6a8513705b4803fb3b364385b17313c2c0d6138317f3c640c4c16ed1",
+    "ja-HC_YX_StoneField": "e37adcfada60e13f92c17214c294743e044e0f0062bb9a3bfa87b1e23d74a4f0",
+    "ja-HC_YX_VelnField": "840fd666a8f3e10be397aa1fcb35c0fd86221bdc0b186773eac175af147bb6b1"
+  },
+  "temperatures": [
+    0,
+    0.4,
+    0.8,
+    1.2
+  ]
+}
