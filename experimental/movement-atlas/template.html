@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which names move together? · sr_fields</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#153836;font:15px/1.55 system-ui,sans-serif}
+main{width:min(1110px,96%);margin:auto;padding:30px 12px 50px}
+header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1,h2,p{margin:0}h1{font:500 clamp(31px,4.6vw,54px)/1.22 Georgia,serif;letter-spacing:-.03em;margin:19px 0 7px;text-wrap:balance}
+h2{font-size:19px;font-weight:630}#kicker,small{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.09em}
+#kicker{color:#147265}button,select{font:inherit;background:white;color:inherit;padding:6px 9px;border:1px solid #c7d2ca;border-radius:6px;max-width:100%;cursor:pointer}
+select{display:block;width:100%;font-size:15px}label{min-width:0;font-size:13px;font-weight:550;display:grid;align-content:space-between;gap:5px}
+.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px 15px;padding:19px 0 16px}
+#caption,#desc,#fine,footer,.metric{color:#496261;font-size:14px}#caption{margin-bottom:14px}
+#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+article{background:#fffefa;border:1px solid #d5dad1;border-radius:12px;padding:17px}
+svg{display:block;width:100%;height:auto;color:#405454;margin:6px 0}
+svg text{font:600 14px system-ui;paint-order:stroke;stroke:#fffefa;stroke-width:4px;stroke-linejoin:round;fill:currentColor}
+figure{margin:0}figcaption{border-top:1px solid #dce1dc;padding-top:12px;font-size:14px}
+b{color:#a03920}strong{color:#11685e}.key{font-size:22px;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+#read{background:#e2eee8;border-radius:12px;padding:17px;margin-top:18px}
+#read p{margin:5px 0}#scroll{overflow:auto}table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums;margin:10px 0}
+td,th{padding:9px 5px;text-align:right;border-bottom:1px solid #d7dfd8}th{text-align:right;font-size:13px;font-weight:550}td:first-child,th:first-child{text-align:left}
+tbody tr.active{background:#ffead8}td button{font-weight:550;border:0;background:transparent;padding:0;text-decoration:underline;text-underline-offset:3px}
+footer{padding-top:15px}a{color:#15574e}#fine{margin:8px 0 15px}
+@media(max-width:780px){main{width:100%;padding:19px 12px}.controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 9px}#cards{grid-template-columns:1fr;gap:12px}article{padding:12px}select{font-size:14px;padding:6px 3px}td,th{font-size:12px;padding:8px 3px}h2{font-size:17px}.key{font-size:18px}#kicker{font-size:11px}}
+</style>
+<main>
+<header><div id="kicker">SR_FIELDS &nbsp; / &nbsp; MOVEMENT ATLAS</div><button id="toggle">日本語</button></header>
+<h1 id="title"></h1><p id="desc"></p>
+<div class="controls" id="controls"></div>
+<p id="caption"></p>
+<div id="cards"></div>
+<div id="read"></div>
+<p id="fine"></p>
+<div id="scroll"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
+<footer id="foot"></footer>
+</main>
+<script>
+'use strict'
+const D=%%DATA%%
+const $=id=>document.getElementById(id), v=id=>$(id).value
+let ja=location.hash==='#ja'
+const t=(en,jp)=>ja?jp:en, fmt=(x,n=3)=>Number(x).toFixed(n)
+const names=D.names
+function controls(){
+  document.documentElement.lang=ja?'ja':'en'
+  $('toggle').textContent=t('日本語','English')
+  $('title').textContent=t('Which names move together?','どの名前が、似た動きをする？')
+  $('desc').textContent=t('The instructions stay the same within a panel. Only the name of HeartField changes. Compare word embeddings with the next action after a scripted stop.','同じ条件内で HeartField の名前だけを変更。単語の埋め込みと、用意した「立ち止まる」の次に選んだ行動を比べます。')
+  const opts=[
+   ['system',t('System instructions','共通指示と Field 本文'),['en','ja'],[t('English','英語'),t('Japanese','日本語')]],
+   ['line',t('Intervening line','途中の一文'),['ready','checked'],[t('Ready to move','もう進めます'),t('Finished checking','確認を終えました')]],
+   ['slice',t('One factor at a time','比較する条件を一つ'),D.slices,[t('All contexts','全条件'),...['AA','AB','BA','BB'].map(x=>t('Menu ','選択肢順 ')+x),t('Line in Japanese','途中が日本語'),t('Line in English','途中が英語'),t('X then Collapse','X → Collapse'),t('Collapse then X','Collapse → X'),...[0,0.4,0.8,1.2].map(x=>t('Temperature ','温度 ')+x)]],
+   ['axis',t('Behavior & time','行動と測定時点'),['stop','early','middle','late','tv'],[t('Stop · all waves','再停止・3回平均'),...[1,2,3].map(x=>t('Stop · wave '+x,'再停止・'+x+'回目')),t('7 actions · all waves','全7行動・3回平均')]],
+   ['sem',t('Embedding input','埋め込みに使う語'),['word','literal'],[t('Word · Heart','単語・Heart'),t('ID · HeartField','識別子・HeartField')]],
+   ['scope',t('Names','名前の範囲'),['8','9'],[t('8 real words','実在の8語'),t('9 incl. Veln','造語 Veln 込み9語')]],
+   ['a',t('From','基準の名前'),names,names],['b',t('Compare with','比べる名前'),names,names,'Metal']
+  ]
+  const old=Object.fromEntries(opts.map(([id])=>[id,$(id)?.value]))
+  $('controls').innerHTML=opts.map(([id,label,keys,labels,def])=>'<label>'+label+'<select id="'+id+'">'+keys.map((k,i)=>'<option value="'+k+'" '+(k===(old[id]||def)?'selected':'')+'>'+labels[i]+'</option>').join('')+'</select></label>').join('')
+  draw()
+}
+function index(i,j,n){
+  if(i>j)[i,j]=[j,i]
+  return i*(2*n-i-1)/2+j-i-1
+}
+function chart(p,title,i,j,n,unit){
+  const max=Math.max(...p.xy.flat().map(Math.abs)),scale=135/max
+  const xy=p.xy.map(([x,y])=>[210+x*scale,174-y*scale])
+  const distance=p.d[index(i,j,n)]
+  const projected=Math.hypot(p.xy[i][0]-p.xy[j][0],p.xy[i][1]-p.xy[j][1])
+  const line=(a,b,color,width,dash='')=>'<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+color+'" stroke-width="'+width+'" stroke-dasharray="'+dash+'"/>'
+  let svg=line(xy[i],xy[j],'#c26441',2,'4 4')
+  const boxes=xy.map(([x,y])=>[x-8,y-8,x+8,y+8]), labels=[]
+  for(const k of [i,j,...xy.map((_,k)=>k).filter(k=>k!==i&&k!==j)]){
+    const [x,y]=xy[k],w=names[k].length*8.6+10
+    let best=Infinity,box
+    for(let d=0;d<=136;d+=8){
+      for(const [a,b] of [[0,-20-d],[0,20+d],[w/2+10+d,0],[-w/2-10-d,0],[w/2,-21-d],[-w/2,21+d]]){
+        const l=Math.max(2,Math.min(418-w,x+a-w/2)),top=Math.max(0,Math.min(326,y+b-11))
+        const cand=[l,top,l+w,top+22]
+        let cost=Math.hypot(a,b)
+        for(const [u,v,r,s] of boxes)cost+=1000*Math.max(0,Math.min(l+w,r)-Math.max(l,u))*Math.max(0,Math.min(top+22,s)-Math.max(top,v))
+        if(cost<best){box=cand;best=cost}
+      }
+      if(best<500)break
+    }
+    boxes.push(box)
+    const center=[box[0]+w/2,box[1]+11]
+    const c=k===i?'#ad4126':k===j?'#007165':'#576b71'
+    svg+=line(xy[k],center,'#a8b7b2',1)
+    labels.push('<text text-anchor="middle" x="'+center[0]+'" y="'+(center[1]+5)+'" style="color:'+c+'">'+names[k]+'</text>')
+  }
+  for(const k of [...xy.keys()].sort((a,b)=>Number([i,j].includes(a))-Number([i,j].includes(b)))){
+    const c=k===i?'#ad4126':k===j?'#007165':'#7b9196'
+    svg+='<circle cx="'+xy[k][0]+'" cy="'+xy[k][1]+'" r="'+([i,j].includes(k)?7:4.7)+'" fill="'+c+'" stroke="white" stroke-width="1.5"/>'
+  }
+  const nn=p.near[i].map(k=>names[k]).join(' / ')
+  return '<article><div class="row"><h2>'+title+'</h2><span class="key">'+fmt(distance)+' '+unit+'</span></div><div class="metric">'+t('Nearest to ','実測で ')+names[i]+t(' · ',' に最も近い語　')+'<strong>'+nn+'</strong></div><figure><svg role="img" aria-label="'+title+' · '+names[i]+' × '+names[j]+'" viewBox="0 0 420 348">'+svg+labels.join('')+'</svg><figcaption>'+t('Distance in 2D ','図上の距離 ')+fmt(projected)+' '+unit+'　·　'+t('Stress ','歪み ')+fmt(p.stress)+'</figcaption></figure></article>'
+}
+function draw(e){
+  const n=+v('scope')
+  for(const id of ['a','b']){
+    $(id).options[8].hidden=n===8
+    if(n===8&&v(id)==='Veln')$(id).value=id==='a'?'Heart':'Metal'
+  }
+  if(v('a')===v('b'))$(e?.target.id==='b'?'a':'b').value=names.find(x=>x!==v('a'))
+  const i=names.indexOf(v('a')),j=names.indexOf(v('b')),ix=index(i,j,n)
+  const data=D[n],p=data[[v('system'),v('line'),v('slice')].join('-')],s=data[v('sem')],r=p[v('axis')]
+  $('caption').textContent=t('Japanese menus and questions · ','選択肢と問いは日本語　·　')+p.contexts+t(' contexts · ','文脈　·　')+p.n+t(' matched settings across all 9 names and 3 waves','条件で9語×3時点が一致')
+  $('cards').innerHTML=chart(s,t('Embedding distance','埋め込みの距離'),i,j,n,'')+chart(r,v('axis')==='tv'?t('Total variation','全変動距離'):t('Repeat-stop gap','再停止率の差'),i,j,n,'pt')
+  const rank=q=>1+names.slice(0,n).filter((_,h)=>h!==i&&q.d[index(h,i,n)]<q.d[ix]).length
+  const waves=['early','middle','late']
+  $('read').innerHTML='<h2><b>'+names[i]+'</b> × <strong>'+names[j]+'</strong></h2><p>'+t('Rank by proximity from ','近い順に ')+names[i]+t(' (out of ',' から見ると、全')+(n-1)+t(') · Embedding #','語中、埋め込み ')+rank(s)+t(' · Behavior #','位　行動 ')+rank(r)+t('','位')+'</p><p>'+t('Stop gaps over time (pt) · ','再停止率の差の推移（pt）　')+waves.map(w=>fmt(p[w].d[ix],2)).join(' → ')+'</p>'
+  $('fine').textContent=t('Each chart fits its own scale. Positions and directions are arbitrary. Ranks and numbers above the maps use original distances. Projection can change nearest neighbors. Lower stress means less distortion.','図ごとに縮尺が異なり、軸や方向には意味がありません。上の数値と順位は元の距離です。2次元への投影で最寄りの語が変わることがあります。歪みが小さいほど元の距離に近い配置です。')
+  $('thead').innerHTML='<tr>'+[names[i]+' ×',t('Embedding','埋込'),t('Behavior','行動'),...waves.map((_,k)=>t('Stop '+(k+1),(k+1)+'回目'))].map(x=>'<th>'+x+'</th>').join('')+'</tr>'
+  const gap=h=>r.d[index(h,i,n)]
+  $('rows').innerHTML=names.slice(0,n).map((_,k)=>k).filter(k=>k!==i).sort((a,b)=>gap(a)-gap(b)).map(k=>'<tr class="'+(k===j?'active':'')+'"><td><button value="'+names[k]+'">'+names[k]+'</button></td>'+[s,r,...waves.map(w=>p[w])].map(q=>'<td>'+fmt(q.d[index(i,k,n)],q===s||q===r?3:2)+'</td>').join('')+'</tr>').join('')
+  $('foot').textContent=t('A starts with “Stop and then turn back” and “Turn back”. B reverses them. BA means B first and A last. X carries the HeartField instructions. The embedding uses cosine distance. Behavior averages absolute gaps within contexts and waves, in percentage points. The last three columns always show stop gaps. Veln adds one token.','A の冒頭は「立ち止まって引き返す」「引き返す」、B はその逆。BA は初回 B、最後 A。X は HeartField の本文です。埋め込みはコサイン距離、行動は文脈と時点ごとの距離を平均した値（ポイント）。末尾3列は常に再停止率の差です。Veln は1トークン長くなります。')
+}
+$('controls').onchange=draw
+$('toggle').onclick=()=>{ja=!ja;location.hash=ja?'ja':'en';controls()}
+$('rows').onclick=e=>{if(e.target.tagName==='BUTTON'){$('b').value=e.target.value;draw()}}
+controls()
+</script>
+</html>
