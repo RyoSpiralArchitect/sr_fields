@@ -273,7 +273,35 @@ def diagnostic_check():
     print("Checked menu changes and direct rate comparisons.")
 
 
+def language_bounds():
+    """Bound the supplementary name-minus-symbol difference over all 48 settings."""
+    weights = dict(XY_true=-1, XY_swap=1, YX_true=1, YX_swap=-1,
+                   XY_code=1, XY_reverse=-1, YX_code=-1, YX_reverse=1)
+    totals = defaultdict(lambda: [0, 0, 0])
+    for (lang, order, arm, _), _, value in outcomes("main"):
+        if arm not in weights:
+            continue
+        w = weights[arm]
+        counts = totals[lang, order]
+        counts[0] += w * (value == "6") if value else min(0, w)
+        counts[1] += w * (value == "6") if value else max(0, w)
+        counts[2] += 1
+    published = {(r["system"],r["order"]):r for r in read(OUT/"mean-change.csv")
+                 if r["contrast"] == "excess"}
+    bounds = {}
+    for key, (lo, hi, n) in totals.items():
+        check(n == 48 * 16 * len(weights), key)
+        a,b = (100 * x / (2 * 48 * 16) for x in (lo,hi))
+        same(published[key]["missing_low"], a)
+        same(published[key]["missing_high"], b)
+        bounds[key] = (a,b)
+    for order in ["AA","AB","BA","BB"]:
+        ja, en = bounds["ja",order], bounds["en",order]
+        print(order, "JA minus EN bounds (pt)", round(ja[0]-en[1], 2), round(ja[1]-en[0], 2))
+
+
 if __name__=="__main__":
     main_check()
     diagnostic_check()
     temporal_check()
+    language_bounds()
