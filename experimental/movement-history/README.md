@@ -2,7 +2,7 @@
 
 [Bilingual explorer](results/analysis/explorer.html) · [日本語](report.ja.md) · [Registered plan](plan.md) · [Methods](methods.md)
 
-**Three of the four BA signs survived the sensitivity checks. The fourth
+**Three of four BA signs survived the inclusion rules and missingness bounds for the full design. Temperature and policy subsets can differ. The fourth
 changed with the inclusion rule.** Rewording the first menu produced four
 positive shifts. Inserting a Japanese exchange about honey produced four
 negative shifts. A different order, BB, showed the earlier four signs

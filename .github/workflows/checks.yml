@@ -129,6 +129,26 @@ jobs:
           python -B -I -S three-openings-seed-crossover/wording.py
           python -B -I -S three-openings-seed-crossover/synthesis_analysis.py
           test -z "$(git ls-files --others --exclude-standard -- three-openings-*/)"
+      - name: Reconcile movement observations and test the next-action studies
+        run: |
+          python -B -I -S scripts/check_movement.py --check
+          python -B -I -S experimental/movement-next/test_study.py
+          python -B -I -S experimental/movement-stop-lines/test_sweep.py
+      - name: Check language and history studies offline
+        run: |
+          for study in movement-cross movement-menu movement-history; do
+            python -B -I -S "experimental/$study/analyze.py"
+          done
+          for study in movement-english movement-cross movement-menu movement-history; do
+            python -B -I -S -m unittest discover -s "experimental/$study" -p 'test_*.py'
+            python -B -I -S "experimental/$study/verify.py"
+          done
+      - name: Check Field combinations and label interventions offline
+        run: |
+          for study in movement-fields movement-pairs movement-field-order movement-placement movement-names; do
+            python -B -I -S -m unittest discover -s "experimental/$study" -p 'test_*.py'
+            python -B -I -S "experimental/$study/verify.py"
+          done
       - name: Check regenerated research tables against the committed versions
         run: git diff --exit-code -- experimental
       - name: Save the offline download
