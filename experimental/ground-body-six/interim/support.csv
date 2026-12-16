@@ -1,0 +1,13 @@
+scene,lang,observed_focal,observed_min,observed_max,observed_edges_below20,observed_ten,observed_fifteen,ceiling_focal,ceiling_min,ceiling_max,ceiling_edges_below20,ceiling_ten,ceiling_fifteen
+place,ja,0,0,5,66,0,0,22,21,24,0,58,51
+place,en,2,0,4,66,0,0,22,20,24,0,58,48
+story,ja,2,0,4,66,0,0,24,20,24,0,60,51
+story,en,0,0,6,66,0,0,24,19,24,1,61,55
+shelf,ja,1,0,5,66,0,0,24,19,24,1,59,54
+shelf,en,3,0,3,66,0,0,22,20,24,0,58,52
+time,ja,0,0,5,66,0,0,24,20,24,0,58,51
+time,en,0,0,5,66,0,0,23,19,24,1,57,50
+start,ja,2,0,5,66,0,0,23,20,24,0,57,54
+start,en,0,0,5,66,0,0,23,20,24,0,57,55
+friend,ja,0,0,6,66,0,0,23,21,24,0,61,55
+friend,en,2,0,5,66,0,0,22,19,24,1,54,48
