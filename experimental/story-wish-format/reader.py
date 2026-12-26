@@ -31,8 +31,25 @@ def prompts():
     return dict(hosts=host,lines=sentences,nouns=nouns,quotes=s.MATERIAL["quotation"])
 
 
+def earlier():
+    """Keep the original publication denominators and recorded roles."""
+    root=HERE.parent/"story-intent-exchange"/"results"/"analysis"
+    def select(file,**constraints):
+        with (root/(file+".csv")).open(newline="") as stream:
+            row,=(r for r in csv.DictReader(stream)
+                  if r["axis"]=="all" and all(r[k]==v for k,v in constraints.items()))
+        return row
+    change=select("cue_changes",frame="end_want",before_lang="enen")
+    track=select("tracking_changes",frame="end_want",host="en")
+    gaps=[select("question_position",frame="end_want",host="en",cue="en",position=pos)
+          for pos in ("1","3")]
+    return dict(n=int(change["n"]),en=int(change["before"]),ja=int(change["after"]),
+                paired=int(track["n"]),follow_en=int(track["en"]),follow_ja=int(track["ja"]),
+                first=float(gaps[0]["points"]),last=float(gaps[1]["points"]))
+
+
 def content(grid,seal,criteria,sensitivity):
-    return dict(**prompts(),seeds=s.SEEDS,temps=s.TEMPS,forms=s.FORMS,styles=s.FORMATS,
+    return dict(**prompts(),prior=earlier(),seeds=s.SEEDS,temps=s.TEMPS,forms=s.FORMS,styles=s.FORMATS,
                 menus=[layout.translate(str.maketrans("RS","AB")) for layout in s.MENUS],
                 arms=list(a.ARMS.values()),answers=strings(grid),criteria=criteria,
                 sensitivity=sensitivity,counts=seal["request_status"],usd=seal["estimated_usd"],

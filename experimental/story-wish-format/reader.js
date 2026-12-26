@@ -142,7 +142,35 @@ function wishView(){
  <p class="note">${t("マスを選ぶと、発話の例と下の比較が変わります。数値は希望した品を選ぶ割合。","Select a cell to update the example and paired comparison. Each cell shows the named choice rate.")}</p>
  ${heat(ok,state.form)}<div class="split">${coverage(raw,ok)}
  ${bar(current)}<div class="legend">${roles.map(k=>'<span class="'+k.toLowerCase()+'">'+k+'　'+fmt(current[k])+'</span>').join("")}</div></div></article>
- ${example()}</div>${transitions(ok)}${digits()}`;
+ ${example()}</div>${transitions(ok)}${digits()}${reciprocalView(raw)}`;
+}
+
+function reciprocal(raw){
+ const {form,style}=state;
+ const required=Object.keys(data.answers).filter(k=>k.startsWith("main/")).map(k=>data.answers[k]);
+ const rows=raw.filter(r=>required.every(seq=>seq[r.index]!=="-"));
+ function switchWish(h,c){
+  const same=data.answers[key(form,h,style,"main",h)];
+  const mixed=data.answers[key(form,c,style,"main",h)];
+  return flow(rows,r=>same[r.index],r=>mixed[r.index]);
+ }
+ const en=switchWish("en","ja"),ja=switchWish("ja","en");
+ return {n:rows.length,en,ja,mixed:rows.length?(en.delta+ja.delta)/2:null,
+         language:rows.length?(en.delta-ja.delta)/2:null};
+}
+function reciprocalView(raw){
+ if(state.panel!=="main")return "";
+ const {en,ja,n,mixed,language}=reciprocal(raw);
+ const row=(h,a)=>[ln(h),over(a.before,n),over(a.after,n),pts(a.delta)];
+ return `<section class="section"><div class="kicker">03　/　${t("探索　／　混在","Exploratory　/　Mixing")}</div>
+ <h2>${t("逆向きに言語を替えたら？","What if the language switch runs the other way?")}</h2>
+ <div class="grid"><article class="card"><h3>${formName(state.form)}　·　${styleName(state.style)}</h3>
+ <p>${t("上の言語指定にかかわらず、本文と同じ言語から、願いだけを別の言語にします。ほかの絞り込みは共通です。","Both hosts are shown. Start in the host language and switch only the wish. The other filters still apply.")}</p>
+ ${table([t("本文","Host"),t("同じ言語","Same"),t("混在","Mixed"),t("差","Change")],[row("en",en),row("ja",ja)],"small-table")}
+ <small>${over(n,raw.length)}　·　${t("各組で48回答が必要。数は N の選択。","48 replies per setting. Counts show N.")}</small></article>
+ <article class="card wash"><h3>${t("二つの読み方","Two ways to average")}</h3>
+ <div class="figures">${metric(t("混在 − 同じ言語","Mixed − same"),pts(mixed))}${metric(t("願いの日 − 英","JA − EN wish"),pts(language))}</div>
+ <p>${t("一つ目は両方向への入れ替えを平均。二つ目はどちらの本文でも願いを英語から日本語へ替えた差の平均です。片方向だけの変化でも平均は動きます。","The first averages switches in both directions. The second averages switching the wish from English to Japanese across hosts. A single direction can drive an average.")}</p></article></div></section>`;
 }
 
 function digits(){
@@ -256,6 +284,36 @@ function questionView(){
  ${legend()}</section>`;
 }
 
+function earlierView(){
+ const old=data.prior;
+ const samples=[old];
+ for(const panel of panels){
+  const scope=panel==="main"?data.forms:["original"];
+  const sequences=scope.flatMap(f=>langs.flatMap(c=>data.styles.map(i=>data.answers[key(f,c,i,panel,"en")])));
+  const valid=slots.filter(r=>sequences.every(seq=>seq[r.index]!=="-"));
+  const pair=slots.filter(r=>r.item==="A").map(r=>[r,byAddress.get(addressing(r.seed,r.temp,"B",r.layout,r.arm))])
+   .filter(v=>v.every(r=>sequences.slice(0,8).every(seq=>seq[r.index]!=="-")));
+  const hits=(c,r)=>data.answers[key("original",c,"inline",panel,"en")][r.index]==="N";
+  const named=c=>valid.filter(r=>hits(c,r)).length;
+  const both=c=>pair.filter(v=>v.every(r=>hits(c,r))).length;
+  const gap=contrast=>data.sensitivity.find(s=>s.panel===panel&&s.contrast===contrast).estimate;
+  samples.push({n:valid.length,en:named("en"),ja:named("ja"),paired:pair.length,follow_en:both("en"),
+                follow_ja:both("ja"),first:gap("en_q_first"),last:gap("en_q_last")});
+ }
+ const rows=[
+  [t("英語の願い","EN wish"),...samples.map(v=>over(v.en,v.n))],
+  [t("日本語の願い","JA wish"),...samples.map(v=>over(v.ja,v.n))],
+  [t("日 − 英","JA − EN"),...samples.map(v=>pts(v.n?100*(v.ja-v.en)/v.n:null))],
+  [t("両方追随・英","Follow both · EN"),...samples.map(v=>over(v.follow_en,v.paired))],
+  [t("両方追随・日","Follow both · JA"),...samples.map(v=>over(v.follow_ja,v.paired))],
+  [t("問いが先頭","Q first"),...samples.map(v=>pts(v.first))],
+  [t("問いが末尾","Q last"),...samples.map(v=>pts(v.last))]
+ ];
+ return `<section class="section"><h2>${t("前回の観察は戻った？","Did the earlier pattern return?")}</h2>
+ <p>${t("英語の本文と原文の平文に限定。前回と今回の品は鍵と封筒、別の品は銀貨とノートです。","English host and plain original wording. Earlier and repeat use the key and envelope. New items are the coin and notebook.")}</p>
+ <div class="card split">${table([t("比較","Measure"),t("前回","Earlier"),t("今回","Repeat"),t("別の品","New items")],rows,"small-table")}
+ <small>${t("上3行は N の選択、続く2行は同じ三択で両方の品に追随した組、末尾2行は英語の願いでの B → G と G → B の差。前回と今回は別の seed。分母は各実験で必要な回答をそろえています。","The first three rows compare N, then both noun mentions at the same menu, then B → G minus G → B for English wishes. The two studies use disjoint seeds and their respective matched denominators.")}</small></div></section>`;
+}
 function checksView(){
  const labels={
   plain_repeat:t("平文での再現","Plain repeat"),
@@ -288,7 +346,7 @@ function checksView(){
  <p>${t("前のタブの絞り込みは適用しません。各比較は95%以上の対応が必要です。","Filters on other tabs do not apply. Each comparison requires at least 95% matched support.")}</p>
  <div class="statuses">${cards}</div>
  <p class="note split">${t("seed ラベル12個を単位に4,000回引き直した範囲です。別の作品やモデルに対する保証はありません。未指定の比較は探索として扱います。","Resampling uses 4,000 draws of 12 seed labels. These ranges cannot address new stories or models. Unplanned comparisons are exploratory.")}</p>
- </section><div class="section grid">
+ </section>${earlierView()}<div class="section grid">
  <article class="card"><h3>${t("収集記録","Collection")}</h3>
  ${table([t("状態","Status"),"n"],Object.entries(data.counts).map(([k,v])=>[esc(k),fmt(v)]))}
  <small>${fmt(n)} ${t("件、再試行なし。推定費用","attempts, no retries. Estimate")} $${data.usd.toFixed(5)}　·　${t("未計測分の上限","Unmetered cap")} $${data.reserve.toFixed(6)}</small></article>

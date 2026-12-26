@@ -10,6 +10,13 @@ a,s=r.a,r.s
 
 
 class Reader(unittest.TestCase):
+    def test_previous_panel_keeps_its_own_denominators(self):
+        earlier=r.earlier()
+        self.assertEqual((earlier["n"],earlier["en"],earlier["ja"]),(1438,351,1094))
+        self.assertEqual((earlier["paired"],earlier["follow_en"],earlier["follow_ja"]),(720,54,402))
+        self.assertAlmostEqual(earlier["first"],100*(57-14)/96,places=5)
+        self.assertAlmostEqual(earlier["last"],100*(53-64)/96,places=5)
+
     def test_exact_display_strings(self):
         data=r.prompts()
         for p,h in a.FRAMES:
