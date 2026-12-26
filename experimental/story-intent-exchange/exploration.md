@@ -24,3 +24,18 @@ Only its transport status had been inspected. No additional generation.
 These diagnostic comparisons do not change any threshold. The six old seeds
 serve as a separate sample of requests with some prior exposure. Retaking
 them does not hide the failure of the original collection.
+
+## Repeatability after the focal retake
+
+The old 8/8 became 4/8 on those same slots. The 15% unmentioned-key
+rate in the Japanese ABQ envelope condition recurred (9/60). The last
+panel was still running when this extra comparison was specified. It is
+exploratory. Use only old valid single-menu replies under the first two
+seeds. Match each to the retake of its exact payload and to the retake
+with only the seed switched between 142001 and 142002. For two-Field
+policies also require the retake with only the Field sequence reversed.
+Report both counts of agreement with the old answer and exclusive wins.
+Keep both or neither agreeing visible. Holding scene, menu and policy
+fixed makes an informative comparator for high raw agreement. Do not
+attribute all differences to seed effects or treat the comparisons as
+independent model samples. This does not authorize new requests.

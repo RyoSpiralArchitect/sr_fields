@@ -136,7 +136,22 @@ def exchange():
             check(len(common)==int(r['n']),r)
             for h,c in product(LANG,repeat=2):
                 close(r[h+c],100*sum(replies[(h,c)+k][r['estimand']]=='N' for k in common)/len(common))
-    print("Story choices, 4-language matches, menu ledger and prospective criteria verified.")
+    for r in table("cue_changes"):
+        if r["axis"]!="all":
+            continue
+        def read_role(pair,k):
+            return replies[(pair[:2],pair[2:])+k][r["frame"]]
+        counts=Counter(read_role(r["before_lang"],k)+read_role(r["after_lang"],k) for k in common)
+        check(all(int(r[x+y])==counts[x+y] for x,y in product("NUQ",repeat=2)),r)
+    odd=Counter()
+    for (h,c,seed,temp,obj,p,order),records in replies.items():
+        literal=order.replace("N",obj).replace("U","B" if obj=="A" else "A")
+        for f,role in records.items():
+            if role=="U":
+                odd[h,c,obj,literal,f]+=1
+    reported=Counter({(r['host'],r['cue'],r['object'],r['menu'],r['frame']):int(r['U']) for r in table("alternatives")})
+    check(odd==reported and sum(odd.values())==19,"other-object count")
+    print("Story choices, 4-language matches, menu ledger, paired switches and prospective criteria verified.")
 
 
 def retake():
