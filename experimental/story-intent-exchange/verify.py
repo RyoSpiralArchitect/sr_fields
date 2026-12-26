@@ -1,0 +1,213 @@
+"""Recount choice evidence independently using just the CSVs and frozen inventories."""
+from collections import Counter, defaultdict
+from hashlib import sha256
+from itertools import combinations, product
+from pathlib import Path
+import csv
+import json
+import sys
+
+HERE = Path(__file__).resolve().parent
+RESULTS = HERE / "results"
+OLD = HERE.parent / "ground-body-six"
+DESIGN = json.loads((HERE/"design-lock.json").read_bytes())
+BEFORE = json.loads((OLD/"design-lock.json").read_bytes())
+G, B = "GroundField", "BodyField"
+FOCUS = ("none", G, B, G+"+"+B, B+"+"+G)
+NAMES = dict(zip(FOCUS,("base","ground","body","gb","bg")))
+FRAMES = ("open_fact","end_want","open_want","end_fact")
+LANG = ("ja","en")
+
+
+def check(ok, *where):
+    if not ok:
+        raise ValueError(where)
+
+
+def digest(path):
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def read(path):
+    with path.open(newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def table(name):
+    return read(RESULTS / "analysis" / (name+".csv"))
+
+
+def close(x,y):
+    check(abs(float(x)-y)<1e-5, x, y)
+
+
+def choices(wave):
+    path=RESULTS / wave
+    seal=json.loads((path/"coverage.json").read_bytes())
+    spec=DESIGN["panels"][wave]
+    rows=read(path/"observations.csv")
+    check(digest(path/"observations.csv")==seal["observations_sha256"],wave,"CSV digest")
+    check(seal["design_sha256"]==digest(HERE/"design-lock.json"),wave,"design digest")
+    check(all(seal[k]==spec[k] for k in ("inventory_sha256","map_sha256")),wave,"schedule")
+    check(len(rows)==len({r["id"] for r in rows})==seal["attempted"]==spec["requests"],wave,"size")
+    check(Counter(r["status"] for r in rows)==seal["request_status"],wave,"statuses")
+    for r in rows:
+        k=r['id']
+        layout=r['layout']
+        menu=layout if r.get("variant")=="single" else layout.replace('R','A').replace('S','B')
+        check(menu==r["menu"] and layout in BEFORE["menus"],k,"menu")
+        digit=r["text"].strip()
+        if r["status"]=="completed":
+            check(digit==r["position"] and digit in {"1","2","3"} and r["item"]==menu[int(digit)-1],k)
+        else:
+            check(not (r["position"] or r["item"] or digit),k,"unusable answer")
+        yield r
+
+
+def exchange():
+    # Build paired sets directly from the selected position in each supplied menu.
+    replies={}
+    raw=defaultdict(Counter)
+    for r in choices("exchange"):
+        h,c,l,n,t,i,f,p=[r[k] for k in ("lang","cue","layout","seed","temp","item_cued","frame","policy")]
+        check(r['id']==f"x-{n}-{float(t):g}-{l}-{i}-{h}-{c}-{f}-{p}",r["id"])
+        order=r["menu"].replace(i,"N").replace("B" if i=="A" else "A","U")
+        y=order[int(r['position'])-1] if r["position"] else ""
+        key=(h,c,int(n),float(t),i,p,order)
+        replies.setdefault(key,{})[f]=y
+        for obj,arm in product((i,"all"),(NAMES[p],"all")):
+            raw[h,c,order,f,obj,arm][y]+=1
+    expected=set(product(LANG,LANG,range(143001,143013),(.4,1.),"AB",FOCUS,("NUQ","UNQ","NQU","UQN","QNU","QUN")))
+    check(set(replies)==expected and all(set(r)==set(FRAMES) for r in replies.values()),"exchange grid")
+    for r in table("menus"):
+        nums=raw.pop(tuple(r[k] for k in ("host","cue","order","frame","obj","arm")))
+        check((nums["N"],nums["U"],nums["Q"],nums[""])==tuple(int(r[k]) for k in ("named","other","ask","missing")),r)
+    check(not raw,"menu rows missing")
+    tests=defaultdict(list)
+    factors=defaultdict(list)
+    for key,v in replies.items():
+        h,c,n,t,i,p,o=key
+        if all(v.values()):
+            factors[h,c].append(v)
+        if h!=c:
+            continue
+        if all(v.values()):
+            tests[h,'intent'].append((t,i,v['open_fact'],v['end_want']))
+        if o=='UNQ':
+            tests[h,'order'].append((t,i,v['open_fact'],replies[h,c,n,t,i,p,'NUQ']['open_fact']))
+        if o=='NUQ' and p=='none':
+            tests[h,'field'].append((t,i,v['open_fact'],replies[h,c,n,t,i,FOCUS[-1],o]['open_fact']))
+    criteria={}
+    for r in table("primary"):
+        test,l=r["test"],r["lang"]
+        good=[v for v in tests[l,test] if all(v)]
+        a=sum(v[2]=="N" for v in good)
+        b=sum(v[3]=="N" for v in good)
+        check((len(good),a,b)==tuple(int(r[k]) for k in ('n','before','after')),r)
+        close(r['points'],100*(b-a)/len(good))
+        positive=all(sum((v[3]=='N')-(v[2]=='N') for v in good if v[index]==z)>0
+                     for index,values in enumerate(((.4,1.),"AB")) for z in values)
+        minimum={'intent':1368,'order':228,'field':44}[test]
+        check(minimum==int(r["required"]) and int(positive)==int(r["positive_splits"]),r)
+        criteria[l,test]=(len(good)>=minimum,b-a>=.1*len(good) and positive,(b-a)/len(good),r['gate'])
+    for (l,test),(support,ok,score,gate) in criteria.items():
+        if test=='order':
+            support=support and criteria['en',test][0]
+            ok=ok and score>criteria['en',test][2]
+        status=('pass' if ok else 'fail') if support else 'insufficient'
+        check(gate==('comparison' if test!='intent' and l=='en' else status),l,test,gate)
+    for r in table('factorial'):
+        if r['axis']!='all':
+            continue
+        g=factors[r["host"],r["cue"]]
+        check(len(g)==int(r["n"]),r)
+        for f in FRAMES:
+            for role in 'NUQ':
+                check(sum(v[f]==role for v in g)==int(r[f+'_'+role]),r)
+        of,ew,ow,ef=(100*sum(v[f]=='N' for v in g)/len(g) for f in FRAMES)
+        close(r["direct"],ew-of)
+        close(r["wording"],(ew+ow-of-ef)*.5)
+        close(r["location"],(ew+ef-ow-of)*.5)
+        close(r["interaction"],ew+of-ow-ef)
+    common=[k[2:] for k in expected if k[:2]==('ja','ja') and
+            all(all(replies[(h,c)+k[2:]].values()) for h,c in product(LANG,repeat=2))]
+    for r in table("languages"):
+        if r['axis']=='all' and r['estimand'] in FRAMES:
+            check(len(common)==int(r['n']),r)
+            for h,c in product(LANG,repeat=2):
+                close(r[h+c],100*sum(replies[(h,c)+k][r['estimand']]=='N' for k in common)/len(common))
+    print("Story choices, 4-language matches, menu ledger and prospective criteria verified.")
+
+
+def retake():
+    seen={}
+    groups=defaultdict(dict)
+    for wave in ("focal","partners"):
+        for r in choices(wave):
+            c,l,m,n,t,v,p=[r[f] for f in ("scene","lang","layout","seed","temp","variant","policy")]
+            k=f"{c}-{l}-{m}-{n}-{float(t):g}-{v}-{p}"
+            check(r["id"]=="r-"+k and k not in seen,k)
+            check((p in FOCUS)==(wave=="focal"),k,"arm group")
+            seen[k]=r['item']
+            groups[c,l,m,int(n),float(t)][v,p]=r["item"]
+    scenes=json.loads((OLD/"prompts.json").read_text())
+    check(set(groups)==set(product(scenes,LANG,BEFORE["menus"],BEFORE["seeds"],BEFORE["temperatures"])),"six cases")
+    cells=defaultdict(list)
+    for (c,l,m,n,t),g in groups.items():
+        check(len(g)==(160 if n<=142002 else 20),c,l,m,n,t)
+        cells[c,l].append((n,g))
+    for r in table("six"):
+        if r["scene"]=="all" or r["lang"]=="all" or r["arm"]!="all":
+            continue
+        pairs=[g["cueA",p]+g["cueB",p] for _,g in cells[r['scene'],r['lang']] for p in FOCUS]
+        check((sum(len(w)==2 for w in pairs),pairs.count("AB"),pairs.count("QQ"))==
+              tuple(int(r[k]) for k in ("n","follow_both","ask_both")),r)
+    residuals={}
+    effects={}
+    minimum=24
+    ten_min=72
+    for cell,items in cells.items():
+        means=[[],[],[]]
+        for x,y in combinations(BEFORE["fields"],2):
+            pairs=[(g["single",x+'+'+y],g["single",y+'+'+x]) for n,g in items if n<=142002]
+            ok=[(i,j) for i,j in pairs if i and j]
+            minimum=min(minimum,len(ok))
+            contribution=sum((i=="S")+(j=="S") for i,j in ok)/(2*len(ok))
+            means[len({G,B}&{x,y})].append(contribution)
+        residuals[cell]=100*(means[2][0]-2*sum(means[1])/20+sum(means[0])/45)
+        scores=[]
+        for _,g in items:
+            if all(g[v,p] for v,p in product(("cueA","cueB"),FOCUS)):
+                def effect(policy):
+                    m={"A":1,"B":-1,"Q":0}
+                    return 50*(m[g["cueA",policy]]-m[g["cueB",policy]])
+                scores.append((effect(FOCUS[3])+effect(FOCUS[4]))/2-effect("none"))
+        effects[cell]=sum(scores)/len(scores)
+        ten_min=min(ten_min,len(scores))
+    for r in table("tests"):
+        values=residuals if r["test"]=="suggestion" else effects
+        close(r["contrast"],sum(values.values())/12)
+        for l in LANG:
+            close(r[l],sum(v for k,v in values.items() if k[1]==l)/6)
+        enough=minimum>=20 if r["test"]=="suggestion" else ten_min>=60
+        check((r["gate"]!="insufficient")==enough,"retake minima")
+    history={}
+    for p in "abcd":
+        for row in read(OLD/"interim"/(p+".csv")):
+            history[row['id']]=row['item']
+    for r in table("overlap"):
+        if r["scene"]=="all" and r["variant"]=="all" and r["lang"]!="all":
+            keys=[k for k in seen if k.split("-")[1]==r["lang"]]
+            both=[k for k in keys if history.get(k) and seen[k]]
+            check(len(keys)==28800 and len(both)==int(r["common"]),r)
+            check(sum(history[k]==seen[k] for k in both)==int(r["identical"]),r)
+            check(sum(bool(seen[k]) for k in keys if k not in history)==int(r["new_from_untouched"]),r)
+    print("Two 28,800-slot retakes, 66-pair contrast, ten-answer comparisons and historical overlap verified.")
+
+
+if __name__=="__main__":
+    for name,value in DESIGN['inputs'].items():
+        check(digest(HERE.parent/name)==value,name)
+    exchange()
+    if sys.argv[1:]!=["--story-only"]:
+        retake()
