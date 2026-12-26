@@ -1,0 +1,134 @@
+{
+  "budgets": {
+    "exchange": 7,
+    "focal": 5,
+    "partners": 13
+  },
+  "fields": [
+    "none",
+    "GroundField",
+    "BodyField",
+    "GroundField+BodyField",
+    "BodyField+GroundField"
+  ],
+  "inputs": {
+    "ground-body-six/analyze.py": "5040e901e3610370dd770b2968c6a9467a625d2badd352d30aa059fcbcd50e4e",
+    "ground-body-six/design-lock.json": "7efdfc29edf2ac21bafcabee8e9cdca4b6230601ab18fe6ff030bcf7622b5bc4",
+    "ground-body-six/interim/coverage.json": "b3992c0536a993f82f8e5f09812d9faf74b6dbe10dd2fdd32284b5ea6b8dde4d",
+    "story-intent-exchange/cues.json": "e6056d7f6a8ddb0af17836a66008c1b509df61f1b9ec72e53f9b2b0ed641f859",
+    "story-intent-exchange/exchange.py": "b0e05ecf262e4ea4f5998487b5b796c8f6733a0d4576f4ff9b749590dcb6a8c7",
+    "story-intent-exchange/plan.md": "ee54d03a0ff8cc35aa0cd4fe4e072547cb445029b41a24ba47e393ac1f304de2"
+  },
+  "model": "gpt-6-luna",
+  "pace": {
+    "requests_per_second": 48,
+    "tokens_per_minute": 8000000
+  },
+  "panels": {
+    "exchange": {
+      "first_check": [
+        "x-143004-0.4-QSR-A-ja-ja-open_want-none",
+        "x-143004-0.4-QSR-A-en-en-open_fact-GroundField",
+        "x-143004-0.4-QSR-A-ja-en-open_want-BodyField",
+        "x-143004-0.4-QSR-A-en-en-open_want-GroundField+BodyField",
+        "x-143004-0.4-QSR-A-en-ja-open_fact-none",
+        "x-143004-0.4-QSR-A-ja-ja-open_fact-BodyField+GroundField",
+        "x-143004-0.4-QSR-A-ja-en-end_want-BodyField+GroundField",
+        "x-143004-0.4-QSR-A-en-en-open_fact-none",
+        "x-143004-0.4-QSR-A-ja-ja-open_fact-GroundField",
+        "x-143004-0.4-QSR-A-en-ja-end_want-BodyField+GroundField",
+        "x-143004-0.4-QSR-A-en-ja-end_want-GroundField",
+        "x-143004-0.4-QSR-A-ja-en-open_fact-none"
+      ],
+      "inventory_sha256": "99cb3e01841049c253b255e6ab012ed231800507c8969dc512324d94f9c7cd06",
+      "map_sha256": "e05091d8c58aa125e45a0915d4502acd6f1a630ffbbe30c19686577dfaa08db4",
+      "maximum_rate_card_usd": 6.204384,
+      "requests": 23040
+    },
+    "focal": {
+      "first_check": [
+        "r-friend-ja-RQS-142002-0.4-bare-BodyField+GroundField",
+        "r-friend-ja-RQS-142002-0.4-bare-GroundField+BodyField",
+        "r-friend-en-RQS-142002-0.4-bare-none",
+        "r-friend-ja-RQS-142002-0.4-cueA-none",
+        "r-friend-en-RQS-142002-0.4-cueB-GroundField",
+        "r-friend-ja-RQS-142002-0.4-single-GroundField",
+        "r-friend-en-RQS-142002-0.4-cueA-GroundField+BodyField",
+        "r-friend-ja-RQS-142002-0.4-single-GroundField+BodyField",
+        "r-friend-ja-RQS-142002-0.4-cueA-BodyField+GroundField",
+        "r-friend-en-RQS-142002-0.4-cueA-BodyField+GroundField",
+        "r-friend-ja-RQS-142002-0.4-cueB-GroundField+BodyField",
+        "r-friend-en-RQS-142002-0.4-single-GroundField+BodyField",
+        "r-friend-ja-RQS-142002-0.4-cueB-none",
+        "r-friend-ja-RQS-142002-0.4-single-none",
+        "r-friend-en-RQS-142002-0.4-bare-BodyField+GroundField",
+        "r-friend-en-RQS-142002-0.4-single-BodyField+GroundField",
+        "r-friend-en-RQS-142002-0.4-cueB-GroundField+BodyField",
+        "r-friend-en-RQS-142002-0.4-bare-BodyField",
+        "r-friend-ja-RQS-142002-0.4-bare-GroundField",
+        "r-friend-ja-RQS-142002-0.4-single-BodyField",
+        "r-friend-ja-RQS-142002-0.4-single-BodyField+GroundField",
+        "r-friend-ja-RQS-142002-0.4-cueB-GroundField",
+        "r-friend-en-RQS-142002-0.4-cueB-BodyField+GroundField",
+        "r-friend-en-RQS-142002-0.4-single-none",
+        "r-friend-ja-RQS-142002-0.4-cueA-GroundField",
+        "r-friend-en-RQS-142002-0.4-cueA-GroundField",
+        "r-friend-en-RQS-142002-0.4-cueB-none",
+        "r-friend-en-RQS-142002-0.4-cueA-none",
+        "r-friend-ja-RQS-142002-0.4-cueA-BodyField",
+        "r-friend-en-RQS-142002-0.4-bare-GroundField",
+        "r-friend-ja-RQS-142002-0.4-cueB-BodyField+GroundField",
+        "r-friend-ja-RQS-142002-0.4-cueA-GroundField+BodyField",
+        "r-friend-en-RQS-142002-0.4-single-BodyField",
+        "r-friend-en-RQS-142002-0.4-single-GroundField",
+        "r-friend-ja-RQS-142002-0.4-cueB-BodyField",
+        "r-friend-ja-RQS-142002-0.4-bare-BodyField",
+        "r-friend-en-RQS-142002-0.4-bare-GroundField+BodyField",
+        "r-friend-en-RQS-142002-0.4-cueA-BodyField",
+        "r-friend-en-RQS-142002-0.4-cueB-BodyField",
+        "r-friend-ja-RQS-142002-0.4-bare-none"
+      ],
+      "inventory_sha256": "8cb49feeb8943d6c08670000e360d31dfd4235f62e8f0c7e651cb39f87dec6e0",
+      "map_sha256": "30e591a64ddf64c390270bdd6bbe9b4176536263233db472cd640efd54c2475b",
+      "maximum_rate_card_usd": 4.559643,
+      "requests": 17280
+    },
+    "partners": {
+      "first_check": [
+        "r-friend-en-RQS-142002-0.4-single-GroundField+BetweenField",
+        "r-friend-ja-RQS-142002-0.4-single-DriftDrive+HeartField",
+        "r-friend-ja-RQS-142002-0.4-single-ShieldField",
+        "r-friend-en-RQS-142002-0.4-single-ShieldField"
+      ],
+      "inventory_sha256": "2d813d707a625219ec84fe27c82efba59bf75669cd7c6b58c1de645eb5504b31",
+      "map_sha256": "448daba07027c56c674a9ff666ac7fac498f0334f2645f6552e0f9dd4624b73d",
+      "maximum_rate_card_usd": 12.66102,
+      "requests": 40320
+    }
+  },
+  "rates": {
+    "cache_write": 0.125,
+    "cached": 0.01,
+    "input": 0.1,
+    "output": 0.5
+  },
+  "seeds": [
+    143001,
+    143002,
+    143003,
+    143004,
+    143005,
+    143006,
+    143007,
+    143008,
+    143009,
+    143010,
+    143011,
+    143012
+  ],
+  "temperatures": [
+    0.4,
+    1.0
+  ],
+  "workers": 96
+}
