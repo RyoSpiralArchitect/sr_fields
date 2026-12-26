@@ -245,6 +245,7 @@ jobs:
           python -B -I -S study.py verify
           python -B -I -S analysis.py check
           python -B -I -S overlap.py check
+          python -B -I -S wish_diagnostics.py check
           python -B -I -S verify.py
           node --check reader.js
           python -B -I -S reader.py check
@@ -261,6 +262,7 @@ jobs:
           python -B -I -S experimental/story-intent-exchange/verify.py
           cd experimental/story-wish-format
           python -B -I -S verify.py
+          python -B -I -S wish_diagnostics.py check
           python -B -I -S reader.py check
           node check_reader.cjs
       - name: Save the pair of story readers

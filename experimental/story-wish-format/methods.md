@@ -176,6 +176,33 @@ requires N in the mixed prompt and Q or U in its same-language counterpart.
 The host labels on `en_gain` and `ja_gain` refer to the unchanged host.
 The sixteen pattern counts partition the same 48-reply matches.
 
+## After inspection and independent review
+
+The [order table](results/analysis/order_patterns.csv) counts individual
+blocks for the plain original English wish and English host. Each pair of
+labels records the change in N from Ground → Body to Body → Ground, first
+with Q first, then with Q last. `gain_loss` requires both changes within
+the same block. `flat` means the N indicator stayed the same. This gives
+a different comparison from the difference between average gaps. In the
+separate split of the bilingual comparison by relative order, use
+`compare=host` and `axis=order` in [crossed.csv](results/analysis/crossed.csv).
+Count positive `left_switch` with negative `right_switch`, grouped by
+which suggestion comes first after removing Q.
+
+The [code point supplement](results/analysis/digit_codes.csv) gives only
+the experimental ID and the Unicode code point of the single rejected
+decimal digit in each of 19 receipts. This supplementary projection can be
+checked against the private read-only journal with
+`python3 -B -I -S wish_diagnostics.py project` on the original machine.
+Like the public ledger it cannot establish the provenance of the responses
+by itself. The primary ledger and all primary results keep those items
+missing. [Alternative readings](results/analysis/digit_readings.csv)
+compare strict ASCII, Unicode NFKC normalization and Unicode decimal value
+on the same menus. The latter two are post hoc. `valid` covers both panels,
+`common48` is the matched denominator for the bilingual comparison and
+`positive_both` counts how many of the 12 wording and format combinations
+gained N in both directions. The original decision criteria stay fixed.
+
 ## Offline verification
 
 Use Python 3.12 from this directory. The inventory rebuild uses sibling
@@ -188,11 +215,12 @@ python3 -B -I -S study.py verify
 python3 -B -I -S -m unittest discover -s . -p 'test_*.py'
 python3 -B -I -S analysis.py check
 python3 -B -I -S overlap.py check
+python3 -B -I -S wish_diagnostics.py check
 python3 -B -I -S verify.py
 python3 -B -I -S reader.py check
 ```
 
-Use `write` in place of `check` on the two table generators and reader
+Use `write` in place of `check` on the three table generators and reader
 to rebuild derivatives. The reader embeds one decoded character per scheduled
 response, including a dash for each missing choice. Change the interface
 language independently of the prompt. The controls update the URL fragment.

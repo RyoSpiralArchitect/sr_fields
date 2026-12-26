@@ -56,13 +56,14 @@ Both directions gained in **all 12 wording and format combinations**. The averag
 
 - In an exploratory summary averaging the three wordings and both switch directions, mixed minus same language was +31.3 points plain, +33.2 with a line break, +19.2 with quotes and +17.2 with both. Averaging Japanese minus English wishes over hosts gave +5.6 points plain and −0.3 with both marks. These answer different questions.
 - In the original plain condition, 711 settings gained N in the English host and 306 in the Japanese host. **188 gained N in both hosts at the same setting.** Zero chose N only for the two same-language prompts. This joint count was added after seeing the results.
-- Splitting by the six relative orders of N, U and Q, both directions gained in 55 of 72 combinations. With the softened wish in quotes on a separate line, switching to Japanese in the English host gave −8.7 points for Body alone and −9.4 for Ground → Body.
+- Splitting by the six relative orders of N, U and Q, both directions gained in 55 of 72 combinations. A further split prompted by review gave **20 of 36 when N preceded U and 35 of 36 when U preceded N**, counting three question positions, three wording pairs and four formats per ordering.
+- Splitting by Field policy separately, with the softened wish in quotes on a separate line, switching to Japanese in the English host gave −8.7 points for Body alone and −9.4 for Ground → Body.
 
 [Host comparisons](results/analysis/crossed.csv) · [Two averages](results/analysis/bilingual.csv) · [Joint counts](results/analysis/joint.csv) · [Rewording](results/analysis/explorer.html#en/words)
 
 ## Does the choice follow both objects?
 
-Hold the three replies in the same literal order. Ask once with the key and once with the envelope. A pair counts only if it chooses the key for the key and the envelope for the envelope. Require 16 replies across both objects, both wish languages and all four formats for the original wording. Here the host is English and both wishes are plain.
+Hold the three replies in the same literal order. Ask once with the key and once with the envelope. A pair counts only if it chooses the key for the key and the envelope for the envelope. Only the last column requires 16 replies across both objects, both wish languages and all four formats for the original wording. The named choice rates require 24 replies per setting for the key and envelope, eight for the coin and notebook. Here the host is English and both wishes are plain.
 
 | Objects | Named choices, EN → JA | Change | Both mentions followed, EN → JA |
 |---|---:|---:|---:|
@@ -86,15 +87,19 @@ Keep the original plain wish and host in English. Hold the suggestions in order 
 
 Both panels met the planned reversal rule. The last-position seed range for the original objects alone spans zero, from −18.9 to +6.3 points. The ordering of the suggestions matters. With Q last and **the named object first** the gaps were −25.0 and −31.9 points. With **the alternative first** they were +12.8 and +10.4. The overall sign reversal was concentrated in one ordering.
 
+How often did **the very same block** gain N with Q first and lose N with Q last? A [post-review count](results/analysis/order_patterns.csv) found **4 of 95 in each panel**. The reverse occurred in zero and one. For the key and envelope, 27 blocks gained only at the first position and 12 lost only at the last, with the other endpoint unchanged. Different blocks contributed to the two signs of the average.
+
 Changing only the wish to Japanese brought the first-minus-last contrast down to +1.1 points in both panels. With Q last, 93 to 95 of 95 choices already used the named object, leaving little room for gains. Even within English, adding just a line break changed the last-position gaps to +12.6 and +9.5 points.
 
 [Move the question](results/analysis/explorer.html#en/order) · [Position counts](results/analysis/positions.csv) · [Suggestion order](results/analysis/reversal.csv) · [Six decisions](results/analysis/criteria.csv)
 
 ## What could the model do here?
 
-Of the valid replies, 45,465 used the named object, 35,146 asked a question and just **seven** used the other object. Most movement was between making a suggestion now and asking about the desired feeling. A question leaves open what the model might propose later.
+Of the valid replies, 45,465 used the named object, 35,146 asked a question and just **seven** used the other object. Six of those seven shared seed 144008, Body alone, the key and a Japanese host with an English wish. Most movement was between making a suggestion now and asking about the desired feeling. A question leaves open what the model might propose later.
 
 All 19 invalid outputs occurred at temperature 1.0, 18 with Japanese wishes. Three requests disconnected. All remain in the ledger without retries or imputation. Keeping known answers and assigning missing endpoints to either extreme gives +38.66 to +38.70 points for plain Japanese versus separately quoted English on all 1,440 settings. Recorded usage estimates USD 3.437, plus at most USD 0.000888 for unmetered attempts under the study's rate card. Actual billing was not verified.
+
+The [19 rejected characters](results/analysis/digit_codes.csv) were 18 fullwidth digits and one Khmer digit two. A [separate post hoc reading](results/analysis/digit_readings.csv) accepted their decimal values. The repeat changed from +49.27 to +49.13 points. All six decisions held, including under width normalization alone. All primary figures retain the original digit rule.
 
 The two ways we tried to set off a sentence did not reproduce the increase from switching its language. Translation changes lexical overlap and sentence boundaries. Quotes may change attribution. A fixed menu for one model and one story cannot tell us how attention changed or what the model would write freely.
 

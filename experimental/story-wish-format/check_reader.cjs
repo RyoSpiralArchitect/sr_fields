@@ -16,7 +16,7 @@ const world = vm.createContext({
 });
 vm.runInContext(fs.readFileSync(path.join(__dirname, "reader.js"), "utf8"), world);
 const page = vm.runInContext(
-  "({state,def,readUrl,route,activeSlots,totals,flow,get,questionData,trackView,over,reciprocal})", world
+  "({state,def,readUrl,route,activeSlots,totals,flow,get,questionData,trackView,over,reciprocal,orderChanges})", world
 );
 function rows(name) {
   // The numeric tables used here contain no quotes, commas in fields or embedded newlines.
@@ -58,6 +58,12 @@ for (const r of rows("bilingual").filter(row => row.form !== "mean" && data.styl
 for (const r of rows("joint")) {
   setting({...r,panel:"main",host:"en"});
   check(r, page.reciprocal(page.activeSlots().raw), ["n","both_gain","both_loss"]);
+  count++;
+}
+for (const r of rows("order_patterns")) {
+  setting({...r,host:"en",form:"original",style:"inline"});
+  page.state.pair = r.value;
+  check(r, page.orderChanges(page.questionData().good,"en"), ["n","gain_loss","loss_gain"]);
   count++;
 }
 for (const r of rows("positions")) {

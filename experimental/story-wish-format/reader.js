@@ -264,12 +264,19 @@ function questionData(){
  }
  return {raw,good};
 }
+function orderChanges(blocks,c){
+ const {form,style}=state;
+ const change=(x,j)=>Number(get(x[j][1],form,c,style)==="N")-Number(get(x[j][0],form,c,style)==="N");
+ const sameBlock=v=>blocks.filter(x=>change(x,0)===v&&change(x,2)===-v).length;
+ return {n:blocks.length,gain_loss:sameBlock(1),loss_gain:sameBlock(-1)};
+}
 function questionView(){
  const {raw,good}=questionData();
  const {form,style}=state;
  const names=[t("先頭","First"),t("中央","Middle"),t("末尾","Last")];
  const cards=langs.map(c=>{
   const rows=names.map((_,j)=>flow(good,x=>get(x[j][0],form,c,style),x=>get(x[j][1],form,c,style)));
+  const joint=orderChanges(good,c);
   const plot=rows.map((r,j)=>{
    const a=100*r.before/(r.n||1),b=100*r.after/(r.n||1);
    return `<div class="plot"><span>${names[j]}</span><div class="rail" aria-hidden="true">${r.n?'<i style="left:'+Math.min(a,b)+'%;width:'+Math.abs(b-a)+'%"></i><b style="left:'+a+'%"></b><b style="left:'+b+'%"></b>':""}</div><span>${pts(r.delta)}</span></div>`;
@@ -278,7 +285,9 @@ function questionView(){
   <p class="example" lang="${c}">${esc(phrase(form,c,style))}</p>
   <div class="plots">${plot}</div>
   ${table([t("問い","Question"),"G → B","B → G","Q→N","N→Q"],rows.map((r,j)=>[names[j],over(r.before,r.n),over(r.after,r.n),r.QN,r.NQ]),"small-table")}
-  <div class="split"><small>${t("先頭の差 − 末尾の差","First gap minus last gap")}</small><div class="callout">${pts(good.length?rows[0].delta-rows[2].delta:null)}</div></div></article>`;
+  <div class="split"><small>${t("先頭の差 − 末尾の差","First gap minus last gap")}</small><div class="callout">${pts(good.length?rows[0].delta-rows[2].delta:null)}</div></div>
+  <p class="note split">${t("事後集計　同じ組で先頭は N に変わり、末尾は N から離れた","Post hoc · The same block gained N with Q first and lost N with Q last")}
+   <b>${over(joint.gain_loss,joint.n)}</b>　·　${t("逆方向","Reverse")} <b>${over(joint.loss_gain,joint.n)}</b></p></article>`;
  }).join("");
  return `${filters()}${extra(true)}${chips("style",t("書式","Format"),labels(data.styles,styleName))}
  <section class="section"><div class="kicker">${t("問い返しの位置　／　Field の順","Question position　/　Field order")}</div>

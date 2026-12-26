@@ -8,6 +8,7 @@ import unittest
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import analysis as a
 import criteria as c
+import wish_diagnostics as diag
 import overlap
 
 
@@ -161,6 +162,37 @@ class Tables(unittest.TestCase):
             (root/"criteria.csv").write_text("wrong")
             with self.assertRaises(ValueError):
                 a.save(tab,"check",root)
+
+    def test_supplement_never_fills_a_disconnect(self):
+        rows=[dict(id=str(n),menu="ABQ",item="",status="invalid_output") for n in range(3)]
+        rows[-1]["status"]="RemoteDisconnected"
+        codes=[dict(id="0",codepoint="U+FF11"),dict(id="1",codepoint="U+17E2")]
+        digits=diag.chars(rows,codes)
+        def choices(mode):
+            return [r["item"] for r in diag.read_as(rows,digits,mode)]
+        self.assertEqual(choices("nfkc"),["A","",""])
+        self.assertEqual(choices("decimal"),["A","B",""])
+        self.assertEqual(choices("strict"),["","",""])
+        for bad in (codes[::-1],codes[:-1],codes+[dict(id="2",codepoint="U+FF11")],
+                    [dict(id="0",codepoint="U+FF19"),codes[1]]):
+            with self.assertRaises(ValueError):
+                diag.chars(rows,bad)
+
+    def test_order_reversal_at_group_level_and_within_a_block(self):
+        data=fixture()
+        g=data["main","en"]
+        for k,r in g.items():
+            if k.seed==144001 and k.policy=="bg" and k.menu.startswith("Q"):
+                r["original","en","inline"]="N"
+            if k.seed==144002 and k.policy=="gb" and k.menu.endswith("Q"):
+                r["original","en","inline"]="N"
+        first=next(diag.order_patterns(data))
+        self.assertEqual((first["gain_flat"],first["flat_loss"],first["gain_loss"]),(8,8,0))
+        for k,r in g.items():
+            if k.seed==144001 and k.policy=="gb" and k.menu.endswith("Q"):
+                r["original","en","inline"]="N"
+        first=next(diag.order_patterns(data))
+        self.assertEqual((first["gain_loss"],first["loss_gain"]),(8,0))
 
 
 if __name__=="__main__":

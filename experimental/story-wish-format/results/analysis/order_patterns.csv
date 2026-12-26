@@ -1,0 +1,7 @@
+panel,axis,value,n,gain_gain,gain_flat,gain_loss,flat_gain,flat_flat,flat_loss,loss_gain,loss_flat,loss_loss
+main,all,all,95,9,27,4,1,37,12,0,5,0
+main,suggestions,NU,48,0,17,3,0,16,9,0,3,0
+main,suggestions,UN,47,9,10,1,1,21,3,0,2,0
+fresh,all,all,95,1,28,4,4,41,12,1,4,0
+fresh,suggestions,NU,47,0,15,4,0,13,11,0,4,0
+fresh,suggestions,UN,48,1,13,0,4,28,1,1,0,0

@@ -13,13 +13,13 @@ DEST=HERE.parents[1]/".runs"/HERE.name/"share"/"sr-fields-story-wish.zip"
 ROOT=f"experimental/{HERE.name}/"
 FILES="""
 README.md report.ja.md plan.md exploratory.md methods.md stimuli.json design-lock.json
-study.py dispatch.py analysis.py criteria.py overlap.py verify.py reader.py template.html
+study.py dispatch.py analysis.py criteria.py overlap.py wish_diagnostics.py verify.py reader.py template.html
 reader.js check_reader.cjs bundle.py test_analysis.py test_study.py test_recount.py test_reader.py
 results/wish/observations.csv results/wish/coverage.json results/analysis/explorer.html
 """.split()
 TABLES="""
 support raw rates effects transitions tracking crossed positions reversal sensitivity
-criteria overlap rewording bilingual joint
+criteria overlap rewording bilingual joint digit_codes digit_readings order_patterns
 """.split()
 START="""<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

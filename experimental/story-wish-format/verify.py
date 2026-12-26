@@ -98,7 +98,7 @@ def ledger():
     for (p,h),g in grids.items():
         expected=set(product(FORM if p=="main" else FORM[:1],LANG,STYLE))
         check(len(g)==1440 and all(set(data)==expected for data in g.values()),p,h)
-    print("Verified 80,640 distinct settings, role decoding, missing outcomes and aggregate metering.")
+    print("Verified 80,640 distinct requests, role decoding, missing outcomes and aggregate metering.")
     return grids
 
 

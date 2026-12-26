@@ -55,3 +55,17 @@ about individual settings. With all 48 replies matched, count the four
 choices for each wording and format as a binary pattern of N versus any
 other valid reply. Report all sixteen patterns, including the number
 where both switched wishes alone led to N and its reverse. No new gate.
+
+## What survives a closer look at individual records?
+
+**Added after collection and review.** Count gains and losses from changing
+Field order in each of the same complete blocks, with Q first and Q last.
+Count the nine joint outcomes. Also separate the six relative menu orders
+by which suggestion comes first, before counting the combinations with
+gains in both directions. These splits were prompted by the review.
+
+After inspecting the missing replies, compare the frozen digit check with
+two alternative readings of a single decimal character. Normalize width
+with NFKC, then separately use Unicode decimal values. Preserve all original
+failures in the primary ledger. Neither reading assigns a choice to a
+disconnected request. The additional table is a sensitivity check only.
