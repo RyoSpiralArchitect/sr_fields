@@ -8,6 +8,7 @@ import unittest
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import analysis as a
 import criteria as c
+import overlap
 
 
 def fixture():
@@ -116,6 +117,21 @@ class Tables(unittest.TestCase):
         out=defaultdict(list)
         c.language("main",g,out)
         self.assertEqual(out["criteria"][1]["decision"],"missed")
+
+    def test_overlap_enumerates_exact_english_patterns(self):
+        examples=[]
+        for i in range(8):
+            row={("like","en",style):"N" if i&(1<<k) else "Q"
+                 for k,style in enumerate(a.STYLE[1:])}
+            row["like","en","inline"]="U"
+            for style in a.STYLE:
+                row["like","ja",style]="N"
+            examples.append(row)
+        summary=overlap.signatures(examples,"like")
+        self.assertEqual((summary["only_ja_all_formats"],summary["plain_ja_only"],
+                          summary["any_marked_en"],summary["en_quote"]),(1,8,7,4))
+        self.assertEqual(sum(v for k,v in summary.items() if k.startswith("pattern_")),8)
+        self.assertEqual(summary["pattern_001"],1)
 
     def test_artifact_drift(self):
         with tempfile.TemporaryDirectory() as tmp:
