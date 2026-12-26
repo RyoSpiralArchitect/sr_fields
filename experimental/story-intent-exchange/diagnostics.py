@@ -101,6 +101,18 @@ def recovered(old,new):
                 yield dict(lang=lang,comparison=kind,wave=time,**table_stats(rows))
 
 
+def original_eight(before,after):
+    """The specific eight originally observed Japanese Body → Ground choices."""
+    for k,row in sorted(before["ja"].items()):
+        if k.order!="NUQ" or k.arm!="bg" or not row[a.FACT]:
+            continue
+        menu="ABQ" if k.obj=="A" else "BAQ"
+        base=f"story-ja-{menu.translate(str.maketrans('AB','RS'))}-{k.seed}-{k.temp:g}-cue{k.obj}-"
+        yield dict(seed=k.seed,temp=k.temp,item=k.obj,menu=menu,previous=row[a.FACT],
+                   **{p:after["ja"][k._replace(arm=p)][a.FACT] for p in a.ARMS},
+                   original_id=base+"BodyField+GroundField")
+
+
 def alternatives(source,by_language):
     # Literal menu and cue identity make selection of U fully inspectable.
     for (host,cue),g in by_language.items():
@@ -129,7 +141,7 @@ def tables(grid,focal):
     before=b.opening_grid(b.historical().values())
     after=b.opening_grid(focal.values())
     fresh={l:grid[l,l] for l in s.LANG}
-    return dict(**parts(grid),
+    return dict(**parts(grid),original_eight=list(original_eight(before,after)),
                 sequence=[r for source,g in (("fresh",fresh),("retake",after)) for r in sequence(source,g)],
                 repeated_slots=list(previous_subset(before,after)),repeated_pairs=list(recovered(before,after)),
                 retake_alternatives=list(alternatives("retake",{(l,l):g for l,g in after.items()})))

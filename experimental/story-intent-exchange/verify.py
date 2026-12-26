@@ -154,6 +154,27 @@ def exchange():
     print("Story choices, 4-language matches, menu ledger, paired switches and prospective criteria verified.")
 
 
+def check_eight():
+    old={r["id"]:r for panel in "abcd" for r in read(OLD/"interim"/(panel+".csv"))}
+    new={r["id"][2:]:r for r in choices("focal")}
+    eight=table("original_eight")
+    selected={k for k,r in old.items() if r["scene"]=="story" and r["lang"]=="ja"
+              and r["policy"]==FOCUS[-1] and r["status"]=="completed"
+              and r["variant"] in ("cueA","cueB") and r["variant"][-1]==r["menu"][0] and r["menu"][2]=="Q"}
+    check(len(selected)==len(eight)==8 and selected=={r["original_id"] for r in eight},"eight")
+    for row in eight:
+        k=row["original_id"]
+        before=old[k]
+        role=dict(zip("123","NUQ"))
+        check(row["previous"]==role[before["position"]],k)
+        check(all(row[f]==before[f] for f in ("seed","temp","menu")),k)
+        check(row["item"]==before["variant"][-1],k)
+        for policy in FOCUS:
+            digit=new[k.rsplit("-",1)[0]+"-"+policy]["position"]
+            check(row[NAMES[policy]]==role.get(digit,""),k,policy)
+    return old
+
+
 def retake():
     seen={}
     groups=defaultdict(dict)
@@ -206,10 +227,8 @@ def retake():
             close(r[l],sum(v for k,v in values.items() if k[1]==l)/6)
         enough=minimum>=20 if r["test"]=="suggestion" else ten_min>=60
         check((r["gate"]!="insufficient")==enough,"retake minima")
-    history={}
-    for p in "abcd":
-        for row in read(OLD/"interim"/(p+".csv")):
-            history[row['id']]=row['item']
+    old=check_eight()
+    history={k:v["item"] for k,v in old.items()}
     for r in table("overlap"):
         if r["scene"]=="all" and r["variant"]=="all" and r["lang"]!="all":
             keys=[k for k in seen if k.split("-")[1]==r["lang"]]
@@ -217,6 +236,26 @@ def retake():
             check(len(keys)==28800 and len(both)==int(r["common"]),r)
             check(sum(history[k]==seen[k] for k in both)==int(r["identical"]),r)
             check(sum(bool(seen[k]) for k in keys if k not in history)==int(r["new_from_untouched"]),r)
+    for r in table("repeatability"):
+        if r["axis"]!="all":
+            continue
+        old_count=n=a=b=0
+        for k,entry in old.items():
+            if entry['variant']!="single" or not entry['item'] or entry["lang"] not in (r["lang"],) and r["lang"]!="all":
+                continue
+            if int(entry["seed"])>142002:
+                continue
+            is_pair="+" in entry["policy"]
+            if not is_pair and r["policies"]=="pairs":
+                continue
+            old_count+=1
+            companion=k.replace("-142001-","-142002-") if entry["seed"]=="142001" else k.replace("-142002-","-142001-")
+            flip=k.rsplit("-",1)[0]+"-"+"+".join(reversed(entry["policy"].split("+")))
+            if seen[k] and seen[companion] and seen[flip]:
+                n+=1
+                a+=entry["item"]==seen[k]
+                b+=entry["item"]==seen[companion if r["comparison"]=="seed" else flip]
+        check((old_count,n,a,b)==tuple(int(r[c]) for c in ("observed_before","n","exact","alternative")),r)
     print("Two 28,800-slot retakes, 66-pair contrast, ten-answer comparisons and historical overlap verified.")
 
 
