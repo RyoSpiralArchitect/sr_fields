@@ -28,3 +28,21 @@ Also count how many complete settings always choose N in one wish language
 and never choose it in the other, across the four formats at fixed wording.
 Report the reverse pattern on the same denominator. These are sample
 patterns, not deterministic response types.
+
+## What if we switch in the other direction?
+
+Added during collection, before reading any choices. Compute two summaries
+of the host comparison using all 48 original-object replies per setting.
+Let A be the gain from switching the wish to Japanese in an English host
+and B the gain from switching it to English in a Japanese host.
+
+- The mixed minus same-language difference is (A + B) / 2.
+- The Japanese minus English wish difference, averaging the two hosts,
+  is (A − B) / 2.
+
+Report both directions alongside these summaries. Compute each by wording
+and format, then with equal weight across the three wording pairs. Also
+compare quotation on a new line with unmarked inline presentation. Use the
+same seed draws and missing-data bounds as in the main analysis. A positive
+average can be driven entirely by one direction. Neither contrast isolates
+an attention process or the effect of translation alone.

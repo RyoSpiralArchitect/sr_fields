@@ -133,6 +133,25 @@ class Tables(unittest.TestCase):
         self.assertEqual(sum(v for k,v in summary.items() if k.startswith("pattern_")),8)
         self.assertEqual(summary["pattern_001"],1)
 
+    def test_reciprocal_switches_on_common_support(self):
+        grids=fixture()
+        # Inline favors the JA sentence. Separate favors the mixed pair.
+        for h in a.s.LANG:
+            for row in grids["main",h].values():
+                for form in a.s.FORMS:
+                    for cue in a.s.LANG:
+                        row[form,cue,"separate"]="N" if cue!=h else "Q"
+        g=grids["main","ja"]
+        g[next(iter(g))]["like","en","quote"]=""
+        rows=list(overlap.bilingual(grids))
+        self.assertEqual(len(rows),40)
+        self.assertTrue(all(r["n"]==1439 for r in rows))
+        estimates={(r["style"],r["contrast"]):r["estimate"] for r in rows if r["form"]=="mean"}
+        self.assertEqual(estimates["inline","mixed_minus_same"],0)
+        self.assertEqual(estimates["inline","ja_minus_en"],100)
+        self.assertEqual(estimates["separate_minus_inline","mixed_minus_same"],100)
+        self.assertEqual(estimates["separate_minus_inline","ja_minus_en"],-100)
+
     def test_artifact_drift(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

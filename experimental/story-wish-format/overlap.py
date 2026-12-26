@@ -7,6 +7,7 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import analysis as a
+import criteria
 
 
 def signatures(rows,f):
@@ -28,8 +29,28 @@ def signatures(rows,f):
                 **{"pattern_"+"".join(map(str,b)):patterns[b] for b in product((0,1),repeat=3)})
 
 
+def bilingual(data):
+    """Two summaries of the directional switches on the 48-response support."""
+    hosts={lang:data["main",lang] for lang in a.s.LANG}
+    grid={k:{(h,*cond):v for h,g in hosts.items() for cond,v in g[k].items()}
+          for k in hosts["en"]}
+    styles={i:((i,1),) for i in a.STYLE}
+    styles["separate_minus_inline"]=(("separate",1),("inline",-1))
+    for form in (*a.s.FORMS,"mean"):
+        forms=(form,) if form!="mean" else a.s.FORMS
+        for style,edges in styles.items():
+            for name in ("mixed_minus_same","ja_minus_en"):
+                terms=[]
+                for h,c,f,(i,weight) in product(a.s.LANG,a.s.LANG,forms,edges):
+                    positive=(h!=c) if name=="mixed_minus_same" else (c=="ja")
+                    terms.append(((h,f,c,i),weight if positive else -weight))
+                yield dict(form=form,style=style,contrast=name,
+                           **criteria.measure(grid,terms,2*len(forms)))
+
+
 def tables(data):
     out=defaultdict(list)
+    out["bilingual"]=list(bilingual(data))
     for (p,h),grid in data.items():
         for sub,group in a.subsets(list(grid.items()),("obj","temp","order","policy","seed")):
             full=[r for k,r in group if all(r.values())]

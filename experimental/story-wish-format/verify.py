@@ -124,6 +124,29 @@ def path(row,left,right):
     same(row,**stats,points=100*(stats["after"]-stats["before"])/stats["n"] if stats["n"] else "")
 
 
+def verify_bilingual():
+    # Derive the two contrasts from the four counts, in contrast to the
+    # scorer's signed per-response weights.
+    host={(r["form"],r["style"]):r for r in table("crossed") if r["compare"]=="host"}
+    check(set(host)==set(product(FORM,STYLE)),"host grid")
+    n,={int(r["n"]) for r in host.values()}
+    def value(f,t,name):
+        x=host[f,t]
+        a=int(x["left_ja"])-int(x["left_en"])
+        b=int(x["right_en"])-int(x["right_ja"])
+        return 50*(a+b if name=="mixed_minus_same" else a-b)/n
+    remaining=set(product((*FORM,"mean"),(*STYLE,"separate_minus_inline"),
+                          ("mixed_minus_same","ja_minus_en")))
+    for r in table("bilingual"):
+        form,t,name=r["form"],r["style"],r["contrast"]
+        remaining.remove((form,t,name))
+        def at(style):
+            return mean(value(f,style,name) for f in (FORM if form=="mean" else (form,)))
+        y=(at(t) if t in STYLE else at("separate")-at("inline")) if n else ""
+        same(r,n=n,estimate=y)
+    check(not remaining,"missing bilingual rows")
+
+
 def verify_rates(grids):
     good={k:complete(v) for k,v in grids.items()}
     for name,d in (("rates",good),("raw",grids)):
@@ -155,6 +178,7 @@ def verify_rates(grids):
         counts={lab+lang:sum(d[k][r["form"],lang,r["style"]]=="N" for k in matches)
                 for lab,d in (("left_",a),("right_",b)) for lang in LANG}
         same(r,n=len(matches),**counts)
+    verify_bilingual()
     for r in table("overlap"):
         g=good[r["panel"],r["host"]]
         paths=Counter()
