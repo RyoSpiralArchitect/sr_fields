@@ -1,0 +1,132 @@
+"""Synthetic fixtures, never used as observations."""
+from collections import defaultdict
+from pathlib import Path
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import analysis as a
+import criteria as c
+
+
+def fixture():
+    # A perfect language switch, invariant to formatting and Field order.
+    return {(p,h):{slot:{k:("N" if k[1]=="ja" else "Q") for k in sorted(a.assignments(p))}
+                    for slot in a.group_slots()} for p,h in a.FRAMES}
+
+
+class Tables(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.data=fixture()
+        cls.results=a.summarize(cls.data)
+
+    def test_language_and_support(self):
+        decisions={(r["test"],r["panel"]):r["decision"] for r in self.results["criteria"]}
+        for panel in ("main","fresh"):
+            self.assertEqual(decisions["plain_repeat",panel],"met")
+            self.assertEqual(decisions["reversal",panel],"missed")
+        self.assertEqual(decisions["consistent","main"],"met")
+        self.assertEqual(decisions["combined_gap","main"],"remaining")
+        rows=[r for r in self.results["transitions"] if r["from_cue"]=="en" and r["to_cue"]=="ja"]
+        self.assertTrue(rows and all(r['points']==100 and r["QN"]==r["n"] for r in rows))
+        counts=[r for r in self.results["rates"] if r["axis"]=="all"]
+        self.assertEqual((len(counts),sum(r["n"] for r in counts)),(56,80640))
+        self.assertTrue(all(r["switch_change"]==0 for r in self.results["crossed"]))
+        self.assertTrue(all(r["points"]==100 for r in self.results["tracking"]))
+        for r in self.results["sensitivity"]:
+            for name in ("missing_min","missing_max","resample_low","resample_high","omit_min","omit_max"):
+                self.assertEqual(r[name],r["estimate"])
+
+    def test_quotation_line_and_combined(self):
+        rates={(cue,style):val for cue in a.s.LANG for style,val in
+               zip(a.STYLE, (10,20,30,70) if cue=="en" else (70,70,70,70))}
+        effects=a.effects(rates)
+        self.assertEqual((effects["en_quote"],effects["en_line"],effects["en_interaction"]),(25,35,30))
+        self.assertEqual(effects["switch_change"],-60)
+        self.assertEqual(effects["plain_ja_minus_en_separate"],0)
+        self.assertEqual(effects["switch_separate"],0)
+
+    def test_first_and_last_at_fixed_suggestion_order(self):
+        # Only the question moves. For A and B the relative order of N and U reverses.
+        g=fixture()["fresh","en"]
+        for k,r in g.items():
+            pos=k.menu.index("Q")+1
+            r["original","en","inline"]="N" if (k.policy,pos) in (("bg",1),("gb",3)) else "Q"
+        b=a.question_blocks(g,"original")
+        tables=defaultdict(list)
+        c.reversal("fresh",b,tables)
+        self.assertEqual((tables["criteria"][0]["decision"],tables["criteria"][0]["estimate"]),("met",200))
+        for k,r in g.items():
+            if k.obj=="B" and k.menu=="QBA" and k.policy=="gb":
+                r["original","ja","line"]=""
+        b=a.question_blocks(g,"original")
+        out=defaultdict(list)
+        a.positions("fresh","en","original",b,out)
+        c.reversal("fresh",b,out)
+        self.assertEqual(out["criteria"][0]["decision"],"insufficient")
+        self.assertEqual(out["criteria"][0]["n"],72)
+        self.assertEqual([r["n"] for r in out["reversal"] if r["axis"]=="suggestions"
+                          and r["cue"]=="en" and r["style"]=="inline"],[24,48])
+        self.assertEqual(out["sensitivity"][0]["missing_min"],100)
+
+    def test_four_way_object_matches_need_sixteen_wish_answers(self):
+        g=fixture()["main","en"]
+        k=next(iter(g))
+        g[k]["like","ja","line"]=""
+        counts=[r for r in a.tracking("main","en",g) if r["axis"]=="all"]
+        for r in counts:
+            self.assertEqual(r["n"],719 if r["form"]=="like" else 720)
+            self.assertEqual(r["ja_only"],r["n"])
+
+    def test_exact_bounds_and_missing_non_endpoint(self):
+        g=fixture()["fresh","en"]
+        first,second,third=list(g)[:3]
+        g[first]["original","ja","quote"]=""
+        g[second]["original","ja","inline"]=""
+        g[third]["original","en","inline"]=""
+        stat=c.measure(g,c.paired(("original",),"ja","inline","en","inline"),1)
+        self.assertEqual((stat["n"],stat["estimate"],stat["missing_max"]),(1437,100,100))
+        self.assertAlmostEqual(stat["missing_min"],100*1438/1440)
+        self.assertEqual(c.bounds({"missing":""},[("missing",1),("missing",-1)]),(0,0))
+        crossing=next(a.crossing(self.data["main","en"],g,"objects"))
+        self.assertEqual(crossing["n"],1437)
+
+    def test_fully_unavailable_has_no_estimate(self):
+        g=fixture()["main","en"]
+        for r in g.values():
+            r["like","ja","inline"]=""
+        out=defaultdict(list)
+        c.language("main",g,out)
+        self.assertEqual(len(out["criteria"]),3)
+        self.assertTrue(all(r["decision"]=="insufficient" and r["estimate"] is None for r in out["criteria"]))
+
+    def test_crossover_at_the_margin(self):
+        g=fixture()["main","en"]
+        for j,r in enumerate(g.values()):
+            for form in a.s.FORMS:
+                r[form,"en","separate"]="N" if j<1296 else "Q"
+        out=defaultdict(list)
+        c.language("main",g,out)
+        self.assertEqual([(r["test"],r["estimate"],r["decision"]) for r in out["criteria"]][1:],
+                         [("consistent",10,"met"),("combined_gap",10,"remaining")])
+        for r in g.values():
+            r["appear","en","quote"]="N"
+        out=defaultdict(list)
+        c.language("main",g,out)
+        self.assertEqual(out["criteria"][1]["decision"],"missed")
+
+    def test_artifact_drift(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            tab=dict(criteria=self.results["criteria"])
+            a.save(tab,"write",root)
+            a.save(tab,"check",root)
+            (root/"criteria.csv").write_text("wrong")
+            with self.assertRaises(ValueError):
+                a.save(tab,"check",root)
+
+
+if __name__=="__main__":
+    unittest.main()
