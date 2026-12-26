@@ -175,6 +175,7 @@ function storyView(){
   return '<button data-cell="'+k+'-'+r.estimand+'" aria-pressed="'+active+'" aria-label="'+label+'" style="background:'+bg+';color:'+color+'">'+n.toFixed(1)+'%</button>'
  })]);
  const swaps=data.changes.filter(r=>r.frame===frame).map(r=>[r.before_lang.slice(0,2).toUpperCase(),fmt(r.before)+' → '+fmt(r.after),fmt(r.QN),fmt(r.NQ),pp(r.points)]);
+ const tracking=data.tracking.filter(r=>r.frame===frame).map(r=>[langName(r.host),count(r.en,r.n),count(r.ja,r.n),r.en_only,r.ja_only]);
  const byObj=['A','B'].map(i=>{let d=stats({obj:i});return [spec().items[i==='A'?0:1],count(d.by[idx].N,d.n),pc(d.by[idx].N,d.n)]});
  return `<section><div class="eyebrow">01　/　${t('文を交換する','Swap a sentence')}</div><h2>${t('品を使う案を選ぶのは、どんなとき？','When does the reply use the object?')}</h2>
  ${filters()}
@@ -199,6 +200,9 @@ function storyView(){
  <p>${t('発話と選択肢を固定し、追加文だけを同じ言語からもう一方の言語に変更。問いと提案が入れ替わった組を数えました。','Keep the host fixed. Switch only the added sentence from the host language to the other language. Count the moves between asking and suggesting.')}</p>
  <small>${t('上で選んだ一文について、全5条件、全6順の合計を表示。差は N の選択率の変化です。','All policies and orders for the chosen sentence. The change is in selection of N.')}</small></div>
  <div class="card wash">${tabulate([t('発話','Host'),t('既出 N','N counts'),'Q → N','N → Q',t('差','Change')],swaps,'compact')}</div></div>
+ <h3>${t('鍵なら鍵、封筒なら封筒を両方選んだ組','Did the choice follow both objects?')}</h3>
+ <div class="card">${tabulate([t('発話','Host'),t('英語で追加','EN cue'),t('日本語で追加','JA cue'),t('英だけ','EN only'),t('日だけ','JA only')],tracking,'compact')}
+ <small>${t('三択を同じ並びで提示し、2品と追加文の2言語で4回答を照合。全5条件、全6順を合算した探索。','Four replies per setting, both nouns and both cue languages on one fixed menu. Exploratory, all policies and orders.')} <a href="tracking_changes.csv">CSV</a></small></div>
  <p class="small">${t('一文を翻訳すると、品の呼び方と選択肢の語の重なりも変わります。','Translation also changes lexical overlap between the message and the menu.')}</p></section>`;
 }
 function questionView(){

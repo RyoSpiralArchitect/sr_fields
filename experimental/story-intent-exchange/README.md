@@ -4,7 +4,7 @@
 
 27 December 2026 (Japan) · GPT-6 Luna · Temperatures 0.4 and 1.0 · 80,633 valid replies out of 80,640 requests
 
-**With the English message and menu held fixed, the model picked the named object in 24.4% of cases when the wish for the ending was in English and 76.1% when that one sentence was in Japanese.** Among 1,438 matched settings, 754 replies moved from asking a question to using the named object. Eleven went the other way.
+**An exploratory language switch.** With the English message and menu held fixed, the model picked the named object in 24.4% of cases when the wish for the ending was in English and 76.1% when that one sentence was in Japanese. Among 1,438 matched settings, 754 replies moved from asking a question to using the named object. Eleven went the other way.
 
 ## What changed?
 
@@ -38,6 +38,10 @@ For the ending wish, switching the sentence language increased N in both directi
 With the English host and the ending wish, switching the wish to Japanese took the count from 351 to 1,094. The key went from 101 to 476 of 720 and the envelope from 250 to 618 of 718. **With only the common instructions, the count rose from 31 to 209 of 287.** The increase also appears when both Fields are absent.
 
 [Common support](results/analysis/languages.csv) · [Factorial changes](results/analysis/factorial.csv) · [Paired switches](results/analysis/cue_changes.csv)
+
+### Did the choice follow both nouns?
+
+Keep the literal menu fixed and switch which object the writer wants. In a separate exploratory check during review, the model chose the key when asked for the key **and** the envelope when asked for the envelope in 54/720 settings with English wishes and 402/720 with Japanese wishes. Fifty did so in both languages, 352 only in Japanese, four only in English and 314 in neither. Each setting requires four replies for this wish alone. [Matched object switches](results/analysis/tracking_changes.csv)
 
 ## What the English question revealed
 

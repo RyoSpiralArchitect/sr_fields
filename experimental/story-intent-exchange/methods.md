@@ -87,6 +87,11 @@ history.
   require all five responses for that sentence, without requiring the
   other sentences. The interaction is mean pair − Ground − Body + baseline.
   This linear contrast can be outside ±100 points.
+- [Tracking changes](results/analysis/tracking_changes.csv) was added in
+  review. At fixed host and sentence type match both object mentions in
+  both cue languages on the identical literal menu. Count whether both
+  choices track the named object in English only, Japanese only, both or
+  neither. This uses four complete answers per setting.
 - [Question position](results/analysis/question_position.csv) is an exploratory
   regrouping. For one frame hold the seed, temperature, object and relative order
   of the two suggestions fixed. Require 24 valid replies together across the
@@ -182,3 +187,8 @@ checkpoint. Extract the archive before opening `index.html`. Use the same
 offline commands from `experimental/story-intent-exchange`. Some historical
 cross-study links in the earlier notes require the full repository. Private
 journal replay needs the original machine.
+
+The locked collector is retained as a historical record. Its stop check
+precedes pacing, so a rejection during the wait could allow one more job
+to be scheduled before draining. No HTTP 429 was observed in these three
+new waves. Subsequent collection should recheck the stop signal after pacing.

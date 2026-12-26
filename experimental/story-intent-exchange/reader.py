@@ -43,6 +43,7 @@ def build():
     data["changes"]=[r for r in read("cue_changes") if r["axis"]=="all"]
     data["languages"]=[r for r in read("languages") if r["axis"]=="all"]
     data["positions"]=[r for r in read("question_position") if r["axis"]=="all"]
+    data["tracking"]=[r for r in read("tracking_changes") if r["axis"]=="all"]
     data["six"]=[r for r in read("six") if r["arm"]=="all" and r["scene"]!="all"]
     data["overlap"]=[r for r in read("overlap") if r["scene"]=="all" and r["variant"]=="all"]
     return render(data)

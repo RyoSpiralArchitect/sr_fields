@@ -48,7 +48,7 @@ template.html test_exchange.py test_retake.py test_diagnostics.py bundle.py
 TABLES = """
 primary splits languages factorial transitions tracking order_pairs policies menus
 tests suggestion mention paths rates bootstrap coverage overlap six opening single
-cue_changes mixed_gap question_position alternatives retake_alternatives sequence repeated_slots
+cue_changes mixed_gap question_position tracking_changes alternatives retake_alternatives sequence repeated_slots
 repeated_pairs original_eight repeatability
 """.split()
 START = """<!doctype html><html lang="ja"><meta charset="utf-8">

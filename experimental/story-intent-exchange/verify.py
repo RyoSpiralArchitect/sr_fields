@@ -112,6 +112,23 @@ def exchange():
     expected=set(product(LANG,LANG,range(143001,143013),(.4,1.),"AB",FOCUS,("NUQ","UNQ","NQU","UQN","QNU","QUN")))
     check(set(replies)==expected and all(set(r)==set(FRAMES) for r in replies.values()),"exchange grid")
     verify_positions(replies)
+    tracking=table("tracking_changes")
+    overview=[r for r in tracking if r["axis"]=="all"]
+    check(len(overview)==8,"tracking reports")
+    for r in overview:
+        h=r["host"]
+        counts=Counter()
+        for host,c,n,t,i,p,o in replies:
+            if (host,c,i)!=(h,"en","A"):
+                continue
+            reverse=o.replace("N","X").replace("U","N").replace("X","U")
+            roles=[replies[h,lang,n,t,obj,p,menu][r["frame"]] for lang in ("en","ja")
+                   for obj,menu in (("A",o),("B",reverse))]
+            if all(roles):
+                counts[tuple(roles[:2])==("N","N"),tuple(roles[2:])==("N","N")]+=1
+        both,en,ja,neither=(counts[k] for k in ((1,1),(1,0),(0,1),(0,0)))
+        check([both,en,ja,neither,both+en,both+ja,sum(counts.values())]==
+              [int(r[k]) for k in ("both","en_only","ja_only","neither","en","ja","n")],r)
     for r in table("menus"):
         nums=raw.pop(tuple(r[k] for k in ("host","cue","order","frame","obj","arm")))
         check((nums["N"],nums["U"],nums["Q"],nums[""])==tuple(int(r[k]) for k in ("named","other","ask","missing")),r)
@@ -231,35 +248,45 @@ def retake():
         pairs=[g["cueA",p]+g["cueB",p] for _,g in cells[r['scene'],r['lang']] for p in FOCUS]
         check((sum(len(w)==2 for w in pairs),pairs.count("AB"),pairs.count("QQ"))==
               tuple(int(r[k]) for k in ("n","follow_both","ask_both")),r)
-    residuals={}
-    effects={}
+    by_test={"suggestion":{},"mention":{}}
     minimum=24
     ten_min=72
     for cell,items in cells.items():
-        means=[[],[],[]]
+        orientations=[0.,0.]
         for x,y in combinations(BEFORE["fields"],2):
             pairs=[(g["single",x+'+'+y],g["single",y+'+'+x]) for n,g in items if n<=142002]
             ok=[(i,j) for i,j in pairs if i and j]
             minimum=min(minimum,len(ok))
-            contribution=sum((i=="S")+(j=="S") for i,j in ok)/(2*len(ok))
-            means[len({G,B}&{x,y})].append(contribution)
-        residuals[cell]=100*(means[2][0]-2*sum(means[1])/20+sum(means[0])/45)
+            weight=(1/45,-1/10,1)[len({G,B}&{x,y})]
+            for idx in (0,1):
+                orientations[idx]+=100*weight*sum(choices[idx]=="S" for choices in ok)/len(ok)
+        by_test['suggestion'][cell]=orientations
         scores=[]
         for _,g in items:
             if all(g[v,p] for v,p in product(("cueA","cueB"),FOCUS)):
                 def effect(policy):
                     m={"A":1,"B":-1,"Q":0}
                     return 50*(m[g["cueA",policy]]-m[g["cueB",policy]])
-                scores.append((effect(FOCUS[3])+effect(FOCUS[4]))/2-effect("none"))
-        effects[cell]=sum(scores)/len(scores)
+                scores.append([effect(p)-effect("none") for p in FOCUS[-2:]])
+        by_test['mention'][cell]=[sum(v)/len(v) for v in zip(*scores)]
         ten_min=min(ten_min,len(scores))
-    for r in table("tests"):
-        values=residuals if r["test"]=="suggestion" else effects
-        close(r["contrast"],sum(values.values())/12)
-        for l in LANG:
-            close(r[l],sum(v for k,v in values.items() if k[1]==l)/6)
+    checks=table("tests")
+    check(len(checks)==2 and {r["test"] for r in checks}==set(by_test),"missing test")
+    for r in checks:
+        cells2=by_test[r["test"]]
+        values={k:sum(v)/2 for k,v in cells2.items()}
+        mean=sum(values.values())/12
+        close(r["contrast"],mean)
+        signs={l:sum(v for k,v in values.items() if k[1]==l)/6 for l in LANG}
+        for d,tag in enumerate(("forward","reverse")):
+            signs[tag]=sum(v[d] for v in cells2.values())/12
+        for key,val in signs.items():
+            close(r[key],val)
+        positive=sum((values[s,"ja"]+values[s,"en"])/2>1e-8 for s in scenes)
+        check(positive==int(r["positive_scenes"]),"positive scenes")
         enough=minimum>=20 if r["test"]=="suggestion" else ten_min>=60
-        check((r["gate"]!="insufficient")==enough,"retake minima")
+        passed=mean>=5-1e-8 and min(signs.values())>1e-8 and positive>=4
+        check(r["gate"]==("insufficient" if not enough else "pass" if passed else "fail"),"retake gate")
     old=check_eight()
     history={k:v["item"] for k,v in old.items()}
     for r in table("overlap"):

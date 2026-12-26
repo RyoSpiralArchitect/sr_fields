@@ -52,6 +52,30 @@ def paired_mixtures(grid):
                        decreased=dist[-1]+dist[-2])
 
 
+def tracking_changes(grid):
+    """Does the chosen suggestion follow *both* objects, keeping the literal lines fixed?"""
+    for host in x.s.LANG:
+        rows=[]
+        for k,r in grid[host,host].items():
+            if k.obj!='A':
+                continue
+            other=k._replace(obj="B",order=k.order.translate(str.maketrans("NU","UN")))
+            rows.append((k,[(grid[host,c][k],grid[host,c][other]) for c in ("en","ja")]))
+        for axis,value,group in a.subgroups(rows,("temp","arm","seed","order")):
+            if axis=="order":
+                axis="literal_menu"
+                value=value.translate(str.maketrans("NU","AB"))
+            for f in a.FRAMES:
+                pairs=[tuple(u[f]+v[f] for u,v in row) for _,row in group]
+                complete=[(u=="NN",v=="NN") for u,v in pairs if len(u)==len(v)==2]
+                n=len(complete)
+                cnt=Counter(complete)
+                yield dict(host=host,axis=axis,value=value,frame=f,planned=len(pairs),n=n,
+                           en=cnt[True,True]+cnt[True,False],ja=cnt[True,True]+cnt[False,True],
+                           both=cnt[True,True],en_only=cnt[True,False],
+                           ja_only=cnt[False,True],neither=cnt[False,False])
+
+
 def question_positions(grid):
     """Keep suggestion order fixed when moving Q. Match all 24 replies per frame."""
     for frame in a.FRAMES:
@@ -158,6 +182,7 @@ def alternatives(source,by_language):
 
 def parts(grid):
     return dict(cue_changes=list(mixture(grid)),mixed_gap=list(paired_mixtures(grid)),
+                tracking_changes=list(tracking_changes(grid)),
                 question_position=list(question_positions(grid)),
                 alternatives=list(alternatives("fresh",grid)))
 

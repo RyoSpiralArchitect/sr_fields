@@ -11,6 +11,16 @@ from test_exchange import fixture
 
 
 class Supplement(unittest.TestCase):
+    def test_follow_both_nouns_on_identical_literal_menu(self):
+        g=fixture()
+        k=next(k for k in g["en","ja"] if k.obj=="A" and k.order=="NUQ")
+        for cue in ("ja","en"):
+            g["en",cue][k]["open_fact"]="N"
+        g["en","ja"][k._replace(obj="B",order="UNQ")]["open_fact"]="N"
+        g["en","en"][k._replace(obj="B")]["open_fact"]="N"
+        row=next(r for r in d.tracking_changes(g) if r["host"]=="en" and r["frame"]=="open_fact")
+        self.assertEqual((row["n"],row["en"],row["ja_only"]),(720,0,1))
+
     def test_exact_and_companion(self):
         def row(choice,seed=142001,policy="x+y"):
             return dict(scene="shelf",lang="en",layout="QRS",temp="0.4",seed=str(seed),
