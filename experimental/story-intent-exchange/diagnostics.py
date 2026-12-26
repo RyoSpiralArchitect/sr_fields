@@ -52,6 +52,30 @@ def paired_mixtures(grid):
                        decreased=dist[-1]+dist[-2])
 
 
+def question_positions(grid):
+    """Keep suggestion order fixed when moving Q. Match all 24 replies per frame."""
+    for frame in a.FRAMES:
+        rows=[]
+        for k in grid["en","en"]:
+            if k.arm!="gb" or not k.order.startswith("Q"):
+                continue
+            pair=k.order[1:]
+            replies={}
+            for h,c in a.HOSTS:
+                for pos in range(3):
+                    menu=pair[:pos]+"Q"+pair[pos:]
+                    replies[h,c,pos]=tuple(grid[h,c][k._replace(order=menu,arm=p)][frame]
+                                           for p in ("gb","bg"))
+            rows.append((k._replace(order=pair),replies))
+        for axis,value,group in a.subgroups(rows,("temp","obj","seed","order")):
+            complete=[r for _,r in group if all(all(pair) for pair in r.values())]
+            for h,c in a.HOSTS:
+                for pos in range(3):
+                    yield dict(host=h,cue=c,frame=frame,axis="suggestions" if axis=="order" else axis,
+                               value=value,position=pos+1,planned=len(group),
+                               **table_stats(r[h,c,pos] for r in complete))
+
+
 def sequence(source,langs):
     for lang,g in langs.items():
         for order in a.ORDERS:
@@ -134,6 +158,7 @@ def alternatives(source,by_language):
 
 def parts(grid):
     return dict(cue_changes=list(mixture(grid)),mixed_gap=list(paired_mixtures(grid)),
+                question_position=list(question_positions(grid)),
                 alternatives=list(alternatives("fresh",grid)))
 
 

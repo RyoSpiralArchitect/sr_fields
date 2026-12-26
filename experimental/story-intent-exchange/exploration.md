@@ -39,3 +39,13 @@ Keep both or neither agreeing visible. Holding scene, menu and policy
 fixed makes an informative comparator for high raw agreement. Do not
 attribute all differences to seed effects or treat the comparisons as
 independent model samples. This does not authorize new requests.
+
+## Where the English reversal appeared
+
+After all three panels finished we saw that, for the English ending wish,
+more replies chose the named object with Body → Ground than Ground → Body.
+The six permutations in the five-policy table suggested that the position
+of the question mattered. We regrouped those responses by question position,
+retaining both suggestion orders and the same settings across both languages
+of the host and sentence. This comparison was selected after seeing the data.
+It is a description of the current responses with no independent replication.

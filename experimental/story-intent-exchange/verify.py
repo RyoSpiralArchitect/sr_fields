@@ -64,6 +64,38 @@ def choices(wave):
         yield r
 
 
+def verify_positions(replies):
+    """Reconstruct complete blocks by grouping literal answer records."""
+    blocks=defaultdict(dict)
+    for (host,cue,seed,temp,obj,p,menu),values in replies.items():
+        if p not in FOCUS[-2:]:
+            continue
+        for frame,y in values.items():
+            groups=blocks[frame,seed,temp,obj,menu.replace("Q","")]
+            groups[host,cue,menu.index("Q")+1,p]=y
+    expected=defaultdict(Counter)
+    for (frame,seed,temp,obj,pair),block in blocks.items():
+        check(len(block)==24,"incomplete block")
+        for h,c,j in product(LANG,LANG,(1,2,3)):
+            path=block[h,c,j,FOCUS[-2]]+block[h,c,j,FOCUS[-1]]
+            for axis,v in (("all","all"),("seed",seed),("temp",temp),("obj",obj),("suggestions",pair)):
+                tally=expected[h,c,frame,j,axis,str(v)]
+                tally["planned"]+=1
+                if all(block.values()):
+                    tally[path]+=1
+                    tally["n"]+=1
+    for r in table("question_position"):
+        counts=expected.pop((r["host"],r["cue"],r["frame"],int(r["position"]),r["axis"],r["value"]))
+        for k in ("planned","n",*(a+b for a,b in product("NUQ",repeat=2))):
+            check(counts[k]==int(r[k]),"position",k,r)
+        before=sum(counts['N'+k] for k in "NUQ")
+        after=sum(counts[k+'N'] for k in "NUQ")
+        check((before,after)==(int(r["before"]),int(r["after"])),r)
+        if counts["n"]:
+            close(r["points"],100*(after-before)/counts["n"])
+    check(not expected,"position rows missing")
+
+
 def exchange():
     # Build paired sets directly from the selected position in each supplied menu.
     replies={}
@@ -79,6 +111,7 @@ def exchange():
             raw[h,c,order,f,obj,arm][y]+=1
     expected=set(product(LANG,LANG,range(143001,143013),(.4,1.),"AB",FOCUS,("NUQ","UNQ","NQU","UQN","QNU","QUN")))
     check(set(replies)==expected and all(set(r)==set(FRAMES) for r in replies.values()),"exchange grid")
+    verify_positions(replies)
     for r in table("menus"):
         nums=raw.pop(tuple(r[k] for k in ("host","cue","order","frame","obj","arm")))
         check((nums["N"],nums["U"],nums["Q"],nums[""])==tuple(int(r[k]) for k in ("named","other","ask","missing")),r)

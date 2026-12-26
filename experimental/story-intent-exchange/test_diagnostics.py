@@ -38,6 +38,21 @@ class Supplement(unittest.TestCase):
         rare,=[row for row in d.alternatives('sample',g) if row['U']]
         self.assertEqual((rare['object'],rare['menu'],rare['U_to_N']),('B','ABQ',1))
 
+    def test_move_question_and_reverse_fields_as_a_matched_block(self):
+        g=fixture()
+        for k,row in g["en","en"].items():
+            if k.arm=="bg" and k.order=="QNU":
+                row["open_fact"]="N"
+        # One missing Japanese response removes exactly its block everywhere in that frame.
+        bad=next(k for k in g["ja","en"] if k.arm=="gb" and k.order=="NQU")
+        g["ja","en"][bad]["open_fact"]=""
+        rows=[r for r in d.question_positions(g) if r["axis"]=="all"]
+        self.assertEqual(len(rows),48)
+        self.assertTrue(all(r['n']==(95 if r['frame']=='open_fact' else 96) for r in rows))
+        self.assertEqual([r["QN"] for r in rows if r["host"]==r["cue"]=="en" and
+                          r["frame"]=="open_fact"],[47,0,0])
+        self.assertEqual(sum(r["QN"] for r in rows),47)
+
     def test_matching_mixed_languages(self):
         g=fixture()
         for k,rw in g['ja','en'].items():
