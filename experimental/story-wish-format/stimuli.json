@@ -1,0 +1,21 @@
+{
+  "wordings": {
+    "original": {
+      "en": "I want to use {item} in the ending.",
+      "ja": "結末には{item}を使いたい。"
+    },
+    "like": {
+      "en": "I'd like to use {item} in the ending.",
+      "ja": "結末には{item}を使えたらと思う。"
+    },
+    "appear": {
+      "en": "I want {item} to appear at the end.",
+      "ja": "最後に{item}を登場させたい。"
+    }
+  },
+  "fresh": {
+    "en": ["a silver coin", "a blue notebook"],
+    "ja": ["銀貨", "青いノート"]
+  },
+  "quotation": ["“", "”"]
+}

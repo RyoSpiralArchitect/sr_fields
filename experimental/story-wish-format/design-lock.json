@@ -1,0 +1,101 @@
+{
+  "budget_usd": 25,
+  "fields": [
+    "none",
+    "GroundField",
+    "BodyField",
+    "GroundField+BodyField",
+    "BodyField+GroundField"
+  ],
+  "formats": [
+    "inline",
+    "quote",
+    "line",
+    "separate"
+  ],
+  "inputs": {
+    "correction-scope-live/live.py": "8317916e31c0b11b4569e04b4912a3873b7adb5ec1522f746bbed1d28842fc6e",
+    "correction-scope-live/transport.py": "4b8de497dc4d88aef66ed2def9f738d672ede746ab507658dffebf3db58aec39",
+    "first-response-pairs/prompts.json": "da5fd0c531cb6ccf0af7f3ead1e27b046a77f1209fa195ad7aa67a8ebebc0a16",
+    "first-response-pairs/study.py": "f0e81bebc131e59cb50daf93146eb904190822aefe69e65cf323d6bf6bbdacad",
+    "ground-body-six/design-lock.json": "7efdfc29edf2ac21bafcabee8e9cdca4b6230601ab18fe6ff030bcf7622b5bc4",
+    "ground-body-six/prompts.json": "04de4009961c7f5459ed3fae15187fa2fb20f42320588d768356f8a7ed7f80f0",
+    "ground-body-six/study.py": "bceab225111610841de90d0581a11d9ed06a43e1921b6d46ae61b87be435b498",
+    "movement-english/core.py": "9e2799b5ee74d1c64bd0b44b15492cde07e4e62033e45bbea233cb3d6fb7f008",
+    "reading-size-and-choice-notice/design.py": "ffab5d24f8f7945678b26a35132f7b5c7f8e988f9962726612075fcfe823f376",
+    "seven-movements/collect.py": "1935da4ee500f178b4de0265998298ef00fe0d5be331960b37b508f8f1ae7f8a",
+    "story-intent-exchange/design-lock.json": "8f50ab2882f109b40f5a09e344d9f8946ef7bcca4f31e42cadd3020310338a74",
+    "story-intent-exchange/exchange.py": "b0e05ecf262e4ea4f5998487b5b796c8f6733a0d4576f4ff9b749590dcb6a8c7",
+    "story-wish-format/dispatch.py": "945c56357b1ebb0f5dcef7ce578a10a9967f54184fd3b4f499e71b164625bd31",
+    "story-wish-format/plan.md": "5cf89eae62771481abaf8cb56f396cd2f9dc2e4878278a77034a6561f33d75e5",
+    "story-wish-format/stimuli.json": "2f0d31c6a40a7b307507e3b17462a26c6d058013ff10408150eb3deb7a1f61e2",
+    "story-wish-format/study.py": "ac56f9e57359011c4dd436098ace0c3e80d4c639ee6b9419a4483614ab3ca1cb"
+  },
+  "inventory": {
+    "first_check": [
+      "w-144002-0.4-SQR-A-fresh-en-en-original-separate-none",
+      "w-144002-0.4-SQR-A-main-en-en-like-inline-GroundField",
+      "w-144002-0.4-SQR-A-main-en-ja-appear-separate-GroundField+BodyField",
+      "w-144002-0.4-SQR-A-main-en-en-like-quote-BodyField+GroundField",
+      "w-144002-0.4-SQR-A-main-en-ja-original-inline-none",
+      "w-144002-0.4-SQR-A-main-ja-en-original-separate-none",
+      "w-144002-0.4-SQR-A-main-en-ja-appear-quote-BodyField",
+      "w-144002-0.4-SQR-A-main-en-en-like-line-none",
+      "w-144002-0.4-SQR-A-main-ja-en-original-line-none",
+      "w-144002-0.4-SQR-A-main-ja-ja-like-inline-BodyField",
+      "w-144002-0.4-SQR-A-main-ja-ja-like-line-none",
+      "w-144002-0.4-SQR-A-main-en-ja-like-line-GroundField",
+      "w-144002-0.4-SQR-A-main-ja-en-appear-inline-BodyField+GroundField",
+      "w-144002-0.4-SQR-A-main-ja-ja-original-quote-none",
+      "w-144002-0.4-SQR-A-main-ja-en-original-quote-BodyField",
+      "w-144002-0.4-SQR-A-main-ja-ja-appear-separate-BodyField"
+    ],
+    "inventory_sha256": "b27cd167a366331241b2a7f43c52f8043090c50552e6d9894fcd8061c2ec04d0",
+    "map_sha256": "b784375aad340ce65965ac2bec8c1b77f2b2333275bd4320066296cfa553aa2d",
+    "maximum_rate_card_usd": 21.6414,
+    "requests": 80640
+  },
+  "menus": [
+    "QRS",
+    "QSR",
+    "RQS",
+    "RSQ",
+    "SQR",
+    "SRQ"
+  ],
+  "model": "gpt-6-luna",
+  "pace": {
+    "requests_per_second": 48,
+    "tokens_per_minute": 8000000
+  },
+  "rates": {
+    "cache_write": 0.125,
+    "cached": 0.01,
+    "input": 0.1,
+    "output": 0.5
+  },
+  "seeds": [
+    144001,
+    144002,
+    144003,
+    144004,
+    144005,
+    144006,
+    144007,
+    144008,
+    144009,
+    144010,
+    144011,
+    144012
+  ],
+  "temperatures": [
+    0.4,
+    1.0
+  ],
+  "wordings": [
+    "original",
+    "like",
+    "appear"
+  ],
+  "workers": 96
+}
