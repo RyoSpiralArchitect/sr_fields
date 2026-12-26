@@ -46,3 +46,12 @@ compare quotation on a new line with unmarked inline presentation. Use the
 same seed draws and missing-data bounds as in the main analysis. A positive
 average can be driven entirely by one direction. Neither contrast isolates
 an attention process or the effect of translation alone.
+
+## Did both switches work in the same settings?
+
+**Added after reading results.** Both directional averages rose in each
+of the twelve wording and format combinations. This prompted a question
+about individual settings. With all 48 replies matched, count the four
+choices for each wording and format as a binary pattern of N versus any
+other valid reply. Report all sixteen patterns, including the number
+where both switched wishes alone led to N and its reverse. No new gate.

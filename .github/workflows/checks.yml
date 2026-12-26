@@ -227,8 +227,51 @@ jobs:
           path: ${{ runner.temp }}/sr-fields-story-exchange.zip
           if-no-files-found: error
 
+  story-wish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recompute the language and formatting comparisons
+        working-directory: experimental/story-wish-format
+        run: |
+          python -B -I -S -m unittest discover -s . -p 'test_*.py'
+          python -B -I -S study.py check
+          python -B -I -S study.py verify
+          python -B -I -S analysis.py check
+          python -B -I -S overlap.py check
+          python -B -I -S verify.py
+          node --check reader.js
+          python -B -I -S reader.py check
+          node check_reader.cjs
+          python -B -I -S bundle.py
+      - name: Verify the portable pair of story readers
+        run: |
+          git diff --exit-code -- experimental
+          cp .runs/story-wish-format/share/sr-fields-story-wish.zip "$RUNNER_TEMP/"
+          cd "$RUNNER_TEMP"
+          unzip -q sr-fields-story-wish.zip -d paired-stories
+          cd paired-stories
+          sha256sum --check --quiet SHA256SUMS.txt
+          python -B -I -S experimental/story-intent-exchange/verify.py
+          cd experimental/story-wish-format
+          python -B -I -S verify.py
+          python -B -I -S reader.py check
+          node check_reader.cjs
+      - name: Save the pair of story readers
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sr-fields-story-wish
+          path: ${{ runner.temp }}/sr-fields-story-wish.zip
+          if-no-files-found: error
+
   publish-artifact:
-    needs: [offline, research-artifact, first-replies]
+    needs: [offline, research-artifact, first-replies, story-wish]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:

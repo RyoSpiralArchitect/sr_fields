@@ -55,6 +55,11 @@ for (const r of rows("bilingual").filter(row => row.form !== "mean" && data.styl
   assert.ok(result.n ? Math.abs(score - +r.estimate) < 1e-5 : score === null);
   count++;
 }
+for (const r of rows("joint")) {
+  setting({...r,panel:"main",host:"en"});
+  check(r, page.reciprocal(page.activeSlots().raw), ["n","both_gain","both_loss"]);
+  count++;
+}
 for (const r of rows("positions")) {
   setting(r);
   if (r.axis !== "all") {

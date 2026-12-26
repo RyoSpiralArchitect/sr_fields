@@ -12,6 +12,8 @@ The SpiralReality Field Observatory is a local workbench for exploring when to l
 
 [**Does the key return at the end?**](experimental/story-intent-exchange/README.md) follows a [screen of all 66 Field pairs](experimental/first-response-pairs/README.md) and an [interrupted six-scene study](experimental/ground-body-six/README.md). A separate retake missed both planned thresholds. Changing the language of a single sentence in a story moved the choice by 51.7 percentage points. [Open the offline reader and reproduce the tables](experimental/story-intent-exchange/methods.md#offline-verification).
 
+[**Does the wish need its own line?**](experimental/story-wish-format/README.md) repeats the story with new seeds and tests 3 wordings × 4 formats. In an English prompt, the named suggestion was chosen 27.4% of the time with the original English wish, 28.8% with that wish quoted on a new line and 76.7% with a plain Japanese wish. [Rebuild both offline readers](experimental/story-wish-format/methods.md#offline-verification).
+
 The repository connects three layers:
 
 | Layer | Location | Responsibility |

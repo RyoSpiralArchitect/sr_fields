@@ -155,12 +155,16 @@ function reciprocal(raw){
   return flow(rows,r=>same[r.index],r=>mixed[r.index]);
  }
  const en=switchWish("en","ja"),ja=switchWish("ja","en");
- return {n:rows.length,en,ja,mixed:rows.length?(en.delta+ja.delta)/2:null,
+ const gains=(r,h,c)=>Number(data.answers[key(form,c,style,"main",h)][r.index]==="N")-
+                       Number(data.answers[key(form,h,style,"main",h)][r.index]==="N");
+ const joint=value=>rows.filter(r=>gains(r,"en","ja")===value&&gains(r,"ja","en")===value).length;
+ return {n:rows.length,en,ja,both_gain:joint(1),both_loss:joint(-1),
+         mixed:rows.length?(en.delta+ja.delta)/2:null,
          language:rows.length?(en.delta-ja.delta)/2:null};
 }
 function reciprocalView(raw){
  if(state.panel!=="main")return "";
- const {en,ja,n,mixed,language}=reciprocal(raw);
+ const {en,ja,n,mixed,language,both_gain,both_loss}=reciprocal(raw);
  const row=(h,a)=>[ln(h),over(a.before,n),over(a.after,n),pts(a.delta)];
  return `<section class="section"><div class="kicker">03　/　${t("探索　／　混在","Exploratory　/　Mixing")}</div>
  <h2>${t("逆向きに言語を替えたら？","What if the language switch runs the other way?")}</h2>
@@ -170,7 +174,9 @@ function reciprocalView(raw){
  <small>${over(n,raw.length)}　·　${t("各組で48回答が必要。数は N の選択。","48 replies per setting. Counts show N.")}</small></article>
  <article class="card wash"><h3>${t("二つの読み方","Two ways to average")}</h3>
  <div class="figures">${metric(t("混在 − 同じ言語","Mixed − same"),pts(mixed))}${metric(t("願いの日 − 英","JA − EN wish"),pts(language))}</div>
- <p>${t("一つ目は両方向への入れ替えを平均。二つ目はどちらの本文でも願いを英語から日本語へ替えた差の平均です。片方向だけの変化でも平均は動きます。","The first averages switches in both directions. The second averages switching the wish from English to Japanese across hosts. A single direction can drive an average.")}</p></article></div></section>`;
+ <p>${t("一つ目は両方向への入れ替えを平均。二つ目はどちらの本文でも願いを英語から日本語へ替えた差の平均です。片方向だけの変化でも平均は動きます。","The first averages switches in both directions. The second averages switching the wish from English to Japanese across hosts. A single direction can drive an average.")}</p></article></div>
+ <p class="note split">${t("結果を見た後の集計。日英どちらの本文でも、混在のときだけ N を選んだ組","Post hoc. In both hosts, only mixed prompts selected N in")}
+ <b>${over(both_gain,n)}</b>　·　${t("同じ言語のときだけ N を選んだ組","Only same-language prompts in")} <b>${over(both_loss,n)}</b></p></section>`;
 }
 
 function digits(){

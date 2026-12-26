@@ -48,9 +48,27 @@ def bilingual(data):
                            **criteria.measure(grid,terms,2*len(forms)))
 
 
+def joint(data):
+    """Post hoc. In which settings did each direction gain or lose N?"""
+    en,ja=(data["main",lang] for lang in ("en","ja"))
+    pairs=[(u,ja[k]) for k,u in en.items() if all(u.values()) and all(ja[k].values())]
+    for form,style in product(a.s.FORMS,a.STYLE):
+        codes=Counter()
+        for u,v in pairs:
+            bits=[row[form,lang,style]=="N" for row,lang in
+                  ((u,"en"),(u,"ja"),(v,"ja"),(v,"en"))]
+            codes["".join(str(int(b)) for b in bits)]+=1
+        yield dict(form=form,style=style,n=len(pairs),
+                   en_gain=sum(m for code,m in codes.items() if code.startswith("01")),
+                   ja_gain=sum(m for code,m in codes.items() if code.endswith("01")),
+                   both_gain=codes["0101"],both_loss=codes["1010"],
+                   **{"p"+code:codes[code] for code in (f"{i:04b}" for i in range(16))})
+
+
 def tables(data):
     out=defaultdict(list)
     out["bilingual"]=list(bilingual(data))
+    out["joint"]=list(joint(data))
     for (p,h),grid in data.items():
         for sub,group in a.subsets(list(grid.items()),("obj","temp","order","policy","seed")):
             full=[r for k,r in group if all(r.values())]

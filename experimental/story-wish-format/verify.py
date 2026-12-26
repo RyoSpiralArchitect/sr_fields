@@ -179,6 +179,20 @@ def verify_rates(grids):
                 for lab,d in (("left_",a),("right_",b)) for lang in LANG}
         same(r,n=len(matches),**counts)
     verify_bilingual()
+    common=good["main","en"].keys() & good["main","ja"].keys()
+    pending=set(product(FORM,STYLE))
+    for r in table("joint"):
+        f,t=r["form"],r["style"]
+        pending.remove((f,t))
+        def hits(h,c):
+            return {k for k in common if good["main",h][k][f,c,t]=="N"}
+        ee,ej,jj,je=hits("en","en"),hits("en","ja"),hits("ja","ja"),hits("ja","en")
+        same(r,n=len(common),en_gain=len(ej-ee),ja_gain=len(je-jj),
+             both_gain=len((ej-ee)&(je-jj)),both_loss=len((ee-ej)&(jj-je)))
+        for bits in product("01",repeat=4):
+            cells=[s if bit=="1" else common-s for bit,s in zip(bits,(ee,ej,jj,je))]
+            same(r,**{"p"+"".join(bits):len(set.intersection(*cells))})
+    check(not pending,"missing joint rows")
     for r in table("overlap"):
         g=good[r["panel"],r["host"]]
         paths=Counter()

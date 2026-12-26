@@ -10,7 +10,7 @@ The [research collection](research-synthesis.md) links the later dialogue and we
 
 The [three-openings series](three-openings.md) includes projected standalone replies, menu choices, rationales and assignment outcomes for the three authored openings. Public coverage and timing summaries use aggregate receipts or hashes. Raw provider envelopes stay in private journals.
 
-The [first-reply screen](../experimental/first-response-pairs/README.md), [interrupted checkpoint](../experimental/ground-body-six/README.md) and [bilingual story exchange](../experimental/story-intent-exchange/README.md) use synthetic prompts and digit choices. Public tables keep experimental IDs, decoded roles and missing outcomes. The portable reader bundles an explicit file list. API receipts and the original response bodies stay outside it.
+The [first-reply screen](../experimental/first-response-pairs/README.md), [interrupted checkpoint](../experimental/ground-body-six/README.md), [bilingual story exchange](../experimental/story-intent-exchange/README.md) and [wish formatting study](../experimental/story-wish-format/README.md) use synthetic prompts and digit choices. Public tables keep experimental IDs, decoded roles and missing outcomes. The portable readers use explicit file lists. API receipts and original response bodies stay outside them.
 
 Maintainers review the private-to-public derivation outside this tree.
 
