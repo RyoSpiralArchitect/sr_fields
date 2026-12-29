@@ -45,11 +45,13 @@ class Recount(unittest.TestCase):
             v.question_checks(raw)
             v.check_sensitivity(raw,good)
             v.check_mixing(good["main"])
+            v.check_structure(good["main"])
             v.check_prediction(good["main"])
             for name,k,x,checker in [
                 ("criteria","decision","other",lambda:v.gates(raw,v.table("criteria"))),
                 ("raw","N",0,lambda:v.check_tables(raw)),
                 ("order","gain_loss",200,lambda:v.question_checks(raw)),
+                ("structure","cycle",-499,lambda:v.check_structure(good["main"])),
                 ("folds","brier",-1,lambda:v.check_prediction(good["main"])),
                 ("sensitivity","missing_max",500,lambda:v.check_sensitivity(raw,good))]:
                 first=rows[name][0]

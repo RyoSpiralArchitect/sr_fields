@@ -338,6 +338,31 @@ def check_mixing(rows):
     print("Language pairs, joint nine-cell patterns and formatting effects verified.")
 
 
+def check_structure(rows):
+    by_key={(r["policy"],r["form"],r["style"]):r for r in table("structure")}
+    labels=("all","base","ground","body","gb","bg")
+    need(len(by_key)==len(table("structure"))==len(labels)*13,"structure count")
+    for policy,arm in zip(labels,(None,*ARMS),strict=True):
+        group=[u for k,u in rows.items() if not arm or k[4]==arm]
+        n=len(group)
+        parts=defaultdict(list)
+        for f,s in product(F,S):
+            # One tally per cell. Each column and row occurs once on either cycle.
+            p={(h,c):sum(u[h,c,f,s]=="N" for u in group) for h,c in product(LANG,repeat=2)}
+            diag=sum(p[x,x] for x in LANG)
+            left=p["en","ja"]+p["ja","uk"]+p["uk","en"]
+            right=p["en","uk"]+p["uk","ja"]+p["ja","en"]
+            diff={h+"_"+c:p[h,c]+p[c,h]-p[c,c]-p[h,h] for h,c in DIRECTIONS if h<c}
+            vals={k:scale(x,2*n) for k,x in diff.items()}
+            vals.update(span=scale(max(diff.values())-min(diff.values()),2*n),
+                        mixed=scale(left+right-2*diag,6*n),cycle=scale(left-right,3*n))
+            equal(by_key[policy,f,s],n=n,**vals)
+            for k,v in vals.items():
+                parts[k].append(v)
+        equal(by_key[policy,"mean","mean"],n=n,**{k:mean(x) if n else None for k,x in parts.items()})
+    print("All pair, spread and cycle contrasts verified by policy, wording and format.")
+
+
 def projection(which):
     """Derive OLS weights from design columns, without the scorer's contrast formulas."""
     from fractions import Fraction
@@ -372,31 +397,51 @@ def check_prediction(rows):
     proj={m:projection(m) for m in names}
     folds=table("folds")
     need(len(folds)==12*12*4,"prediction rows")
+    remaining=set(product(SEEDS,F,S,names))
     pooled=defaultdict(list)
+    previous={}
     for r in folds:
         label=int(r["seed"])
         model=r["model"]
         f,s=r["form"],r["style"]
+        remaining.remove((label,f,s,model))
         train=[u for k,u in rows.items() if k[0]!=label]
         test=[u for k,u in rows.items() if k[0]==label]
         equal(r,test_settings=len(test),train_settings=len(train),n=9*len(test))
         if not train or not test:
-            equal(r,brier=None)
+            equal(r,brier=None,sum_squared=None,improvement=None,clipped=None)
             continue
         rates=[mean(u[h,c,f,s]=="N" for u in train) for h,c in cells]
-        predictions=[max(0.,min(1.,sum(x*y for x,y in zip(row,rates)))) for row in proj[model]]
+        fitted=[sum(x*y for x,y in zip(row,rates)) for row in proj[model]]
+        predictions=[max(0.,min(1.,v)) for v in fitted]
+        clipped=sum(v < -1e-12 or v > 1+1e-12 for v in fitted)
         total=sum(((u[h,c,f,s]=="N")-value)**2 for (h,c),value in zip(cells,predictions) for u in test)
         n=len(test)*9
-        equal(r,sum_squared=total,brier=total/n)
-        pooled[label,model].append((total,n))
-    for r in table("prediction"):
-        keys=SEEDS if r["seed"]=="all" else (int(r["seed"]),)
-        pairs=[v for label in keys for v in pooled[label,r["model"]]]
-        if len(pairs)==12*len(keys):
-            n=sum(v[1] for v in pairs)
-            equal(r,n=n,brier=sum(v[0] for v in pairs)/n)
-        else:
-            equal(r,brier=None)
+        i=names.index(model)
+        difference=previous[label,f,s,names[i-1]]-total/n if i else None
+        equal(r,sum_squared=total,brier=total/n,clipped=clipped,improvement=difference)
+        previous[label,f,s,model]=total/n
+        pooled[label,model].append((total,n,clipped))
+    need(not remaining,"missing fold")
+    wins=Counter()
+    predictions=table("prediction")
+    summaries={(r["seed"],r["model"]):r for r in predictions}
+    need(len(summaries)==len(predictions)==13*4,"prediction totals")
+    for seed in (*SEEDS,"all"):
+        keys=SEEDS if seed=="all" else (seed,)
+        last=None
+        for model in names:
+            parts=[v for label in keys for v in pooled[label,model]]
+            valid=len(parts)==12*len(keys)
+            n=sum(v[1] for v in parts)
+            score=sum(v[0] for v in parts)/n if valid else None
+            gain=last-score if last is not None and valid else None
+            if seed!="all" and gain is not None and gain>1e-12:
+                wins[model]+=1
+            equal(summaries[str(seed),model],n=n,brier=score,improvement=gain,
+                  clipped=sum(v[2] for v in parts) if valid else None,
+                  folds_improved=wins[model] if seed=="all" and gain is not None else None)
+            last=score
     print("Four held-out Brier scores reproduced with independent least-squares projections.")
 
 
@@ -407,6 +452,7 @@ def main():
     question_checks(data)
     check_sensitivity(data,matched)
     check_mixing(matched["main"])
+    check_structure(matched["main"])
     check_prediction(matched["main"])
 
 
