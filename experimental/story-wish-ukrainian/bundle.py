@@ -14,6 +14,7 @@ ROOT=f"experimental/{HERE.name}/"
 FILES="""
 README.md report.ja.md report.uk.md plan.md exploration.md methods.md uk.json design-lock.json
 bilingual-control.md control.py test_control.py
+wish_figure.py test_figure.py results/analysis/switch.ja.svg results/analysis/switch.en.svg results/analysis/switch.uk.svg
 uk_study.py wish_grid.py wish_scores.py wish_structure.py wish_tables.py verify_uk.py
 wish_reader.py reader.js template.html check_reader.cjs bundle.py
 test_uk_study.py test_wish_tables.py test_uk_recount.py test_uk_reader.py
@@ -52,18 +53,21 @@ code{overflow-wrap:anywhere}footer{margin-top:28px;border-top:1px solid #cccdc7}
 <a href="@results/analysis/explorer.html#en/pairs">Both directions</a>
 <a href="@results/analysis/explorer.html#en/order">Question position</a>
 <a href="@results/analysis/explorer.html#en/checks">Decision rules</a>
+<a href="@results/analysis/switch.en.svg">All 72 changes</a>
 <a href="@README.md">Research note</a></article>
 <article lang="ja"><h2>日本語</h2><p>フォルダ全体を展開すると、三つの観測室をオフラインで読めます。</p>
 <a href="@results/analysis/explorer.html#ja/matrix">言語の交換を見る</a>
 <a href="@results/analysis/explorer.html#ja/pairs">往復と一巡</a>
 <a href="@results/analysis/explorer.html#ja/order">問い返しの位置</a>
 <a href="@results/analysis/explorer.html#ja/checks">判定を確かめる</a>
+<a href="@results/analysis/switch.ja.svg">全72通りの差</a>
 <a href="@report.ja.md">研究ノート</a></article>
 <article lang="uk"><h2>Українська</h2><p>Розпакуйте всю теку. Дані трьох дослідів доступні без інтернету.</p>
 <a href="@results/analysis/explorer.html#uk/matrix">Відкрити таблицю</a>
 <a href="@results/analysis/explorer.html#uk/pairs">Обидва напрямки</a>
 <a href="@results/analysis/explorer.html#uk/order">Місце запитання</a>
 <a href="@results/analysis/explorer.html#uk/checks">Критерії</a>
+<a href="@results/analysis/switch.uk.svg">Усі 72 зміни</a>
 <a href="@report.uk.md">Нотатка</a></article>
 </main>
 <section>

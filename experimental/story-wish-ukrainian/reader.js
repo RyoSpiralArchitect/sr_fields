@@ -483,6 +483,7 @@ function draw(){
  <a href="../../plan.md">${t("Plan","事前計画","План")}</a><a href="../../methods.md">${t("Methods","方法","Методи")}</a>
  <a href="rates.csv">${t("Rates","選択率","Частки")} CSV</a><a href="transitions.csv">${t("Transitions","遷移","Переходи")} CSV</a>
  <a href="sensitivity.csv">${t("Sensitivity","感度","Стійкість")} CSV</a><a href="structure.csv">${t("Language pairs","言語ペア","Пари мов")} CSV</a>
+ <a href="switch.${state.ui}.svg">${t("All 72 changes","全72通りの差","Усі 72 зміни")}</a>
  <a href="prediction.csv">${t("Prediction","予測","Прогноз")} CSV</a></div>`;
 }
 function change(values,selector){
