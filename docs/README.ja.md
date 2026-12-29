@@ -14,6 +14,8 @@
 
 [**願いの一文を、改行したら。**](../experimental/story-wish-format/report.ja.md)では、新しい seed で取り直し、3 表現 × 4 書式を試しました。英語の相談で、希望した品を使う案を選ぶ割合は英語の原文で 27.4%、改行して引用すると 28.8%、日本語の平文に替えると 76.7% でした。[二つの観測室と再集計の手順](../experimental/story-wish-format/methods.md#offline-verification)
 
+[**一つの願い、三つの言語**](../experimental/story-wish-ukrainian/report.ja.md)ではウクライナ語を追加しました。願いだけを別の言語に替えると、鍵と封筒の 72 比較中 71 比較で希望の品を使う案が増えました。前回の大きな Field 順の反転は再現しませんでした。[提案順と追加の品の再集計](../experimental/story-wish-ukrainian/readback.md) · [観測室](https://ryospiralarchitect.github.io/sr_fields/stories/#ja/matrix) · [一つの逆転](https://ryospiralarchitect.github.io/sr_fields/stories/#ja/focus) · [3 回分の ZIP](https://ryospiralarchitect.github.io/sr_fields/stories/sr-fields-story-ukrainian.zip)
+
 ## 起動する
 
 Python 3.10以降で、Repoのルートから実行します。追加パッケージは不要です。

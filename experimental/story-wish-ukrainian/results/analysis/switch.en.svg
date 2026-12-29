@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" viewBox="0 0 1160 924" width="1160" height="924" role="img" aria-labelledby="heading description">
+<title id="heading">When only the wish changes language</title>
+<desc id="description">Change in the share choosing the named object, in percentage points. Each arrow fixes the host on the left. The wish changes from that language to the one on the right.</desc>
+<rect width="1160" height="924" rx="20" fill="#fffdf8"/>
+<g font-family="system-ui, -apple-system, sans-serif">
+<text x="32" y="40" text-anchor="start" font-size="17" font-weight="700" fill="#155686">SR Fields    /    GPT-6 Luna</text>
+<text x="1128" y="40" text-anchor="end" font-size="17" font-weight="600" fill="#455967">Matched settings   1,368 / 1,440</text>
+<text x="32" y="90" text-anchor="start" font-size="39" font-weight="700" fill="#182f43">When only the wish changes language</text>
+<text x="32" y="126" text-anchor="start" font-size="23" font-weight="500" fill="#455967">Change in the share choosing the named object, in percentage points</text>
+<rect x="335" y="151" width="255" height="48" rx="8" fill="#dcebf6"/>
+<text x="397.5" y="184" text-anchor="middle" font-size="23" font-weight="700" fill="#182f43">EN → JA</text>
+<text x="527.5" y="184" text-anchor="middle" font-size="23" font-weight="700" fill="#182f43">JA → EN</text>
+<rect x="604" y="151" width="255" height="48" rx="8" fill="#ffefba"/>
+<text x="666.5" y="184" text-anchor="middle" font-size="23" font-weight="700" fill="#182f43">EN → UK</text>
+<text x="796.5" y="184" text-anchor="middle" font-size="23" font-weight="700" fill="#182f43">UK → EN</text>
+<rect x="873" y="151" width="255" height="48" rx="8" fill="#ffefba"/>
+<text x="935.5" y="184" text-anchor="middle" font-size="23" font-weight="700" fill="#182f43">JA → UK</text>
+<text x="1065.5" y="184" text-anchor="middle" font-size="23" font-weight="700" fill="#182f43">UK → JA</text>
+<rect x="26" y="207" width="147" height="189" rx="8" fill="#f1efe6"/>
+<text x="99.5" y="309" text-anchor="middle" font-size="19" font-weight="650" fill="#182f43">Want to use</text>
+<text x="185" y="235" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Plain</text>
+<g id="en-ja-original-inline"><title>en-ja-original-inline   +55.3</title>
+<rect x="335" y="207" width="125" height="42" rx="8" fill="#7b95af"/>
+<text x="397.5" y="236" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+55.3</text>
+</g>
+<g id="ja-en-original-inline"><title>ja-en-original-inline   +20.2</title>
+<rect x="465" y="207" width="125" height="42" rx="8" fill="#c9d1d6"/>
+<text x="527.5" y="236" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+20.2</text>
+</g>
+<g id="en-uk-original-inline"><title>en-uk-original-inline   +36.5</title>
+<rect x="604" y="207" width="125" height="42" rx="8" fill="#a5b5c4"/>
+<text x="666.5" y="236" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+36.5</text>
+</g>
+<g id="uk-en-original-inline"><title>uk-en-original-inline   +33.1</title>
+<rect x="734" y="207" width="125" height="42" rx="8" fill="#acbbc8"/>
+<text x="796.5" y="236" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+33.1</text>
+</g>
+<g id="ja-uk-original-inline"><title>ja-uk-original-inline   +19.5</title>
+<rect x="873" y="207" width="125" height="42" rx="8" fill="#cad2d7"/>
+<text x="935.5" y="236" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+19.5</text>
+</g>
+<g id="uk-ja-original-inline"><title>uk-ja-original-inline   +62.0</title>
+<rect x="1003" y="207" width="125" height="42" rx="8" fill="#6c89a7"/>
+<text x="1065.5" y="236" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+62.0</text>
+</g>
+<text x="185" y="284" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Quotes</text>
+<g id="en-ja-original-quote"><title>en-ja-original-quote   +29.1</title>
+<rect x="335" y="256" width="125" height="42" rx="8" fill="#b5c2cc"/>
+<text x="397.5" y="285" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+29.1</text>
+</g>
+<g id="ja-en-original-quote"><title>ja-en-original-quote   +17.2</title>
+<rect x="465" y="256" width="125" height="42" rx="8" fill="#d0d6da"/>
+<text x="527.5" y="285" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+17.2</text>
+</g>
+<g id="en-uk-original-quote"><title>en-uk-original-quote   +16.4</title>
+<rect x="604" y="256" width="125" height="42" rx="8" fill="#d1d8da"/>
+<text x="666.5" y="285" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+16.4</text>
+</g>
+<g id="uk-en-original-quote"><title>uk-en-original-quote   +24.0</title>
+<rect x="734" y="256" width="125" height="42" rx="8" fill="#c0cbd2"/>
+<text x="796.5" y="285" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+24.0</text>
+</g>
+<g id="ja-uk-original-quote"><title>ja-uk-original-quote   +11.6</title>
+<rect x="873" y="256" width="125" height="42" rx="8" fill="#dce0e0"/>
+<text x="935.5" y="285" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+11.6</text>
+</g>
+<g id="uk-ja-original-quote"><title>uk-ja-original-quote   +37.0</title>
+<rect x="1003" y="256" width="125" height="42" rx="8" fill="#a4b4c3"/>
+<text x="1065.5" y="285" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+37.0</text>
+</g>
+<text x="185" y="333" text-anchor="start" font-size="18" font-weight="500" fill="#455967">New line</text>
+<g id="en-ja-original-line"><title>en-ja-original-line   +57.1</title>
+<rect x="335" y="305" width="125" height="42" rx="8" fill="#7792ac"/>
+<text x="397.5" y="334" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+57.1</text>
+</g>
+<g id="ja-en-original-line"><title>ja-en-original-line   +19.1</title>
+<rect x="465" y="305" width="125" height="42" rx="8" fill="#cbd3d7"/>
+<text x="527.5" y="334" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+19.1</text>
+</g>
+<g id="en-uk-original-line"><title>en-uk-original-line   +41.7</title>
+<rect x="604" y="305" width="125" height="42" rx="8" fill="#99acbe"/>
+<text x="666.5" y="334" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+41.7</text>
+</g>
+<g id="uk-en-original-line"><title>uk-en-original-line   +41.2</title>
+<rect x="734" y="305" width="125" height="42" rx="8" fill="#9aadbe"/>
+<text x="796.5" y="334" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+41.2</text>
+</g>
+<g id="ja-uk-original-line"><title>ja-uk-original-line   +17.8</title>
+<rect x="873" y="305" width="125" height="42" rx="8" fill="#ced5d9"/>
+<text x="935.5" y="334" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+17.8</text>
+</g>
+<g id="uk-ja-original-line"><title>uk-ja-original-line   +53.2</title>
+<rect x="1003" y="305" width="125" height="42" rx="8" fill="#7f98b1"/>
+<text x="1065.5" y="334" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+53.2</text>
+</g>
+<text x="185" y="382" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Both</text>
+<g id="en-ja-original-separate"><title>en-ja-original-separate   +22.5</title>
+<rect x="335" y="354" width="125" height="42" rx="8" fill="#c4cdd4"/>
+<text x="397.5" y="383" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+22.5</text>
+</g>
+<g id="ja-en-original-separate"><title>ja-en-original-separate   +14.1</title>
+<rect x="465" y="354" width="125" height="42" rx="8" fill="#d7dcdd"/>
+<text x="527.5" y="383" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+14.1</text>
+</g>
+<g id="en-uk-original-separate"><title>en-uk-original-separate   +1.8</title>
+<rect x="604" y="354" width="125" height="42" rx="8" fill="#f2f1eb"/>
+<text x="666.5" y="383" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+1.8</text>
+</g>
+<g id="uk-en-original-separate"><title>uk-en-original-separate   +31.2</title>
+<rect x="734" y="354" width="125" height="42" rx="8" fill="#b0beca"/>
+<text x="796.5" y="383" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+31.2</text>
+</g>
+<g id="ja-uk-original-separate"><title>ja-uk-original-separate   +7.7</title>
+<rect x="873" y="354" width="125" height="42" rx="8" fill="#e5e7e4"/>
+<text x="935.5" y="383" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+7.7</text>
+</g>
+<g id="uk-ja-original-separate"><title>uk-ja-original-separate   +34.4</title>
+<rect x="1003" y="354" width="125" height="42" rx="8" fill="#a9b9c6"/>
+<text x="1065.5" y="383" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+34.4</text>
+</g>
+<rect x="26" y="409" width="147" height="189" rx="8" fill="#f1efe6"/>
+<text x="99.5" y="511" text-anchor="middle" font-size="19" font-weight="650" fill="#182f43">Would like</text>
+<text x="185" y="437" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Plain</text>
+<g id="en-ja-like-inline"><title>en-ja-like-inline   +30.5</title>
+<rect x="335" y="409" width="125" height="42" rx="8" fill="#b2c0cb"/>
+<text x="397.5" y="438" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+30.5</text>
+</g>
+<g id="ja-en-like-inline"><title>ja-en-like-inline   +25.3</title>
+<rect x="465" y="409" width="125" height="42" rx="8" fill="#bec8d0"/>
+<text x="527.5" y="438" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+25.3</text>
+</g>
+<g id="en-uk-like-inline"><title>en-uk-like-inline   +42.3</title>
+<rect x="604" y="409" width="125" height="42" rx="8" fill="#98abbd"/>
+<text x="666.5" y="438" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+42.3</text>
+</g>
+<g id="uk-en-like-inline"><title>uk-en-like-inline   +10.7</title>
+<rect x="734" y="409" width="125" height="42" rx="8" fill="#dee2e1"/>
+<text x="796.5" y="438" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+10.7</text>
+</g>
+<g id="ja-uk-like-inline"><title>ja-uk-like-inline   +22.4</title>
+<rect x="873" y="409" width="125" height="42" rx="8" fill="#c4ced4"/>
+<text x="935.5" y="438" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+22.4</text>
+</g>
+<g id="uk-ja-like-inline"><title>uk-ja-like-inline   +40.6</title>
+<rect x="1003" y="409" width="125" height="42" rx="8" fill="#9baebf"/>
+<text x="1065.5" y="438" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+40.6</text>
+</g>
+<text x="185" y="486" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Quotes</text>
+<g id="en-ja-like-quote"><title>en-ja-like-quote   +10.7</title>
+<rect x="335" y="458" width="125" height="42" rx="8" fill="#dee2e1"/>
+<text x="397.5" y="487" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+10.7</text>
+</g>
+<g id="ja-en-like-quote"><title>ja-en-like-quote   +18.3</title>
+<rect x="465" y="458" width="125" height="42" rx="8" fill="#cdd4d8"/>
+<text x="527.5" y="487" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+18.3</text>
+</g>
+<g id="en-uk-like-quote"><title>en-uk-like-quote   +28.2</title>
+<rect x="604" y="458" width="125" height="42" rx="8" fill="#b7c3cd"/>
+<text x="666.5" y="487" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+28.2</text>
+</g>
+<g id="uk-en-like-quote"><title>uk-en-like-quote   +12.1</title>
+<rect x="734" y="458" width="125" height="42" rx="8" fill="#dbdfdf"/>
+<text x="796.5" y="487" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+12.1</text>
+</g>
+<g id="ja-uk-like-quote"><title>ja-uk-like-quote   +18.3</title>
+<rect x="873" y="458" width="125" height="42" rx="8" fill="#cdd4d8"/>
+<text x="935.5" y="487" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+18.3</text>
+</g>
+<g id="uk-ja-like-quote"><title>uk-ja-like-quote   +15.8</title>
+<rect x="1003" y="458" width="125" height="42" rx="8" fill="#d3d9db"/>
+<text x="1065.5" y="487" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+15.8</text>
+</g>
+<text x="185" y="535" text-anchor="start" font-size="18" font-weight="500" fill="#455967">New line</text>
+<g id="en-ja-like-line"><title>en-ja-like-line   +42.5</title>
+<rect x="335" y="507" width="125" height="42" rx="8" fill="#97abbd"/>
+<text x="397.5" y="536" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+42.5</text>
+</g>
+<g id="ja-en-like-line"><title>ja-en-like-line   +26.6</title>
+<rect x="465" y="507" width="125" height="42" rx="8" fill="#bbc6cf"/>
+<text x="527.5" y="536" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+26.6</text>
+</g>
+<g id="en-uk-like-line"><title>en-uk-like-line   +47.6</title>
+<rect x="604" y="507" width="125" height="42" rx="8" fill="#8ca2b7"/>
+<text x="666.5" y="536" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+47.6</text>
+</g>
+<g id="uk-en-like-line"><title>uk-en-like-line   +22.8</title>
+<rect x="734" y="507" width="125" height="42" rx="8" fill="#c3cdd3"/>
+<text x="796.5" y="536" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+22.8</text>
+</g>
+<g id="ja-uk-like-line"><title>ja-uk-like-line   +24.1</title>
+<rect x="873" y="507" width="125" height="42" rx="8" fill="#c0cbd2"/>
+<text x="935.5" y="536" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+24.1</text>
+</g>
+<g id="uk-ja-like-line"><title>uk-ja-like-line   +36.7</title>
+<rect x="1003" y="507" width="125" height="42" rx="8" fill="#a4b5c4"/>
+<text x="1065.5" y="536" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+36.7</text>
+</g>
+<text x="185" y="584" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Both</text>
+<g id="en-ja-like-separate"><title>en-ja-like-separate   +2.0</title>
+<rect x="335" y="556" width="125" height="42" rx="8" fill="#f1f0eb"/>
+<text x="397.5" y="585" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+2.0</text>
+</g>
+<g id="ja-en-like-separate"><title>ja-en-like-separate   +19.4</title>
+<rect x="465" y="556" width="125" height="42" rx="8" fill="#cbd3d7"/>
+<text x="527.5" y="585" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+19.4</text>
+</g>
+<g id="en-uk-like-separate"><title>en-uk-like-separate   +20.8</title>
+<rect x="604" y="556" width="125" height="42" rx="8" fill="#c8d0d5"/>
+<text x="666.5" y="585" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+20.8</text>
+</g>
+<g id="uk-en-like-separate"><title>uk-en-like-separate   +13.5</title>
+<rect x="734" y="556" width="125" height="42" rx="8" fill="#d8ddde"/>
+<text x="796.5" y="585" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+13.5</text>
+</g>
+<g id="ja-uk-like-separate"><title>ja-uk-like-separate   +15.3</title>
+<rect x="873" y="556" width="125" height="42" rx="8" fill="#d4dadc"/>
+<text x="935.5" y="585" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+15.3</text>
+</g>
+<g id="uk-ja-like-separate"><title>uk-ja-like-separate   +10.2</title>
+<rect x="1003" y="556" width="125" height="42" rx="8" fill="#dfe3e2"/>
+<text x="1065.5" y="585" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+10.2</text>
+</g>
+<rect x="26" y="611" width="147" height="189" rx="8" fill="#f1efe6"/>
+<text x="99.5" y="700" text-anchor="middle" font-size="19" font-weight="650" fill="#182f43">Want it to</text>
+<text x="99.5" y="726" text-anchor="middle" font-size="19" font-weight="650" fill="#182f43">appear</text>
+<text x="185" y="639" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Plain</text>
+<g id="en-ja-appear-inline"><title>en-ja-appear-inline   +28.8</title>
+<rect x="335" y="611" width="125" height="42" rx="8" fill="#b6c2cc"/>
+<text x="397.5" y="640" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+28.8</text>
+</g>
+<g id="ja-en-appear-inline"><title>ja-en-appear-inline   +35.2</title>
+<rect x="465" y="611" width="125" height="42" rx="8" fill="#a7b7c5"/>
+<text x="527.5" y="640" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+35.2</text>
+</g>
+<g id="en-uk-appear-inline"><title>en-uk-appear-inline   +42.5</title>
+<rect x="604" y="611" width="125" height="42" rx="8" fill="#97abbd"/>
+<text x="666.5" y="640" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+42.5</text>
+</g>
+<g id="uk-en-appear-inline"><title>uk-en-appear-inline   +29.5</title>
+<rect x="734" y="611" width="125" height="42" rx="8" fill="#b4c1cc"/>
+<text x="796.5" y="640" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+29.5</text>
+</g>
+<g id="ja-uk-appear-inline"><title>ja-uk-appear-inline   +30.3</title>
+<rect x="873" y="611" width="125" height="42" rx="8" fill="#b3c0cb"/>
+<text x="935.5" y="640" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+30.3</text>
+</g>
+<g id="uk-ja-appear-inline"><title>uk-ja-appear-inline   +34.4</title>
+<rect x="1003" y="611" width="125" height="42" rx="8" fill="#a9b9c6"/>
+<text x="1065.5" y="640" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+34.4</text>
+</g>
+<text x="185" y="688" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Quotes</text>
+<g id="en-ja-appear-quote"><title>en-ja-appear-quote   +19.4</title>
+<rect x="335" y="660" width="125" height="42" rx="8" fill="#cbd3d7"/>
+<text x="397.5" y="689" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+19.4</text>
+</g>
+<g id="ja-en-appear-quote"><title>ja-en-appear-quote   +19.7</title>
+<rect x="465" y="660" width="125" height="42" rx="8" fill="#cad2d7"/>
+<text x="527.5" y="689" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+19.7</text>
+</g>
+<g id="en-uk-appear-quote"><title>en-uk-appear-quote   +26.3</title>
+<rect x="604" y="660" width="125" height="42" rx="8" fill="#bbc7cf"/>
+<text x="666.5" y="689" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+26.3</text>
+</g>
+<g id="uk-en-appear-quote"><title>uk-en-appear-quote   +14.8</title>
+<rect x="734" y="660" width="125" height="42" rx="8" fill="#d5dbdc"/>
+<text x="796.5" y="689" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+14.8</text>
+</g>
+<g id="ja-uk-appear-quote"><title>ja-uk-appear-quote   +14.6</title>
+<rect x="873" y="660" width="125" height="42" rx="8" fill="#d5dbdc"/>
+<text x="935.5" y="689" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+14.6</text>
+</g>
+<g id="uk-ja-appear-quote"><title>uk-ja-appear-quote   +6.9</title>
+<rect x="1003" y="660" width="125" height="42" rx="8" fill="#e7e8e5"/>
+<text x="1065.5" y="689" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+6.9</text>
+</g>
+<text x="185" y="737" text-anchor="start" font-size="18" font-weight="500" fill="#455967">New line</text>
+<g id="en-ja-appear-line"><title>en-ja-appear-line   +33.6</title>
+<rect x="335" y="709" width="125" height="42" rx="8" fill="#abbac7"/>
+<text x="397.5" y="738" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+33.6</text>
+</g>
+<g id="ja-en-appear-line"><title>ja-en-appear-line   +30.6</title>
+<rect x="465" y="709" width="125" height="42" rx="8" fill="#b2bfca"/>
+<text x="527.5" y="738" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+30.6</text>
+</g>
+<g id="en-uk-appear-line"><title>en-uk-appear-line   +44.1</title>
+<rect x="604" y="709" width="125" height="42" rx="8" fill="#94a8bb"/>
+<text x="666.5" y="738" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+44.1</text>
+</g>
+<g id="uk-en-appear-line"><title>uk-en-appear-line   +32.4</title>
+<rect x="734" y="709" width="125" height="42" rx="8" fill="#aebcc8"/>
+<text x="796.5" y="738" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+32.4</text>
+</g>
+<g id="ja-uk-appear-line"><title>ja-uk-appear-line   +27.6</title>
+<rect x="873" y="709" width="125" height="42" rx="8" fill="#b8c4ce"/>
+<text x="935.5" y="738" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+27.6</text>
+</g>
+<g id="uk-ja-appear-line"><title>uk-ja-appear-line   +22.4</title>
+<rect x="1003" y="709" width="125" height="42" rx="8" fill="#c4ced4"/>
+<text x="1065.5" y="738" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+22.4</text>
+</g>
+<text x="185" y="786" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Both</text>
+<g id="en-ja-appear-separate"><title>en-ja-appear-separate   +18.1</title>
+<rect x="335" y="758" width="125" height="42" rx="8" fill="#ced5d9"/>
+<text x="397.5" y="787" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+18.1</text>
+</g>
+<g id="ja-en-appear-separate"><title>ja-en-appear-separate   +26.0</title>
+<rect x="465" y="758" width="125" height="42" rx="8" fill="#bcc7d0"/>
+<text x="527.5" y="787" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+26.0</text>
+</g>
+<g id="en-uk-appear-separate"><title>en-uk-appear-separate   +30.6</title>
+<rect x="604" y="758" width="125" height="42" rx="8" fill="#b2bfca"/>
+<text x="666.5" y="787" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+30.6</text>
+</g>
+<g id="uk-en-appear-separate"><title>uk-en-appear-separate   +20.9</title>
+<rect x="734" y="758" width="125" height="42" rx="8" fill="#c7d0d5"/>
+<text x="796.5" y="787" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+20.9</text>
+</g>
+<g id="ja-uk-appear-separate"><title>ja-uk-appear-separate   +9.9</title>
+<rect x="873" y="758" width="125" height="42" rx="8" fill="#e0e3e2"/>
+<text x="935.5" y="787" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">+9.9</text>
+</g>
+<g id="uk-ja-appear-separate"><title>uk-ja-appear-separate   −3.0</title>
+<rect x="1003" y="758" width="125" height="42" rx="8" fill="#f3eee7"/>
+<text x="1065.5" y="787" text-anchor="middle" font-size="23" font-weight="650" fill="#0a1926">−3.0</text>
+</g>
+<text x="32" y="842" text-anchor="start" font-size="18" font-weight="500" fill="#455967">Each arrow fixes the host on the left. The wish changes from that language to the one on the right.</text>
+<text x="33" y="893" text-anchor="start" font-size="18" font-weight="600" fill="#182f43">Less often</text>
+<text x="1127" y="893" text-anchor="end" font-size="18" font-weight="600" fill="#182f43">More often</text>
+<rect x="171" y="866" width="86" height="39" rx="8" fill="#923816"/>
+<text x="214" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">−100</text>
+<rect x="263" y="866" width="86" height="39" rx="8" fill="#ab674c"/>
+<text x="306" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">−75</text>
+<rect x="355" y="866" width="86" height="39" rx="8" fill="#c49682"/>
+<text x="398" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#0a1926">−50</text>
+<rect x="447" y="866" width="86" height="39" rx="8" fill="#ddc5b7"/>
+<text x="490" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#0a1926">−25</text>
+<rect x="539" y="866" width="86" height="39" rx="8" fill="#f6f4ed"/>
+<text x="582" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#0a1926">0</text>
+<rect x="631" y="866" width="86" height="39" rx="8" fill="#bec9d1"/>
+<text x="674" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#0a1926">25</text>
+<rect x="723" y="866" width="86" height="39" rx="8" fill="#869eb4"/>
+<text x="766" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#0a1926">50</text>
+<rect x="815" y="866" width="86" height="39" rx="8" fill="#4f7398"/>
+<text x="858" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">75</text>
+<rect x="907" y="866" width="86" height="39" rx="8" fill="#17487c"/>
+<text x="950" y="892" text-anchor="middle" font-size="19" font-weight="650" fill="#ffffff">100</text>
+</g>
+</svg>

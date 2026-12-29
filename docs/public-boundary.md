@@ -12,6 +12,8 @@ The [three-openings series](three-openings.md) includes projected standalone rep
 
 The [first-reply screen](../experimental/first-response-pairs/README.md), [interrupted checkpoint](../experimental/ground-body-six/README.md), [bilingual story exchange](../experimental/story-intent-exchange/README.md) and [wish formatting study](../experimental/story-wish-format/README.md) use synthetic prompts and digit choices. Public tables keep experimental IDs, decoded roles and missing outcomes. The portable readers use explicit file lists. API receipts and original response bodies stay outside them.
 
+The [three-language extension](../experimental/story-wish-ukrainian/README.md) adds authored Ukrainian materials. Unusable replies stay missing. A separate table records a Unicode code point only for a rejected single non-ASCII decimal digit. The hosted reader includes the public analysis tables and figures. The downloadable archive contains the three allowlisted story readers, public ledgers, notes and offline verification files.
+
 Maintainers review the private-to-public derivation outside this tree.
 
 1. Read relevant passages and preserve their unresolved meanings.
