@@ -294,6 +294,7 @@ jobs:
           python -B -I -S wish_tables.py check
           python -B -I -S control.py check
           python -B -I -S mirror.py check
+          python -B -I -S readback.py check
           python -B -I -S wish_figure.py check
           python -B -I -S verify_uk.py
           python -B -I -S wish_reader.py check
@@ -312,6 +313,7 @@ jobs:
           cd experimental/story-wish-ukrainian
           python -B -I -S verify_uk.py
           python -B -I -S control.py check
+          python -B -I -S readback.py check
           python -B -I -S wish_reader.py check
           node check_reader.cjs
           python -B -I -S bundle.py

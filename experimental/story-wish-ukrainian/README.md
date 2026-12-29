@@ -90,6 +90,12 @@ format means of at least +10 points. The plan also required every
 individual difference to be positive. The lowest mean for UK → JA was
 +13.8 points, yet one component went the other way.
 
+The single decrease refers to the 72 key and envelope comparisons. In
+the eight additional comparisons, EN → UK with both marks fell from 597
+to 584 of 1,433 (−0.91 points) for the coin and notebook. On all 1,440
+endpoint pairs it was −0.97. The middle 95% of seed draws spanned
+−4.61 to +2.51. The planned alternate-object test used plain text only.
+
 ## What the average concealed
 
 On the Ukrainian host the writer wants an object to *appear* at the end.
@@ -140,6 +146,14 @@ wishes. With the coin and notebook the previous spread was +40.0 and the
 current one +3.2 under either rule. These order blocks group different
 responses from the bilingual comparison above. The comparison at the old
 block size was added after inspecting the current order results.
+
+The [post-review recount](readback.md) found a recurring menu-order
+contrast in all three studies. On Japanese hosts with the original plain
+wish, JA → EN gave −0.4, +1.0 and +0.4 points when the named suggestion
+preceded the alternative. With the alternative first it gave +35.0, +36.7
+and +37.8. The difference was positive for every seed in all three waves.
+All 14 negative changes and three ties among 400 policy-specific comparisons
+in this study involved both Body and quotes. These are exploratory patterns.
 
 ## What a third language lets us compare
 

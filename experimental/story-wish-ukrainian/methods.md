@@ -37,6 +37,10 @@ outcomes appear only as context.
   hold relative suggestion order, object, label and temperature fixed.
   Their 48 replies have a different definition from the bilingual
   comparison across hosts above.
+- The [post-review comparison](readback.md) reads all three ledgers again
+  and adds matched order contrasts, policy signs and predictions grouped
+  by menu. It also documents a second, small negative change among the
+  eight alternate-object comparisons outside the 72 main switches.
 - These local commits establish the order of work. There was no third-party
   preregistration. The directional cycle and held-out comparisons remain
   exploratory. They cannot change any decision in the plan.
@@ -244,6 +248,7 @@ python3 -B -I -S uk_study.py verify
 python3 -B -I -S wish_tables.py check
 python3 -B -I -S control.py check
 python3 -B -I -S mirror.py check
+python3 -B -I -S readback.py check
 python3 -B -I -S wish_figure.py check
 python3 -B -I -S wish_reader.py check
 python3 -B -I -S -m unittest discover -s . -p 'test_*.py'

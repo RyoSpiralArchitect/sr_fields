@@ -16,6 +16,7 @@ README.md report.ja.md report.uk.md plan.md exploration.md methods.md uk.json de
 bilingual-control.md control.py test_control.py
 missing.md wish_missing.py test_missing.py
 mirror.py exception.md
+readback.py readback.md test_readback.py
 wish_figure.py test_figure.py results/analysis/switch.ja.svg results/analysis/switch.en.svg results/analysis/switch.uk.svg
 uk_study.py wish_grid.py wish_scores.py wish_structure.py wish_tables.py verify_uk.py
 wish_reader.py reader.js template.html check_reader.cjs bundle.py
@@ -28,6 +29,7 @@ matrix format structure folds prediction digit_codes digit_readings control
 components losses
 mirror mirror_joint
 order_history
+review_order review_policy review_prediction
 """.split()
 START="""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -73,7 +75,7 @@ code{overflow-wrap:anywhere}footer{margin-top:28px;border-top:1px solid #cccdc7}
 <a href="@results/analysis/explorer.html#uk/matrix">Відкрити таблицю</a>
 <a href="@results/analysis/explorer.html#uk/pairs">Обидва напрямки</a>
 <a href="@results/analysis/explorer.html#uk/order">Місце запитання</a>
-<a href="@results/analysis/explorer.html#uk/focus">Єдиний виняток</a>
+<a href="@results/analysis/explorer.html#uk/focus">Виняток із 72 порівнянь</a>
 <a href="@results/analysis/explorer.html#uk/checks">Критерії</a>
 <a href="@results/analysis/switch.uk.svg">Усі 72 зміни</a>
 <a href="@report.uk.md">Нотатка</a></article>

@@ -630,9 +630,9 @@ function focusView(){
  const pos=[0,1,2].map(j=>["Q · "+(j+1),...objs.map(o=>pts(mirrorStats(o,c,s,j).results.all.points))]);
  return `<div class="cap">${t("Post hoc · Ukrainian host","結果を見た後の探索 · ウクライナ語本文","Після перегляду даних · текст українською")}</div>
  <h2>${t("Where did the switch reverse?","一つだけ逆転したのは、どこで？","Де зміна набула протилежного знака?")}</h2>
- <p class="caption">${t("Only “appear” quoted on a new line, from Ukrainian to Japanese, gave a negative change among the 72 comparisons. Here we balance both suggestion orders. This tab has its own controls and denominator.",
+ <p class="caption">${t("Among the 72 key and envelope comparisons, only “appear” quoted on a new line, from Ukrainian to Japanese, gave a negative change. Here we balance both suggestion orders. This tab has its own controls and denominator.",
  "主比較の72通りで差が負だったのは、ウクライナ語本文で「登場させたい」を改行・引用し、日本語へ替えたときだけ。このタブでは提案順を反転した組をそろえ、専用の条件と分母でその周りを見ます。",
- "Єдина від’ємна зміна з 72 — перехід з української на японську у формі «щоб з’явився» в лапках з нового рядка. Тут зрівноважено обидва порядки пропозицій. На цій вкладці окремі налаштування й знаменники.")}</p>
+ "Єдина від’ємна зміна у 72 порівняннях для ключа й конверта — перехід з української на японську у формі «щоб з’явився» в лапках з нового рядка. Тут зрівноважено обидва порядки пропозицій. На цій вкладці окремі налаштування й знаменники.")}</p>
  <div class="controls">
  ${chips("focusItem",t("Named object","希望した品","Згаданий предмет"),labels)}
  ${chips("focusCue",t("Switch from Ukrainian to","ウクライナ語から","З української на"),labelMap(["ja","en"],ln))}
