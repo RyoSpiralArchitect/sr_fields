@@ -30,6 +30,13 @@ outcomes appear only as context.
 - We inspected the [single reversed comparison](exception.md) after
   reading the results. Those matched menu analyses are post hoc. They
   use only recorded responses.
+- A second post hoc check [compares Field order](results/analysis/order_history.csv)
+  at the earlier 48-reply and current 72-reply block definitions. Both
+  use the English original in plain text. The 48-reply rule omits the
+  Ukrainian wishes from the completeness requirement. These blocks
+  hold relative suggestion order, object, label and temperature fixed.
+  Their 48 replies have a different definition from the bilingual
+  comparison across hosts above.
 - These local commits establish the order of work. There was no third-party
   preregistration. The directional cycle and held-out comparisons remain
   exploratory. They cannot change any decision in the plan.

@@ -88,12 +88,54 @@ def verify(rows):
             raise ValueError("Published bilingual estimate mismatch")
 
 
+def order_history(panels):
+    """Post hoc check of the prior order finding with the same and expanded support."""
+    columns=("n","first","middle","last","spread","gain_loss","loss_gain")
+    def source(base,fields,panel):
+        with base.open(newline="") as src:
+            return next(r for r in csv.DictReader(src) if r["panel"]==panel and r["axis"]=="all"
+                        and all(r[k]==v for k,v in fields.items()))
+    focus=dict(host="en",cue="en",form="original",style="inline")
+    for p,d in panels.items():
+        historical=OLD/"results"/"analysis"
+        old=source(historical/"reversal.csv",focus,p)
+        hist=source(historical/"order_patterns.csv",{},p)
+        n=int(old["n"])
+        if n!=int(hist["n"]):
+            raise ValueError("Mismatched historical blocks")
+        previous=dict(n=n,gain_loss=int(hist["gain_loss"]),loss_gain=int(hist["loss_gain"]))
+        for key in columns[1:5]:
+            previous[key]=float(old["first_minus_last" if key=="spread" else key])
+        yield dict(panel=p,subset="old48",**{k:previous[k] for k in columns})
+        blocks=g.order_blocks(d,"en","original")
+        for subset,cues in (("new48",LANG),("new72",g.LANG)):
+            ok=[b for b in blocks.values() if all(y for key,y in b.items() if key[0] in cues)]
+            def position(b,j):
+                return (b["en","inline",j,"bg"]=="N")-(b["en","inline",j,"gb"]=="N")
+            changes=[tuple(position(b,j) for j in (1,2,3)) for b in ok]
+            n=len(changes)
+            a,b,c=[100*sum(v[j] for v in changes)/n if n else None for j in range(3)]
+            result=dict(panel=p,subset=subset,n=n,first=a,middle=b,last=c,spread=a-c if n else None,
+                        gain_loss=sum(x==1 and z==-1 for x,_,z in changes),
+                        loss_gain=sum(x==-1 and z==1 for x,_,z in changes))
+            if subset=="new72":
+                current=source(g.OUT/"order.csv",focus,p)
+                for k in columns:
+                    if current[k]=="" and result[k] is None:
+                        continue
+                    if abs(float(current[k])-result[k])>1e-8:
+                        raise ValueError("Mismatch with order table")
+            yield result
+
+
 if __name__=="__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("mode",choices=("write","check"))
     args=cli.parse_args()
     data,_=g.read_public()
-    rows=list(compare(previous(),g.grid(data)["main"]))
+    panels=g.grid(data)
+    rows=list(compare(previous(),panels["main"]))
     verify(rows)
     tables.save("control",rows,args.mode)
+    tables.save("order_history",list(order_history(panels)),args.mode)
     print("24 bilingual changes reconciled with both studies.")

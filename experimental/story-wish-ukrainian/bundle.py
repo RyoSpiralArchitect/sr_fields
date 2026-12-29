@@ -27,6 +27,7 @@ support raw rates transitions tracking positions order sensitivity criteria reci
 matrix format structure folds prediction digit_codes digit_readings control
 components losses
 mirror mirror_joint
+order_history
 """.split()
 START="""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

@@ -1,0 +1,11 @@
+panel,test,host,cue,planned,required,n,estimate,positive,terms,decision
+main,bilingual,en+ja,ja+en,1440,1368,1368,2.046783626,24,24,met
+main,plain,en,uk,1440,1368,1368,36.476608187,4,4,met
+main,formats,en,uk,1440,1368,1368,17.714424951,12,12,met
+main,plain,ja,uk,1440,1368,1368,19.51754386,4,4,met
+main,formats,ja,uk,1440,1368,1368,10.964912281,12,12,met
+main,plain,uk,en,1440,1368,1368,33.114035088,4,4,met
+main,formats,uk,en,1440,1368,1368,16.959064327,12,12,met
+main,plain,uk,ja,1440,1368,1368,61.988304094,4,4,met
+main,formats,uk,ja,1440,1368,1368,13.840155945,11,12,missed
+fresh,plain,en,uk,1440,1368,1433,20.795533845,4,4,met
