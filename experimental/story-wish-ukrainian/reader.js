@@ -373,14 +373,14 @@ function orderView(){
 }
 function checksView(){
  const tests={
-  bilingual:t("EN ↔ JA · repeat","英日で再現","EN ↔ JA · повторення"),
+  bilingual:t("Bilingual check","英日の再現確認","Двомовна перевірка"),
   plain:t("Plain original","原文・平文","Початкове без виділення"),
   formats:t("Three wordings × four formats","3表現 × 4書式","3 формулювання × 4 формати")
  };
  const info={
-  bilingual:t("All 24 changes positive. Minimum shown.","24個の差がすべて正。表示は最小の差。","Усі 24 зміни додатні. Показано мінімум."),
-  plain:t("At least +10 points and positive for each object and temperature.","全体で+10ポイント以上。各品・各温度でも正。","Щонайменше +10 пунктів і зростання для кожного предмета й температури."),
-  formats:t("All 12 positive and every format mean at least +10 points. Smallest mean shown.","全12差が正、各書式平均は+10ポイント以上。表示は最小の平均。","Усі 12 змін додатні, кожне середнє за форматом ≥ +10 пунктів. Показано найменше середнє.")
+  bilingual:t("The smallest of 24 changes must be positive.","24個の差のうち最小の差が正であること。","Найменша з 24 змін має бути додатною."),
+  plain:t("Requires at least +10 points overall and a gain at each object and temperature.","全体で+10ポイント以上かつ品別・温度別の4つとも正が条件。","Потрібно щонайменше +10 пунктів загалом і зростання для кожного предмета й температури."),
+  formats:t("All 12 changes must be positive. The smallest format mean shown here must reach +10 points.","全12差が正かつ、ここに示す書式別の最小平均が+10ポイント以上であること。","Потрібні 12 додатних змін і щонайменше +10 пунктів для наведеного найменшого середнього за форматом.")
  };
  const states={met:t("Met","達成","Виконано"),missed:t("Missed","未達","Не виконано"),insufficient:t("Low coverage","対応不足","Мало даних")};
  const cards=data.tables.criteria.map(r=>{
@@ -407,7 +407,7 @@ function checksView(){
   const stable=part.filter(v=>data.tables.criteria.some(r=>r.panel===v.panel&&r.test===v.test&&r.host===v.host&&r.cue===v.cue&&r.decision===v.decision)).length;
   return [["ASCII","NFKC",t("Decimal","十進数字","Десяткові цифри")][i],fmt(valid),over(stable,part.length)];
  });
- return `<h2>${t("Decisions fixed before collection","収集前に決めた判定","Критерії до початку збору")}</h2>
+ return `<h2>${t("Rules fixed before collection","収集前に決めた判定基準","Критерії до початку збору")}</h2>
  <p class="caption">${t("Arrows switch the wish away from the host language. Minimum 1,368 settings. + counts positive comparisons. Intervals describe 4,000 draws of 12 seed labels. Filters do not apply on this tab.",
  "矢印は本文と同じ言語から願いだけを交換。必要数は1,368組。＋は正の差の数。区間は12 seedを4,000回引き直した中央95%。このタブは全件表示です。",
  "Стрілки показують зміну мови побажання. Мінімум 1 368 наборів. Знак + рахує додатні зміни. Інтервали охоплюють центральні 95% з 4 000 вибірок 12 seed. Фільтри тут не діють.")}</p>
@@ -461,6 +461,18 @@ function writeUrl(){
  history.replaceState(null,"",route());
  lastUrlWrite=performance.now();
 }
+function coverageNote(){
+ const target=state.tab==="pairs"?"main":state.panel;
+ const parts=panels.filter(p=>state.tab==="checks"||p===target);
+ return parts.map(p=>{
+   const r=data.tables.criteria.find(row=>row.panel===p);
+   if(r.decision!=="insufficient")return "";
+   return `<aside class="notice"><b>${panelName(p)} · ${over(r.n,r.planned)}</b>　${t(
+    "Fewer than "+fmt(r.required)+" complete settings. Results here are descriptive. The planned decisions for this set remain open.",
+    "必要な"+fmt(r.required)+"組に届かなかったため、この組の数値は記述にとどめ、事前判定は保留します。",
+    "Повних наборів менше, ніж потрібно ("+fmt(r.required)+"). Числа описові. Заплановані висновки для цієї пари предметів залишаються відкритими.")}</aside>`;
+ }).join("");
+}
 function draw(){
  const n=Object.values(data.counts).reduce((a,b)=>a+b,0);
  document.documentElement.lang=state.ui;
@@ -475,7 +487,7 @@ function draw(){
  $("tabs").innerHTML=Object.entries({matrix:t("Language grid","言語の交換","Мови"),
    pairs:t("Both directions","往復","Обидва боки"),order:t("Question order","問いの位置","Позиція"),checks:t("Checks","判定","Перевірки")})
    .map(([k,v])=>'<button data-key="tab" data-value="'+k+'" aria-pressed="'+(k===state.tab)+'">'+v+'</button>').join("");
- $("root").innerHTML=({matrix:matrixView,pairs:pairsView,order:orderView,checks:checksView})[state.tab]();
+ $("root").innerHTML=coverageNote()+({matrix:matrixView,pairs:pairsView,order:orderView,checks:checksView})[state.tab]();
  $("foot").innerHTML=`<small>${t("One model, one story and three supplied first replies. Translation can change the script, wording and lexical overlap. The page reads recorded digits offline.",
  "モデル一つ、物語一つ、最初の返答の三択。翻訳で文字体系・表現・語の重なりも変わります。表示は保存済みの回答のオフライン再集計です。",
  "Одна модель, одне оповідання і три готові перші відповіді. Переклад змінює письмо, формулювання й збіги слів. Сторінка працює локально зі збереженими відповідями.")}</small>
@@ -484,6 +496,8 @@ function draw(){
  <a href="rates.csv">${t("Rates","選択率","Частки")} CSV</a><a href="transitions.csv">${t("Transitions","遷移","Переходи")} CSV</a>
  <a href="sensitivity.csv">${t("Sensitivity","感度","Стійкість")} CSV</a><a href="structure.csv">${t("Language pairs","言語ペア","Пари мов")} CSV</a>
  <a href="switch.${state.ui}.svg">${t("All 72 changes","全72通りの差","Усі 72 зміни")}</a>
+ <a href="components.csv">${t("Missing-answer bounds","欠測の上下限","Межі для пропусків")} CSV</a>
+ <a href="control.csv">${t("Bilingual control","日英の対照","Двомовний контроль")} CSV</a>
  <a href="prediction.csv">${t("Prediction","予測","Прогноз")} CSV</a></div>`;
 }
 function change(values,selector){

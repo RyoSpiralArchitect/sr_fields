@@ -14,6 +14,7 @@ ROOT=f"experimental/{HERE.name}/"
 FILES="""
 README.md report.ja.md report.uk.md plan.md exploration.md methods.md uk.json design-lock.json
 bilingual-control.md control.py test_control.py
+missing.md wish_missing.py test_missing.py
 wish_figure.py test_figure.py results/analysis/switch.ja.svg results/analysis/switch.en.svg results/analysis/switch.uk.svg
 uk_study.py wish_grid.py wish_scores.py wish_structure.py wish_tables.py verify_uk.py
 wish_reader.py reader.js template.html check_reader.cjs bundle.py
@@ -23,6 +24,7 @@ results/three/observations.csv results/three/coverage.json results/analysis/expl
 TABLES="""
 support raw rates transitions tracking positions order sensitivity criteria reciprocal
 matrix format structure folds prediction digit_codes digit_readings control
+components losses
 """.split()
 START="""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

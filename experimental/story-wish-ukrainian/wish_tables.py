@@ -1,4 +1,4 @@
-"""Materialize the prespecified trilingual tables. Only project-digits reads private data."""
+"""Materialize trilingual tables and diagnostics. Only project-digits reads private data."""
 import argparse
 from collections import Counter, defaultdict
 from contextlib import closing
@@ -12,6 +12,7 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import wish_grid as g
+import wish_missing
 import wish_scores as score
 import wish_structure
 
@@ -169,6 +170,8 @@ def main():
         digits=g.same_projection(rows,list(csv.DictReader(src)))
     panels=g.grid(rows)
     tables=summarize(panels)
+    tables["components"]=list(wish_missing.components(panels))
+    tables["losses"]=list(wish_missing.losses(rows))
     tables["digit_readings"]=list(interpretations(rows,panels,digits))
     for name,records in tables.items():
         save(name,records,args.action)

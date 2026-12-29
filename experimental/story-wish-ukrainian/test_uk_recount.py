@@ -33,6 +33,11 @@ class Recount(unittest.TestCase):
                 a=sorted(data[p][k])[j]
                 data[p][k][a]=""
         rows=t.summarize(data)
+        rows["components"]=list(t.wish_missing.components(data))
+        rows["losses"]=[dict(panel=p,missing_each=n,invalid_each=0,other_each=n,
+                            settings=count,missing_replies=n*count,
+                            valid_replies=(len(v.columns(p))-n)*count)
+                        for p in v.PANELS for n,count in ((0,1431),(1,9))]
         # Reconstruct the independent reader's coordinates from the fixture.
         raw={p:{(k.seed,k.temp,k.item,k.menu,g.study.POLICIES[list(g.ARMS.values()).index(k.policy)]):u
                 for k,u in grid.items()} for p,grid in data.items()}
@@ -41,6 +46,7 @@ class Recount(unittest.TestCase):
             for name,records in rows.items():
                 t.save(name,records,"write",target)
             good=v.check_tables(raw)
+            v.check_missing(raw,{})
             v.gates(raw,v.table("criteria"))
             v.question_checks(raw)
             v.check_sensitivity(raw,good)
@@ -52,6 +58,7 @@ class Recount(unittest.TestCase):
                 ("raw","N",0,lambda:v.check_tables(raw)),
                 ("order","gain_loss",200,lambda:v.question_checks(raw)),
                 ("structure","cycle",-499,lambda:v.check_structure(good["main"])),
+                ("components","lower_points",150,lambda:v.check_missing(raw,{})),
                 ("folds","brier",-1,lambda:v.check_prediction(good["main"])),
                 ("sensitivity","missing_max",500,lambda:v.check_sensitivity(raw,good))]:
                 first=rows[name][0]

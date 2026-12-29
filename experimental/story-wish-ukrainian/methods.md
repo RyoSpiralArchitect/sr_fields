@@ -23,6 +23,10 @@ outcomes appear only as context.
   separates the change between bilingual samples from the change in
   support when including all Ukrainian conditions. No historical seed
   is paired to a current seed.
+- After seeing transport losses, `03fbb4e` described a [missing-answer
+  diagnostic](missing.md) before inspecting choices. It extends the
+  planned endpoint bounds to object and temperature margins and to format
+  means. It leaves all eligibility and decision rules intact.
 - These local commits establish the order of work. There was no third-party
   preregistration. The directional cycle and held-out comparisons remain
   exploratory. They cannot change any decision in the plan.

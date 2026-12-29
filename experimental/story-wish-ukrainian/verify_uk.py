@@ -263,6 +263,49 @@ def digit_checks(panels,failures):
     print("Ten planned decisions reproduced under all three digit readings.")
 
 
+def check_missing(panels,failures):
+    invalid=Counter((p,k) for p,k,_ in failures.values())
+    counts=Counter()
+    for p,d in panels.items():
+        for k,r in d.items():
+            n=sum(not y for y in r.values())
+            counts[p,n,invalid[p,k],n-invalid[p,k]]+=1
+    for r in table("losses"):
+        p=r["panel"]
+        n,a,b=(int(r[k]) for k in ("missing_each","invalid_each","other_each"))
+        count=counts.pop((p,n,a,b))
+        equal(r,settings=count,missing_replies=n*count,valid_replies=(len(columns(p))-n)*count)
+    need(not counts,"unaccounted settings")
+    rows=table("components",False)
+    need(Counter(r["test"] for r in rows)=={"plain":25,"formats":64,"bilingual":24},"component count")
+    ids=set()
+    for r in rows:
+        p,h,c,f,s=(r[k] for k in ("panel","host","cue","form","style"))
+        test,axis,value=r["test"],r["axis"],r["value"]
+        ids.add((p,h,c,f,s,test,axis,value))
+        need(h!=c and (test=="bilingual")==("uk" not in (h,c)),"switch direction")
+        limit=10 if f=="mean" or test=="plain" and axis=="all" else 0
+        if test=="plain":
+            need(f=="original" and s=="inline" and axis in ("all","temp","item"),"plain")
+        else:
+            need(p=="main" and axis==value=="all" and (f in F or f=="mean" and test=="formats"),"global")
+        pairs=[(u[h,h,i,s],u[h,c,i,s]) for k,u in panels[p].items()
+               if axis=="all" or axis=="item" and k[2]==value or axis=="temp" and str(k[1])==value
+               for i in (F if f=="mean" else (f,))]
+        n=len(pairs)
+        need(n==(4320 if f=="mean" else 1440 if axis=="all" else 720),"planned")
+        lower=sum((y=="N")-(x in ("","N")) for x,y in pairs)
+        upper=sum((y in ("","N"))-(x=="N") for x,y in pairs)
+        equal(r,planned=n,operator=">=" if limit else ">",cutoff=limit,
+              observed_pairs=sum(bool(x and y) for x,y in pairs),neither=pairs.count(("","")),
+              before_only=sum(bool(x) and not y for x,y in pairs),
+              after_only=sum(bool(y) and not x for x,y in pairs),
+              observed_before_N=sum(x=="N" for x,y in pairs),observed_after_N=sum(y=="N" for x,y in pairs),
+              lower_points=scale(lower,n),upper_points=scale(upper,n))
+    need(len(ids)==113,"duplicate components")
+    print("Setting losses and 113 scheduled bounds verified without imputing a primary outcome.")
+
+
 def check_sensitivity(panels,matched):
     # Draw independently with inverse-CDF sampling on the uniform label set.
     gen=random.Random(145100)
@@ -449,6 +492,7 @@ def main():
     data,failed=ledger()
     matched=check_tables(data)
     digit_checks(data,failed)
+    check_missing(data,failed)
     question_checks(data)
     check_sensitivity(data,matched)
     check_mixing(matched["main"])
