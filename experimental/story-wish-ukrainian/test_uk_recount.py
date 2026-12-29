@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import verify_uk as v
+import mirror
 import test_wish_tables as fixture
 import wish_tables as t
 
@@ -33,6 +34,7 @@ class Recount(unittest.TestCase):
                 a=sorted(data[p][k])[j]
                 data[p][k][a]=""
         rows=t.summarize(data)
+        rows.update(mirror.summarize(data["main"]))
         rows["components"]=list(t.wish_missing.components(data))
         rows["losses"]=[dict(panel=p,missing_each=n,invalid_each=0,other_each=n,
                             settings=count,missing_replies=n*count,
@@ -51,6 +53,7 @@ class Recount(unittest.TestCase):
             v.question_checks(raw)
             v.check_sensitivity(raw,good)
             v.check_mixing(good["main"])
+            v.check_mirror(raw["main"])
             v.check_structure(good["main"])
             v.check_prediction(good["main"])
             for name,k,x,checker in [
@@ -58,6 +61,7 @@ class Recount(unittest.TestCase):
                 ("raw","N",0,lambda:v.check_tables(raw)),
                 ("order","gain_loss",200,lambda:v.question_checks(raw)),
                 ("structure","cycle",-499,lambda:v.check_structure(good["main"])),
+                ("mirror_joint","loss_loss_loss",-1,lambda:v.check_mirror(raw["main"])),
                 ("components","lower_points",150,lambda:v.check_missing(raw,{})),
                 ("folds","brier",-1,lambda:v.check_prediction(good["main"])),
                 ("sensitivity","missing_max",500,lambda:v.check_sensitivity(raw,good))]:

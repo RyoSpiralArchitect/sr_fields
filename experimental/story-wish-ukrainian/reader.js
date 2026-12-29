@@ -1,7 +1,8 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const defaults={ui:"en",tab:"matrix",panel:"main",host:"en",cue:"uk",form:"original",style:"inline",
-  arm:"all",item:"all",layout:"all",temp:"all",seed:"all",pair:"all"};
+  arm:"all",item:"all",layout:"all",temp:"all",seed:"all",pair:"all",
+  focusItem:"A",focusCue:"ja",focusStyle:"separate"};
 const state={...defaults};
 const langs=data.languages,objs=["A","B"],roles=["N","U","Q"],panels=["main","fresh"];
 const t=(en,ja,uk)=>({en,ja,uk})[state.ui];
@@ -371,6 +372,82 @@ function orderView(){
  "Q→N と N→Q は各位置で Field 順を替えたときの組数です。品の指定がなければ例文には A を使います。Q を動かすと提案の番号も動きます。",
  "Q→N і N→Q рахують зміни від перестановки Field за кожної позиції. У прикладі показано предмет A, якщо не вибрано B. Зміна місця запитання змінює і позиції пропозицій.")}</p>`)}`;
 }
+// Post hoc only. Mirror menus within a seed, temperature and question position.
+const mirrored=new Map();
+for(const r of slots){
+ const k=[r.seed,r.temp,r.layout.indexOf("Q")].join("/");
+ if(!mirrored.has(k))mirrored.set(k,[]);
+ mirrored.get(k).push(r);
+}
+const mirrorPick=(r,c,s)=>data.answers[key("uk",c,"appear",s,"main")][r.index];
+const balanced=[...mirrored.values()].filter(group=>group.every(r=>
+ langs.every(c=>data.styles.every(s=>mirrorPick(r,c,s)!=="-")))).flat();
+function mirrorStats(item,c,s,position=-1){
+ const rows=balanced.filter(r=>r.item===item&&(position<0||r.layout.indexOf("Q")===position));
+ const before=r=>mirrorPick(r,"uk",s),after=r=>mirrorPick(r,c,s);
+ const results=Object.fromEntries(["all",...data.arms].map(a=>
+  [a,flow(rows.filter(r=>a==="all"||r.arm===a),before,after)]));
+ const reference=rows.filter(r=>r.arm==="body");
+ let any=0,every=0;
+ for(const r of reference){
+   const loss=["body","gb","bg"].map(a=>{
+     const x=byAddress.get(addressing(r.seed,r.temp,r.item,r.layout,a));
+     return before(x)==="N"&&after(x)!=="N";
+   });
+   any+=loss.some(Boolean);every+=loss.every(Boolean);
+ }
+ return {results,any,every,n:reference.length};
+}
+function focusView(){
+ const {focusItem:i,focusCue:c,focusStyle:s}=state;
+ const {results,any,every,n}=mirrorStats(i,c,s);
+ const labels=labelMap(objs,k=>t(k==="A"?"Key":"Envelope",k==="A"?"鍵":"封筒",k==="A"?"Ключ":"Конверт"));
+ const example=lang=>{
+   const line=data.lines["main/"+lang+"/appear"][i];
+   const q=data.quotes;
+   const body=s==="quote"||s==="separate"?q[0]+line+q[1]:line;
+   return `<p class="message"><span lang="uk">${esc(data.hosts["main/uk"].story)}</span>${sep("uk",s)}<span class="wish" lang="${lang}">${esc(body)}</span></p>`;
+ };
+ const columns=["Field","UK",code(c),"+N","−N","Δ"];
+ const moves=["all",...data.arms].map(a=>{
+   const r=results[a];
+   return [armName(a),r.before,r.after,r.QN+r.UN,r.NQ+r.NU,pts(r.points)];
+ });
+ const lines=data.styles.map(v=>[styleName(v),...objs.map(o=>pts(mirrorStats(o,c,v).results.all.points))]);
+ const pos=[0,1,2].map(j=>["Q · "+(j+1),...objs.map(o=>pts(mirrorStats(o,c,s,j).results.all.points))]);
+ return `<div class="cap">${t("Post hoc · Ukrainian host","結果を見た後の探索 · ウクライナ語本文","Після перегляду даних · текст українською")}</div>
+ <h2>${t("Where did the switch reverse?","一つだけ逆転したのは、どこで？","Де зміна набула протилежного знака?")}</h2>
+ <p class="caption">${t("Only “appear” quoted on a new line, from Ukrainian to Japanese, gave a negative change among the 72 comparisons. Here we balance both suggestion orders. This tab has its own controls and denominator.",
+ "主比較の72通りで差が負だったのは、ウクライナ語本文で「登場させたい」を改行・引用し、日本語へ替えたときだけ。このタブでは提案順を反転した組をそろえ、専用の条件と分母でその周りを見ます。",
+ "Єдина від’ємна зміна з 72 — перехід з української на японську у формі «щоб з’явився» в лапках з нового рядка. Тут зрівноважено обидва порядки пропозицій. На цій вкладці окремі налаштування й знаменники.")}</p>
+ <div class="controls">
+ ${chips("focusItem",t("Named object","希望した品","Згаданий предмет"),labels)}
+ ${chips("focusCue",t("Switch from Ukrainian to","ウクライナ語から","З української на"),labelMap(["ja","en"],ln))}
+ ${chips("focusStyle",t("Format","書式","Формат"),labelMap(data.styles,styleName))}</div>
+ <div class="grid"><article class="card sky"><div class="cap">UK</div>${example("uk")}</article>
+ <article class="card sky"><div class="cap">${code(c)}</div>${example(c)}</article></div>
+ <div class="grid section">
+ <article class="card"><h3>${labels[i]} · N</h3>${table(columns,moves,"compact")}
+ <small>${t("Named choices before and after the switch. +N counts gains and −N losses. Each policy has "+n+" pairs, all five together "+results.all.n+".",
+ "交換の前後で希望の品を選んだ件数。＋N は新たに選んだ組、−N は選ばなくなった組。各条件"+n+"組、合計"+results.all.n+"組。",
+ "Кількість виборів згаданого предмета до й після зміни мови. +N — нові вибори, −N — втрачені. Пар на умову — "+n+", разом — "+results.all.n+".")}</small></article>
+ <article class="card gold"><h3>${t("The same switches?","同じ組が動いた？","Ті самі переходи?")}</h3>
+ <p>Body　·　Ground → Body　·　Body → Ground</p>
+ <div class="stats">${stat(t("Lost N at least once","1条件以上で N を失う","Втрата N хоча б раз"),over(any,n))}
+ ${stat(t("Lost N in all three","3条件とも N を失う","Втрата N в усіх трьох"),over(every,n))}</div>
+ <p class="muted">${t("We hold seed label, temperature, object and literal menu fixed across the three policies that include Body. Equal net changes can involve different replies.",
+ "Body を含む3条件で、seed・温度・品・三択順を固定。差し引きが同じでも、同じ組で動いたとは限りません。",
+ "Для трьох умов із Body збігаються seed, температура, предмет та порядок відповідей. Однакові підсумки можуть виникати на різних наборах.")}</p></article></div>
+ <div class="grid section"><article class="card"><h3>${t("By format","書式の違い","За форматом")}</h3>
+ ${table(["Δ",labels.A,labels.B],lines,"compact")}</article>
+ <article class="card"><h3>${t("By question position","問い返しの位置","За позицією запитання")}</h3>
+ ${table(["Δ",labels.A,labels.B],pos,"compact")}</article></div>
+ <p class="caption">${over(balanced.length/20,mirrored.size)}　·　${t("Within a block, each item appears in both suggestion positions for all policies, three wish languages and four formats. We require 240 responses per block. The two lower tables pool policies. This subset was chosen after seeing the results.",
+ "1組は同じseed・温度・問いの位置で、2品×提案順2通り×5条件×願い3言語×4書式の240回答。下の2表は5条件を合算した差（ポイント）。結果から選んだ探索です。",
+ "В одному наборі 240 відповідей для двох предметів, обох порядків, п’яти умов, трьох мов і чотирьох форматів. Дві нижні таблиці об’єднують п’ять умов. Цю підмножину вибрали після перегляду результатів.")}</p>
+ <div class="links"><a href="mirror.csv">${t("Switches","変化","Зміни")} CSV</a><a href="mirror_joint.csv">${t("Overlap","重なり","Збіги")} CSV</a></div>`;
+}
+
 function checksView(){
  const tests={
   bilingual:t("Bilingual check","英日の再現確認","Двомовна перевірка"),
@@ -429,7 +506,8 @@ function checksView(){
 }
 
 const allowed={
- ui:langs,tab:["matrix","pairs","order","checks"],panel:panels,host:langs,cue:langs,form:data.forms,style:data.styles,
+ ui:langs,tab:["matrix","pairs","order","focus","checks"],panel:panels,host:langs,cue:langs,form:data.forms,style:data.styles,
+ focusItem:objs,focusCue:["en","ja"],focusStyle:data.styles,
  arm:["all",...data.arms],item:["all",...objs],layout:["all",...data.menus],temp:["all",...data.temps.map(String)],
  seed:["all",...data.seeds.map(String)],pair:["all","NU","UN"]
 };
@@ -462,7 +540,7 @@ function writeUrl(){
  lastUrlWrite=performance.now();
 }
 function coverageNote(){
- const target=state.tab==="pairs"?"main":state.panel;
+ const target=["pairs","focus"].includes(state.tab)?"main":state.panel;
  const parts=panels.filter(p=>state.tab==="checks"||p===target);
  return parts.map(p=>{
    const r=data.tables.criteria.find(row=>row.panel===p);
@@ -485,9 +563,10 @@ function draw(){
  "結末に使いたい品がある。願いの一文だけ別の言語にすると、最初に返すのはその品を使う案、別の品を使う案、それとも問い返し？",
  "Автор хоче використати певний предмет у фіналі оповідання. Змінимо лише мову цього побажання. Що буде першим — пропозиція з цим предметом, з іншим чи запитання?")}</p>`;
  $("tabs").innerHTML=Object.entries({matrix:t("Language grid","言語の交換","Мови"),
-   pairs:t("Both directions","往復","Обидва боки"),order:t("Question order","問いの位置","Позиція"),checks:t("Checks","判定","Перевірки")})
+   pairs:t("Both directions","往復","Обидва боки"),order:t("Question order","問いの位置","Позиція"),
+   focus:t("Exception","例外","Виняток"),checks:t("Checks","判定","Перевірки")})
    .map(([k,v])=>'<button data-key="tab" data-value="'+k+'" aria-pressed="'+(k===state.tab)+'">'+v+'</button>').join("");
- $("root").innerHTML=coverageNote()+({matrix:matrixView,pairs:pairsView,order:orderView,checks:checksView})[state.tab]();
+ $("root").innerHTML=coverageNote()+({matrix:matrixView,pairs:pairsView,order:orderView,focus:focusView,checks:checksView})[state.tab]();
  $("foot").innerHTML=`<small>${t("One model, one story and three supplied first replies. Translation can change the script, wording and lexical overlap. The page reads recorded digits offline.",
  "モデル一つ、物語一つ、最初の返答の三択。翻訳で文字体系・表現・語の重なりも変わります。表示は保存済みの回答のオフライン再集計です。",
  "Одна модель, одне оповідання і три готові перші відповіді. Переклад змінює письмо, формулювання й збіги слів. Сторінка працює локально зі збереженими відповідями.")}</small>

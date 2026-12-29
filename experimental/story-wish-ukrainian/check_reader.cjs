@@ -20,7 +20,7 @@ const world = vm.createContext({
 vm.runInContext(source, world);
 const page = vm.runInContext(
   "({state,defaults,readUrl,route,activeSlots,totals,get,flow,orderBlocks,orderResult,"+
-  "mentionPairs,tracked,reciprocal,whole,cycle,slots,asRole,digits,phrase,sep})", world
+  "mentionPairs,tracked,reciprocal,whole,cycle,slots,asRole,digits,phrase,sep,mirrorStats})", world
 );
 const {state,defaults} = page;
 const readRows = file => {
@@ -122,7 +122,24 @@ for (const r of rows("structure")) {
   same(r,"n",ok.length);
   checks++;
 }
-for (const l of data.languages) for (const tab of ["matrix","order","checks","pairs"]) {
+for (const r of rows("mirror")) {
+  if (r.scope!=="appear_only" || r.axis==="temp") continue;
+  const j = r.axis==="position" ? Number(r.value)-1 : -1;
+  const result = page.mirrorStats(r.item,r.cue,r.style,j).results[r.policy];
+  check(r,result,"n before after points");
+  same(r,"gain",result.QN+result.UN);
+  same(r,"loss",result.NQ+result.NU);
+  checks++;
+}
+for (const r of rows("mirror_joint")) {
+  if (r.scope!=="appear_only") continue;
+  const result = page.mirrorStats(r.item,r.cue,r.style);
+  same(r,"n",result.n);
+  same(r,"any_loss",result.any);
+  same(r,"loss_loss_loss",result.every);
+  checks++;
+}
+for (const l of data.languages) for (const tab of ["matrix","order","checks","pairs","focus"]) {
   for (const panel of ["main","fresh"]) {
     page.readUrl("#"+l+"/"+tab+"?host=uk&cue=ja&form=appear&style=line&panel="+panel+
       "&arm=bg&pair=UN&layout=QAB&item=B&seed=145009&temp=1");

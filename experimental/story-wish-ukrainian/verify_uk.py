@@ -488,6 +488,53 @@ def check_prediction(rows):
     print("Four held-out Brier scores reproduced with independent least-squares projections.")
 
 
+def check_mirror(grid):
+    # Use literal menus to construct each block, independently of the relative-order code.
+    groups=defaultdict(list)
+    for (seed,t,i,menu,arm),u in grid.items():
+        groups[seed,t,menu.index("Q")+1].append((i,menu,arm,u))
+    need(len(groups)==72 and all(len(g)==20 for g in groups.values()),"mirror design")
+    scopes={"all_words":F,"appear_only":("appear",)}
+    matched={scope:{k:rows for k,rows in groups.items()
+                    if all(u["uk",c,f,s] for _,_,_,u in rows for c,f,s in product(LANG,forms,S))}
+             for scope,forms in scopes.items()}
+    policy=dict(zip(("base","ground","body","gb","bg"),ARMS))
+    seen=set()
+    for r in table("mirror",False):
+        scope,form,style,cue,item,axis,value,arm=(r[k] for k in
+            ("scope","form","style","cue","item","axis","value","policy"))
+        seen.add((scope,form,style,cue,item,axis,value,arm))
+        selected=[group for k,group in matched[scope].items()
+                  if axis=="all" or axis=="temp" and str(k[1])==value or
+                  axis=="position" and str(k[2])==value]
+        pairs=[(u["uk","uk",form,style],u["uk",cue,form,style])
+               for group in selected for i,_,a,u in group if i==item and (arm=="all" or policy[arm]==a)]
+        gains=sum(x!="N" and y=="N" for x,y in pairs)
+        losses=sum(x=="N" and y!="N" for x,y in pairs)
+        equal(r,blocks=len(selected),n=len(pairs),before=sum(x=="N" for x,y in pairs),
+              after=sum(y=="N" for x,y in pairs),gain=gains,loss=losses,
+              points=scale(gains-losses,len(pairs)))
+    need(len(seen)==624,"mirrored rows")
+    joint=table("mirror_joint")
+    need(len(joint)==64,"mirror overlaps")
+    for r in joint:
+        scope,form,style,cue,item=(r[k] for k in ("scope","form","style","cue","item"))
+        hist=Counter()
+        for block in matched[scope].values():
+            by_menu=defaultdict(dict)
+            for i,menu,a,u in block:
+                if i!=item:
+                    continue
+                x,y=u["uk","uk",form,style],u["uk",cue,form,style]
+                by_menu[menu][a]="flat" if (x=="N")==(y=="N") else "loss" if x=="N" else "gain"
+            for d in by_menu.values():
+                hist["_".join(d[k] for k in (B,G+"+"+B,B+"+"+G))]+=1
+        counts={"_".join(v):hist["_".join(v)] for v in product(("gain","flat","loss"),repeat=3)}
+        equal(r,n=sum(hist.values()),any_loss=sum(v for k,v in hist.items() if "loss" in k),
+              any_gain=sum(v for k,v in hist.items() if "gain" in k),**counts)
+    print("Post hoc mirror counts and three-policy overlaps verified by literal menu.")
+
+
 def main():
     data,failed=ledger()
     matched=check_tables(data)
@@ -498,6 +545,7 @@ def main():
     check_mixing(matched["main"])
     check_structure(matched["main"])
     check_prediction(matched["main"])
+    check_mirror(data["main"])
 
 
 if __name__=="__main__":
