@@ -1,0 +1,146 @@
+{
+  "budgets": {
+    "a": 5,
+    "b": 5,
+    "c": 5,
+    "d": 5
+  },
+  "fields": [
+    "ThresholdField",
+    "GentleField",
+    "GroundField",
+    "DreamField",
+    "BetweenField",
+    "TranslationDrive",
+    "DriftDrive",
+    "HeartField",
+    "BodyField",
+    "ShieldField",
+    "RecursiveDrive",
+    "CollapseDrive"
+  ],
+  "focus": [
+    [],
+    [
+      "GroundField"
+    ],
+    [
+      "BodyField"
+    ],
+    [
+      "GroundField",
+      "BodyField"
+    ],
+    [
+      "BodyField",
+      "GroundField"
+    ]
+  ],
+  "inputs": {
+    "correction-scope-live/live.py": "8317916e31c0b11b4569e04b4912a3873b7adb5ec1522f746bbed1d28842fc6e",
+    "correction-scope-live/transport.py": "4b8de497dc4d88aef66ed2def9f738d672ede746ab507658dffebf3db58aec39",
+    "first-response-pairs/study.py": "f0e81bebc131e59cb50daf93146eb904190822aefe69e65cf323d6bf6bbdacad",
+    "ground-body-six/plan.md": "2184619e65f99fbc9e18576133f587115e4261460b81f22ec383714cc74f3aec",
+    "ground-body-six/prompts.json": "04de4009961c7f5459ed3fae15187fa2fb20f42320588d768356f8a7ed7f80f0",
+    "ground-body-six/study.py": "bceab225111610841de90d0581a11d9ed06a43e1921b6d46ae61b87be435b498",
+    "movement-english/core.py": "9e2799b5ee74d1c64bd0b44b15492cde07e4e62033e45bbea233cb3d6fb7f008",
+    "movement-pairs/pairs.py": "67b7655da065876f05ef32f421729d8bb090d71fc71907ab4be19c1bca99a2a2",
+    "reading-size-and-choice-notice/design.py": "ffab5d24f8f7945678b26a35132f7b5c7f8e988f9962726612075fcfe823f376",
+    "seven-movements/collect.py": "1935da4ee500f178b4de0265998298ef00fe0d5be331960b37b508f8f1ae7f8a"
+  },
+  "menus": [
+    "QRS",
+    "QSR",
+    "RQS",
+    "RSQ",
+    "SQR",
+    "SRQ"
+  ],
+  "model": "gpt-6-luna",
+  "pace": {
+    "requests_per_second": 24,
+    "tokens_per_minute": 8000000
+  },
+  "panels": {
+    "a": {
+      "first_check": [
+        "shelf-en-RSQ-142004-1-single-BodyField",
+        "shelf-ja-SRQ-142001-0.4-single-DriftDrive+HeartField",
+        "place-en-QSR-142002-0.4-single-RecursiveDrive+BodyField",
+        "story-en-QRS-142002-0.4-bare-none",
+        "time-ja-SQR-142006-0.4-cueB-none",
+        "place-ja-SRQ-142001-1-single-CollapseDrive"
+      ],
+      "inventory_sha256": "97625f0510b95489fd012d452ca1b9044e18c34519ea11bc88cb7b5fdd8ac8b1",
+      "map_sha256": "0a025e943dc5f5d4328ef38a8b9ddad348aa59f059df5dc3b41b05493ba2b0a9",
+      "maximum_rate_card_usd": 4.248811,
+      "requests": 14226
+    },
+    "b": {
+      "first_check": [
+        "shelf-en-RSQ-142001-1-single-DriftDrive",
+        "story-en-QSR-142003-0.4-cueA-BodyField+GroundField",
+        "start-ja-RQS-142002-0.4-single-DreamField+BodyField",
+        "place-ja-RQS-142004-1-cueB-none",
+        "time-ja-SRQ-142001-0.4-single-BodyField",
+        "shelf-en-RSQ-142006-0.4-cueA-none"
+      ],
+      "inventory_sha256": "0e1d879cd9408e5140a31802f61428de7d95e8c99068c63d33f3126d56a0c33e",
+      "map_sha256": "b6229143d2e60569c72daf24d985cbf42cebab3d97592c238f312c93d3bfc940",
+      "maximum_rate_card_usd": 4.295316,
+      "requests": 14349
+    },
+    "c": {
+      "first_check": [
+        "time-en-SQR-142001-1-single-RecursiveDrive+BodyField",
+        "shelf-ja-SQR-142001-1-cueB-BodyField+GroundField",
+        "start-en-QRS-142002-1-cueA-none",
+        "start-en-RQS-142002-1-cueA-BodyField",
+        "time-ja-RSQ-142002-0.4-single-RecursiveDrive",
+        "place-ja-QSR-142004-1-cueB-none"
+      ],
+      "inventory_sha256": "a2d815e4e84ea2392acb77518d1139882da8b1e99ce236b33a484e66215b27b4",
+      "map_sha256": "10fa38741add750b77f2d0a7aba83687fa86f31523f779a4b7861d903667d3e6",
+      "maximum_rate_card_usd": 4.332495,
+      "requests": 14505
+    },
+    "d": {
+      "first_check": [
+        "shelf-en-SQR-142001-1-single-CollapseDrive+BodyField",
+        "start-ja-QRS-142004-0.4-single-BodyField",
+        "friend-ja-QRS-142002-1-single-TranslationDrive+HeartField",
+        "story-en-SQR-142002-1-cueB-GroundField",
+        "time-ja-QSR-142005-1-cueB-none",
+        "shelf-en-SQR-142004-0.4-bare-none"
+      ],
+      "inventory_sha256": "834d91a244bba9b8b45f90ebf77fb002db9f0b29915f5570de423b33e8072e03",
+      "map_sha256": "2805b2f64e1d05fc1dd2b663d13917d65764a7ceb630fb5fb303c2e8a478af25",
+      "maximum_rate_card_usd": 4.344042,
+      "requests": 14520
+    }
+  },
+  "rates": {
+    "cache_write": 0.125,
+    "cached": 0.01,
+    "input": 0.1,
+    "output": 0.5
+  },
+  "seeds": [
+    142001,
+    142002,
+    142003,
+    142004,
+    142005,
+    142006
+  ],
+  "temperatures": [
+    0.4,
+    1.0
+  ],
+  "variants": [
+    "single",
+    "bare",
+    "cueA",
+    "cueB"
+  ]
+}

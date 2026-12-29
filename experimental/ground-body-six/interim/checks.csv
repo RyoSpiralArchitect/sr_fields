@@ -1,0 +1,3 @@
+test,status,required,minimum,best_possible_minimum,cells_below_even_if_rest_valid,missing_low,missing_high
+suggestion,insufficient,20,0,19,4,-152.953318,152.143133
+mention,insufficient,60,0,54,9,-151.359954,153.790509

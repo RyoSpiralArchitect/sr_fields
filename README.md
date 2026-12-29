@@ -10,6 +10,8 @@ The SpiralReality Field Observatory is a local workbench for exploring when to l
 
 [**What repeats after a stop?**](docs/movement/README.md) connects 20 studies of reading, choice, language, Field order and names. [Compare the maps](https://ryospiralarchitect.github.io/sr_fields/movement-atlas/) of word distances and observed actions.
 
+[**Does the key return at the end?**](experimental/story-intent-exchange/README.md) follows a [screen of all 66 Field pairs](experimental/first-response-pairs/README.md) and an [interrupted six-scene study](experimental/ground-body-six/README.md). A separate retake missed both planned thresholds. Changing the language of a single sentence in a story moved the choice by 51.7 percentage points. [Open the offline reader and reproduce the tables](experimental/story-intent-exchange/methods.md#offline-verification).
+
 The repository connects three layers:
 
 | Layer | Location | Responsibility |

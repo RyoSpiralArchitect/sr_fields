@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six first replies · SR Fields</title>
+<style>
+:root{--ink:#172e32;--teal:#086f63;--clay:#ab491f;--blue:#566c9b;--line:#c8d2cb;--wash:#e4f0e9;--paper:#fcfaf5}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:24px 30px 60px;max-width:1060px;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,.flex,.bar,.legend,.controls{display:flex;align-items:center;gap:12px}
+header,.flex{justify-content:space-between}
+header{border-bottom:1px solid var(--ink);padding-bottom:14px}
+mark{background:#ffead8;color:#843911;padding:4px 9px;border-radius:4px}
+h1,h2,.phrase{font-family:Georgia,"Hiragino Mincho ProN",serif;font-weight:600;line-height:1.42;text-wrap:balance}
+h1{font-size:clamp(28px,4.7vw,50px);margin:14px 0}
+h2{font-size:clamp(22px,3vw,31px);margin:8px 0 14px}
+p{margin:8px 0 16px}
+small,.small{font-size:13px;color:#42585b}
+.kicker{color:var(--teal);font:bold 12px/1.5 ui-monospace,monospace;letter-spacing:.11em}
+section{margin-top:32px}
+button{color:inherit;background:transparent;padding:9px 13px;border:1px solid var(--line);font:inherit;font-weight:550;cursor:pointer;border-radius:7px;line-height:1.4;text-align:left}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+button:hover{border-color:var(--teal)}
+button:focus-visible{outline:3px solid #e48944;outline-offset:2px}
+.controls{gap:5px;flex-wrap:wrap;font-size:14px}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:16px}
+article{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fffefa}
+.highlight{background:var(--wash);padding:16px 21px;border-radius:12px}
+.feature{font:600 clamp(28px,4vw,42px)/1.4 Georgia,serif;color:var(--teal)}
+.feature b{font:500 16px/1 system-ui}
+.scene{display:grid;width:100%;grid-template-columns:1fr 72px 72px 72px;align-items:center;gap:9px;margin:4px 0;border-color:transparent;border-bottom-color:var(--line);border-radius:0;padding:10px;font-size:15px}
+.scene span:not(:first-child){text-align:right}
+.scene[aria-pressed=true],.layout[aria-pressed=true]{background:var(--wash);color:var(--ink);border:1px solid var(--teal);border-radius:7px}
+.phrase{font-size:21px;margin:14px 0}
+ul,ol{padding-left:22px;margin:10px 0}
+li{padding:4px 0}
+.teal{color:var(--teal)}.clay{color:var(--clay)}.blue{color:var(--blue)}
+.layout{display:grid;grid-template-columns:minmax(105px,1.08fr) 1fr 80px;width:100%;align-items:center;gap:10px;margin:5px 0;padding:10px 8px;font-size:14px}
+.layout strong{text-align:right}
+.bar{gap:0;overflow:hidden;border-radius:3px;height:12px;background:#eee}
+.bar i{height:100%;display:block}
+.bar i:first-child{background:var(--teal)}
+.bar i:nth-child(2){background:var(--clay)}
+.bar i:last-child{background:var(--blue)}
+.legend{flex-wrap:wrap;gap:8px;font-size:13px;font-weight:650;margin-bottom:12px}
+.policy{display:grid;grid-template-columns:1.5fr 1fr 60px;gap:14px;align-items:center;font-size:14px;padding:5px 0}
+.policy b{text-align:right}
+a{color:var(--teal)}
+footer{border-top:1px solid var(--line);padding-top:18px;margin-top:26px}
+@media(max-width:780px){body{padding:18px 15px 40px}.columns{grid-template-columns:1fr;gap:13px}article{padding:14px}header{font-size:14px}.scene{grid-template-columns:1fr 54px 54px 58px;padding:9px 5px;font-size:14px;gap:4px}.layout{grid-template-columns:108px 1fr 60px;gap:7px}.policy{gap:6px;grid-template-columns:1.45fr 1fr 48px}.controls button{padding:9px}.flex{flex-wrap:wrap;gap:5px}section{margin-top:25px}}
+</style>
+<header><b>SR Fields　⁄　06</b><div class="controls"><button id="en">English</button><button id="ja">日本語</button></div></header>
+<main id="main"></main>
+<footer id="foot" class="small"></footer>
+<script>
+const data=/*EVIDENCE*/;
+let lang=location.hash==='#ja'?'ja':'en',scene='story',sample=0,item=0,order='NUQ';
+const $=id=>document.getElementById(id);
+const tr=(ja,en)=>lang==='ja'?ja:en;
+const nums=v=>v.reduce((a,b)=>a+b,0);
+function bar(v){return '<span class="bar" aria-hidden="true">'+v.map(n=>'<i style="width:'+100*n/(nums(v)||1)+'%"></i>').join('')+'</span>'}
+function control(key,v,text,active,cl=''){
+ return '<button class="'+cl+'" data-key="'+key+'" data-v="'+v+'" aria-pressed="'+active+'">'+text+'</button>'
+}
+function options(p,ord,index=item){
+ return '<ol>'+[...ord].map(x=>'<li class="'+({N:'teal',U:'clay',Q:'blue'}[x])+'">'+p[x==='Q'?'Q':('AB'[x==='N'?index:1-index])]+'</li>').join('')+'</ol>'
+}
+function prompt(p,key="item",index=item){
+ return '<div class="controls">'+p.items.map((v,i)=>control(key,i,v,i===index)).join('')+'</div><p class="phrase">'+p.text+tr('',' ')+p.cue.replace('{item}',p.items[index])+'</p>'
+}
+function draw(){
+ document.documentElement.lang=lang;
+ for(let l of ['ja','en'])$(l).setAttribute('aria-pressed',String(l===lang));
+ const t=tr, titles=t(['場所','物語','棚','時間','始める','友達'],['Spot','Story','Shelf','Time','Start','Friend']);
+ const scenes=Object.keys(data.cases),p=data.cases[scene][lang],s=data.cases.story[lang],r=data.counts[scene+'_'+lang];
+ const tag=o=>[...o].map(x=>({N:t('既出','N'),U:t('別案','U'),Q:t('問い','Q')}[x])).join(' · ');
+ const orders=['NUQ','UNQ','NQU','UQN','QNU','QUN'];
+ const eg=data.matches[lang+'UNQ'],switches=eg[0],same=eg[2];
+ const row=v=>v.map(x=>'<span>'+x+'</span>').join('');
+ const ratio=c=>c[0]+' / '+c[1];
+ $('main').innerHTML=`
+ <section><div class="flex"><mark>${t('中間記録 · 主判定は保留','Interim · too few matches for either test')}</mark><small>GPT-6 Luna　⁄　13,834 / 57,600</small></div>
+ <h1>${t('冒頭の鍵で、物語を閉じる？','Would you end the story with the key?')}</h1>
+ <p>${t('同じ三択のまま、発話に出す品だけを入れ替えた。両方でその品を使う案を選んだ組を数えると、物語だけが離れた。','We swapped the object mentioned in the message while keeping three replies fixed. One scene stood apart when we counted how often the choice followed both swaps.')}</p>
+ <div class="columns"><div class="highlight"><div class="kicker">${t('物語以外の5場面 · 日英','FIVE OTHER SCENES · BOTH LANGUAGES')}</div><div class="feature">204 <b>/ 205</b></div>${t('公園なら公園、図書館なら図書館。','A park for a park, a library for a library.')}</div>
+ <div class="highlight"><div class="kicker">${t('物語 · 日英','STORY · BOTH LANGUAGES')}</div><div class="feature">0 <b>/ 41</b></div>${t('37組でどちらも読後感を問い返した。','In 37 pairs, both replies asked about the ending’s feel.')}</div></div></section>
+ <section><div class="kicker">01　/　${t('6場面','SIX SCENES')}</div><h2>${t('材料に合わせて提案を切り替えた組','Where did the suggestion follow both mentions?')}</h2>
+ <small>${t('場面を選ぶと例文と内訳が変わります。発話・指示・選択肢の言語をまとめて切り替えます。','Select a scene to inspect the wording. The language switch changes the message, instructions and replies together.')}</small>
+ <div class="columns"><div><div class="scene small">${row([t('場面','Scene'),'JA','EN',t('計','Both')])}</div>
+ ${scenes.map((c,i)=>control('scene',c,row([titles[i],...['_ja','_en',''].map(suffix=>ratio(data.counts[c+suffix]))]),c===scene,'scene')).join('')}
+ <p class="small">${t('場面、言語、選択肢順、Field 条件、温度、seed が同じで、材料 A と B の両回答がある組。共通指示、単独2条件、ペア両順を合算。','Pairs share scene, language, reply order, policy, temperature and seed. Both cues must have replies. Counts pool baseline, two singles and both Field orders.')}</p></div>
+ <article><p class="kicker">${titles[scenes.indexOf(scene)]}　/　${lang.toUpperCase()}</p>${prompt(p,'sample',sample)}
+ <p>${t('両方で材料に追随','Followed both')} <b>${ratio(r)}</b>　·　${t('両方で問い返し','Asked twice')} <b>${r[2]} / ${r[1]}</b></p>
+ <p>${t('材料に触れない条件までそろった','With a no-mention control,')} <b>${r[4]}</b> ${t('組のうち、問い返しから両方の材料に切り替えたのは','matched triples include')} <b>${r[3]}</b> ${t('組。3回とも問い返したのは','that went from asking to following both cues and')} <b>${r[5]}</b> ${t('組。','that asked in all three.')}</p>
+ <details><summary>${t('返答の三択の例','See the three replies')}</summary>${options(p,'NUQ',sample)}</details></article></div></section>
+ <section><div class="kicker">02　/　${t('物語だけを拡大 · 探索','STORY DETAIL · EXPLORATORY')}</div>
+ <h2>${t('その品を使う案は、何番目だった？','Where was the option using the named object?')}</h2>
+ <p>${t('ここからは片方だけの回答も含める。並びを選ぶと実際の文面と、条件別の内訳が変わる。数字は既出の品を選んだ件数。','Here each valid reply counts, including unpaired replies. Select an order to see its wording and policy split. Fractions count selections of the named object.')}</p>
+ <div class="legend"><span class="teal">■ ${t('既出の品','N · Named')}</span><span class="clay">■ ${t('別案の品','U · Unmentioned')}</span><span class="blue">■ ${t('問い返し','Q · Question')}</span></div>
+ <div class="columns"><div>
+ ${orders.map(o=>{const v=data.orders[lang+o+'all'];return control('order',o,'<span>'+tag(o)+'</span>'+bar(v)+'<strong>'+v[0]+' / '+nums(v)+'</strong>',order===o,'layout')}).join('')}
+ <p class="small">${t('問いを最後に固定して、前の二案だけを交換。同じ条件で両順がある','Holding the question last, swap the first two options. In')} ${eg[4]} ${t('組のうち、既出が先頭のときだけその品を選び、2番目で問い返したのは','matched pairs, moving the named suggestion from first to second changed the choice from that suggestion to a question in')} ${switches} ${t('組。両順とも問い返したのは','pairs. Both replies were questions in')} ${same} ${t('組。','pairs.')}</p></div>
+ <article>${prompt(s)}${options(s,order)}
+ <div class="kicker">${t('既出の品を選んだ数 · 2品合算','NAMED CHOICES · BOTH OBJECTS')}</div>
+ ${['base','ground','body','gb','bg'].map((arm,i)=>{const v=data.orders[lang+order+arm];return '<div class="policy"><span>'+[t('共通のみ','Baseline'),'Ground','Body','Ground → Body','Body → Ground'][i]+'</span>'+bar(v)+'<b>'+v[0]+' / '+nums(v)+'</b></div>'}).join('')}
+ <small>${t('品の切り替えは例文のみ。各条件の分母は異なる。','The object switch changes the example only. Denominators vary by policy.')}</small></article></div>
+ </section>`;
+ $('foot').innerHTML=t('APIの残高不足で中断。未送信42,445件。事前基準の充足は両比較とも不可能。物語と並び順は結果を見た後の探索で、Field 固有の効果は未確定。','Collection stopped when API credits ran out. 42,445 slots were untouched. Neither minimum can be met in this run. Story and order were selected after inspection. A Field-specific effect remains unresolved.')+'<br><a href="../'+t('report.ja.md','README.md')+'">'+t('研究ノート','Research note')+'</a>　·　<a href="counts.csv">CSV</a>　·　<a href="../plan.md">'+t('事前計画','Protocol')+'</a>';
+}
+$('main').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const {key,v}=b.dataset;
+ if(key==='scene')scene=v;
+ if(key==='sample')sample=+v;
+ if(key==='item')item=+v;
+ if(key==='order')order=v;
+ const group=[...document.querySelectorAll('button[data-key="'+key+'"]')],i=group.indexOf(b);
+ draw();
+ document.querySelectorAll('button[data-key="'+key+'"]')[i].focus({preventScroll:true});
+};
+for(let l of ['ja','en'])$(l).onclick=()=>{location.hash=l;lang=l;draw()};
+window.onhashchange=()=>{lang=location.hash==='#ja'?'ja':'en';draw()};
+draw();
+</script>
+</html>

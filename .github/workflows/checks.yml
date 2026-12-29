@@ -175,8 +175,60 @@ jobs:
         with:
           path: build/public-artifact
 
+  first-replies:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the 66-pair screen
+        working-directory: experimental/first-response-pairs
+        run: |
+          python -B -I -S study.py check
+          python -B -I -S test_screen.py
+          for tool in analyze components followup reader; do
+            python -B -I -S "$tool.py" --check
+          done
+          python -B -I -S verify.py
+      - name: Verify the original interrupted checkpoint
+        working-directory: experimental/ground-body-six
+        run: |
+          python -B -I -S study.py check
+          python -B -I -S -m unittest discover -s . -p 'test_*.py'
+          for tool in interim_analysis story_order reader; do
+            python -B -I -S "$tool.py" --check
+          done
+          python -B -I -S verify.py
+      - name: Recompute the story experiment and separate six-scene retake
+        working-directory: experimental/story-intent-exchange
+        run: |
+          python -B -I -S -m unittest discover -s . -p 'test_*.py'
+          for tool in exchange story retake diagnostics repeatability reader; do
+            python -B -I -S "$tool.py" check
+          done
+          python -B -I -S verify.py
+          python -B -I -S bundle.py
+      - name: Test the exported reader outside the repository
+        run: |
+          git diff --exit-code -- experimental
+          cp .runs/story-intent-exchange/share/sr-fields-story-exchange.zip "$RUNNER_TEMP/"
+          cd "$RUNNER_TEMP"
+          unzip -q sr-fields-story-exchange.zip -d story
+          cd story
+          sha256sum --check --quiet SHA256SUMS.txt
+          cd experimental/story-intent-exchange
+          python -B -I -S verify.py
+          python -B -I -S reader.py check
+      - name: Save the bilingual story reader
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sr-fields-story-exchange
+          path: ${{ runner.temp }}/sr-fields-story-exchange.zip
+          if-no-files-found: error
+
   publish-artifact:
-    needs: [offline, research-artifact]
+    needs: [offline, research-artifact, first-replies]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:

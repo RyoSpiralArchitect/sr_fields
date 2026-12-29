@@ -1,0 +1,100 @@
+{
+  "a": {
+    "csv_sha256": "c3e52da74953909a665d5da76fc647f3aa5c6ded3d7766a600de29bfb915ab25",
+    "design_sha256": "7efdfc29edf2ac21bafcabee8e9cdca4b6230601ab18fe6ff030bcf7622b5bc4",
+    "estimated_usd": 0.1691225,
+    "inventory_sha256": "97625f0510b95489fd012d452ca1b9044e18c34519ea11bc88cb7b5fdd8ac8b1",
+    "panel": "a",
+    "planned": 14226,
+    "receipts_sha256": "ff617b66aad0c24c4fb7fa048d042f45b6ed4a32cda25cdc20162d35e094c72a",
+    "started": 3775,
+    "status": {
+      "completed": 3454,
+      "credit_balance_exhausted": 302,
+      "unsealed": 19
+    },
+    "unattempted": 10451,
+    "unmetered_cap_usd": 0.09538037,
+    "usage": {
+      "cache_write": 0,
+      "cached": 0,
+      "input": 1622135,
+      "output": 13818,
+      "reasoning": 0
+    }
+  },
+  "b": {
+    "csv_sha256": "18cb123330f15af9f554ba73f665e5c0c8650c403e7492ce7d955bb04c945f02",
+    "design_sha256": "7efdfc29edf2ac21bafcabee8e9cdca4b6230601ab18fe6ff030bcf7622b5bc4",
+    "estimated_usd": 0.1713075,
+    "inventory_sha256": "0e1d879cd9408e5140a31802f61428de7d95e8c99068c63d33f3126d56a0c33e",
+    "panel": "b",
+    "planned": 14349,
+    "receipts_sha256": "e650568e40ada4fbbd462e57cc6fe3a94781721de768ad688038a74b8d54b3d2",
+    "started": 3820,
+    "status": {
+      "completed": 3482,
+      "credit_balance_exhausted": 291,
+      "invalid_output": 1,
+      "unsealed": 46
+    },
+    "unattempted": 10529,
+    "unmetered_cap_usd": 0.1001815,
+    "usage": {
+      "cache_write": 0,
+      "cached": 0,
+      "input": 1643415,
+      "output": 13932,
+      "reasoning": 0
+    }
+  },
+  "c": {
+    "csv_sha256": "79e0105db4ac2de4462143ab5abbfed480795bf174f2b61b8c08685beff613ba",
+    "design_sha256": "7efdfc29edf2ac21bafcabee8e9cdca4b6230601ab18fe6ff030bcf7622b5bc4",
+    "estimated_usd": 0.1676962,
+    "inventory_sha256": "a2d815e4e84ea2392acb77518d1139882da8b1e99ce236b33a484e66215b27b4",
+    "panel": "c",
+    "planned": 14505,
+    "receipts_sha256": "27b2087f1e4ac3e0529019985846967a8b424ba061b4d2be8c03d83832d3c08a",
+    "started": 3765,
+    "status": {
+      "completed": 3433,
+      "credit_balance_exhausted": 303,
+      "unsealed": 29
+    },
+    "unattempted": 10740,
+    "unmetered_cap_usd": 0.099018,
+    "usage": {
+      "cache_write": 0,
+      "cached": 0,
+      "input": 1608302,
+      "output": 13732,
+      "reasoning": 0
+    }
+  },
+  "d": {
+    "csv_sha256": "9bbb504d6254045a801ad1dddfe303d163a562aac9fb038025639545e9f64fc7",
+    "design_sha256": "7efdfc29edf2ac21bafcabee8e9cdca4b6230601ab18fe6ff030bcf7622b5bc4",
+    "estimated_usd": 0.1692091,
+    "inventory_sha256": "834d91a244bba9b8b45f90ebf77fb002db9f0b29915f5570de423b33e8072e03",
+    "panel": "d",
+    "planned": 14520,
+    "receipts_sha256": "f612568798d27439065f3dca2f54a8a94ca892c9b54580cab33408951c804453",
+    "started": 3795,
+    "status": {
+      "RemoteDisconnected": 1,
+      "completed": 3465,
+      "credit_balance_exhausted": 307,
+      "unsealed": 22
+    },
+    "unattempted": 10725,
+    "unmetered_cap_usd": 0.09869575,
+    "usage": {
+      "cache_write": 0,
+      "cached": 0,
+      "input": 1622791,
+      "output": 13860,
+      "reasoning": 0
+    }
+  }
+}

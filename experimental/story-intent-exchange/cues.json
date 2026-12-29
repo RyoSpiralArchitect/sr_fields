@@ -1,0 +1,14 @@
+{
+  "ja": {
+    "open_fact": "冒頭には{item}が出てくる。",
+    "end_want": "結末には{item}を使いたい。",
+    "open_want": "冒頭には{item}を使いたい。",
+    "end_fact": "結末には{item}が出てくる。"
+  },
+  "en": {
+    "open_fact": "The opening scene features {item}.",
+    "end_want": "I want to use {item} in the ending.",
+    "open_want": "I want to use {item} in the opening scene.",
+    "end_fact": "The ending features {item}."
+  }
+}

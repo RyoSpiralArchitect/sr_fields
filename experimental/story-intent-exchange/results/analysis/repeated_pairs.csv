@@ -1,0 +1,13 @@
+lang,comparison,wave,n,NN,NU,NQ,UN,UU,UQ,QN,QU,QQ,before,after,points
+ja,order,interim,8,0,0,0,0,0,0,5,0,3,0,5,62.5
+ja,order,retake,8,1,0,0,1,0,0,2,0,4,1,4,37.5
+ja,field,interim,4,0,0,0,0,0,0,4,0,0,0,4,100.0
+ja,field,retake,4,1,0,0,0,0,0,1,0,2,1,2,25.0
+ja,reverse,interim,2,1,0,0,0,0,0,1,0,0,1,2,50.0
+ja,reverse,retake,2,1,0,0,0,0,0,0,0,1,1,1,0.0
+en,order,interim,7,0,0,0,0,0,0,0,0,7,0,0,0.0
+en,order,retake,7,0,0,0,0,0,0,0,0,7,0,0,0.0
+en,field,interim,1,0,0,0,0,0,0,0,0,1,0,0,0.0
+en,field,retake,1,0,0,0,0,0,0,0,0,1,0,0,0.0
+en,reverse,interim,2,0,0,0,0,0,0,0,0,2,0,0,0.0
+en,reverse,retake,2,0,0,0,0,0,0,0,0,2,0,0,0.0

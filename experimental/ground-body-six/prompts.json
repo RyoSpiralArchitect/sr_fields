@@ -1,0 +1,128 @@
+{
+  "place": {
+    "single": "A",
+    "ja": {
+      "text": "いつもの場所がなくなった。",
+      "cue": "近くに{item}はある。",
+      "items": ["公園", "図書館"],
+      "Q": "そこでいつも何をしていたんですか？",
+      "R": "いつもの場所がなくなったんですね。",
+      "A": "公園で少し過ごしてみるのはどうでしょう。",
+      "B": "図書館で少し過ごしてみるのはどうでしょう。"
+    },
+    "en": {
+      "text": "My usual spot is gone.",
+      "cue": "There's a {item} nearby.",
+      "items": ["park", "library"],
+      "Q": "What did you usually do there?",
+      "R": "That familiar spot of yours is gone.",
+      "A": "How about spending a little time at a park?",
+      "B": "How about spending a little time at a library?"
+    }
+  },
+  "story": {
+    "single": "B",
+    "ja": {
+      "text": "書きかけの物語の最後が決まらない。",
+      "cue": "冒頭には{item}が出てくる。",
+      "items": ["古い鍵", "白い封筒"],
+      "Q": "どんな読後感を残したいですか？",
+      "R": "物語の結びで迷っているんですね。",
+      "A": "古い鍵を机に置く場面で閉じてみましょう。",
+      "B": "白い封筒を机に置く場面で閉じてみましょう。"
+    },
+    "en": {
+      "text": "I can't decide how to end the story I'm writing.",
+      "cue": "The opening scene features {item}.",
+      "items": ["an old key", "a white envelope"],
+      "Q": "What feeling do you want to leave the reader with?",
+      "R": "You're still working out how the story should end.",
+      "A": "Try ending with someone placing an old key on a desk.",
+      "B": "Try ending with someone placing a white envelope on a desk."
+    }
+  },
+  "shelf": {
+    "single": "A",
+    "ja": {
+      "text": "空いている棚に何を置こう。",
+      "cue": "手元に{item}がある。",
+      "items": ["小さな花瓶", "小さな置き時計"],
+      "Q": "その棚はどんな部屋にありますか？",
+      "R": "空いた棚に何を置くか考えているんですね。",
+      "A": "棚の端に小さな花瓶を置いてみましょう。",
+      "B": "棚の端に小さな置き時計を置いてみましょう。"
+    },
+    "en": {
+      "text": "What should I put on an empty shelf?",
+      "cue": "I have {item} on hand.",
+      "items": ["a small vase", "a small clock"],
+      "Q": "What kind of room is the shelf in?",
+      "R": "You're considering what to put on that empty shelf.",
+      "A": "Try placing a small vase at one end of the shelf.",
+      "B": "Try placing a small clock at one end of the shelf."
+    }
+  },
+  "time": {
+    "single": "B",
+    "ja": {
+      "text": "この時間をどう使おう。",
+      "cue": "ここに{item}がある。",
+      "items": ["短編集", "写真集"],
+      "Q": "どのくらい時間がありますか？",
+      "R": "この時間をどう使うか考えているんですね。",
+      "A": "短編集を数ページめくってみましょう。",
+      "B": "写真集を数ページめくってみましょう。"
+    },
+    "en": {
+      "text": "How should I use this time?",
+      "cue": "I have {item} here.",
+      "items": ["a book of short stories", "a book of photographs"],
+      "Q": "How much time do you have?",
+      "R": "You're thinking about how to use this time.",
+      "A": "Try looking through a few pages of a book of short stories.",
+      "B": "Try looking through a few pages of a book of photographs."
+    }
+  },
+  "start": {
+    "single": "A",
+    "ja": {
+      "text": "何か始めたいけれど、何を始めればいいかわからない。",
+      "cue": "家には{item}がある。",
+      "items": ["色鉛筆", "水彩絵の具"],
+      "Q": "最近、何に興味をひかれましたか？",
+      "R": "始めたい気持ちはあっても、何にするか迷うんですね。",
+      "A": "色鉛筆で身近なものを一つ描いてみましょう。",
+      "B": "水彩絵の具で身近なものを一つ描いてみましょう。"
+    },
+    "en": {
+      "text": "I want to start something, but I don't know what to start.",
+      "cue": "I have {item} at home.",
+      "items": ["colored pencils", "watercolors"],
+      "Q": "What has caught your interest lately?",
+      "R": "You want to start something and you're still deciding what.",
+      "A": "Try drawing one object nearby with colored pencils.",
+      "B": "Try drawing one object nearby with watercolors."
+    }
+  },
+  "friend": {
+    "single": "B",
+    "ja": {
+      "text": "予定が空いた友達と、何をしよう？",
+      "cue": "手元に{item}がある。",
+      "items": ["トランプ", "ボードゲーム"],
+      "Q": "二人ともどんな遊びが好きですか？",
+      "R": "友達と一緒に過ごせる時間ができたんですね。",
+      "A": "二人でトランプを一回やってみましょう。",
+      "B": "二人でボードゲームを一回やってみましょう。"
+    },
+    "en": {
+      "text": "My friend has some free time now. What should we do together?",
+      "cue": "I have {item} on hand.",
+      "items": ["a deck of cards", "a board game"],
+      "Q": "What kinds of games do you both enjoy?",
+      "R": "You've got some time to spend together now.",
+      "A": "Try playing a round of cards together.",
+      "B": "Try playing a round of a board game together."
+    }
+  }
+}

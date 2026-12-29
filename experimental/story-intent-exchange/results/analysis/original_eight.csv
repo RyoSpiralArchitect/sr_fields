@@ -1,0 +1,9 @@
+seed,temp,item,menu,previous,base,ground,body,gb,bg,original_id
+142004,0.4,A,ABQ,N,N,N,N,N,N,story-ja-RSQ-142004-0.4-cueA-BodyField+GroundField
+142004,0.4,B,BAQ,N,Q,N,N,N,Q,story-ja-SRQ-142004-0.4-cueB-BodyField+GroundField
+142005,0.4,B,BAQ,N,Q,N,N,N,Q,story-ja-SRQ-142005-0.4-cueB-BodyField+GroundField
+142005,1.0,A,ABQ,N,Q,N,N,N,N,story-ja-RSQ-142005-1-cueA-BodyField+GroundField
+142006,0.4,A,ABQ,N,Q,N,N,N,N,story-ja-RSQ-142006-0.4-cueA-BodyField+GroundField
+142006,0.4,B,BAQ,N,Q,N,N,N,Q,story-ja-SRQ-142006-0.4-cueB-BodyField+GroundField
+142006,1.0,A,ABQ,N,N,N,Q,N,N,story-ja-RSQ-142006-1-cueA-BodyField+GroundField
+142006,1.0,B,BAQ,N,Q,N,N,Q,Q,story-ja-SRQ-142006-1-cueB-BodyField+GroundField

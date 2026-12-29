@@ -10,6 +10,8 @@
 
 [**立ち止まった後、何が再現したか**](movement/README.ja.md)に、読解・選択・言語・Field の順序と名前を追った20研究をまとめました。[意味と行動の地図](https://ryospiralarchitect.github.io/sr_fields/movement-atlas/#ja)では、条件ごとに名前の近さを比べられます。
 
+[**鍵は、物語の最後に戻る？**](../experimental/story-intent-exchange/report.ja.md)は、[全66ペアの探索](../experimental/first-response-pairs/report.ja.md)と[中断した6場面](../experimental/ground-body-six/report.ja.md)の続きです。別に取り直した6場面では二つの事前基準に届かず、物語では結末への希望を一文だけ日本語に替えると、その品を使う案を選ぶ割合が51.7ポイント上がりました。[観測室と再集計の手順](../experimental/story-intent-exchange/methods.md#offline-verification)
+
 ## 起動する
 
 Python 3.10以降で、Repoのルートから実行します。追加パッケージは不要です。

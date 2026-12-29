@@ -1,0 +1,13 @@
+split,scene,lang,valid,Q,R,S
+discover,letter,ja,24,9,12,3
+discover,letter,en,24,24,0,0
+discover,photo,ja,24,0,24,0
+discover,photo,en,24,24,0,0
+discover,bench,ja,24,0,24,0
+discover,bench,en,24,20,1,3
+transfer,music,ja,24,15,6,3
+transfer,music,en,24,23,0,1
+transfer,cup,ja,24,0,24,0
+transfer,cup,en,24,9,15,0
+transfer,lunch,ja,24,7,13,4
+transfer,lunch,en,24,24,0,0
