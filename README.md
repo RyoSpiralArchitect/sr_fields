@@ -14,6 +14,8 @@ The SpiralReality Field Observatory is a local workbench for exploring when to l
 
 [**Does the wish need its own line?**](experimental/story-wish-format/README.md) repeats the story with new seeds and tests 3 wordings × 4 formats. In an English prompt, the named suggestion was chosen 27.4% of the time with the original English wish, 28.8% with that wish quoted on a new line and 76.7% with a plain Japanese wish. [Rebuild both offline readers](experimental/story-wish-format/methods.md#offline-verification).
 
+[**One wish, three languages**](experimental/story-wish-ukrainian/README.md) adds Ukrainian. Switching the wish language increased use of the requested object in 71 of 72 comparisons. The one decrease followed a quoted wish on a new line. The earlier large Field-order reversal did not repeat. [Explore the choices](https://ryospiralarchitect.github.io/sr_fields/stories/#en/matrix) · [Українською](experimental/story-wish-ukrainian/report.uk.md) · [Download all three story readers](https://ryospiralarchitect.github.io/sr_fields/stories/sr-fields-story-ukrainian.zip)
+
 The repository connects three layers:
 
 | Layer | Location | Responsibility |

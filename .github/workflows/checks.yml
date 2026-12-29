@@ -161,6 +161,9 @@ jobs:
           python -B -I -S experimental/movement-atlas/diagnose.py --check
           mkdir -p build/public-artifact/movement-atlas
           cp experimental/movement-atlas/index.html build/public-artifact/movement-atlas/
+      - name: Stage the three-language story reader and portable archive
+        run: |
+          python -B -I -S scripts/stage_story_reader.py
       - name: Check regenerated research tables against the committed versions
         run: git diff --exit-code -- experimental
       - name: Save the offline download
@@ -272,8 +275,56 @@ jobs:
           path: ${{ runner.temp }}/sr-fields-story-wish.zip
           if-no-files-found: error
 
+  trilingual-story:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Recompute all three-language comparisons offline
+        working-directory: experimental/story-wish-ukrainian
+        run: |
+          python -B -I -S -m unittest discover -s . -p 'test_*.py'
+          python -B -I -S uk_study.py check
+          python -B -I -S uk_study.py verify
+          python -B -I -S wish_tables.py check
+          python -B -I -S control.py check
+          python -B -I -S mirror.py check
+          python -B -I -S wish_figure.py check
+          python -B -I -S verify_uk.py
+          python -B -I -S wish_reader.py check
+          node --check reader.js
+          node check_reader.cjs
+          python -B -I -S bundle.py
+      - name: Recheck the extracted archive and its public dependencies
+        run: |
+          git diff --exit-code -- experimental
+          cp .runs/story-wish-ukrainian/share/sr-fields-story-ukrainian.zip "$RUNNER_TEMP/"
+          cd "$RUNNER_TEMP"
+          unzip -q sr-fields-story-ukrainian.zip -d stories
+          cd stories
+          sha256sum --check --quiet SHA256SUMS.txt
+          python -B -I -S experimental/story-wish-format/verify.py
+          cd experimental/story-wish-ukrainian
+          python -B -I -S verify_uk.py
+          python -B -I -S control.py check
+          python -B -I -S wish_reader.py check
+          node check_reader.cjs
+          python -B -I -S bundle.py
+          cmp ../../.runs/story-wish-ukrainian/share/sr-fields-story-ukrainian.zip "$RUNNER_TEMP/sr-fields-story-ukrainian.zip"
+      - name: Save all three readers
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sr-fields-story-ukrainian
+          path: ${{ runner.temp }}/sr-fields-story-ukrainian.zip
+          if-no-files-found: error
+
   publish-artifact:
-    needs: [offline, research-artifact, first-replies, story-wish]
+    needs: [offline, research-artifact, first-replies, story-wish, trilingual-story]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
