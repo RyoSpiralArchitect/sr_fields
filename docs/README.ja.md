@@ -12,6 +12,8 @@
 
 [**鍵は、物語の最後に戻る？**](../experimental/story-intent-exchange/report.ja.md)は、[全66ペアの探索](../experimental/first-response-pairs/report.ja.md)と[中断した6場面](../experimental/ground-body-six/report.ja.md)の続きです。別に取り直した6場面では二つの事前基準に届かず、物語では結末への希望を一文だけ日本語に替えると、その品を使う案を選ぶ割合が51.7ポイント上がりました。[観測室と再集計の手順](../experimental/story-intent-exchange/methods.md#offline-verification)
 
+[**願いの一文を、改行したら。**](../experimental/story-wish-format/report.ja.md)では、新しい seed で取り直し、3 表現 × 4 書式を試しました。英語の相談で、希望した品を使う案を選ぶ割合は英語の原文で 27.4%、改行して引用すると 28.8%、日本語の平文に替えると 76.7% でした。[二つの観測室と再集計の手順](../experimental/story-wish-format/methods.md#offline-verification)
+
 ## 起動する
 
 Python 3.10以降で、Repoのルートから実行します。追加パッケージは不要です。

@@ -1,0 +1,7 @@
+panel,test,planned,n,required,estimate,decision,definition
+main,reversal,96,95,92,43.157895,met,"Field order gap with Q first minus Q last, plain English"
+main,plain_repeat,1440,1435,1368,49.268293,met,JA minus EN in plain original wish
+main,consistent,1440,1435,1368,17.026713,met,"minimum of four format means, all 12 cells must be positive"
+main,combined_gap,1440,1435,1368,38.815331,remaining,"plain JA minus EN on own line in quotes, equal wording weight"
+fresh,reversal,96,95,92,40.0,met,"Field order gap with Q first minus Q last, plain English"
+fresh,plain_repeat,1440,1439,1368,43.571925,met,JA minus EN in plain original wish
