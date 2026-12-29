@@ -1,0 +1,135 @@
+{
+  "budget_usd": 60,
+  "fields": [
+    "none",
+    "GroundField",
+    "BodyField",
+    "GroundField+BodyField",
+    "BodyField+GroundField"
+  ],
+  "formats": [
+    "inline",
+    "quote",
+    "line",
+    "separate"
+  ],
+  "inputs": {
+    "experimental/correction-scope-live/live.py": "8317916e31c0b11b4569e04b4912a3873b7adb5ec1522f746bbed1d28842fc6e",
+    "experimental/correction-scope-live/transport.py": "4b8de497dc4d88aef66ed2def9f738d672ede746ab507658dffebf3db58aec39",
+    "experimental/first-response-pairs/prompts.json": "da5fd0c531cb6ccf0af7f3ead1e27b046a77f1209fa195ad7aa67a8ebebc0a16",
+    "experimental/first-response-pairs/study.py": "f0e81bebc131e59cb50daf93146eb904190822aefe69e65cf323d6bf6bbdacad",
+    "experimental/ground-body-six/design-lock.json": "7efdfc29edf2ac21bafcabee8e9cdca4b6230601ab18fe6ff030bcf7622b5bc4",
+    "experimental/ground-body-six/prompts.json": "04de4009961c7f5459ed3fae15187fa2fb20f42320588d768356f8a7ed7f80f0",
+    "experimental/ground-body-six/study.py": "bceab225111610841de90d0581a11d9ed06a43e1921b6d46ae61b87be435b498",
+    "experimental/movement-english/core.py": "9e2799b5ee74d1c64bd0b44b15492cde07e4e62033e45bbea233cb3d6fb7f008",
+    "experimental/reading-size-and-choice-notice/design.py": "ffab5d24f8f7945678b26a35132f7b5c7f8e988f9962726612075fcfe823f376",
+    "experimental/seven-movements/collect.py": "1935da4ee500f178b4de0265998298ef00fe0d5be331960b37b508f8f1ae7f8a",
+    "experimental/story-intent-exchange/design-lock.json": "8f50ab2882f109b40f5a09e344d9f8946ef7bcca4f31e42cadd3020310338a74",
+    "experimental/story-intent-exchange/exchange.py": "b0e05ecf262e4ea4f5998487b5b796c8f6733a0d4576f4ff9b749590dcb6a8c7",
+    "experimental/story-wish-format/design-lock.json": "8c7c720049ade1aa28d4f97c16db4975213f129775a2a2d0f8c4c35cbde58549",
+    "experimental/story-wish-format/dispatch.py": "945c56357b1ebb0f5dcef7ce578a10a9967f54184fd3b4f499e71b164625bd31",
+    "experimental/story-wish-format/plan.md": "5cf89eae62771481abaf8cb56f396cd2f9dc2e4878278a77034a6561f33d75e5",
+    "experimental/story-wish-format/stimuli.json": "2f0d31c6a40a7b307507e3b17462a26c6d058013ff10408150eb3deb7a1f61e2",
+    "experimental/story-wish-format/study.py": "ac56f9e57359011c4dd436098ace0c3e80d4c639ee6b9419a4483614ab3ca1cb",
+    "experimental/story-wish-ukrainian/plan.md": "a11d5be1d06cc744c02d426e985f0b071e1dee43cb48a514f10270ebbe15a726",
+    "experimental/story-wish-ukrainian/uk.json": "e2cbc226a2feeda35f234c67de717bce92c4c40cdd47235eb53e3e5f74a16c4a",
+    "experimental/story-wish-ukrainian/uk_study.py": "44194c95f50959f96345a6bbb01adec61c2e940574df2c124be2c40898143c9a",
+    "prompts/base.en.md": "b9a86fb5e203b0a72f1190e8443332dbfb8dc19bbcbb837683258d6eb505e236",
+    "prompts/base.ja.md": "f9436660220857c0265f0b089283c548658b76c6d2aae2ecb8c64b35276fedbf",
+    "prompts/fields.json": "4302988f24866ce4ecd320268cee7dea949dd51dd92de374446373a217fe7492",
+    "prompts/presets.json": "414c7bd7131f3bacf9fec62d84840c7016e3a0a87d2fcea76284826215e37cf0",
+    "runtime/field_observatory/prompts.py": "d9038e6232a117dd1dcd95e171be9558c2c4046c6a9fcd595f34dff778a5cade"
+  },
+  "inventory": {
+    "first_check": [
+      "tri-145005-0.4-RQS-A-main-uk-en-original-inline-BodyField+GroundField",
+      "tri-145005-0.4-RQS-A-main-en-ja-original-separate-none",
+      "tri-145005-0.4-RQS-A-main-uk-uk-like-separate-BodyField",
+      "tri-145005-0.4-RQS-A-main-en-uk-like-inline-BodyField+GroundField",
+      "tri-145005-0.4-RQS-A-fresh-en-uk-original-separate-none",
+      "tri-145005-0.4-RQS-A-main-en-en-appear-inline-GroundField+BodyField",
+      "tri-145005-0.4-RQS-A-fresh-en-en-original-quote-BodyField",
+      "tri-145005-0.4-RQS-A-main-uk-uk-appear-inline-BodyField",
+      "tri-145005-0.4-RQS-A-main-en-ja-like-inline-none",
+      "tri-145005-0.4-RQS-A-main-uk-uk-original-quote-GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-en-appear-line-GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-en-original-separate-none",
+      "tri-145005-0.4-RQS-A-main-en-ja-appear-line-none",
+      "tri-145005-0.4-RQS-A-main-en-en-original-line-none",
+      "tri-145005-0.4-RQS-A-main-ja-en-original-quote-BodyField",
+      "tri-145005-0.4-RQS-A-main-uk-en-like-line-GroundField+BodyField",
+      "tri-145005-0.4-RQS-A-main-uk-ja-original-separate-none",
+      "tri-145005-0.4-RQS-A-main-uk-ja-like-inline-GroundField",
+      "tri-145005-0.4-RQS-A-fresh-en-en-original-separate-BodyField+GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-ja-like-separate-none",
+      "tri-145005-0.4-RQS-A-main-en-uk-like-quote-GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-uk-like-line-GroundField",
+      "tri-145005-0.4-RQS-A-main-uk-ja-original-quote-BodyField",
+      "tri-145005-0.4-RQS-A-main-ja-ja-appear-inline-BodyField",
+      "tri-145005-0.4-RQS-A-main-ja-uk-appear-quote-BodyField",
+      "tri-145005-0.4-RQS-A-main-uk-ja-like-line-GroundField+BodyField",
+      "tri-145005-0.4-RQS-A-main-en-ja-original-quote-none",
+      "tri-145005-0.4-RQS-A-main-ja-uk-original-inline-GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-ja-appear-quote-GroundField+BodyField",
+      "tri-145005-0.4-RQS-A-main-uk-en-appear-quote-GroundField+BodyField",
+      "tri-145005-0.4-RQS-A-main-uk-uk-original-line-BodyField+GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-uk-appear-separate-BodyField",
+      "tri-145005-0.4-RQS-A-main-uk-en-like-separate-BodyField+GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-ja-like-line-BodyField+GroundField",
+      "tri-145005-0.4-RQS-A-main-ja-en-original-inline-GroundField",
+      "tri-145005-0.4-RQS-A-fresh-en-uk-original-line-none"
+    ],
+    "inventory_sha256": "3d10718413a16945b98b09891bfe80d73317a1c3a65ba00d50985c53ba789fcd",
+    "map_sha256": "c937faa3351884b1d0cfe3eca71a313d9803a66f2ff018933db993857495fa11",
+    "maximum_rate_card_usd": 55.354392,
+    "requests": 172800
+  },
+  "languages": [
+    "en",
+    "ja",
+    "uk"
+  ],
+  "menus": [
+    "QRS",
+    "QSR",
+    "RQS",
+    "RSQ",
+    "SQR",
+    "SRQ"
+  ],
+  "model": "gpt-6-luna",
+  "pace": {
+    "requests_per_second": 48,
+    "tokens_per_minute": 8000000
+  },
+  "rates": {
+    "cache_write": 0.125,
+    "cached": 0.01,
+    "input": 0.1,
+    "output": 0.5
+  },
+  "seeds": [
+    145001,
+    145002,
+    145003,
+    145004,
+    145005,
+    145006,
+    145007,
+    145008,
+    145009,
+    145010,
+    145011,
+    145012
+  ],
+  "temperatures": [
+    0.4,
+    1.0
+  ],
+  "wordings": [
+    "original",
+    "like",
+    "appear"
+  ],
+  "workers": 96
+}
